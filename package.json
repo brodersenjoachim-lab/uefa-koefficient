@@ -1,0 +1,11 @@
+{
+  "name": "uefa-koefficient",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Beregning af UEFA's landekoefficient, scenarier og maks. potentiale",
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "verify": "node scripts/check-season.ts"
+  }
+}

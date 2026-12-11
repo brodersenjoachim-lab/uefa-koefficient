@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+# Henter friske data fra Wikipedia og genberegner. Brug: bash scripts/update.sh
+set -euo pipefail
+cd "$(dirname "$0")/.."
+RAW=.cache/wiki; mkdir -p "$RAW"
+S=scripts
+python3 -I $S/wiki_fetch.py "UEFA coefficient" "$RAW/coef.txt"
+# Kun afsnittet "Current ranking" bruges af parseren (den finder selv tabellen)
+python3 -I $S/parse_wiki_ranking.py "$RAW/coef.txt" data/ranking-wikipedia.json
+i=0; args=()
+while IFS='|' read -r comp phase title; do
+  i=$((i+1)); sleep 3
+  python3 -I $S/wiki_fetch.py "$title" "$RAW/$i.txt"
+  args+=("$comp:$phase:$RAW/$i.txt")
+done <<'LIST'
+UCL|qualifying|2026–27 UEFA Champions League qualifying
+UCL|main|2026–27 UEFA Champions League league phase
+UEL|qualifying|2026–27 UEFA Europa League qualifying
+UEL|main|2026–27 UEFA Europa League league phase
+UECL|qualifying|2026–27 UEFA Conference League qualifying (first and second round matches)
+UECL|qualifying|2026–27 UEFA Conference League qualifying (third and play-off round matches)
+UECL|main|2026–27 UEFA Conference League league phase
+LIST
+python3 -I $S/parse_wiki_matches.py data/matches-2026-27.json "${args[@]}"
+node --test test/*.test.ts
+node scripts/check-season.ts
