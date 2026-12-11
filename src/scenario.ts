@@ -1,0 +1,202 @@
+// Scenarie-motor: simulator (1X2 på resterende ligafasekampe) og "maks. potentiale".
+// Filen er selvstændig (ingen imports), så den kan kopieres direkte ind i websitet.
+// Input er formatet i data/site-data.json.
+
+export type Comp = "UCL" | "UEL" | "UECL";
+export type Pick = "1" | "X" | "2";
+
+export interface SiteAssociation {
+  code: string; name: string; rank: number;
+  seasons: Record<string, number>; total: number; teamsTotal: number; teamsActive: number;
+}
+export interface SiteClub {
+  id: string; name: string; short: string; association: string;
+  competition: Comp; active: boolean; points: number;
+}
+export interface LeagueMatch {
+  id: string; competition: Comp; date: string | null;
+  home: string; away: string; homeGoals: number | null; awayGoals: number | null;
+}
+export interface SiteData {
+  season: string; associations: SiteAssociation[]; clubs: SiteClub[]; leaguePhase: LeagueMatch[];
+}
+
+export const COMPS: Comp[] = ["UCL", "UEL", "UECL"];
+const KO_BONUS: Record<Comp, number> = { UCL: 1.5, UEL: 1, UECL: 0.5 };
+const WIN = 2, DRAW = 1; // kamppoint i hovedturneringen
+
+export function positionBonus(comp: Comp, pos: number): number {
+  if (pos > 24 || pos < 1) return 0;
+  if (comp === "UECL") return pos >= 9 ? (25 - pos) * 0.125 : 2 + (9 - pos) * 0.25;
+  return (25 - pos) * 0.25;
+}
+export const truncate3 = (x: number) => Math.floor(x * 1000 + 1e-9) / 1000;
+const round3 = (x: number) => Math.round(x * 1000) / 1000;
+
+/** Pladser i 2028/29 [CL, EL, ECL] ud fra placering på ranglisten efter 2026/27. */
+export function placesFor(rank: number, code: string): [number, number, number] {
+  if (code === "LIE") return [0, 0, 1];
+  if (rank <= 5) return [4, 2, 1];
+  if (rank === 6) return [3, 2, 1];
+  if (rank <= 12) return [2, 2, 1];
+  if (rank <= 15) return [2, 1, 2];
+  if (rank <= 33) return [1, 1, 2];
+  if (rank <= 50) return [1, 0, 3];
+  return [1, 0, 2];
+}
+
+/** Resultat af en kamp: spillet resultat, ellers brugerens 1X2 (1-0, 1-1, 0-1), ellers null. */
+function scoreOf(m: LeagueMatch, picks: Record<string, Pick>): [number, number] | null {
+  if (m.homeGoals != null && m.awayGoals != null) return [m.homeGoals, m.awayGoals];
+  const p = picks[m.id];
+  if (p === "1") return [1, 0];
+  if (p === "X") return [1, 1];
+  if (p === "2") return [0, 1];
+  return null;
+}
+
+export interface TableRow { id: string; played: number; remaining: number; w: number; d: number; l: number; gf: number; ga: number; awayGf: number; awayW: number; pts: number; position: number }
+
+/** Ligafasestilling. Tiebreak (forenklet): point, målforskel, mål, udebanemål, sejre, udesejre. */
+export function leagueTable(matches: LeagueMatch[], comp: Comp, picks: Record<string, Pick> = {}): TableRow[] {
+  const rows = new Map<string, TableRow>();
+  const row = (id: string) => rows.get(id) ?? rows.set(id, { id, played: 0, remaining: 0, w: 0, d: 0, l: 0, gf: 0, ga: 0, awayGf: 0, awayW: 0, pts: 0, position: 0 }).get(id)!;
+  for (const m of matches) {
+    if (m.competition !== comp) continue;
+    const h = row(m.home), a = row(m.away), s = scoreOf(m, picks);
+    if (!s) { h.remaining++; a.remaining++; continue; }
+    const [hg, ag] = s;
+    h.played++; a.played++; h.gf += hg; h.ga += ag; a.gf += ag; a.ga += hg; a.awayGf += ag;
+    if (hg > ag) { h.w++; a.l++; h.pts += 3; } else if (hg < ag) { a.w++; a.awayW++; h.l++; a.pts += 3; } else { h.d++; a.d++; h.pts++; a.pts++; }
+  }
+  const t = [...rows.values()].sort((x, y) => y.pts - x.pts || (y.gf - y.ga) - (x.gf - x.ga) || y.gf - x.gf || y.awayGf - x.awayGf || y.w - x.w || y.awayW - x.awayW || x.id.localeCompare(y.id));
+  t.forEach((r, i) => (r.position = i + 1));
+  return t;
+}
+
+export interface RankedAssociation {
+  code: string; name: string; season: number; total: number; rank: number;
+  baseRank: number; seasonGain: number; places2028: [number, number, number];
+}
+
+/** UEFA-tiebreak ved lige total: højeste koefficient i seneste sæson, derefter sæsonen før osv. */
+function rankAssociations(rows: { code: string; total: number; seasonsDesc: number[] }[]): Map<string, number> {
+  const s = [...rows].sort((a, b) => {
+    if (b.total !== a.total) return b.total - a.total;
+    for (let i = 0; i < a.seasonsDesc.length; i++) if (b.seasonsDesc[i] !== a.seasonsDesc[i]) return b.seasonsDesc[i] - a.seasonsDesc[i];
+    return a.code.localeCompare(b.code);
+  });
+  return new Map(s.map((r, i) => [r.code, i + 1]));
+}
+
+function seasonKeys(data: SiteData, a: SiteAssociation) {
+  const keys = Object.keys(a.seasons).sort();
+  const cur = keys[keys.length - 1];
+  return { cur, prev: keys.slice(-5, -1) };
+}
+
+/**
+ * Simulator: anvender 1X2 på resterende ligafasekampe og genberegner sæson, total og placering.
+ * Placeringsbonus for ligafasen lægges til, når alle kampe i en turnering er afgjort (spillet eller valgt).
+ */
+export function simulate(data: SiteData, picks: Record<string, Pick>) {
+  const clubPts = new Map(data.clubs.map((c) => [c.id, c.points]));
+  const bonusApplied: Record<Comp, boolean> = { UCL: false, UEL: false, UECL: false };
+  for (const m of data.leaguePhase) {
+    if (m.homeGoals != null) continue; // allerede med i klubbens point
+    const s = scoreOf(m, picks);
+    if (!s) continue;
+    const [hg, ag] = s;
+    clubPts.set(m.home, (clubPts.get(m.home) ?? 0) + (hg > ag ? WIN : hg === ag ? DRAW : 0));
+    clubPts.set(m.away, (clubPts.get(m.away) ?? 0) + (ag > hg ? WIN : hg === ag ? DRAW : 0));
+  }
+  const tables = {} as Record<Comp, TableRow[]>;
+  for (const comp of COMPS) {
+    const t = leagueTable(data.leaguePhase, comp, picks);
+    tables[comp] = t;
+    if (t.length && t.every((r) => r.remaining === 0)) {
+      bonusApplied[comp] = true;
+      for (const r of t) clubPts.set(r.id, (clubPts.get(r.id) ?? 0) + positionBonus(comp, r.position));
+    }
+  }
+  const sum = new Map<string, number>();
+  for (const c of data.clubs) sum.set(c.association, (sum.get(c.association) ?? 0) + (clubPts.get(c.id) ?? 0));
+  const rows = data.associations.map((a) => {
+    const { cur, prev } = seasonKeys(data, a);
+    const season = a.teamsTotal ? truncate3((sum.get(a.code) ?? 0) / a.teamsTotal) : 0;
+    const total = round3(prev.reduce((t, k) => t + a.seasons[k], 0) + season);
+    return { a, season, total, seasonsDesc: [season, ...prev.map((k) => a.seasons[k]).reverse()], cur };
+  });
+  const ranks = rankAssociations(rows.map((r) => ({ code: r.a.code, total: r.total, seasonsDesc: r.seasonsDesc })));
+  const associations: RankedAssociation[] = rows.map((r) => {
+    const rank = ranks.get(r.a.code)!;
+    return { code: r.a.code, name: r.a.name, season: r.season, total: r.total, rank, baseRank: r.a.rank,
+      seasonGain: round3(r.season - r.a.seasons[r.cur]), places2028: placesFor(rank, r.a.code) };
+  }).sort((x, y) => x.rank - y.rank);
+  return { associations, tables, bonusApplied, clubPoints: clubPts };
+}
+
+export interface Potential {
+  code: string; name: string; rank: number; total: number;
+  minTotal: number; maxTotal: number; maxSeason: number; maxGain: number;
+  bestRank: number; worstRank: number; activeClubs: number; remainingMatches: number;
+}
+
+/**
+ * Teoretisk maks./min. for hvert land i resten af sæsonen.
+ * Maks.: alle aktive klubber vinder alle resterende kampe, opnår bedst mulige ligafaseplacering
+ * og vinder alle knockoutkampe (playoff 2 + 1/8 2 + KF 2 + SF 2 + finale 1). Klubber fra samme land
+ * kan i virkeligheden møde hinanden, så tallet er et loft, ikke en prognose.
+ * Min.: ingen flere point, men sikker placeringsbonus (og 1/8-finalebonus hvis top 8 er sikret) medregnes.
+ * Bedste placering: landet når sit maks., alle andre bliver på min. Værste: omvendt.
+ */
+export function potential(data: SiteData): Potential[] {
+  const tables = Object.fromEntries(COMPS.map((c) => [c, leagueTable(data.leaguePhase, c)])) as Record<Comp, TableRow[]>;
+  const clubById = new Map(data.clubs.map((c) => [c.id, c]));
+  const maxAdd = new Map<string, number>(), minAdd = new Map<string, number>(), remaining = new Map<string, number>();
+  for (const comp of COMPS) {
+    const t = tables[comp];
+    for (const r of t) {
+      const club = clubById.get(r.id);
+      if (!club) continue;
+      const myMax = r.pts + 3 * r.remaining;
+      const bestPos = 1 + t.filter((o) => o.id !== r.id && o.pts > myMax).length;
+      const worstPos = 1 + t.filter((o) => o.id !== r.id && o.pts + 3 * o.remaining >= r.pts).length;
+      const ko4 = 4 * KO_BONUS[comp];
+      const options = [positionBonus(comp, bestPos)]; // ud i ligafasen eller ingen KO-point
+      if (bestPos <= 8) options.push(positionBonus(comp, bestPos) + 7 * WIN + ko4);
+      if (bestPos <= 24 && worstPos >= 9) options.push(positionBonus(comp, Math.max(bestPos, 9)) + 9 * WIN + ko4);
+      maxAdd.set(r.id, WIN * r.remaining + Math.max(...options));
+      minAdd.set(r.id, positionBonus(comp, worstPos) + (worstPos <= 8 ? KO_BONUS[comp] : 0));
+      remaining.set(club.association, (remaining.get(club.association) ?? 0) + r.remaining);
+    }
+  }
+  const sums = new Map<string, { cur: number; max: number; min: number; active: number }>();
+  for (const c of data.clubs) {
+    const s = sums.get(c.association) ?? { cur: 0, max: 0, min: 0, active: 0 };
+    s.cur += c.points; s.max += c.points + (maxAdd.get(c.id) ?? 0); s.min += c.points + (minAdd.get(c.id) ?? 0);
+    if (c.active) s.active++;
+    sums.set(c.association, s);
+  }
+  const rows = data.associations.map((a) => {
+    const { prev } = seasonKeys(data, a);
+    const base = prev.reduce((t, k) => t + a.seasons[k], 0);
+    const s = sums.get(a.code) ?? { cur: 0, max: 0, min: 0, active: 0 };
+    const div = a.teamsTotal || 1;
+    const maxSeason = truncate3(s.max / div), minSeason = truncate3(s.min / div);
+    return { a, maxSeason, minTotal: round3(base + minSeason), maxTotal: round3(base + maxSeason), active: s.active };
+  });
+  return rows.map((r) => {
+    const best = 1 + rows.filter((o) => o !== r && o.minTotal > r.maxTotal).length;
+    const worst = 1 + rows.filter((o) => o !== r && o.maxTotal >= r.minTotal).length;
+    return { code: r.a.code, name: r.a.name, rank: r.a.rank, total: r.a.total, minTotal: r.minTotal, maxTotal: r.maxTotal,
+      maxSeason: r.maxSeason, maxGain: round3(r.maxTotal - r.a.total), bestRank: best, worstRank: worst,
+      activeClubs: r.active, remainingMatches: remaining.get(r.a.code) ?? 0 };
+  }).sort((x, y) => x.rank - y.rank);
+}
+
+/** Point en klub giver sit land pr. resultat (til "hvad er kampen værd"). */
+export function matchValue(data: SiteData, m: LeagueMatch) {
+  const div = (id: string) => data.associations.find((a) => a.code === data.clubs.find((c) => c.id === id)?.association)?.teamsTotal || 1;
+  return { homeWin: round3(WIN / div(m.home)), homeDraw: round3(DRAW / div(m.home)), awayWin: round3(WIN / div(m.away)), awayDraw: round3(DRAW / div(m.away)) };
+}

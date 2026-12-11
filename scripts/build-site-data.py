@@ -23,13 +23,18 @@ for a in R["associations"]:
     assoc.append({"code": a["code"], "name": DA[a["code"]], "flag": FLAG[a["code"]], "rank": a["rank"], "previousRank": a["previousRank"],
         "seasons": {k.replace("–", "/"): v for k, v in a["seasons"].items()}, "total": a["total"],
         "teamsActive": a["teamsActive"], "teamsTotal": a["teamsTotal"], "places2028": places(a["rank"], a["code"])})
-clubs = [{"name": c["name"], "short": SHORT.get(c["name"], c["name"]), "association": c["association"],
+clubs = [{"id": c["association"] + ":" + c["name"], "name": c["name"], "short": SHORT.get(c["name"], c["name"]), "association": c["association"],
           "competition": c["competition"], "active": c["active"], "points": c["points"]} for c in C]
 upcoming = [m for m in M if m["homeGoals"] is None]
+# Alle ligafasekampe (spillede og kommende) til simulator og maks. potentiale
+league = [{"id": f'{m["competition"]}-{i}', "competition": m["competition"], "date": m["date"],
+           "home": m["homeAssoc"] + ":" + m["home"], "away": m["awayAssoc"] + ":" + m["away"],
+           "homeGoals": m["homeGoals"], "awayGoals": m["awayGoals"]}
+          for i, m in enumerate(M) if m["phase"] == "main"]
 out = {"season": "2026/27", "asOf": R["asOf"], "source": "UEFA via Wikipedia (CC BY-SA 4.0)",
        "matchesPlayed": len(M) - len(upcoming), "matchesTotal": len(M),
-       "associations": assoc, "clubs": clubs,
-       "upcoming": [{"date": m["date"], "competition": m["competition"], "home": SHORT.get(m["home"], m["home"]), "homeAssoc": m["homeAssoc"],
+       "associations": assoc, "clubs": clubs, "leaguePhase": league,
+       "upcoming": [{"id": f'{m["competition"]}-{M.index(m)}', "date": m["date"], "competition": m["competition"], "home": SHORT.get(m["home"], m["home"]), "homeAssoc": m["homeAssoc"],
                      "away": SHORT.get(m["away"], m["away"]), "awayAssoc": m["awayAssoc"]} for m in upcoming]}
 json.dump(out, open(P("data", "site-data.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 print("site-data.json:", len(assoc), "lande,", len(clubs), "klubber,", len(upcoming), "kommende kampe")
