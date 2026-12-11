@@ -24,3 +24,4 @@ LIST
 python3 -I $S/parse_wiki_matches.py data/matches-2026-27.json "${args[@]}"
 node --test test/*.test.ts
 node scripts/check-season.ts
+node scripts/club-points.ts > data/clubs-2026-27.json

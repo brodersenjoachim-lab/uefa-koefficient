@@ -1,0 +1,1665 @@
+{
+ "season": "2026/27",
+ "note": "Point inkl. bonus for deltagelse i CL-ligafasen. Placeringsbonus tilføjes efter ligafasen.",
+ "clubs": [
+  {
+   "name": "Egnatia",
+   "association": "ALB",
+   "competition": "UECL",
+   "active": true,
+   "points": 10
+  },
+  {
+   "name": "Dinamo City",
+   "association": "ALB",
+   "competition": "UECL",
+   "active": false,
+   "points": 4
+  },
+  {
+   "name": "Elbasani",
+   "association": "ALB",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "Vllaznia",
+   "association": "ALB",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "Inter Club d'Escaldes",
+   "association": "AND",
+   "competition": "UECL",
+   "active": true,
+   "points": 5.5
+  },
+  {
+   "name": "Atlètic Club d'Escaldes",
+   "association": "AND",
+   "competition": "UECL",
+   "active": false,
+   "points": 2
+  },
+  {
+   "name": "FC Santa Coloma",
+   "association": "AND",
+   "competition": "UECL",
+   "active": false,
+   "points": 2
+  },
+  {
+   "name": "Ararat-Armenia",
+   "association": "ARM",
+   "competition": "UEL",
+   "active": true,
+   "points": 4.5
+  },
+  {
+   "name": "Pyunik",
+   "association": "ARM",
+   "competition": "UECL",
+   "active": false,
+   "points": 2.5
+  },
+  {
+   "name": "Noah",
+   "association": "ARM",
+   "competition": "UECL",
+   "active": false,
+   "points": 2
+  },
+  {
+   "name": "Alashkert",
+   "association": "ARM",
+   "competition": "UECL",
+   "active": false,
+   "points": 1.5
+  },
+  {
+   "name": "LASK",
+   "association": "AUT",
+   "competition": "UCL",
+   "active": true,
+   "points": 12
+  },
+  {
+   "name": "Red Bull Salzburg",
+   "association": "AUT",
+   "competition": "UEL",
+   "active": true,
+   "points": 10.5
+  },
+  {
+   "name": "Sturm Graz",
+   "association": "AUT",
+   "competition": "UEL",
+   "active": true,
+   "points": 5
+  },
+  {
+   "name": "Rapid Wien",
+   "association": "AUT",
+   "competition": "UECL",
+   "active": false,
+   "points": 5
+  },
+  {
+   "name": "Austria Wien",
+   "association": "AUT",
+   "competition": "UECL",
+   "active": false,
+   "points": 3.5
+  },
+  {
+   "name": "Sabah",
+   "association": "AZE",
+   "competition": "UCL",
+   "active": true,
+   "points": 14
+  },
+  {
+   "name": "Qarabağ",
+   "association": "AZE",
+   "competition": "UECL",
+   "active": false,
+   "points": 5
+  },
+  {
+   "name": "Zira",
+   "association": "AZE",
+   "competition": "UECL",
+   "active": false,
+   "points": 2.5
+  },
+  {
+   "name": "Neftçi",
+   "association": "AZE",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "Club Brugge",
+   "association": "BEL",
+   "competition": "UCL",
+   "active": true,
+   "points": 12
+  },
+  {
+   "name": "Anderlecht",
+   "association": "BEL",
+   "competition": "UEL",
+   "active": true,
+   "points": 11.5
+  },
+  {
+   "name": "Sint-Truiden",
+   "association": "BEL",
+   "competition": "UECL",
+   "active": true,
+   "points": 10
+  },
+  {
+   "name": "Gent",
+   "association": "BEL",
+   "competition": "UECL",
+   "active": true,
+   "points": 10
+  },
+  {
+   "name": "Union Saint-Gilloise",
+   "association": "BEL",
+   "competition": "UEL",
+   "active": true,
+   "points": 9.5
+  },
+  {
+   "name": "Borac Banja Luka",
+   "association": "BIH",
+   "competition": "UECL",
+   "active": true,
+   "points": 7
+  },
+  {
+   "name": "Velež Mostar",
+   "association": "BIH",
+   "competition": "UECL",
+   "active": false,
+   "points": 1.5
+  },
+  {
+   "name": "Sarajevo",
+   "association": "BIH",
+   "competition": "UECL",
+   "active": false,
+   "points": 0.5
+  },
+  {
+   "name": "Zrinjski Mostar",
+   "association": "BIH",
+   "competition": "UECL",
+   "active": false,
+   "points": 0.5
+  },
+  {
+   "name": "ML Vitebsk",
+   "association": "BLR",
+   "competition": "UECL",
+   "active": false,
+   "points": 3
+  },
+  {
+   "name": "Dinamo Minsk",
+   "association": "BLR",
+   "competition": "UECL",
+   "active": false,
+   "points": 2.5
+  },
+  {
+   "name": "BATE Borisov",
+   "association": "BLR",
+   "competition": "UECL",
+   "active": false,
+   "points": 1.5
+  },
+  {
+   "name": "Levski Sofia",
+   "association": "BUL",
+   "competition": "UEL",
+   "active": true,
+   "points": 11.5
+  },
+  {
+   "name": "CSKA Sofia",
+   "association": "BUL",
+   "competition": "UECL",
+   "active": true,
+   "points": 7
+  },
+  {
+   "name": "CSKA 1948",
+   "association": "BUL",
+   "competition": "UECL",
+   "active": false,
+   "points": 1.5
+  },
+  {
+   "name": "Ludogorets Razgrad",
+   "association": "BUL",
+   "competition": "UECL",
+   "active": false,
+   "points": 0.5
+  },
+  {
+   "name": "Hajduk Split",
+   "association": "CRO",
+   "competition": "UECL",
+   "active": true,
+   "points": 9.5
+  },
+  {
+   "name": "Dinamo Zagreb",
+   "association": "CRO",
+   "competition": "UEL",
+   "active": true,
+   "points": 9
+  },
+  {
+   "name": "Rijeka",
+   "association": "CRO",
+   "competition": "UECL",
+   "active": false,
+   "points": 3.5
+  },
+  {
+   "name": "Varaždin",
+   "association": "CRO",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "Omonia",
+   "association": "CYP",
+   "competition": "UEL",
+   "active": true,
+   "points": 7.5
+  },
+  {
+   "name": "Pafos",
+   "association": "CYP",
+   "competition": "UECL",
+   "active": true,
+   "points": 6
+  },
+  {
+   "name": "Apollon Limassol",
+   "association": "CYP",
+   "competition": "UECL",
+   "active": false,
+   "points": 3
+  },
+  {
+   "name": "AEK Larnaca",
+   "association": "CYP",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "Slavia Prague",
+   "association": "CZE",
+   "competition": "UCL",
+   "active": true,
+   "points": 9
+  },
+  {
+   "name": "Jablonec",
+   "association": "CZE",
+   "competition": "UECL",
+   "active": true,
+   "points": 8
+  },
+  {
+   "name": "Viktoria Plzeň",
+   "association": "CZE",
+   "competition": "UEL",
+   "active": true,
+   "points": 7
+  },
+  {
+   "name": "Sparta Prague",
+   "association": "CZE",
+   "competition": "UEL",
+   "active": true,
+   "points": 4
+  },
+  {
+   "name": "Hradec Králové",
+   "association": "CZE",
+   "competition": "UECL",
+   "active": false,
+   "points": 2.5
+  },
+  {
+   "name": "Nordsjælland",
+   "association": "DEN",
+   "competition": "UECL",
+   "active": true,
+   "points": 11
+  },
+  {
+   "name": "Copenhagen",
+   "association": "DEN",
+   "competition": "UECL",
+   "active": true,
+   "points": 11
+  },
+  {
+   "name": "Midtjylland",
+   "association": "DEN",
+   "competition": "UECL",
+   "active": true,
+   "points": 9
+  },
+  {
+   "name": "AGF",
+   "association": "DEN",
+   "competition": "UECL",
+   "active": true,
+   "points": 8
+  },
+  {
+   "name": "Liverpool",
+   "association": "ENG",
+   "competition": "UCL",
+   "active": true,
+   "points": 14
+  },
+  {
+   "name": "Arsenal",
+   "association": "ENG",
+   "competition": "UCL",
+   "active": true,
+   "points": 14
+  },
+  {
+   "name": "Aston Villa",
+   "association": "ENG",
+   "competition": "UCL",
+   "active": true,
+   "points": 13
+  },
+  {
+   "name": "Manchester City",
+   "association": "ENG",
+   "competition": "UCL",
+   "active": true,
+   "points": 13
+  },
+  {
+   "name": "Manchester United",
+   "association": "ENG",
+   "competition": "UCL",
+   "active": true,
+   "points": 12
+  },
+  {
+   "name": "Bournemouth",
+   "association": "ENG",
+   "competition": "UEL",
+   "active": true,
+   "points": 10
+  },
+  {
+   "name": "Brighton & Hove Albion",
+   "association": "ENG",
+   "competition": "UECL",
+   "active": true,
+   "points": 9.5
+  },
+  {
+   "name": "Crystal Palace",
+   "association": "ENG",
+   "competition": "UEL",
+   "active": true,
+   "points": 7
+  },
+  {
+   "name": "Sunderland",
+   "association": "ENG",
+   "competition": "UEL",
+   "active": true,
+   "points": 6
+  },
+  {
+   "name": "Real Madrid",
+   "association": "ESP",
+   "competition": "UCL",
+   "active": true,
+   "points": 18
+  },
+  {
+   "name": "Barcelona",
+   "association": "ESP",
+   "competition": "UCL",
+   "active": true,
+   "points": 16
+  },
+  {
+   "name": "Real Betis",
+   "association": "ESP",
+   "competition": "UCL",
+   "active": true,
+   "points": 15
+  },
+  {
+   "name": "Villarreal",
+   "association": "ESP",
+   "competition": "UCL",
+   "active": true,
+   "points": 12
+  },
+  {
+   "name": "Atlético Madrid",
+   "association": "ESP",
+   "competition": "UCL",
+   "active": true,
+   "points": 12
+  },
+  {
+   "name": "Real Sociedad",
+   "association": "ESP",
+   "competition": "UEL",
+   "active": true,
+   "points": 6
+  },
+  {
+   "name": "Getafe",
+   "association": "ESP",
+   "competition": "UECL",
+   "active": true,
+   "points": 4
+  },
+  {
+   "name": "Celta Vigo",
+   "association": "ESP",
+   "competition": "UEL",
+   "active": true,
+   "points": 3
+  },
+  {
+   "name": "FCI Levadia",
+   "association": "EST",
+   "competition": "UECL",
+   "active": false,
+   "points": 3
+  },
+  {
+   "name": "Paide Linnameeskond",
+   "association": "EST",
+   "competition": "UECL",
+   "active": false,
+   "points": 3
+  },
+  {
+   "name": "Nõmme Kalju",
+   "association": "EST",
+   "competition": "UECL",
+   "active": false,
+   "points": 2.5
+  },
+  {
+   "name": "Flora",
+   "association": "EST",
+   "competition": "UECL",
+   "active": false,
+   "points": 1.5
+  },
+  {
+   "name": "Inter Turku",
+   "association": "FIN",
+   "competition": "UECL",
+   "active": false,
+   "points": 5
+  },
+  {
+   "name": "KuPS",
+   "association": "FIN",
+   "competition": "UECL",
+   "active": true,
+   "points": 4
+  },
+  {
+   "name": "Ilves",
+   "association": "FIN",
+   "competition": "UECL",
+   "active": false,
+   "points": 3
+  },
+  {
+   "name": "HJK",
+   "association": "FIN",
+   "competition": "UECL",
+   "active": false,
+   "points": 2.5
+  },
+  {
+   "name": "Paris Saint-Germain",
+   "association": "FRA",
+   "competition": "UCL",
+   "active": true,
+   "points": 16
+  },
+  {
+   "name": "Lille",
+   "association": "FRA",
+   "competition": "UCL",
+   "active": true,
+   "points": 11
+  },
+  {
+   "name": "Monaco",
+   "association": "FRA",
+   "competition": "UECL",
+   "active": true,
+   "points": 11
+  },
+  {
+   "name": "Lens",
+   "association": "FRA",
+   "competition": "UCL",
+   "active": true,
+   "points": 10
+  },
+  {
+   "name": "Lyon",
+   "association": "FRA",
+   "competition": "UEL",
+   "active": true,
+   "points": 8.5
+  },
+  {
+   "name": "Rennes",
+   "association": "FRA",
+   "competition": "UEL",
+   "active": true,
+   "points": 7
+  },
+  {
+   "name": "Marseille",
+   "association": "FRA",
+   "competition": "UEL",
+   "active": true,
+   "points": 5
+  },
+  {
+   "name": "KÍ",
+   "association": "FRO",
+   "competition": "UECL",
+   "active": false,
+   "points": 3
+  },
+  {
+   "name": "NSÍ",
+   "association": "FRO",
+   "competition": "UECL",
+   "active": false,
+   "points": 3
+  },
+  {
+   "name": "Víkingur",
+   "association": "FRO",
+   "competition": "UECL",
+   "active": false,
+   "points": 0.5
+  },
+  {
+   "name": "HB",
+   "association": "FRO",
+   "competition": "UECL",
+   "active": false,
+   "points": 0
+  },
+  {
+   "name": "Iberia 1999",
+   "association": "GEO",
+   "competition": "UECL",
+   "active": true,
+   "points": 6.5
+  },
+  {
+   "name": "Dinamo Tbilisi",
+   "association": "GEO",
+   "competition": "UECL",
+   "active": false,
+   "points": 2.5
+  },
+  {
+   "name": "Dila Gori",
+   "association": "GEO",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "Torpedo Kutaisi",
+   "association": "GEO",
+   "competition": "UECL",
+   "active": false,
+   "points": 0
+  },
+  {
+   "name": "Borussia Dortmund",
+   "association": "GER",
+   "competition": "UCL",
+   "active": true,
+   "points": 15
+  },
+  {
+   "name": "Bayern Munich",
+   "association": "GER",
+   "competition": "UCL",
+   "active": true,
+   "points": 12
+  },
+  {
+   "name": "VfB Stuttgart",
+   "association": "GER",
+   "competition": "UCL",
+   "active": true,
+   "points": 11
+  },
+  {
+   "name": "RB Leipzig",
+   "association": "GER",
+   "competition": "UCL",
+   "active": true,
+   "points": 11
+  },
+  {
+   "name": "Bayer Leverkusen",
+   "association": "GER",
+   "competition": "UEL",
+   "active": true,
+   "points": 10
+  },
+  {
+   "name": "SC Freiburg",
+   "association": "GER",
+   "competition": "UECL",
+   "active": true,
+   "points": 10
+  },
+  {
+   "name": "TSG Hoffenheim",
+   "association": "GER",
+   "competition": "UEL",
+   "active": true,
+   "points": 7
+  },
+  {
+   "name": "Lincoln Red Imps",
+   "association": "GIB",
+   "competition": "UECL",
+   "active": true,
+   "points": 5.5
+  },
+  {
+   "name": "St Joseph's",
+   "association": "GIB",
+   "competition": "UECL",
+   "active": false,
+   "points": 0.5
+  },
+  {
+   "name": "Europa",
+   "association": "GIB",
+   "competition": "UECL",
+   "active": false,
+   "points": 0
+  },
+  {
+   "name": "AEK Athens",
+   "association": "GRE",
+   "competition": "UCL",
+   "active": true,
+   "points": 10.5
+  },
+  {
+   "name": "Panathinaikos",
+   "association": "GRE",
+   "competition": "UECL",
+   "active": true,
+   "points": 10.5
+  },
+  {
+   "name": "Olympiacos",
+   "association": "GRE",
+   "competition": "UEL",
+   "active": true,
+   "points": 8.5
+  },
+  {
+   "name": "OFI",
+   "association": "GRE",
+   "competition": "UEL",
+   "active": true,
+   "points": 6
+  },
+  {
+   "name": "PAOK",
+   "association": "GRE",
+   "competition": "UECL",
+   "active": false,
+   "points": 2.5
+  },
+  {
+   "name": "Ferencváros",
+   "association": "HUN",
+   "competition": "UEL",
+   "active": true,
+   "points": 16
+  },
+  {
+   "name": "ETO Győr",
+   "association": "HUN",
+   "competition": "UECL",
+   "active": false,
+   "points": 2.5
+  },
+  {
+   "name": "Debrecen",
+   "association": "HUN",
+   "competition": "UECL",
+   "active": false,
+   "points": 1.5
+  },
+  {
+   "name": "Paks",
+   "association": "HUN",
+   "competition": "UECL",
+   "active": false,
+   "points": 0.5
+  },
+  {
+   "name": "Shamrock Rovers",
+   "association": "IRL",
+   "competition": "UECL",
+   "active": false,
+   "points": 3.5
+  },
+  {
+   "name": "Bohemians",
+   "association": "IRL",
+   "competition": "UECL",
+   "active": false,
+   "points": 2.5
+  },
+  {
+   "name": "Shelbourne",
+   "association": "IRL",
+   "competition": "UECL",
+   "active": false,
+   "points": 1.5
+  },
+  {
+   "name": "Derry City",
+   "association": "IRL",
+   "competition": "UECL",
+   "active": false,
+   "points": 0
+  },
+  {
+   "name": "Víkingur Reykjavík",
+   "association": "ISL",
+   "competition": "UECL",
+   "active": false,
+   "points": 3.5
+  },
+  {
+   "name": "Stjarnan",
+   "association": "ISL",
+   "competition": "UECL",
+   "active": false,
+   "points": 2.5
+  },
+  {
+   "name": "Valur",
+   "association": "ISL",
+   "competition": "UECL",
+   "active": false,
+   "points": 1.5
+  },
+  {
+   "name": "Vestri",
+   "association": "ISL",
+   "competition": "UECL",
+   "active": false,
+   "points": 0.5
+  },
+  {
+   "name": "Hapoel Be'er Sheva",
+   "association": "ISR",
+   "competition": "UEL",
+   "active": true,
+   "points": 5
+  },
+  {
+   "name": "Maccabi Tel Aviv",
+   "association": "ISR",
+   "competition": "UECL",
+   "active": false,
+   "points": 3.5
+  },
+  {
+   "name": "Hapoel Tel Aviv",
+   "association": "ISR",
+   "competition": "UECL",
+   "active": false,
+   "points": 3
+  },
+  {
+   "name": "Beitar Jerusalem",
+   "association": "ISR",
+   "competition": "UECL",
+   "active": false,
+   "points": 2
+  },
+  {
+   "name": "Como",
+   "association": "ITA",
+   "competition": "UCL",
+   "active": true,
+   "points": 15
+  },
+  {
+   "name": "Inter Milan",
+   "association": "ITA",
+   "competition": "UCL",
+   "active": true,
+   "points": 12
+  },
+  {
+   "name": "Napoli",
+   "association": "ITA",
+   "competition": "UCL",
+   "active": true,
+   "points": 11
+  },
+  {
+   "name": "Roma",
+   "association": "ITA",
+   "competition": "UCL",
+   "active": true,
+   "points": 11
+  },
+  {
+   "name": "Juventus",
+   "association": "ITA",
+   "competition": "UEL",
+   "active": true,
+   "points": 11
+  },
+  {
+   "name": "Atalanta",
+   "association": "ITA",
+   "competition": "UECL",
+   "active": true,
+   "points": 8.5
+  },
+  {
+   "name": "Milan",
+   "association": "ITA",
+   "competition": "UEL",
+   "active": true,
+   "points": 6
+  },
+  {
+   "name": "Kairat",
+   "association": "KAZ",
+   "competition": "UECL",
+   "active": true,
+   "points": 7
+  },
+  {
+   "name": "Astana",
+   "association": "KAZ",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "Yelimay",
+   "association": "KAZ",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "Tobol",
+   "association": "KAZ",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "Drita",
+   "association": "KOS",
+   "competition": "UECL",
+   "active": false,
+   "points": 5
+  },
+  {
+   "name": "Ballkani",
+   "association": "KOS",
+   "competition": "UECL",
+   "active": false,
+   "points": 2.5
+  },
+  {
+   "name": "Malisheva",
+   "association": "KOS",
+   "competition": "UECL",
+   "active": false,
+   "points": 2
+  },
+  {
+   "name": "Dukagjini",
+   "association": "KOS",
+   "competition": "UECL",
+   "active": false,
+   "points": 0
+  },
+  {
+   "name": "Vaduz",
+   "association": "LIE",
+   "competition": "UECL",
+   "active": false,
+   "points": 2.5
+  },
+  {
+   "name": "Kauno Žalgiris",
+   "association": "LTU",
+   "competition": "UECL",
+   "active": true,
+   "points": 6
+  },
+  {
+   "name": "Žalgiris",
+   "association": "LTU",
+   "competition": "UECL",
+   "active": false,
+   "points": 3
+  },
+  {
+   "name": "Panevėžys",
+   "association": "LTU",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "Hegelmann",
+   "association": "LTU",
+   "competition": "UECL",
+   "active": false,
+   "points": 0.5
+  },
+  {
+   "name": "UNA Strassen",
+   "association": "LUX",
+   "competition": "UECL",
+   "active": false,
+   "points": 2
+  },
+  {
+   "name": "Atert Bissen",
+   "association": "LUX",
+   "competition": "UECL",
+   "active": false,
+   "points": 0.5
+  },
+  {
+   "name": "Differdange 03",
+   "association": "LUX",
+   "competition": "UECL",
+   "active": false,
+   "points": 0.5
+  },
+  {
+   "name": "Mondorf-les-Bains",
+   "association": "LUX",
+   "competition": "UECL",
+   "active": false,
+   "points": 0.5
+  },
+  {
+   "name": "Riga",
+   "association": "LVA",
+   "competition": "UECL",
+   "active": true,
+   "points": 9
+  },
+  {
+   "name": "RFS",
+   "association": "LVA",
+   "competition": "UECL",
+   "active": false,
+   "points": 3.5
+  },
+  {
+   "name": "Auda",
+   "association": "LVA",
+   "competition": "UECL",
+   "active": false,
+   "points": 3
+  },
+  {
+   "name": "Liepāja",
+   "association": "LVA",
+   "competition": "UECL",
+   "active": false,
+   "points": 2
+  },
+  {
+   "name": "Sheriff Tiraspol",
+   "association": "MDA",
+   "competition": "UECL",
+   "active": false,
+   "points": 1.5
+  },
+  {
+   "name": "Petrocub Hîncești",
+   "association": "MDA",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "Milsami Orhei",
+   "association": "MDA",
+   "competition": "UECL",
+   "active": false,
+   "points": 0.5
+  },
+  {
+   "name": "Zimbru Chișinău",
+   "association": "MDA",
+   "competition": "UECL",
+   "active": false,
+   "points": 0.5
+  },
+  {
+   "name": "Shkëndija",
+   "association": "MKD",
+   "competition": "UECL",
+   "active": false,
+   "points": 3.5
+  },
+  {
+   "name": "Vardar",
+   "association": "MKD",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "Sileks",
+   "association": "MKD",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "Floriana",
+   "association": "MLT",
+   "competition": "UECL",
+   "active": false,
+   "points": 1.5
+  },
+  {
+   "name": "Hamrun Spartans",
+   "association": "MLT",
+   "competition": "UECL",
+   "active": false,
+   "points": 0.5
+  },
+  {
+   "name": "Marsaxlokk",
+   "association": "MLT",
+   "competition": "UECL",
+   "active": false,
+   "points": 0
+  },
+  {
+   "name": "Valletta",
+   "association": "MLT",
+   "competition": "UECL",
+   "active": false,
+   "points": 0
+  },
+  {
+   "name": "Sutjeska",
+   "association": "MNE",
+   "competition": "UECL",
+   "active": false,
+   "points": 0
+  },
+  {
+   "name": "Dečić",
+   "association": "MNE",
+   "competition": "UECL",
+   "active": false,
+   "points": 0
+  },
+  {
+   "name": "Mornar",
+   "association": "MNE",
+   "competition": "UECL",
+   "active": false,
+   "points": 0
+  },
+  {
+   "name": "Petrovac",
+   "association": "MNE",
+   "competition": "UECL",
+   "active": false,
+   "points": 0
+  },
+  {
+   "name": "Ajax",
+   "association": "NED",
+   "competition": "UECL",
+   "active": true,
+   "points": 11.5
+  },
+  {
+   "name": "NEC",
+   "association": "NED",
+   "competition": "UEL",
+   "active": true,
+   "points": 10.5
+  },
+  {
+   "name": "PSV Eindhoven",
+   "association": "NED",
+   "competition": "UCL",
+   "active": true,
+   "points": 10
+  },
+  {
+   "name": "Twente",
+   "association": "NED",
+   "competition": "UECL",
+   "active": true,
+   "points": 9
+  },
+  {
+   "name": "Feyenoord",
+   "association": "NED",
+   "competition": "UCL",
+   "active": true,
+   "points": 8
+  },
+  {
+   "name": "AZ",
+   "association": "NED",
+   "competition": "UEL",
+   "active": true,
+   "points": 8
+  },
+  {
+   "name": "Larne",
+   "association": "NIR",
+   "competition": "UECL",
+   "active": false,
+   "points": 3.5
+  },
+  {
+   "name": "Linfield",
+   "association": "NIR",
+   "competition": "UECL",
+   "active": false,
+   "points": 0.5
+  },
+  {
+   "name": "Glentoran",
+   "association": "NIR",
+   "competition": "UECL",
+   "active": false,
+   "points": 0
+  },
+  {
+   "name": "Coleraine",
+   "association": "NIR",
+   "competition": "UECL",
+   "active": false,
+   "points": 0
+  },
+  {
+   "name": "Bodø/Glimt",
+   "association": "NOR",
+   "competition": "UCL",
+   "active": true,
+   "points": 14.5
+  },
+  {
+   "name": "Viking",
+   "association": "NOR",
+   "competition": "UCL",
+   "active": true,
+   "points": 12.5
+  },
+  {
+   "name": "Brann",
+   "association": "NOR",
+   "competition": "UECL",
+   "active": true,
+   "points": 11
+  },
+  {
+   "name": "Lillestrøm",
+   "association": "NOR",
+   "competition": "UEL",
+   "active": true,
+   "points": 4.5
+  },
+  {
+   "name": "Tromsø",
+   "association": "NOR",
+   "competition": "UECL",
+   "active": false,
+   "points": 2.5
+  },
+  {
+   "name": "Lech Poznań",
+   "association": "POL",
+   "competition": "UEL",
+   "active": true,
+   "points": 8.5
+  },
+  {
+   "name": "Jagiellonia Białystok",
+   "association": "POL",
+   "competition": "UEL",
+   "active": true,
+   "points": 7.5
+  },
+  {
+   "name": "Raków Częstochowa",
+   "association": "POL",
+   "competition": "UECL",
+   "active": false,
+   "points": 4
+  },
+  {
+   "name": "GKS Katowice",
+   "association": "POL",
+   "competition": "UECL",
+   "active": false,
+   "points": 2
+  },
+  {
+   "name": "Górnik Zabrze",
+   "association": "POL",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "Benfica",
+   "association": "POR",
+   "competition": "UEL",
+   "active": true,
+   "points": 14.5
+  },
+  {
+   "name": "Sporting CP",
+   "association": "POR",
+   "competition": "UCL",
+   "active": true,
+   "points": 14
+  },
+  {
+   "name": "Porto",
+   "association": "POR",
+   "competition": "UCL",
+   "active": true,
+   "points": 12
+  },
+  {
+   "name": "Braga",
+   "association": "POR",
+   "competition": "UECL",
+   "active": true,
+   "points": 10
+  },
+  {
+   "name": "Torreense",
+   "association": "POR",
+   "competition": "UEL",
+   "active": true,
+   "points": 4
+  },
+  {
+   "name": "Universitatea Craiova",
+   "association": "ROU",
+   "competition": "UECL",
+   "active": true,
+   "points": 11.5
+  },
+  {
+   "name": "Universitatea Cluj",
+   "association": "ROU",
+   "competition": "UECL",
+   "active": false,
+   "points": 1.5
+  },
+  {
+   "name": "CFR Cluj",
+   "association": "ROU",
+   "competition": "UECL",
+   "active": false,
+   "points": 1.5
+  },
+  {
+   "name": "FCSB",
+   "association": "ROU",
+   "competition": "UECL",
+   "active": false,
+   "points": 0
+  },
+  {
+   "name": "Celtic",
+   "association": "SCO",
+   "competition": "UEL",
+   "active": true,
+   "points": 7
+  },
+  {
+   "name": "Heart of Midlothian",
+   "association": "SCO",
+   "competition": "UECL",
+   "active": true,
+   "points": 4.5
+  },
+  {
+   "name": "Motherwell",
+   "association": "SCO",
+   "competition": "UECL",
+   "active": false,
+   "points": 3.5
+  },
+  {
+   "name": "Hibernian",
+   "association": "SCO",
+   "competition": "UECL",
+   "active": false,
+   "points": 3
+  },
+  {
+   "name": "Rangers",
+   "association": "SCO",
+   "competition": "UECL",
+   "active": false,
+   "points": 1.5
+  },
+  {
+   "name": "Virtus",
+   "association": "SMR",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "Tre Fiori",
+   "association": "SMR",
+   "competition": "UECL",
+   "active": false,
+   "points": 0
+  },
+  {
+   "name": "La Fiorita",
+   "association": "SMR",
+   "competition": "UECL",
+   "active": false,
+   "points": 0
+  },
+  {
+   "name": "Red Star Belgrade",
+   "association": "SRB",
+   "competition": "UECL",
+   "active": true,
+   "points": 9
+  },
+  {
+   "name": "Partizan",
+   "association": "SRB",
+   "competition": "UECL",
+   "active": false,
+   "points": 5
+  },
+  {
+   "name": "Vojvodina",
+   "association": "SRB",
+   "competition": "UECL",
+   "active": false,
+   "points": 0
+  },
+  {
+   "name": "Železničar Pančevo",
+   "association": "SRB",
+   "competition": "UECL",
+   "active": false,
+   "points": 0
+  },
+  {
+   "name": "Lugano",
+   "association": "SUI",
+   "competition": "UECL",
+   "active": true,
+   "points": 12
+  },
+  {
+   "name": "Thun",
+   "association": "SUI",
+   "competition": "UECL",
+   "active": true,
+   "points": 4
+  },
+  {
+   "name": "St. Gallen",
+   "association": "SUI",
+   "competition": "UECL",
+   "active": false,
+   "points": 3
+  },
+  {
+   "name": "Sion",
+   "association": "SUI",
+   "competition": "UECL",
+   "active": false,
+   "points": 3
+  },
+  {
+   "name": "Slovan Bratislava",
+   "association": "SVK",
+   "competition": "UCL",
+   "active": true,
+   "points": 11
+  },
+  {
+   "name": "DAC Dunajská Streda",
+   "association": "SVK",
+   "competition": "UECL",
+   "active": false,
+   "points": 2.5
+  },
+  {
+   "name": "Žilina",
+   "association": "SVK",
+   "competition": "UECL",
+   "active": false,
+   "points": 2
+  },
+  {
+   "name": "Spartak Trnava",
+   "association": "SVK",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "Celje",
+   "association": "SVN",
+   "competition": "UEL",
+   "active": true,
+   "points": 7.5
+  },
+  {
+   "name": "Aluminij",
+   "association": "SVN",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "Bravo",
+   "association": "SVN",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "Koper",
+   "association": "SVN",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "Mjällby AIF",
+   "association": "SWE",
+   "competition": "UECL",
+   "active": true,
+   "points": 6.5
+  },
+  {
+   "name": "IFK Göteborg",
+   "association": "SWE",
+   "competition": "UECL",
+   "active": false,
+   "points": 1.5
+  },
+  {
+   "name": "Hammarby IF",
+   "association": "SWE",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "GAIS",
+   "association": "SWE",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "Fenerbahçe",
+   "association": "TUR",
+   "competition": "UCL",
+   "active": true,
+   "points": 18
+  },
+  {
+   "name": "Galatasaray",
+   "association": "TUR",
+   "competition": "UCL",
+   "active": true,
+   "points": 13
+  },
+  {
+   "name": "Beşiktaş",
+   "association": "TUR",
+   "competition": "UEL",
+   "active": true,
+   "points": 12
+  },
+  {
+   "name": "Trabzonspor",
+   "association": "TUR",
+   "competition": "UECL",
+   "active": true,
+   "points": 8
+  },
+  {
+   "name": "İstanbul Başakşehir",
+   "association": "TUR",
+   "competition": "UECL",
+   "active": false,
+   "points": 0.5
+  },
+  {
+   "name": "Shakhtar Donetsk",
+   "association": "UKR",
+   "competition": "UCL",
+   "active": true,
+   "points": 11
+  },
+  {
+   "name": "Dynamo Kyiv",
+   "association": "UKR",
+   "competition": "UECL",
+   "active": false,
+   "points": 2
+  },
+  {
+   "name": "LNZ Cherkasy",
+   "association": "UKR",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "Polissya Zhytomyr",
+   "association": "UKR",
+   "competition": "UECL",
+   "active": false,
+   "points": 0.5
+  },
+  {
+   "name": "The New Saints",
+   "association": "WAL",
+   "competition": "UECL",
+   "active": false,
+   "points": 1
+  },
+  {
+   "name": "Connah's Quay Nomads",
+   "association": "WAL",
+   "competition": "UECL",
+   "active": false,
+   "points": 0.5
+  },
+  {
+   "name": "Caernarfon Town",
+   "association": "WAL",
+   "competition": "UECL",
+   "active": false,
+   "points": 0
+  },
+  {
+   "name": "Penybont",
+   "association": "WAL",
+   "competition": "UECL",
+   "active": false,
+   "points": 0
+  }
+ ]
+}
