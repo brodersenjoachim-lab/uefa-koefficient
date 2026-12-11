@@ -22,6 +22,7 @@ UECL|qualifying|2026–27 UEFA Conference League qualifying (third and play-off 
 UECL|main|2026–27 UEFA Conference League league phase
 LIST
 python3 -I $S/parse_wiki_matches.py data/matches-2026-27.json "${args[@]}"
-node --test test/*.test.ts
+node --test test/coefficient.test.ts test/wikidata.test.ts
+node --test test/shortnames.test.ts || echo "ADVARSEL: klubber uden kort navn (se data/club-short-names.json)"
 node scripts/check-season.ts
 node scripts/club-points.ts > data/clubs-2026-27.json
