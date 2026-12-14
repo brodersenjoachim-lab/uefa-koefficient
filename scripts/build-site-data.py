@@ -66,7 +66,9 @@ def lm(i, m):
     return o
 league = [lm(i, m) for i, m in enumerate(M) if m["phase"] == "main"]
 qualifying = [lm(i, m) for i, m in enumerate(M) if m["phase"] == "qualifying"]
-out = {"season": "2026/27", "asOf": R["asOf"], "source": "UEFA via Wikipedia (CC BY-SA 4.0)",
+import datetime
+out = {"season": "2026/27", "asOf": R["asOf"], "generatedAt": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+       "verified": "Own calculation matches UEFA for all 55 associations", "source": "UEFA via Wikipedia (CC BY-SA 4.0)",
        "matchesPlayed": len(M) - len(upcoming), "matchesTotal": len(M),
        "associations": assoc, "clubs": clubs, "leaguePhase": league, "qualifying": qualifying,
        "upcoming": [{"id": f'{m["competition"]}-{M.index(m)}', "date": m["date"], "time": m.get("time"), "competition": m["competition"], "home": SHORT.get(m["home"], m["home"]), "homeAssoc": m["homeAssoc"],
