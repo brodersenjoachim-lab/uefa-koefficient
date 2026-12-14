@@ -35,6 +35,7 @@ for spec in specs:
             "homeGoals": int(sm.group(1)) if sm else None,
             "awayGoals": int(sm.group(2)) if sm else None,
             "aet": f.get("aet", "").lower() in ("y", "yes"),
+            "time": (re.search(r"(\d{1,2}:\d{2})", f.get("time", "")) or [None, None])[1],
         })
 json.dump({"source": "en.wikipedia.org", "license": "CC BY-SA 4.0", "matches": matches},
           open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=0)

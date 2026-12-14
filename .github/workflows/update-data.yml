@@ -2,7 +2,7 @@ name: Opdater data
 on:
   schedule:
     - cron: "17 5 * * *"     # dagligt kl. 06:17 dansk vintertid
-    - cron: "*/30 18-23 * * 2,3,4"  # hver halve time på kampaftener (tir-tor)
+    - cron: "*/10 17-23 * * 2,3,4"  # hvert 10. min. på kampaftener (tir-tor, 18-24 dansk tid)
   workflow_dispatch:
 permissions:
   contents: write

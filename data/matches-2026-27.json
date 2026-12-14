@@ -12,7 +12,8 @@
 "awayAssoc": "WAL",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UCL",
@@ -24,7 +25,8 @@
 "awayAssoc": "AZE",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UCL",
@@ -36,7 +38,8 @@
 "awayAssoc": "IRL",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UCL",
@@ -48,7 +51,8 @@
 "awayAssoc": "MLT",
 "homeGoals": 5,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -60,7 +64,8 @@
 "awayAssoc": "GEO",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UCL",
@@ -72,7 +77,8 @@
 "awayAssoc": "EST",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UCL",
@@ -84,7 +90,8 @@
 "awayAssoc": "AND",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UCL",
@@ -96,7 +103,8 @@
 "awayAssoc": "GIB",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UCL",
@@ -108,7 +116,8 @@
 "awayAssoc": "NIR",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UCL",
@@ -120,7 +129,8 @@
 "awayAssoc": "SMR",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -132,7 +142,8 @@
 "awayAssoc": "LVA",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UCL",
@@ -144,7 +155,8 @@
 "awayAssoc": "ARM",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UCL",
@@ -156,7 +168,8 @@
 "awayAssoc": "FIN",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UCL",
@@ -168,7 +181,8 @@
 "awayAssoc": "MKD",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": true
+"aet": true,
+"time": "17:00"
 },
 {
 "competition": "UCL",
@@ -180,7 +194,8 @@
 "awayAssoc": "KOS",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UCL",
@@ -192,7 +207,8 @@
 "awayAssoc": "LTU",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UCL",
@@ -204,7 +220,8 @@
 "awayAssoc": "ROU",
 "homeGoals": 1,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UCL",
@@ -216,7 +233,8 @@
 "awayAssoc": "BLR",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UCL",
@@ -228,7 +246,8 @@
 "awayAssoc": "ALB",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UCL",
@@ -240,7 +259,8 @@
 "awayAssoc": "MDA",
 "homeGoals": 6,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -252,7 +272,8 @@
 "awayAssoc": "BUL",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UCL",
@@ -264,7 +285,8 @@
 "awayAssoc": "BIH",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UCL",
@@ -276,7 +298,8 @@
 "awayAssoc": "HUN",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -288,7 +311,8 @@
 "awayAssoc": "ISL",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UCL",
@@ -300,7 +324,8 @@
 "awayAssoc": "MNE",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "17:00"
 },
 {
 "competition": "UCL",
@@ -312,7 +337,8 @@
 "awayAssoc": "KAZ",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -324,7 +350,8 @@
 "awayAssoc": "LUX",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:45"
 },
 {
 "competition": "UCL",
@@ -336,7 +363,8 @@
 "awayAssoc": "FRO",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:15"
 },
 {
 "competition": "UCL",
@@ -348,7 +376,8 @@
 "awayAssoc": "GIB",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UCL",
@@ -360,7 +389,8 @@
 "awayAssoc": "SWE",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UCL",
@@ -372,7 +402,8 @@
 "awayAssoc": "SRB",
 "homeGoals": 0,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -384,7 +415,8 @@
 "awayAssoc": "NIR",
 "homeGoals": 5,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UCL",
@@ -396,7 +428,8 @@
 "awayAssoc": "FIN",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UCL",
@@ -408,7 +441,8 @@
 "awayAssoc": "AZE",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "17:00"
 },
 {
 "competition": "UCL",
@@ -420,7 +454,8 @@
 "awayAssoc": "LTU",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:45"
 },
 {
 "competition": "UCL",
@@ -432,7 +467,8 @@
 "awayAssoc": "FRO",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UCL",
@@ -444,7 +480,8 @@
 "awayAssoc": "POL",
 "homeGoals": 1,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UCL",
@@ -456,7 +493,8 @@
 "awayAssoc": "DEN",
 "homeGoals": 1,
 "awayGoals": 4,
-"aet": true
+"aet": true,
+"time": "19:00"
 },
 {
 "competition": "UCL",
@@ -468,7 +506,8 @@
 "awayAssoc": "IRL",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UCL",
@@ -480,7 +519,8 @@
 "awayAssoc": "ARM",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -492,7 +532,8 @@
 "awayAssoc": "ROU",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UCL",
@@ -504,7 +545,8 @@
 "awayAssoc": "BUL",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UCL",
@@ -516,7 +558,8 @@
 "awayAssoc": "KAZ",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UCL",
@@ -528,7 +571,8 @@
 "awayAssoc": "CYP",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": true
+"aet": true,
+"time": "17:00"
 },
 {
 "competition": "UCL",
@@ -540,7 +584,8 @@
 "awayAssoc": "CRO",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UCL",
@@ -552,7 +597,8 @@
 "awayAssoc": "SUI",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": true
+"aet": true,
+"time": "20:00"
 },
 {
 "competition": "UCL",
@@ -564,7 +610,8 @@
 "awayAssoc": "ISR",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -576,7 +623,8 @@
 "awayAssoc": "ISL",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UCL",
@@ -588,7 +636,8 @@
 "awayAssoc": "SVK",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UCL",
@@ -600,7 +649,8 @@
 "awayAssoc": "GEO",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:15"
 },
 {
 "competition": "UCL",
@@ -612,7 +662,8 @@
 "awayAssoc": "SVN",
 "homeGoals": 3,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -624,7 +675,8 @@
 "awayAssoc": "ALB",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": true
+"aet": true,
+"time": "20:15"
 },
 {
 "competition": "UCL",
@@ -636,7 +688,8 @@
 "awayAssoc": "POL",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UCL",
@@ -648,7 +701,8 @@
 "awayAssoc": "TUR",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UCL",
@@ -660,7 +714,8 @@
 "awayAssoc": "SCO",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UCL",
@@ -672,7 +727,8 @@
 "awayAssoc": "AUT",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:45"
 },
 {
 "competition": "UCL",
@@ -684,7 +740,8 @@
 "awayAssoc": "LTU",
 "homeGoals": 5,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UCL",
@@ -696,7 +753,8 @@
 "awayAssoc": "CRO",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UCL",
@@ -708,7 +766,8 @@
 "awayAssoc": "SVK",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UCL",
@@ -720,7 +779,8 @@
 "awayAssoc": "SWE",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:15"
 },
 {
 "competition": "UCL",
@@ -732,7 +792,8 @@
 "awayAssoc": "KAZ",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UCL",
@@ -744,7 +805,8 @@
 "awayAssoc": "BUL",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "17:00"
 },
 {
 "competition": "UCL",
@@ -756,7 +818,8 @@
 "awayAssoc": "AZE",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:30"
 },
 {
 "competition": "UCL",
@@ -768,7 +831,8 @@
 "awayAssoc": "DEN",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UCL",
@@ -780,7 +844,8 @@
 "awayAssoc": "SVN",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UCL",
@@ -792,7 +857,8 @@
 "awayAssoc": "ARM",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:15"
 },
 {
 "competition": "UCL",
@@ -804,7 +870,8 @@
 "awayAssoc": "SRB",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UCL",
@@ -816,7 +883,8 @@
 "awayAssoc": "ISR",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UCL",
@@ -828,7 +896,8 @@
 "awayAssoc": "NED",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UCL",
@@ -840,7 +909,8 @@
 "awayAssoc": "GRE",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": true
+"aet": true,
+"time": "19:30"
 },
 {
 "competition": "UCL",
@@ -852,7 +922,8 @@
 "awayAssoc": "NOR",
 "homeGoals": 3,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UCL",
@@ -864,7 +935,8 @@
 "awayAssoc": "BEL",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": true
+"aet": true,
+"time": "18:00"
 },
 {
 "competition": "UCL",
@@ -876,7 +948,8 @@
 "awayAssoc": "AUT",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UCL",
@@ -888,7 +961,8 @@
 "awayAssoc": "TUR",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UCL",
@@ -900,7 +974,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UCL",
@@ -912,7 +987,8 @@
 "awayAssoc": "CZE",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -924,7 +1000,8 @@
 "awayAssoc": "GRE",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -936,7 +1013,8 @@
 "awayAssoc": "BUL",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -948,7 +1026,8 @@
 "awayAssoc": "AUT",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -960,7 +1039,8 @@
 "awayAssoc": "SCO",
 "homeGoals": 5,
 "awayGoals": 1,
-"aet": true
+"aet": true,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -972,7 +1052,8 @@
 "awayAssoc": "NOR",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -984,7 +1065,8 @@
 "awayAssoc": "CRO",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -996,7 +1078,8 @@
 "awayAssoc": "SVN",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1008,7 +1091,8 @@
 "awayAssoc": "SVK",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": true
+"aet": true,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1020,7 +1104,8 @@
 "awayAssoc": "AZE",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1032,7 +1117,8 @@
 "awayAssoc": "ISR",
 "homeGoals": 5,
 "awayGoals": 2,
-"aet": true
+"aet": true,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -1044,7 +1130,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1056,7 +1143,8 @@
 "awayAssoc": "TUR",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1068,7 +1156,8 @@
 "awayAssoc": "NOR",
 "homeGoals": 1,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1080,7 +1169,8 @@
 "awayAssoc": "NED",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1092,7 +1182,8 @@
 "awayAssoc": "AUT",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -1104,7 +1195,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -1116,7 +1208,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1128,7 +1221,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1140,7 +1234,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1152,7 +1247,8 @@
 "awayAssoc": "ITA",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1164,7 +1260,8 @@
 "awayAssoc": "NED",
 "homeGoals": 5,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -1176,7 +1273,8 @@
 "awayAssoc": "NOR",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -1188,7 +1286,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1200,7 +1299,8 @@
 "awayAssoc": "SVK",
 "homeGoals": 6,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1212,7 +1312,8 @@
 "awayAssoc": "TUR",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1224,7 +1325,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1236,7 +1338,8 @@
 "awayAssoc": "ITA",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -1248,7 +1351,8 @@
 "awayAssoc": "UKR",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -1260,7 +1364,8 @@
 "awayAssoc": "GER",
 "homeGoals": 4,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1272,7 +1377,8 @@
 "awayAssoc": "NOR",
 "homeGoals": 5,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1284,7 +1390,8 @@
 "awayAssoc": "AZE",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1296,7 +1403,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1308,7 +1416,8 @@
 "awayAssoc": "POR",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -1320,7 +1429,8 @@
 "awayAssoc": "CZE",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -1332,7 +1442,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1344,7 +1455,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1356,7 +1468,8 @@
 "awayAssoc": "BEL",
 "homeGoals": 3,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1368,7 +1481,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 1,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1380,7 +1494,8 @@
 "awayAssoc": "NED",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1392,7 +1507,8 @@
 "awayAssoc": "GER",
 "homeGoals": 3,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1404,7 +1520,8 @@
 "awayAssoc": "ITA",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1416,7 +1533,8 @@
 "awayAssoc": "ITA",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -1428,7 +1546,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 3,
 "awayGoals": 6,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -1440,7 +1559,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 3,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1452,7 +1572,8 @@
 "awayAssoc": "TUR",
 "homeGoals": 6,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1464,7 +1585,8 @@
 "awayAssoc": "GRE",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1476,7 +1598,8 @@
 "awayAssoc": "GER",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1488,7 +1611,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 2,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1500,7 +1624,8 @@
 "awayAssoc": "POR",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1512,7 +1637,8 @@
 "awayAssoc": "GER",
 "homeGoals": 0,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1524,7 +1650,8 @@
 "awayAssoc": "CZE",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -1536,7 +1663,8 @@
 "awayAssoc": "GER",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -1548,7 +1676,8 @@
 "awayAssoc": "SVK",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1560,7 +1689,8 @@
 "awayAssoc": "NED",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1572,7 +1702,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 4,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1584,7 +1715,8 @@
 "awayAssoc": "GRE",
 "homeGoals": 5,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1596,7 +1728,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 4,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1608,7 +1741,8 @@
 "awayAssoc": "NOR",
 "homeGoals": 4,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1620,7 +1754,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1632,7 +1767,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 4,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -1644,7 +1780,8 @@
 "awayAssoc": "TUR",
 "homeGoals": 2,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -1656,7 +1793,8 @@
 "awayAssoc": "NOR",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1668,7 +1806,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1680,7 +1819,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1692,7 +1832,8 @@
 "awayAssoc": "UKR",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1704,7 +1845,8 @@
 "awayAssoc": "GER",
 "homeGoals": 4,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1716,7 +1858,8 @@
 "awayAssoc": "NED",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1728,7 +1871,8 @@
 "awayAssoc": "AUT",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1740,7 +1884,8 @@
 "awayAssoc": "POR",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -1752,7 +1897,8 @@
 "awayAssoc": "GER",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -1764,7 +1910,8 @@
 "awayAssoc": "GER",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1776,7 +1923,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1788,7 +1936,8 @@
 "awayAssoc": "ITA",
 "homeGoals": 0,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1800,7 +1949,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1812,7 +1962,8 @@
 "awayAssoc": "SVK",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1824,7 +1975,8 @@
 "awayAssoc": "ITA",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1836,7 +1988,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 0,
 "awayGoals": 6,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1848,7 +2001,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -1860,7 +2014,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -1872,7 +2027,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1884,7 +2040,8 @@
 "awayAssoc": "ITA",
 "homeGoals": 4,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1896,7 +2053,8 @@
 "awayAssoc": "BEL",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1908,7 +2066,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1920,7 +2079,8 @@
 "awayAssoc": "ITA",
 "homeGoals": 1,
 "awayGoals": 9,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1932,7 +2092,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1944,7 +2105,8 @@
 "awayAssoc": "AZE",
 "homeGoals": 4,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1956,7 +2118,8 @@
 "awayAssoc": "AUT",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -1968,7 +2131,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -1980,7 +2144,8 @@
 "awayAssoc": "GER",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -1992,7 +2157,8 @@
 "awayAssoc": "GRE",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2004,7 +2170,8 @@
 "awayAssoc": "POR",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2016,7 +2183,8 @@
 "awayAssoc": "ITA",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2028,7 +2196,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2040,7 +2209,8 @@
 "awayAssoc": "NED",
 "homeGoals": 5,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2052,7 +2222,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2064,7 +2235,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 1,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -2076,7 +2248,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -2088,7 +2261,8 @@
 "awayAssoc": "NOR",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2100,7 +2274,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 0,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2112,7 +2287,8 @@
 "awayAssoc": "GER",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2124,7 +2300,8 @@
 "awayAssoc": "TUR",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2136,7 +2313,8 @@
 "awayAssoc": "GER",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2148,7 +2326,8 @@
 "awayAssoc": "ITA",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2160,7 +2339,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2172,7 +2352,8 @@
 "awayAssoc": "NED",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -2184,7 +2365,8 @@
 "awayAssoc": "AZE",
 "homeGoals": 4,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -2196,7 +2378,8 @@
 "awayAssoc": "TUR",
 "homeGoals": 3,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2208,7 +2391,8 @@
 "awayAssoc": "POR",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2220,7 +2404,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2232,7 +2417,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2244,7 +2430,8 @@
 "awayAssoc": "CZE",
 "homeGoals": 3,
 "awayGoals": 5,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2256,7 +2443,8 @@
 "awayAssoc": "GER",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2268,7 +2456,8 @@
 "awayAssoc": "BEL",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2280,7 +2469,8 @@
 "awayAssoc": "ITA",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -2292,7 +2482,8 @@
 "awayAssoc": "UKR",
 "homeGoals": 0,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -2304,7 +2495,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 2,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2316,7 +2508,8 @@
 "awayAssoc": "ITA",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2328,7 +2521,8 @@
 "awayAssoc": "TUR",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2340,7 +2534,8 @@
 "awayAssoc": "POR",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2352,7 +2547,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2364,7 +2560,8 @@
 "awayAssoc": "NOR",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2376,7 +2573,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2388,7 +2586,8 @@
 "awayAssoc": "ESP",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -2400,7 +2599,8 @@
 "awayAssoc": "NED",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -2412,7 +2612,8 @@
 "awayAssoc": "ITA",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2424,7 +2625,8 @@
 "awayAssoc": "GER",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2436,7 +2638,8 @@
 "awayAssoc": "ENG",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2448,7 +2651,8 @@
 "awayAssoc": "CZE",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2460,7 +2664,8 @@
 "awayAssoc": "SVK",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2472,7 +2677,8 @@
 "awayAssoc": "AUT",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2484,7 +2690,8 @@
 "awayAssoc": "BEL",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2496,7 +2703,8 @@
 "awayAssoc": "ESP",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -2508,7 +2716,8 @@
 "awayAssoc": "ITA",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UCL",
@@ -2520,7 +2729,8 @@
 "awayAssoc": "FRA",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2532,7 +2742,8 @@
 "awayAssoc": "GER",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2544,7 +2755,8 @@
 "awayAssoc": "UKR",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2556,7 +2768,8 @@
 "awayAssoc": "ENG",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2568,7 +2781,8 @@
 "awayAssoc": "ENG",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2580,7 +2794,8 @@
 "awayAssoc": "ESP",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2592,7 +2807,8 @@
 "awayAssoc": "NED",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2604,7 +2820,8 @@
 "awayAssoc": "AZE",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2616,7 +2833,8 @@
 "awayAssoc": "FRA",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2628,7 +2846,8 @@
 "awayAssoc": "TUR",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2640,7 +2859,8 @@
 "awayAssoc": "GRE",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2652,7 +2872,8 @@
 "awayAssoc": "NOR",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2664,7 +2885,8 @@
 "awayAssoc": "ESP",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2676,7 +2898,8 @@
 "awayAssoc": "ITA",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2688,7 +2911,8 @@
 "awayAssoc": "ESP",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2700,7 +2924,8 @@
 "awayAssoc": "GER",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2712,7 +2937,8 @@
 "awayAssoc": "POR",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2724,7 +2950,8 @@
 "awayAssoc": "FRA",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2736,7 +2963,8 @@
 "awayAssoc": "POR",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2748,7 +2976,8 @@
 "awayAssoc": "TUR",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2760,7 +2989,8 @@
 "awayAssoc": "GER",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2772,7 +3002,8 @@
 "awayAssoc": "ENG",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2784,7 +3015,8 @@
 "awayAssoc": "NOR",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2796,7 +3028,8 @@
 "awayAssoc": "ENG",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UCL",
@@ -2808,7 +3041,8 @@
 "awayAssoc": "ITA",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -2820,7 +3054,8 @@
 "awayAssoc": "ROU",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -2832,7 +3067,8 @@
 "awayAssoc": "UKR",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": true
+"aet": true,
+"time": "19:30"
 },
 {
 "competition": "UEL",
@@ -2844,7 +3080,8 @@
 "awayAssoc": "ISL",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UEL",
@@ -2856,7 +3093,8 @@
 "awayAssoc": "AZE",
 "homeGoals": 0,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "22:00"
 },
 {
 "competition": "UEL",
@@ -2868,7 +3106,8 @@
 "awayAssoc": "SVK",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UEL",
@@ -2880,7 +3119,8 @@
 "awayAssoc": "CRO",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UEL",
@@ -2892,7 +3132,8 @@
 "awayAssoc": "IRL",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UEL",
@@ -2904,7 +3145,8 @@
 "awayAssoc": "BUL",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UEL",
@@ -2916,7 +3158,8 @@
 "awayAssoc": "SVN",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -2928,7 +3171,8 @@
 "awayAssoc": "MDA",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UEL",
@@ -2940,7 +3184,8 @@
 "awayAssoc": "HUN",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UEL",
@@ -2952,7 +3197,8 @@
 "awayAssoc": "SRB",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:15"
 },
 {
 "competition": "UEL",
@@ -2964,7 +3210,8 @@
 "awayAssoc": "BEL",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -2976,7 +3223,8 @@
 "awayAssoc": "SWE",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UEL",
@@ -2988,7 +3236,8 @@
 "awayAssoc": "BUL",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UEL",
@@ -3000,7 +3249,8 @@
 "awayAssoc": "AZE",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": true
+"aet": true,
+"time": "20:00"
 },
 {
 "competition": "UEL",
@@ -3012,7 +3262,8 @@
 "awayAssoc": "CZE",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3024,7 +3275,8 @@
 "awayAssoc": "NOR",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3036,7 +3288,8 @@
 "awayAssoc": "HUN",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UEL",
@@ -3048,7 +3301,8 @@
 "awayAssoc": "NED",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UEL",
@@ -3060,7 +3314,8 @@
 "awayAssoc": "DEN",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UEL",
@@ -3072,7 +3327,8 @@
 "awayAssoc": "TUR",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3084,7 +3340,8 @@
 "awayAssoc": "CYP",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -3096,7 +3353,8 @@
 "awayAssoc": "CRO",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": true
+"aet": true,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3108,7 +3366,8 @@
 "awayAssoc": "ISR",
 "homeGoals": 0,
 "awayGoals": 5,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3120,7 +3379,8 @@
 "awayAssoc": "MDA",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UEL",
@@ -3132,7 +3392,8 @@
 "awayAssoc": "POR",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UEL",
@@ -3144,7 +3405,8 @@
 "awayAssoc": "SUI",
 "homeGoals": 5,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -3156,7 +3418,8 @@
 "awayAssoc": "GRE",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3168,7 +3431,8 @@
 "awayAssoc": "UKR",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:45"
 },
 {
 "competition": "UEL",
@@ -3180,7 +3444,8 @@
 "awayAssoc": "GEO",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -3192,7 +3457,8 @@
 "awayAssoc": "NIR",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": true
+"aet": true,
+"time": "18:00"
 },
 {
 "competition": "UEL",
@@ -3204,7 +3470,8 @@
 "awayAssoc": "CYP",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3216,7 +3483,8 @@
 "awayAssoc": "GIB",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3228,7 +3496,8 @@
 "awayAssoc": "ROU",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "17:00"
 },
 {
 "competition": "UEL",
@@ -3240,7 +3509,8 @@
 "awayAssoc": "FIN",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3252,7 +3522,8 @@
 "awayAssoc": "ALB",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -3264,7 +3535,8 @@
 "awayAssoc": "IRL",
 "homeGoals": 5,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -3276,7 +3548,8 @@
 "awayAssoc": "FRO",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3288,7 +3561,8 @@
 "awayAssoc": "POL",
 "homeGoals": 0,
 "awayGoals": 5,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UEL",
@@ -3300,7 +3574,8 @@
 "awayAssoc": "ISL",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UEL",
@@ -3312,7 +3587,8 @@
 "awayAssoc": "SUI",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UEL",
@@ -3324,7 +3600,8 @@
 "awayAssoc": "TUR",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3336,7 +3613,8 @@
 "awayAssoc": "CZE",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3348,7 +3626,8 @@
 "awayAssoc": "SCO",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UEL",
@@ -3360,7 +3639,8 @@
 "awayAssoc": "POL",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UEL",
@@ -3372,7 +3652,8 @@
 "awayAssoc": "BEL",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:45"
 },
 {
 "competition": "UEL",
@@ -3384,7 +3665,8 @@
 "awayAssoc": "GRE",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UEL",
@@ -3396,7 +3678,8 @@
 "awayAssoc": "CYP",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3408,7 +3691,8 @@
 "awayAssoc": "AUT",
 "homeGoals": 3,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3420,7 +3704,8 @@
 "awayAssoc": "SCO",
 "homeGoals": 6,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -3432,7 +3717,8 @@
 "awayAssoc": "POR",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:45"
 },
 {
 "competition": "UEL",
@@ -3444,7 +3730,8 @@
 "awayAssoc": "BUL",
 "homeGoals": 0,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UEL",
@@ -3456,7 +3743,8 @@
 "awayAssoc": "ISR",
 "homeGoals": 1,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UEL",
@@ -3468,7 +3756,8 @@
 "awayAssoc": "POL",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:15"
 },
 {
 "competition": "UEL",
@@ -3480,7 +3769,8 @@
 "awayAssoc": "HUN",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3492,7 +3782,8 @@
 "awayAssoc": "HUN",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3504,7 +3795,8 @@
 "awayAssoc": "TUR",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UEL",
@@ -3516,7 +3808,8 @@
 "awayAssoc": "ARM",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3528,7 +3821,8 @@
 "awayAssoc": "ROU",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UEL",
@@ -3540,7 +3834,8 @@
 "awayAssoc": "CYP",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UEL",
@@ -3552,7 +3847,8 @@
 "awayAssoc": "BEL",
 "homeGoals": 4,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3564,7 +3860,8 @@
 "awayAssoc": "CZE",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UEL",
@@ -3576,7 +3873,8 @@
 "awayAssoc": "SRB",
 "homeGoals": 5,
 "awayGoals": 1,
-"aet": true
+"aet": true,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3588,7 +3886,8 @@
 "awayAssoc": "NOR",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3600,7 +3899,8 @@
 "awayAssoc": "ALB",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": true
+"aet": true,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3612,7 +3912,8 @@
 "awayAssoc": "GEO",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UEL",
@@ -3624,7 +3925,8 @@
 "awayAssoc": "POL",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UEL",
@@ -3636,7 +3938,8 @@
 "awayAssoc": "AUT",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UEL",
@@ -3648,7 +3951,8 @@
 "awayAssoc": "SWE",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3660,7 +3964,8 @@
 "awayAssoc": "BEL",
 "homeGoals": 0,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "17:00"
 },
 {
 "competition": "UEL",
@@ -3672,7 +3977,8 @@
 "awayAssoc": "KAZ",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UEL",
@@ -3684,7 +3990,8 @@
 "awayAssoc": "SUI",
 "homeGoals": 7,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3696,7 +4003,8 @@
 "awayAssoc": "POL",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UEL",
@@ -3708,7 +4016,8 @@
 "awayAssoc": "LTU",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3720,7 +4029,8 @@
 "awayAssoc": "TUR",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UEL",
@@ -3732,7 +4042,8 @@
 "awayAssoc": "DEN",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -3744,7 +4055,8 @@
 "awayAssoc": "POR",
 "homeGoals": 1,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UEL",
@@ -3756,7 +4068,8 @@
 "awayAssoc": "BUL",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UEL",
@@ -3768,7 +4081,8 @@
 "awayAssoc": "GRE",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UEL",
@@ -3780,7 +4094,8 @@
 "awayAssoc": "CZE",
 "homeGoals": 1,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -3792,7 +4107,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -3804,7 +4120,8 @@
 "awayAssoc": "POR",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -3816,7 +4133,8 @@
 "awayAssoc": "SVN",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -3828,7 +4146,8 @@
 "awayAssoc": "CRO",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -3840,7 +4159,8 @@
 "awayAssoc": "POL",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -3852,7 +4172,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -3864,7 +4185,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -3876,7 +4198,8 @@
 "awayAssoc": "NED",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -3888,7 +4211,8 @@
 "awayAssoc": "GER",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -3900,7 +4224,8 @@
 "awayAssoc": "AUT",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -3912,7 +4237,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 4,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -3924,7 +4250,8 @@
 "awayAssoc": "HUN",
 "homeGoals": 1,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -3936,7 +4263,8 @@
 "awayAssoc": "POL",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -3948,7 +4276,8 @@
 "awayAssoc": "BEL",
 "homeGoals": 0,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -3960,7 +4289,8 @@
 "awayAssoc": "NED",
 "homeGoals": 5,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -3972,7 +4302,8 @@
 "awayAssoc": "POR",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -3984,7 +4315,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -3996,7 +4328,8 @@
 "awayAssoc": "NOR",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4008,7 +4341,8 @@
 "awayAssoc": "ISR",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4020,7 +4354,8 @@
 "awayAssoc": "ITA",
 "homeGoals": 0,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4032,7 +4367,8 @@
 "awayAssoc": "GER",
 "homeGoals": 0,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4044,7 +4380,8 @@
 "awayAssoc": "CYP",
 "homeGoals": 0,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4056,7 +4393,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4068,7 +4406,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4080,7 +4419,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4092,7 +4432,8 @@
 "awayAssoc": "AUT",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4104,7 +4445,8 @@
 "awayAssoc": "CZE",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4116,7 +4458,8 @@
 "awayAssoc": "BEL",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4128,7 +4471,8 @@
 "awayAssoc": "ARM",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4140,7 +4484,8 @@
 "awayAssoc": "BUL",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4152,7 +4497,8 @@
 "awayAssoc": "GRE",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4164,7 +4510,8 @@
 "awayAssoc": "ITA",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4176,7 +4523,8 @@
 "awayAssoc": "SCO",
 "homeGoals": 4,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4188,7 +4536,8 @@
 "awayAssoc": "GRE",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4200,7 +4549,8 @@
 "awayAssoc": "TUR",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4212,7 +4562,8 @@
 "awayAssoc": "NED",
 "homeGoals": 0,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4224,7 +4575,8 @@
 "awayAssoc": "POR",
 "homeGoals": 4,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4236,7 +4588,8 @@
 "awayAssoc": "NED",
 "homeGoals": 2,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4248,7 +4601,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4260,7 +4614,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4272,7 +4627,8 @@
 "awayAssoc": "GER",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4284,7 +4640,8 @@
 "awayAssoc": "ISR",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4296,7 +4653,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4308,7 +4666,8 @@
 "awayAssoc": "ITA",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4320,7 +4679,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4332,7 +4692,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4344,7 +4705,8 @@
 "awayAssoc": "BUL",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4356,7 +4718,8 @@
 "awayAssoc": "BEL",
 "homeGoals": 0,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4368,7 +4731,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 0,
 "awayGoals": 6,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4380,7 +4744,8 @@
 "awayAssoc": "AUT",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4392,7 +4757,8 @@
 "awayAssoc": "CZE",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4404,7 +4770,8 @@
 "awayAssoc": "POR",
 "homeGoals": 1,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4416,7 +4783,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4428,7 +4796,8 @@
 "awayAssoc": "GRE",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "16:30"
 },
 {
 "competition": "UEL",
@@ -4440,7 +4809,8 @@
 "awayAssoc": "HUN",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4452,7 +4822,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 1,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4464,7 +4835,8 @@
 "awayAssoc": "GER",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4476,7 +4848,8 @@
 "awayAssoc": "CZE",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4488,7 +4861,8 @@
 "awayAssoc": "CYP",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4500,7 +4874,8 @@
 "awayAssoc": "POL",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4512,7 +4887,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4524,7 +4900,8 @@
 "awayAssoc": "AUT",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4536,7 +4913,8 @@
 "awayAssoc": "ITA",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4548,7 +4926,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4560,7 +4939,8 @@
 "awayAssoc": "TUR",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4572,7 +4952,8 @@
 "awayAssoc": "GRE",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4584,7 +4965,8 @@
 "awayAssoc": "BEL",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4596,7 +4978,8 @@
 "awayAssoc": "ARM",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4608,7 +4991,8 @@
 "awayAssoc": "SVN",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4620,7 +5004,8 @@
 "awayAssoc": "POL",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4632,7 +5017,8 @@
 "awayAssoc": "CRO",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4644,7 +5030,8 @@
 "awayAssoc": "ISR",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4656,7 +5043,8 @@
 "awayAssoc": "ARM",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4668,7 +5056,8 @@
 "awayAssoc": "POR",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4680,7 +5069,8 @@
 "awayAssoc": "GER",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4692,7 +5082,8 @@
 "awayAssoc": "ITA",
 "homeGoals": 2,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4704,7 +5095,8 @@
 "awayAssoc": "BUL",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4716,7 +5108,8 @@
 "awayAssoc": "POL",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4728,7 +5121,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4740,7 +5134,8 @@
 "awayAssoc": "NED",
 "homeGoals": 2,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4752,7 +5147,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4764,7 +5160,8 @@
 "awayAssoc": "SVN",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4776,7 +5173,8 @@
 "awayAssoc": "CYP",
 "homeGoals": 4,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4788,7 +5186,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4800,7 +5199,8 @@
 "awayAssoc": "BEL",
 "homeGoals": 1,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4812,7 +5212,8 @@
 "awayAssoc": "NOR",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4824,7 +5225,8 @@
 "awayAssoc": "SCO",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4836,7 +5238,8 @@
 "awayAssoc": "POL",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4848,7 +5251,8 @@
 "awayAssoc": "AUT",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4860,7 +5264,8 @@
 "awayAssoc": "AUT",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4872,7 +5277,8 @@
 "awayAssoc": "NED",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4884,7 +5290,8 @@
 "awayAssoc": "ITA",
 "homeGoals": 1,
 "awayGoals": 5,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4896,7 +5303,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4908,7 +5316,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4920,7 +5329,8 @@
 "awayAssoc": "SCO",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4932,7 +5342,8 @@
 "awayAssoc": "GER",
 "homeGoals": 1,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4944,7 +5355,8 @@
 "awayAssoc": "CRO",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -4956,7 +5368,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4968,7 +5381,8 @@
 "awayAssoc": "CZE",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4980,7 +5394,8 @@
 "awayAssoc": "TUR",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -4992,7 +5407,8 @@
 "awayAssoc": "CZE",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5004,7 +5420,8 @@
 "awayAssoc": "HUN",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5016,7 +5433,8 @@
 "awayAssoc": "GRE",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5028,7 +5446,8 @@
 "awayAssoc": "BEL",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5040,7 +5459,8 @@
 "awayAssoc": "NOR",
 "homeGoals": 3,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5052,7 +5472,8 @@
 "awayAssoc": "POR",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5064,7 +5485,8 @@
 "awayAssoc": "GRE",
 "homeGoals": 6,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5076,7 +5498,8 @@
 "awayAssoc": "BEL",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -5088,7 +5511,8 @@
 "awayAssoc": "SVN",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -5100,7 +5524,8 @@
 "awayAssoc": "ITA",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -5112,7 +5537,8 @@
 "awayAssoc": "FRA",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -5124,7 +5550,8 @@
 "awayAssoc": "ENG",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -5136,7 +5563,8 @@
 "awayAssoc": "POR",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -5148,7 +5576,8 @@
 "awayAssoc": "GER",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -5160,7 +5589,8 @@
 "awayAssoc": "CZE",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -5172,7 +5602,8 @@
 "awayAssoc": "GRE",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UEL",
@@ -5184,7 +5615,8 @@
 "awayAssoc": "CRO",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5196,7 +5628,8 @@
 "awayAssoc": "AUT",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5208,7 +5641,8 @@
 "awayAssoc": "FRA",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5220,7 +5654,8 @@
 "awayAssoc": "CZE",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5232,7 +5667,8 @@
 "awayAssoc": "ESP",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5244,7 +5680,8 @@
 "awayAssoc": "POR",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5256,7 +5693,8 @@
 "awayAssoc": "ITA",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5268,7 +5706,8 @@
 "awayAssoc": "ENG",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5280,7 +5719,8 @@
 "awayAssoc": "CYP",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5292,7 +5732,8 @@
 "awayAssoc": "ARM",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5304,7 +5745,8 @@
 "awayAssoc": "FRA",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5316,7 +5758,8 @@
 "awayAssoc": "ISR",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5328,7 +5771,8 @@
 "awayAssoc": "ENG",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5340,7 +5784,8 @@
 "awayAssoc": "POL",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5352,7 +5797,8 @@
 "awayAssoc": "AUT",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5364,7 +5810,8 @@
 "awayAssoc": "ESP",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5376,7 +5823,8 @@
 "awayAssoc": "NED",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5388,7 +5836,8 @@
 "awayAssoc": "POL",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5400,7 +5849,8 @@
 "awayAssoc": "BEL",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5412,7 +5862,8 @@
 "awayAssoc": "GER",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5424,7 +5875,8 @@
 "awayAssoc": "TUR",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5436,7 +5888,8 @@
 "awayAssoc": "SCO",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5448,7 +5901,8 @@
 "awayAssoc": "NOR",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5460,7 +5914,8 @@
 "awayAssoc": "GRE",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5472,7 +5927,8 @@
 "awayAssoc": "NED",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5484,7 +5940,8 @@
 "awayAssoc": "BUL",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UEL",
@@ -5496,7 +5953,8 @@
 "awayAssoc": "HUN",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -5508,7 +5966,8 @@
 "awayAssoc": "MDA",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -5520,7 +5979,8 @@
 "awayAssoc": "BIH",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -5532,7 +5992,8 @@
 "awayAssoc": "GIB",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -5544,7 +6005,8 @@
 "awayAssoc": "IRL",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -5556,7 +6018,8 @@
 "awayAssoc": "KAZ",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -5568,7 +6031,8 @@
 "awayAssoc": "ALB",
 "homeGoals": 1,
 "awayGoals": 4,
-"aet": true
+"aet": true,
+"time": "17:00"
 },
 {
 "competition": "UECL",
@@ -5580,7 +6044,8 @@
 "awayAssoc": "KOS",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UECL",
@@ -5592,7 +6057,8 @@
 "awayAssoc": "WAL",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -5604,7 +6070,8 @@
 "awayAssoc": "GEO",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -5616,7 +6083,8 @@
 "awayAssoc": "AZE",
 "homeGoals": 0,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -5628,7 +6096,8 @@
 "awayAssoc": "FIN",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UECL",
@@ -5640,7 +6109,8 @@
 "awayAssoc": "LUX",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -5652,7 +6122,8 @@
 "awayAssoc": "MKD",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -5664,7 +6135,8 @@
 "awayAssoc": "BLR",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": true
+"aet": true,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -5676,7 +6148,8 @@
 "awayAssoc": "MNE",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -5688,7 +6161,8 @@
 "awayAssoc": "LVA",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -5700,7 +6174,8 @@
 "awayAssoc": "BLR",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -5712,7 +6187,8 @@
 "awayAssoc": "ALB",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": true
+"aet": true,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -5724,7 +6200,8 @@
 "awayAssoc": "LVA",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -5736,7 +6213,8 @@
 "awayAssoc": "NIR",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:30"
 },
 {
 "competition": "UECL",
@@ -5748,7 +6226,8 @@
 "awayAssoc": "MNE",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "16:00"
 },
 {
 "competition": "UECL",
@@ -5760,7 +6239,8 @@
 "awayAssoc": "AND",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:45"
 },
 {
 "competition": "UECL",
@@ -5772,7 +6252,8 @@
 "awayAssoc": "GEO",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "19:15"
 },
 {
 "competition": "UECL",
@@ -5784,7 +6265,8 @@
 "awayAssoc": "LUX",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": true
+"aet": true,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -5796,7 +6278,8 @@
 "awayAssoc": "LTU",
 "homeGoals": 1,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "20:45"
 },
 {
 "competition": "UECL",
@@ -5808,7 +6291,8 @@
 "awayAssoc": "MNE",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -5820,7 +6304,8 @@
 "awayAssoc": "EST",
 "homeGoals": 0,
 "awayGoals": 5,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UECL",
@@ -5832,7 +6317,8 @@
 "awayAssoc": "WAL",
 "homeGoals": 5,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:30"
 },
 {
 "competition": "UECL",
@@ -5844,7 +6330,8 @@
 "awayAssoc": "ARM",
 "homeGoals": 0,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -5856,7 +6343,8 @@
 "awayAssoc": "MLT",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -5868,7 +6356,8 @@
 "awayAssoc": "EST",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -5880,7 +6369,8 @@
 "awayAssoc": "LTU",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -5892,7 +6382,8 @@
 "awayAssoc": "KAZ",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -5904,7 +6395,8 @@
 "awayAssoc": "ARM",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": true
+"aet": true,
+"time": "17:00"
 },
 {
 "competition": "UECL",
@@ -5916,7 +6408,8 @@
 "awayAssoc": "FRO",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -5928,7 +6421,8 @@
 "awayAssoc": "ISL",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -5940,7 +6434,8 @@
 "awayAssoc": "SMR",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -5952,7 +6447,8 @@
 "awayAssoc": "GEO",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -5964,7 +6460,8 @@
 "awayAssoc": "FIN",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -5976,7 +6473,8 @@
 "awayAssoc": "BIH",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "17:00"
 },
 {
 "competition": "UECL",
@@ -5988,7 +6486,8 @@
 "awayAssoc": "MKD",
 "homeGoals": 0,
 "awayGoals": 5,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UECL",
@@ -6000,7 +6499,8 @@
 "awayAssoc": "GIB",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -6012,7 +6512,8 @@
 "awayAssoc": "NIR",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -6024,7 +6525,8 @@
 "awayAssoc": "EST",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:45"
 },
 {
 "competition": "UECL",
@@ -6036,7 +6538,8 @@
 "awayAssoc": "AND",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:45"
 },
 {
 "competition": "UECL",
@@ -6048,7 +6551,8 @@
 "awayAssoc": "WAL",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -6060,7 +6564,8 @@
 "awayAssoc": "MLT",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:45"
 },
 {
 "competition": "UECL",
@@ -6072,7 +6577,8 @@
 "awayAssoc": "FRO",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UECL",
@@ -6084,7 +6590,8 @@
 "awayAssoc": "SMR",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:15"
 },
 {
 "competition": "UECL",
@@ -6096,7 +6603,8 @@
 "awayAssoc": "LUX",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -6108,7 +6616,8 @@
 "awayAssoc": "KOS",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -6120,7 +6629,8 @@
 "awayAssoc": "ALB",
 "homeGoals": 5,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "16:30"
 },
 {
 "competition": "UECL",
@@ -6132,7 +6642,8 @@
 "awayAssoc": "MDA",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -6144,7 +6655,8 @@
 "awayAssoc": "BIH",
 "homeGoals": 3,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -6156,7 +6668,8 @@
 "awayAssoc": "HUN",
 "homeGoals": 2,
 "awayGoals": 6,
-"aet": false
+"aet": false,
+"time": "20:15"
 },
 {
 "competition": "UECL",
@@ -6168,7 +6681,8 @@
 "awayAssoc": "LUX",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -6180,7 +6694,8 @@
 "awayAssoc": "MNE",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -6192,7 +6707,8 @@
 "awayAssoc": "BLR",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -6204,7 +6720,8 @@
 "awayAssoc": "WAL",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -6216,7 +6733,8 @@
 "awayAssoc": "EST",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": true
+"aet": true,
+"time": "19:30"
 },
 {
 "competition": "UECL",
@@ -6228,7 +6746,8 @@
 "awayAssoc": "KOS",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UECL",
@@ -6240,7 +6759,8 @@
 "awayAssoc": "MLT",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": true
+"aet": true,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -6252,7 +6772,8 @@
 "awayAssoc": "LVA",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -6264,7 +6785,8 @@
 "awayAssoc": "MKD",
 "homeGoals": 5,
 "awayGoals": 2,
-"aet": true
+"aet": true,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -6276,7 +6798,8 @@
 "awayAssoc": "IRL",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:45"
 },
 {
 "competition": "UECL",
@@ -6288,7 +6811,8 @@
 "awayAssoc": "CRO",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UECL",
@@ -6300,7 +6824,8 @@
 "awayAssoc": "FIN",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:45"
 },
 {
 "competition": "UECL",
@@ -6312,7 +6837,8 @@
 "awayAssoc": "TUR",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -6324,7 +6850,8 @@
 "awayAssoc": "KOS",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -6336,7 +6863,8 @@
 "awayAssoc": "SUI",
 "homeGoals": 1,
 "awayGoals": 5,
-"aet": false
+"aet": false,
+"time": "16:30"
 },
 {
 "competition": "UECL",
@@ -6348,7 +6876,8 @@
 "awayAssoc": "NIR",
 "homeGoals": 5,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -6360,7 +6889,8 @@
 "awayAssoc": "FIN",
 "homeGoals": 0,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "20:45"
 },
 {
 "competition": "UECL",
@@ -6372,7 +6902,8 @@
 "awayAssoc": "LVA",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "19:45"
 },
 {
 "competition": "UECL",
@@ -6384,7 +6915,8 @@
 "awayAssoc": "ROU",
 "homeGoals": 4,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -6396,7 +6928,8 @@
 "awayAssoc": "ISL",
 "homeGoals": 4,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:30"
 },
 {
 "competition": "UECL",
@@ -6408,7 +6941,8 @@
 "awayAssoc": "LVA",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -6420,7 +6954,8 @@
 "awayAssoc": "MLT",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:30"
 },
 {
 "competition": "UECL",
@@ -6432,7 +6967,8 @@
 "awayAssoc": "POL",
 "homeGoals": 0,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UECL",
@@ -6444,7 +6980,8 @@
 "awayAssoc": "AUT",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "17:00"
 },
 {
 "competition": "UECL",
@@ -6456,7 +6993,8 @@
 "awayAssoc": "LVA",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -6468,7 +7006,8 @@
 "awayAssoc": "ARM",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -6480,7 +7019,8 @@
 "awayAssoc": "HUN",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -6492,7 +7032,8 @@
 "awayAssoc": "DEN",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -6504,7 +7045,8 @@
 "awayAssoc": "SWE",
 "homeGoals": 6,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -6516,7 +7058,8 @@
 "awayAssoc": "EST",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -6528,7 +7071,8 @@
 "awayAssoc": "SWE",
 "homeGoals": 1,
 "awayGoals": 3,
-"aet": true
+"aet": true,
+"time": "18:30"
 },
 {
 "competition": "UECL",
@@ -6540,7 +7084,8 @@
 "awayAssoc": "POL",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -6552,7 +7097,8 @@
 "awayAssoc": "SVK",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -6564,7 +7110,8 @@
 "awayAssoc": "CZE",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -6576,7 +7123,8 @@
 "awayAssoc": "CRO",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -6588,7 +7136,8 @@
 "awayAssoc": "CYP",
 "homeGoals": 0,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -6600,7 +7149,8 @@
 "awayAssoc": "GEO",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -6612,7 +7162,8 @@
 "awayAssoc": "MKD",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:45"
 },
 {
 "competition": "UECL",
@@ -6624,7 +7175,8 @@
 "awayAssoc": "SVN",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -6636,7 +7188,8 @@
 "awayAssoc": "NOR",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -6648,7 +7201,8 @@
 "awayAssoc": "ROU",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -6660,7 +7214,8 @@
 "awayAssoc": "EST",
 "homeGoals": 5,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:45"
 },
 {
 "competition": "UECL",
@@ -6672,7 +7227,8 @@
 "awayAssoc": "IRL",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -6684,7 +7240,8 @@
 "awayAssoc": "BIH",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:15"
 },
 {
 "competition": "UECL",
@@ -6696,7 +7253,8 @@
 "awayAssoc": "ISL",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -6708,7 +7266,8 @@
 "awayAssoc": "ARM",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -6720,7 +7279,8 @@
 "awayAssoc": "MDA",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -6732,7 +7292,8 @@
 "awayAssoc": "LTU",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -6744,7 +7305,8 @@
 "awayAssoc": "GEO",
 "homeGoals": 7,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -6756,7 +7318,8 @@
 "awayAssoc": "ALB",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -6768,7 +7331,8 @@
 "awayAssoc": "SVN",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -6780,7 +7344,8 @@
 "awayAssoc": "BIH",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:30"
 },
 {
 "competition": "UECL",
@@ -6792,7 +7357,8 @@
 "awayAssoc": "SVK",
 "homeGoals": 0,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -6804,7 +7370,8 @@
 "awayAssoc": "SUI",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -6816,7 +7383,8 @@
 "awayAssoc": "BLR",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:15"
 },
 {
 "competition": "UECL",
@@ -6828,7 +7396,8 @@
 "awayAssoc": "FIN",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -6840,7 +7409,8 @@
 "awayAssoc": "ISL",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": true
+"aet": true,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -6852,7 +7422,8 @@
 "awayAssoc": "FRO",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:45"
 },
 {
 "competition": "UECL",
@@ -6864,7 +7435,8 @@
 "awayAssoc": "SCO",
 "homeGoals": 0,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -6876,7 +7448,8 @@
 "awayAssoc": "KAZ",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "17:30"
 },
 {
 "competition": "UECL",
@@ -6888,7 +7461,8 @@
 "awayAssoc": "LTU",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": true
+"aet": true,
+"time": "16:00"
 },
 {
 "competition": "UECL",
@@ -6900,7 +7474,8 @@
 "awayAssoc": "SCO",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "16:30"
 },
 {
 "competition": "UECL",
@@ -6912,7 +7487,8 @@
 "awayAssoc": "KOS",
 "homeGoals": 4,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -6924,7 +7500,8 @@
 "awayAssoc": "BLR",
 "homeGoals": 2,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -6936,7 +7513,8 @@
 "awayAssoc": "AZE",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -6948,7 +7526,8 @@
 "awayAssoc": "GRE",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -6960,7 +7539,8 @@
 "awayAssoc": "HUN",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -6972,7 +7552,8 @@
 "awayAssoc": "POR",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -6984,7 +7565,8 @@
 "awayAssoc": "SRB",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -6996,7 +7578,8 @@
 "awayAssoc": "NED",
 "homeGoals": 1,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -7008,7 +7591,8 @@
 "awayAssoc": "SRB",
 "homeGoals": 4,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -7020,7 +7604,8 @@
 "awayAssoc": "DEN",
 "homeGoals": 3,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -7032,7 +7617,8 @@
 "awayAssoc": "UKR",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -7044,7 +7630,8 @@
 "awayAssoc": "BEL",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -7056,7 +7643,8 @@
 "awayAssoc": "UKR",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": true
+"aet": true,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -7068,7 +7656,8 @@
 "awayAssoc": "AUT",
 "homeGoals": 1,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -7080,7 +7669,8 @@
 "awayAssoc": "AND",
 "homeGoals": 6,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -7092,7 +7682,8 @@
 "awayAssoc": "BUL",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -7104,7 +7695,8 @@
 "awayAssoc": "ISR",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -7116,7 +7708,8 @@
 "awayAssoc": "ROU",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "17:00"
 },
 {
 "competition": "UECL",
@@ -7128,7 +7721,8 @@
 "awayAssoc": "ARM",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -7140,7 +7734,8 @@
 "awayAssoc": "KOS",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -7152,7 +7747,8 @@
 "awayAssoc": "IRL",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": true
+"aet": true,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -7164,7 +7760,8 @@
 "awayAssoc": "AZE",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -7176,7 +7773,8 @@
 "awayAssoc": "EST",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -7188,7 +7786,8 @@
 "awayAssoc": "AND",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UECL",
@@ -7200,7 +7799,8 @@
 "awayAssoc": "LIE",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "16:00"
 },
 {
 "competition": "UECL",
@@ -7212,7 +7812,8 @@
 "awayAssoc": "BUL",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -7224,7 +7825,8 @@
 "awayAssoc": "SVK",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": true
+"aet": true,
+"time": "19:30"
 },
 {
 "competition": "UECL",
@@ -7236,7 +7838,8 @@
 "awayAssoc": "SVN",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:45"
 },
 {
 "competition": "UECL",
@@ -7248,7 +7851,8 @@
 "awayAssoc": "FRO",
 "homeGoals": 1,
 "awayGoals": 3,
-"aet": true
+"aet": true,
+"time": "20:45"
 },
 {
 "competition": "UECL",
@@ -7260,7 +7864,8 @@
 "awayAssoc": "ISR",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:30"
 },
 {
 "competition": "UECL",
@@ -7272,7 +7877,8 @@
 "awayAssoc": "CYP",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": true
+"aet": true,
+"time": "19:30"
 },
 {
 "competition": "UECL",
@@ -7284,7 +7890,8 @@
 "awayAssoc": "LUX",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -7296,7 +7903,8 @@
 "awayAssoc": "SRB",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:15"
 },
 {
 "competition": "UECL",
@@ -7308,7 +7916,8 @@
 "awayAssoc": "KOS",
 "homeGoals": 1,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -7320,7 +7929,8 @@
 "awayAssoc": "SMR",
 "homeGoals": 5,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -7332,7 +7942,8 @@
 "awayAssoc": "BLR",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -7344,7 +7955,8 @@
 "awayAssoc": "BIH",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": true
+"aet": true,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -7356,7 +7968,8 @@
 "awayAssoc": "EST",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -7368,7 +7981,8 @@
 "awayAssoc": "AND",
 "homeGoals": 0,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -7380,7 +7994,8 @@
 "awayAssoc": "HUN",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -7392,7 +8007,8 @@
 "awayAssoc": "LVA",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -7404,7 +8020,8 @@
 "awayAssoc": "LIE",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "17:00"
 },
 {
 "competition": "UECL",
@@ -7416,7 +8033,8 @@
 "awayAssoc": "FIN",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UECL",
@@ -7428,7 +8046,8 @@
 "awayAssoc": "CRO",
 "homeGoals": 2,
 "awayGoals": 5,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -7440,7 +8059,8 @@
 "awayAssoc": "LTU",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -7452,7 +8072,8 @@
 "awayAssoc": "KAZ",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -7464,7 +8085,8 @@
 "awayAssoc": "SRB",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "17:00"
 },
 {
 "competition": "UECL",
@@ -7476,7 +8098,8 @@
 "awayAssoc": "BUL",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -7488,7 +8111,8 @@
 "awayAssoc": "GRE",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": true
+"aet": true,
+"time": "19:30"
 },
 {
 "competition": "UECL",
@@ -7500,7 +8124,8 @@
 "awayAssoc": "IRL",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -7512,7 +8137,8 @@
 "awayAssoc": "NED",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:45"
 },
 {
 "competition": "UECL",
@@ -7524,7 +8150,8 @@
 "awayAssoc": "ALB",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -7536,7 +8163,8 @@
 "awayAssoc": "LVA",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -7548,7 +8176,8 @@
 "awayAssoc": "SUI",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -7560,7 +8189,8 @@
 "awayAssoc": "ARM",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:15"
 },
 {
 "competition": "UECL",
@@ -7572,7 +8202,8 @@
 "awayAssoc": "BLR",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -7584,7 +8215,8 @@
 "awayAssoc": "POR",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -7596,7 +8228,8 @@
 "awayAssoc": "DEN",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -7608,7 +8241,8 @@
 "awayAssoc": "ISL",
 "homeGoals": 5,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -7620,7 +8254,8 @@
 "awayAssoc": "SUI",
 "homeGoals": 1,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -7632,7 +8267,8 @@
 "awayAssoc": "MDA",
 "homeGoals": 5,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -7644,7 +8280,8 @@
 "awayAssoc": "POL",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -7656,7 +8293,8 @@
 "awayAssoc": "ISR",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -7668,7 +8306,8 @@
 "awayAssoc": "AUT",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UECL",
@@ -7680,7 +8319,8 @@
 "awayAssoc": "ISR",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": true
+"aet": true,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -7692,7 +8332,8 @@
 "awayAssoc": "NOR",
 "homeGoals": 0,
 "awayGoals": 5,
-"aet": false
+"aet": false,
+"time": "18:30"
 },
 {
 "competition": "UECL",
@@ -7704,7 +8345,8 @@
 "awayAssoc": "ROU",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -7716,7 +8358,8 @@
 "awayAssoc": "AZE",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -7728,7 +8371,8 @@
 "awayAssoc": "UKR",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -7740,7 +8384,8 @@
 "awayAssoc": "CYP",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -7752,7 +8397,8 @@
 "awayAssoc": "NOR",
 "homeGoals": 2,
 "awayGoals": 4,
-"aet": true
+"aet": true,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -7764,7 +8410,8 @@
 "awayAssoc": "FRO",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -7776,7 +8423,8 @@
 "awayAssoc": "SUI",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UECL",
@@ -7788,7 +8436,8 @@
 "awayAssoc": "SWE",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -7800,7 +8449,8 @@
 "awayAssoc": "POL",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -7812,7 +8462,8 @@
 "awayAssoc": "SCO",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -7824,7 +8475,8 @@
 "awayAssoc": "FIN",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -7836,7 +8488,8 @@
 "awayAssoc": "MKD",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -7848,7 +8501,8 @@
 "awayAssoc": "SCO",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -7860,7 +8514,8 @@
 "awayAssoc": "BEL",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -7872,7 +8527,8 @@
 "awayAssoc": "SWE",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -7884,7 +8540,8 @@
 "awayAssoc": "AUT",
 "homeGoals": 1,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -7896,7 +8553,8 @@
 "awayAssoc": "EST",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -7908,7 +8566,8 @@
 "awayAssoc": "DEN",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:45"
 },
 {
 "competition": "UECL",
@@ -7920,7 +8579,8 @@
 "awayAssoc": "IRL",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -7932,7 +8592,8 @@
 "awayAssoc": "DEN",
 "homeGoals": 0,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -7944,7 +8605,8 @@
 "awayAssoc": "HUN",
 "homeGoals": 5,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -7956,7 +8618,8 @@
 "awayAssoc": "LVA",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -7968,7 +8631,8 @@
 "awayAssoc": "CZE",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:30"
 },
 {
 "competition": "UECL",
@@ -7980,7 +8644,8 @@
 "awayAssoc": "FIN",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:45"
 },
 {
 "competition": "UECL",
@@ -7992,7 +8657,8 @@
 "awayAssoc": "CRO",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -8004,7 +8670,8 @@
 "awayAssoc": "SVK",
 "homeGoals": 6,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -8016,7 +8683,8 @@
 "awayAssoc": "NED",
 "homeGoals": 3,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -8028,7 +8696,8 @@
 "awayAssoc": "BIH",
 "homeGoals": 1,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -8040,7 +8709,8 @@
 "awayAssoc": "ISL",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -8052,7 +8722,8 @@
 "awayAssoc": "FIN",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -8064,7 +8735,8 @@
 "awayAssoc": "IRL",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "17:00"
 },
 {
 "competition": "UECL",
@@ -8076,7 +8748,8 @@
 "awayAssoc": "AND",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -8088,7 +8761,8 @@
 "awayAssoc": "KOS",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": true
+"aet": true,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -8100,7 +8774,8 @@
 "awayAssoc": "LVA",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:30"
 },
 {
 "competition": "UECL",
@@ -8112,7 +8787,8 @@
 "awayAssoc": "FRO",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -8124,7 +8800,8 @@
 "awayAssoc": "NIR",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -8136,7 +8813,8 @@
 "awayAssoc": "GIB",
 "homeGoals": 0,
 "awayGoals": 3,
-"aet": true
+"aet": true,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -8148,7 +8826,8 @@
 "awayAssoc": "GER",
 "homeGoals": 1,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -8160,7 +8839,8 @@
 "awayAssoc": "SCO",
 "homeGoals": 4,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -8172,7 +8852,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -8184,7 +8865,8 @@
 "awayAssoc": "POL",
 "homeGoals": 4,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -8196,7 +8878,8 @@
 "awayAssoc": "DEN",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -8208,7 +8891,8 @@
 "awayAssoc": "FIN",
 "homeGoals": 4,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -8220,7 +8904,8 @@
 "awayAssoc": "AUT",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:45"
 },
 {
 "competition": "UECL",
@@ -8232,7 +8917,8 @@
 "awayAssoc": "SCO",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": true
+"aet": true,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -8244,7 +8930,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -8256,7 +8943,8 @@
 "awayAssoc": "NOR",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -8268,7 +8956,8 @@
 "awayAssoc": "POL",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -8280,7 +8969,8 @@
 "awayAssoc": "CRO",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": true
+"aet": true,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -8292,7 +8982,8 @@
 "awayAssoc": "CZE",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -8304,7 +8995,8 @@
 "awayAssoc": "GRE",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": true
+"aet": true,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -8316,7 +9008,8 @@
 "awayAssoc": "SCO",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -8328,7 +9021,8 @@
 "awayAssoc": "BEL",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -8340,7 +9034,8 @@
 "awayAssoc": "NOR",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "19:45"
 },
 {
 "competition": "UECL",
@@ -8352,7 +9047,8 @@
 "awayAssoc": "GRE",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -8364,7 +9060,8 @@
 "awayAssoc": "ISR",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -8376,7 +9073,8 @@
 "awayAssoc": "ITA",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -8388,7 +9086,8 @@
 "awayAssoc": "CRO",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -8400,7 +9099,8 @@
 "awayAssoc": "DEN",
 "homeGoals": 1,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "20:45"
 },
 {
 "competition": "UECL",
@@ -8412,7 +9112,8 @@
 "awayAssoc": "CZE",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:45"
 },
 {
 "competition": "UECL",
@@ -8424,7 +9125,8 @@
 "awayAssoc": "SCO",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": true
+"aet": true,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -8436,7 +9138,8 @@
 "awayAssoc": "SUI",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -8448,7 +9151,8 @@
 "awayAssoc": "DEN",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -8460,7 +9164,8 @@
 "awayAssoc": "CYP",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -8472,7 +9177,8 @@
 "awayAssoc": "ALB",
 "homeGoals": 4,
 "awayGoals": 2,
-"aet": true
+"aet": true,
+"time": "19:00"
 },
 {
 "competition": "UECL",
@@ -8484,7 +9190,8 @@
 "awayAssoc": "NED",
 "homeGoals": 2,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "20:15"
 },
 {
 "competition": "UECL",
@@ -8496,7 +9203,8 @@
 "awayAssoc": "SUI",
 "homeGoals": 5,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -8508,7 +9216,8 @@
 "awayAssoc": "AUT",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -8520,7 +9229,8 @@
 "awayAssoc": "POR",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -8532,7 +9242,8 @@
 "awayAssoc": "AZE",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:00"
 },
 {
 "competition": "UECL",
@@ -8544,7 +9255,8 @@
 "awayAssoc": "NED",
 "homeGoals": 1,
 "awayGoals": 4,
-"aet": true
+"aet": true,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -8556,7 +9268,8 @@
 "awayAssoc": "SRB",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -8568,7 +9281,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -8580,7 +9294,8 @@
 "awayAssoc": "ISR",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "20:30"
 },
 {
 "competition": "UECL",
@@ -8592,7 +9307,8 @@
 "awayAssoc": "SUI",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:00"
 },
 {
 "competition": "UECL",
@@ -8604,7 +9320,8 @@
 "awayAssoc": "SRB",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -8616,7 +9333,8 @@
 "awayAssoc": "NED",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -8628,7 +9346,8 @@
 "awayAssoc": "DEN",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -8640,7 +9359,8 @@
 "awayAssoc": "DEN",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -8652,7 +9372,8 @@
 "awayAssoc": "TUR",
 "homeGoals": 2,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -8664,7 +9385,8 @@
 "awayAssoc": "AND",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -8676,7 +9398,8 @@
 "awayAssoc": "BIH",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -8688,7 +9411,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -8700,7 +9424,8 @@
 "awayAssoc": "KAZ",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -8712,7 +9437,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -8724,7 +9450,8 @@
 "awayAssoc": "CYP",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -8736,7 +9463,8 @@
 "awayAssoc": "LTU",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -8748,7 +9476,8 @@
 "awayAssoc": "POR",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -8760,7 +9489,8 @@
 "awayAssoc": "SUI",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -8772,7 +9502,8 @@
 "awayAssoc": "DEN",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -8784,7 +9515,8 @@
 "awayAssoc": "GEO",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -8796,7 +9528,8 @@
 "awayAssoc": "CZE",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -8808,7 +9541,8 @@
 "awayAssoc": "GIB",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -8820,7 +9554,8 @@
 "awayAssoc": "GRE",
 "homeGoals": 1,
 "awayGoals": 5,
-"aet": false
+"aet": false,
+"time": "16:30"
 },
 {
 "competition": "UECL",
@@ -8832,7 +9567,8 @@
 "awayAssoc": "SWE",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -8844,7 +9580,8 @@
 "awayAssoc": "BUL",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -8856,7 +9593,8 @@
 "awayAssoc": "DEN",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -8868,7 +9606,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -8880,7 +9619,8 @@
 "awayAssoc": "NOR",
 "homeGoals": 1,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -8892,7 +9632,8 @@
 "awayAssoc": "SUI",
 "homeGoals": 2,
 "awayGoals": 5,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -8904,7 +9645,8 @@
 "awayAssoc": "ROU",
 "homeGoals": 1,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -8916,7 +9658,8 @@
 "awayAssoc": "LVA",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -8928,7 +9671,8 @@
 "awayAssoc": "SCO",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -8940,7 +9684,8 @@
 "awayAssoc": "ITA",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -8952,7 +9697,8 @@
 "awayAssoc": "ALB",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -8964,7 +9710,8 @@
 "awayAssoc": "GER",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -8976,7 +9723,8 @@
 "awayAssoc": "BEL",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -8988,7 +9736,8 @@
 "awayAssoc": "CRO",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9000,7 +9749,8 @@
 "awayAssoc": "FIN",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9012,7 +9762,8 @@
 "awayAssoc": "NED",
 "homeGoals": 1,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9024,7 +9775,8 @@
 "awayAssoc": "BEL",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9036,7 +9788,8 @@
 "awayAssoc": "POR",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9048,7 +9801,8 @@
 "awayAssoc": "KAZ",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9060,7 +9814,8 @@
 "awayAssoc": "NED",
 "homeGoals": 1,
 "awayGoals": 6,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9072,7 +9827,8 @@
 "awayAssoc": "SCO",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9084,7 +9840,8 @@
 "awayAssoc": "AND",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9096,7 +9853,8 @@
 "awayAssoc": "BEL",
 "homeGoals": 0,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9108,7 +9866,8 @@
 "awayAssoc": "CRO",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9120,7 +9879,8 @@
 "awayAssoc": "BIH",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9132,7 +9892,8 @@
 "awayAssoc": "GER",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9144,7 +9905,8 @@
 "awayAssoc": "DEN",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9156,7 +9918,8 @@
 "awayAssoc": "GEO",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9168,7 +9931,8 @@
 "awayAssoc": "LTU",
 "homeGoals": 3,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9180,7 +9944,8 @@
 "awayAssoc": "CYP",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9192,7 +9957,8 @@
 "awayAssoc": "ENG",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9204,7 +9970,8 @@
 "awayAssoc": "NOR",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9216,7 +9983,8 @@
 "awayAssoc": "BUL",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9228,7 +9996,8 @@
 "awayAssoc": "CZE",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9240,7 +10009,8 @@
 "awayAssoc": "ALB",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9252,7 +10022,8 @@
 "awayAssoc": "SWE",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "16:30"
 },
 {
 "competition": "UECL",
@@ -9264,7 +10035,8 @@
 "awayAssoc": "SUI",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9276,7 +10048,8 @@
 "awayAssoc": "ROU",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9288,7 +10061,8 @@
 "awayAssoc": "ESP",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9300,7 +10074,8 @@
 "awayAssoc": "SUI",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9312,7 +10087,8 @@
 "awayAssoc": "LVA",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9324,7 +10100,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9336,7 +10113,8 @@
 "awayAssoc": "GIB",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9348,7 +10126,8 @@
 "awayAssoc": "DEN",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9360,7 +10139,8 @@
 "awayAssoc": "DEN",
 "homeGoals": 1,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9372,7 +10152,8 @@
 "awayAssoc": "GRE",
 "homeGoals": 3,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9384,7 +10165,8 @@
 "awayAssoc": "ITA",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9396,7 +10178,8 @@
 "awayAssoc": "BEL",
 "homeGoals": 0,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9408,7 +10191,8 @@
 "awayAssoc": "DEN",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9420,7 +10204,8 @@
 "awayAssoc": "SRB",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9432,7 +10217,8 @@
 "awayAssoc": "TUR",
 "homeGoals": 1,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9444,7 +10230,8 @@
 "awayAssoc": "FIN",
 "homeGoals": 4,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9456,7 +10243,8 @@
 "awayAssoc": "NED",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9468,7 +10256,8 @@
 "awayAssoc": "ROU",
 "homeGoals": 0,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "16:30"
 },
 {
 "competition": "UECL",
@@ -9480,7 +10269,8 @@
 "awayAssoc": "SUI",
 "homeGoals": 1,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9492,7 +10282,8 @@
 "awayAssoc": "SRB",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9504,7 +10295,8 @@
 "awayAssoc": "AND",
 "homeGoals": 4,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9516,7 +10308,8 @@
 "awayAssoc": "BUL",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9528,7 +10321,8 @@
 "awayAssoc": "DEN",
 "homeGoals": 0,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9540,7 +10334,8 @@
 "awayAssoc": "ITA",
 "homeGoals": 1,
 "awayGoals": 6,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9552,7 +10347,8 @@
 "awayAssoc": "GRE",
 "homeGoals": 2,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9564,7 +10360,8 @@
 "awayAssoc": "POR",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9576,7 +10373,8 @@
 "awayAssoc": "CZE",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "18:45"
 },
 {
 "competition": "UECL",
@@ -9588,7 +10386,8 @@
 "awayAssoc": "NED",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9600,7 +10399,8 @@
 "awayAssoc": "FRA",
 "homeGoals": 2,
 "awayGoals": 2,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9612,7 +10412,8 @@
 "awayAssoc": "BEL",
 "homeGoals": 2,
 "awayGoals": 3,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9624,7 +10425,8 @@
 "awayAssoc": "BIH",
 "homeGoals": 1,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9636,7 +10438,8 @@
 "awayAssoc": "DEN",
 "homeGoals": 0,
 "awayGoals": 4,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9648,7 +10451,8 @@
 "awayAssoc": "NED",
 "homeGoals": 2,
 "awayGoals": 0,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9660,7 +10464,8 @@
 "awayAssoc": "LTU",
 "homeGoals": 3,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9672,7 +10477,8 @@
 "awayAssoc": "CYP",
 "homeGoals": 0,
 "awayGoals": 1,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9684,7 +10490,8 @@
 "awayAssoc": "ESP",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9696,7 +10503,8 @@
 "awayAssoc": "GIB",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9708,7 +10516,8 @@
 "awayAssoc": "SWE",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9720,7 +10529,8 @@
 "awayAssoc": "BEL",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9732,7 +10542,8 @@
 "awayAssoc": "CRO",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9744,7 +10555,8 @@
 "awayAssoc": "FIN",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9756,7 +10568,8 @@
 "awayAssoc": "KAZ",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9768,7 +10581,8 @@
 "awayAssoc": "LVA",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9780,7 +10594,8 @@
 "awayAssoc": "TUR",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9792,7 +10607,8 @@
 "awayAssoc": "GEO",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9804,7 +10620,8 @@
 "awayAssoc": "GER",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9816,7 +10633,8 @@
 "awayAssoc": "DEN",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9828,7 +10646,8 @@
 "awayAssoc": "NOR",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9840,7 +10659,8 @@
 "awayAssoc": "SCO",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9852,7 +10672,8 @@
 "awayAssoc": "ENG",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9864,7 +10685,8 @@
 "awayAssoc": "SUI",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9876,7 +10698,8 @@
 "awayAssoc": "ALB",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 },
 {
 "competition": "UECL",
@@ -9888,7 +10711,8 @@
 "awayAssoc": "DEN",
 "homeGoals": null,
 "awayGoals": null,
-"aet": false
+"aet": false,
+"time": "21:00"
 }
 ]
 }

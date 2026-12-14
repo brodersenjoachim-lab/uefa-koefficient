@@ -61,6 +61,7 @@ def lm(i, m):
          "home": m["homeAssoc"] + ":" + m["home"], "away": m["awayAssoc"] + ":" + m["away"],
          "homeGoals": m["homeGoals"], "awayGoals": m["awayGoals"]}
     if m.get("aet"): o["aet"] = True
+    if m.get("time"): o["time"] = m["time"]  # lokal tid (CET) som på Wikipedia
     if m["homeGoals"] is None: o["odds"] = placeholder_odds(m)
     return o
 league = [lm(i, m) for i, m in enumerate(M) if m["phase"] == "main"]
@@ -68,7 +69,7 @@ qualifying = [lm(i, m) for i, m in enumerate(M) if m["phase"] == "qualifying"]
 out = {"season": "2026/27", "asOf": R["asOf"], "source": "UEFA via Wikipedia (CC BY-SA 4.0)",
        "matchesPlayed": len(M) - len(upcoming), "matchesTotal": len(M),
        "associations": assoc, "clubs": clubs, "leaguePhase": league, "qualifying": qualifying,
-       "upcoming": [{"id": f'{m["competition"]}-{M.index(m)}', "date": m["date"], "competition": m["competition"], "home": SHORT.get(m["home"], m["home"]), "homeAssoc": m["homeAssoc"],
+       "upcoming": [{"id": f'{m["competition"]}-{M.index(m)}', "date": m["date"], "time": m.get("time"), "competition": m["competition"], "home": SHORT.get(m["home"], m["home"]), "homeAssoc": m["homeAssoc"],
                      "away": SHORT.get(m["away"], m["away"]), "awayAssoc": m["awayAssoc"]} for m in upcoming]}
 json.dump(out, open(P("data", "site-data.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 print("site-data.json:", len(assoc), "lande,", len(clubs), "klubber,", len(upcoming), "kommende kampe")
