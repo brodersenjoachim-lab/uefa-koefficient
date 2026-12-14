@@ -37,3 +37,6 @@ const unknown = [...ours.keys()].filter((k) => !ranking.some((r: any) => r.code 
 console.log(`${ok}/${ranking.length} lande stemmer`);
 bad.forEach((b) => console.log(b));
 if (unknown.length) console.log("Ukendte landekoder:", unknown.join(", "));
+import { writeFileSync } from "node:fs";
+writeFileSync(new URL("../data/verification.json", import.meta.url),
+  JSON.stringify({ matching: ok, total: ranking.length, checkedAt: new Date().toISOString() }));
