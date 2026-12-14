@@ -20,7 +20,15 @@ const matches: Match[] = raw.map((m: any, i: number) => {
   return { id: String(i), competition: m.competition, phase: m.phase, homeClubId: h, awayClubId: a,
     homeGoals: m.homeGoals, awayGoals: m.awayGoals, wentToExtraTime: m.aet };
 });
-const progress: ClubSeasonProgress[] = [...ucl].map((c) => ({ clubId: c, leaguePhase: [{ competition: "UCL", position: null }] }));
+// Officiel ligafasestilling: placeringsbonus tæller først, når turneringens ligafase er færdigspillet
+const tables = JSON.parse(readFileSync(new URL("data/league-tables-2026-27.json", root), "utf8"));
+const pos = new Map<string, { competition: "UCL" | "UEL" | "UECL"; position: number | null }>();
+for (const comp of ["UCL", "UEL", "UECL"] as const) {
+  if (!tables[comp]?.complete) continue;
+  tables[comp].order.forEach((cid: string, i: number) => pos.set(cid, { competition: comp, position: i + 1 }));
+}
+const progress: ClubSeasonProgress[] = [...new Set([...ucl, ...pos.keys()])].map((c) => ({
+  clubId: c, leaguePhase: [pos.get(c) ?? { competition: "UCL", position: null }] }));
 const entitled = Object.fromEntries(ranking.map((r: any) => [r.code, r.teamsTotal]));
 const ours = new Map(associationSeason({ season: "2026/27", clubs: [...clubs.values()], matches, progress, entitledClubs: entitled })
   .map((r) => [r.association, r]));

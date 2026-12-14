@@ -242,6 +242,10 @@ def main():
     # igangværende sæson: siderne som update.sh henter til .cache/wiki
     cur_season = "2026–27"
     matches, tables = parse_season(cur_season, P(".cache", "wiki"))
+    lt_path = P("data", "league-tables-2026-27.json")  # tabellen er auto-genereret på Wikipedia: brug vores beregnede
+    if os.path.exists(lt_path):
+        for comp, v in json.load(open(lt_path, encoding="utf-8")).items():
+            if v["order"]: tables[(comp, "LP")] = [ALIASES.get(i, i) for i in v["order"]]
     per["2026/27"] = season_points(cur_season, matches, tables)
     report.append(f"{cur_season}: {len(matches)} kampe")
     window = list(per)

@@ -70,7 +70,7 @@ import datetime
 out = {"season": "2026/27", "asOf": R["asOf"], "generatedAt": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
        "verification": json.load(open(P("data", "verification.json"))) if os.path.exists(P("data", "verification.json")) else None, "source": "UEFA via Wikipedia (CC BY-SA 4.0)",
        "matchesPlayed": len(M) - len(upcoming), "matchesTotal": len(M),
-       "associations": assoc, "clubs": clubs, "leaguePhase": league, "qualifying": qualifying,
+       "associations": assoc, "clubs": clubs, "leaguePhase": league, "leagueTables": json.load(open(P("data", "league-tables-2026-27.json"), encoding="utf-8")) if os.path.exists(P("data", "league-tables-2026-27.json")) else {}, "qualifying": qualifying,
        "upcoming": [{"id": f'{m["competition"]}-{M.index(m)}', "date": m["date"], "time": m.get("time"), "competition": m["competition"], "home": SHORT.get(m["home"], m["home"]), "homeAssoc": m["homeAssoc"],
                      "away": SHORT.get(m["away"], m["away"]), "awayAssoc": m["awayAssoc"]} for m in upcoming]}
 json.dump(out, open(P("data", "site-data.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))

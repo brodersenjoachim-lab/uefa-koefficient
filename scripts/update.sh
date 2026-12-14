@@ -25,6 +25,7 @@ LIST
 python3 -I $S/parse_wiki_matches.py data/matches-2026-27.json "${args[@]}"
 node --test test/coefficient.test.ts test/wikidata.test.ts test/scenario.test.ts
 node --test test/shortnames.test.ts || echo "ADVARSEL: klubber uden kort navn (se data/club-short-names.json)"
+python3 -I scripts/league-tables.py
 node scripts/check-season.ts
 node scripts/club-points.ts > data/clubs-2026-27.json
 python3 -I scripts/build-site-data.py
