@@ -18,3 +18,10 @@ Vores egen beregning af 2026/27 rammer UEFA's tal for alle 55 lande. 5-års summ
 
 ## Kilde og licens
 Data fra en.wikipedia.org under CC BY-SA 4.0. Sitet skal angive Wikipedia som kilde.
+
+## Klubkoefficient (5 sæsoner)
+`scripts/club_history.py` beregner UEFA's klubkoefficient for alle klubber ud fra kampsider på Wikipedia
+(`data/raw-history/`, hentes med workflowet "Hent historiske kampsider") og den igangværende sæson.
+Klubregler: gamle (2022/23–2023/24) og nye (fra 2024/25) pointtabeller, 20 %-gulv af landets koefficient.
+Kontrol: `scripts/check-club-ranking.py` sammenligner med Wikipedias top 25 (25/25 ens pr. 14. dec. 2026).
+Rå tekst fra Wikipedia er under CC BY-SA 4.0.

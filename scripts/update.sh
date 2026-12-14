@@ -10,8 +10,9 @@ python3 -I $S/parse_wiki_ranking.py "$RAW/coef.txt" data/ranking-wikipedia.json
 i=0; args=()
 while IFS='|' read -r comp phase title; do
   i=$((i+1)); sleep 3
-  python3 -I $S/wiki_fetch.py "$title" "$RAW/$i.txt"
-  args+=("$comp:$phase:$RAW/$i.txt")
+  f="$RAW/${title// /_}.txt"
+  python3 -I $S/wiki_fetch.py "$title" "$f"
+  args+=("$comp:$phase:$f")
 done <<'LIST'
 UCL|qualifying|2026–27 UEFA Champions League qualifying
 UCL|main|2026–27 UEFA Champions League league phase
@@ -28,3 +29,5 @@ node scripts/check-season.ts
 node scripts/club-points.ts > data/clubs-2026-27.json
 python3 -I scripts/build-site-data.py
 python3 -I scripts/build-history.py
+python3 -I scripts/club_history.py
+python3 -I scripts/check-club-ranking.py "$RAW/coef.txt" | tail -1
