@@ -27,3 +27,4 @@ node --test test/shortnames.test.ts || echo "ADVARSEL: klubber uden kort navn (s
 node scripts/check-season.ts
 node scripts/club-points.ts > data/clubs-2026-27.json
 python3 -I scripts/build-site-data.py
+python3 -I scripts/build-history.py

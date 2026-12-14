@@ -72,5 +72,10 @@
   "GKS Katowice": "Katowice",
   "Copenhagen": "FC København",
   "Nordsjælland": "Nordsjælland"
+ },
+ "_regel_en": "names_en overrides 'names' in the English version (and other non-Danish languages) where the Danish short name is Danish-specific. Same 12-character limit.",
+ "names_en": {
+  "Red Star Belgrade": "Red Star",
+  "Copenhagen": "Copenhagen"
  }
 }

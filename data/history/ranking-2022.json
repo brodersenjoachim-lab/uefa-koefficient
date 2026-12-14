@@ -1,0 +1,871 @@
+{
+ "source": "https://en.wikipedia.org/wiki/UEFA_coefficient",
+ "license": "CC BY-SA 4.0",
+ "asOf": null,
+ "associations": [
+  {
+   "rank": 1,
+   "previousRank": 1,
+   "code": "ENG",
+   "name": "England",
+   "seasons": {
+    "2018–19": 22.642,
+    "2019–20": 18.571,
+    "2020–21": 24.357,
+    "2021–22": 21.0,
+    "2022–23": 2.285
+   },
+   "total": 88.855,
+   "teamsActive": 7,
+   "teamsTotal": 7
+  },
+  {
+   "rank": 2,
+   "previousRank": 2,
+   "code": "ESP",
+   "name": "Spain",
+   "seasons": {
+    "2018–19": 19.571,
+    "2019–20": 18.928,
+    "2020–21": 19.5,
+    "2021–22": 18.428,
+    "2022–23": 2.285
+   },
+   "total": 78.712,
+   "teamsActive": 7,
+   "teamsTotal": 7
+  },
+  {
+   "rank": 3,
+   "previousRank": 4,
+   "code": "GER",
+   "name": "Germany",
+   "seasons": {
+    "2018–19": 15.214,
+    "2019–20": 18.714,
+    "2020–21": 15.214,
+    "2021–22": 16.214,
+    "2022–23": 2.5
+   },
+   "total": 67.856,
+   "teamsActive": 8,
+   "teamsTotal": 8
+  },
+  {
+   "rank": 4,
+   "previousRank": 3,
+   "code": "ITA",
+   "name": "Italy",
+   "seasons": {
+    "2018–19": 12.642,
+    "2019–20": 14.928,
+    "2020–21": 16.285,
+    "2021–22": 15.714,
+    "2022–23": 2.285
+   },
+   "total": 61.854,
+   "teamsActive": 7,
+   "teamsTotal": 7
+  },
+  {
+   "rank": 5,
+   "previousRank": 5,
+   "code": "FRA",
+   "name": "France",
+   "seasons": {
+    "2018–19": 10.583,
+    "2019–20": 11.666,
+    "2020–21": 7.916,
+    "2021–22": 18.416,
+    "2022–23": 1.333
+   },
+   "total": 49.914,
+   "teamsActive": 6,
+   "teamsTotal": 6
+  },
+  {
+   "rank": 6,
+   "previousRank": 7,
+   "code": "NED",
+   "name": "Netherlands",
+   "seasons": {
+    "2018–19": 8.6,
+    "2019–20": 9.4,
+    "2020–21": 9.2,
+    "2021–22": 19.2,
+    "2022–23": 0.8
+   },
+   "total": 47.2,
+   "teamsActive": 5,
+   "teamsTotal": 5
+  },
+  {
+   "rank": 7,
+   "previousRank": 6,
+   "code": "POR",
+   "name": "Portugal",
+   "seasons": {
+    "2018–19": 10.9,
+    "2019–20": 10.3,
+    "2020–21": 9.6,
+    "2021–22": 12.916,
+    "2022–23": 1.333
+   },
+   "total": 45.049,
+   "teamsActive": 6,
+   "teamsTotal": 6
+  },
+  {
+   "rank": 8,
+   "previousRank": 9,
+   "code": "SCO",
+   "name": "Scotland",
+   "seasons": {
+    "2018–19": 6.75,
+    "2019–20": 9.75,
+    "2020–21": 8.5,
+    "2021–22": 7.9,
+    "2022–23": 0.8
+   },
+   "total": 33.7,
+   "teamsActive": 5,
+   "teamsTotal": 5
+  },
+  {
+   "rank": 9,
+   "previousRank": 8,
+   "code": "AUT",
+   "name": "Austria",
+   "seasons": {
+    "2018–19": 6.2,
+    "2019–20": 5.8,
+    "2020–21": 6.7,
+    "2021–22": 10.4,
+    "2022–23": 0.8
+   },
+   "total": 29.9,
+   "teamsActive": 5,
+   "teamsTotal": 5
+  },
+  {
+   "rank": 10,
+   "previousRank": 13,
+   "code": "BEL",
+   "name": "Belgium",
+   "seasons": {
+    "2018–19": 7.8,
+    "2019–20": 7.6,
+    "2020–21": 6.0,
+    "2021–22": 6.6,
+    "2022–23": 0.8
+   },
+   "total": 28.8,
+   "teamsActive": 5,
+   "teamsTotal": 5
+  },
+  {
+   "rank": 11,
+   "previousRank": 11,
+   "code": "SRB",
+   "name": "Serbia",
+   "seasons": {
+    "2018–19": 6.0,
+    "2019–20": 6.0,
+    "2020–21": 5.5,
+    "2021–22": 9.5,
+    "2022–23": 0.0
+   },
+   "total": 27.0,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 13,
+   "previousRank": 12,
+   "code": "UKR",
+   "name": "Ukraine",
+   "seasons": {
+    "2018–19": 5.6,
+    "2019–20": 7.2,
+    "2020–21": 6.8,
+    "2021–22": 4.2,
+    "2022–23": 0.8
+   },
+   "total": 24.6,
+   "teamsActive": 5,
+   "teamsTotal": 5
+  },
+  {
+   "rank": 14,
+   "previousRank": 17,
+   "code": "NOR",
+   "name": "Norway",
+   "seasons": {
+    "2018–19": 5.375,
+    "2019–20": 3.75,
+    "2020–21": 6.5,
+    "2021–22": 7.625,
+    "2022–23": 0.0
+   },
+   "total": 23.25,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 15,
+   "previousRank": 14,
+   "code": "SUI",
+   "name": "Switzerland",
+   "seasons": {
+    "2018–19": 3.9,
+    "2019–20": 6.4,
+    "2020–21": 5.125,
+    "2021–22": 7.75,
+    "2022–23": 0.0
+   },
+   "total": 23.175,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 16,
+   "previousRank": 15,
+   "code": "GRE",
+   "name": "Greece",
+   "seasons": {
+    "2018–19": 5.1,
+    "2019–20": 4.9,
+    "2020–21": 5.1,
+    "2021–22": 8.0,
+    "2022–23": 0.0
+   },
+   "total": 23.1,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 17,
+   "previousRank": 16,
+   "code": "CZE",
+   "name": "Czech Republic",
+   "seasons": {
+    "2018–19": 6.5,
+    "2019–20": 2.5,
+    "2020–21": 6.6,
+    "2021–22": 6.7,
+    "2022–23": 0.0
+   },
+   "total": 22.3,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 18,
+   "previousRank": 19,
+   "code": "CRO",
+   "name": "Croatia",
+   "seasons": {
+    "2018–19": 5.75,
+    "2019–20": 4.375,
+    "2020–21": 5.9,
+    "2021–22": 6.0,
+    "2022–23": 0.0
+   },
+   "total": 22.025,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 19,
+   "previousRank": 18,
+   "code": "DEN",
+   "name": "Denmark",
+   "seasons": {
+    "2018–19": 4.875,
+    "2019–20": 5.125,
+    "2020–21": 4.125,
+    "2021–22": 7.8,
+    "2022–23": 0.0
+   },
+   "total": 21.925,
+   "teamsActive": 5,
+   "teamsTotal": 5
+  },
+  {
+   "rank": 20,
+   "previousRank": 20,
+   "code": "TUR",
+   "name": "Turkey",
+   "seasons": {
+    "2018–19": 5.5,
+    "2019–20": 5.0,
+    "2020–21": 3.1,
+    "2021–22": 6.7,
+    "2022–23": 0.0
+   },
+   "total": 20.3,
+   "teamsActive": 5,
+   "teamsTotal": 5
+  },
+  {
+   "rank": 21,
+   "previousRank": 21,
+   "code": "CYP",
+   "name": "Cyprus",
+   "seasons": {
+    "2018–19": 6.125,
+    "2019–20": 5.125,
+    "2020–21": 4.0,
+    "2021–22": 4.125,
+    "2022–23": 0.0
+   },
+   "total": 19.375,
+   "teamsActive": 5,
+   "teamsTotal": 5
+  },
+  {
+   "rank": 22,
+   "previousRank": 22,
+   "code": "ISR",
+   "name": "Israel",
+   "seasons": {
+    "2018–19": 2.625,
+    "2019–20": 2.375,
+    "2020–21": 7.0,
+    "2021–22": 6.75,
+    "2022–23": 0.0
+   },
+   "total": 18.75,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 23,
+   "previousRank": 23,
+   "code": "SWE",
+   "name": "Sweden",
+   "seasons": {
+    "2018–19": 4.125,
+    "2019–20": 5.75,
+    "2020–21": 2.5,
+    "2021–22": 5.125,
+    "2022–23": 0.0
+   },
+   "total": 17.5,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 24,
+   "previousRank": 24,
+   "code": "BUL",
+   "name": "Bulgaria",
+   "seasons": {
+    "2018–19": 4.0,
+    "2019–20": 4.125,
+    "2020–21": 4.0,
+    "2021–22": 3.375,
+    "2022–23": 0.0
+   },
+   "total": 15.5,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 25,
+   "previousRank": 27,
+   "code": "HUN",
+   "name": "Hungary",
+   "seasons": {
+    "2018–19": 3.25,
+    "2019–20": 4.5,
+    "2020–21": 4.25,
+    "2021–22": 2.75,
+    "2022–23": 0.0
+   },
+   "total": 14.75,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 26,
+   "previousRank": 25,
+   "code": "ROU",
+   "name": "Romania",
+   "seasons": {
+    "2018–19": 2.375,
+    "2019–20": 5.875,
+    "2020–21": 3.75,
+    "2021–22": 2.25,
+    "2022–23": 0.0
+   },
+   "total": 14.25,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 27,
+   "previousRank": 30,
+   "code": "SVK",
+   "name": "Slovakia",
+   "seasons": {
+    "2018–19": 5.125,
+    "2019–20": 3.0,
+    "2020–21": 1.5,
+    "2021–22": 4.125,
+    "2022–23": 0.0
+   },
+   "total": 13.75,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 28,
+   "previousRank": 28,
+   "code": "POL",
+   "name": "Poland",
+   "seasons": {
+    "2018–19": 2.25,
+    "2019–20": 2.125,
+    "2020–21": 4.0,
+    "2021–22": 4.625,
+    "2022–23": 0.0
+   },
+   "total": 13.0,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 29,
+   "previousRank": 26,
+   "code": "AZE",
+   "name": "Azerbaijan",
+   "seasons": {
+    "2018–19": 2.375,
+    "2019–20": 3.375,
+    "2020–21": 2.5,
+    "2021–22": 4.375,
+    "2022–23": 0.0
+   },
+   "total": 12.625,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 30,
+   "previousRank": 29,
+   "code": "KAZ",
+   "name": "Kazakhstan",
+   "seasons": {
+    "2018–19": 4.25,
+    "2019–20": 3.375,
+    "2020–21": 1.0,
+    "2021–22": 2.875,
+    "2022–23": 0.0
+   },
+   "total": 11.5,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 31,
+   "previousRank": 31,
+   "code": "SVN",
+   "name": "Slovenia",
+   "seasons": {
+    "2018–19": 3.125,
+    "2019–20": 2.0,
+    "2020–21": 2.25,
+    "2021–22": 3.0,
+    "2022–23": 0.0
+   },
+   "total": 10.375,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 32,
+   "previousRank": 32,
+   "code": "BLR",
+   "name": "Belarus",
+   "seasons": {
+    "2018–19": 5.0,
+    "2019–20": 2.5,
+    "2020–21": 1.5,
+    "2021–22": 0.25,
+    "2022–23": 0.0
+   },
+   "total": 9.25,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 33,
+   "previousRank": 33,
+   "code": "MDA",
+   "name": "Moldova",
+   "seasons": {
+    "2018–19": 1.125,
+    "2019–20": 0.75,
+    "2020–21": 1.375,
+    "2021–22": 5.25,
+    "2022–23": 0.0
+   },
+   "total": 8.5,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 34,
+   "previousRank": 39,
+   "code": "KOS",
+   "name": "Kosovo",
+   "seasons": {
+    "2018–19": 2.5,
+    "2019–20": 1.5,
+    "2020–21": 1.833,
+    "2021–22": 2.333,
+    "2022–23": 0.0
+   },
+   "total": 8.166,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 35,
+   "previousRank": 38,
+   "code": "LVA",
+   "name": "Latvia",
+   "seasons": {
+    "2018–19": 1.625,
+    "2019–20": 2.25,
+    "2020–21": 1.375,
+    "2021–22": 2.625,
+    "2022–23": 0.0
+   },
+   "total": 7.875,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 36,
+   "previousRank": 37,
+   "code": "LUX",
+   "name": "Luxembourg",
+   "seasons": {
+    "2018–19": 2.625,
+    "2019–20": 3.0,
+    "2020–21": 1.0,
+    "2021–22": 1.25,
+    "2022–23": 0.0
+   },
+   "total": 7.875,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 37,
+   "previousRank": 35,
+   "code": "BIH",
+   "name": "Bosnia and Herzegovina",
+   "seasons": {
+    "2018–19": 2.0,
+    "2019–20": 1.5,
+    "2020–21": 2.625,
+    "2021–22": 1.625,
+    "2022–23": 0.0
+   },
+   "total": 7.75,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 38,
+   "previousRank": 36,
+   "code": "FIN",
+   "name": "Finland",
+   "seasons": {
+    "2018–19": 0.875,
+    "2019–20": 1.625,
+    "2020–21": 1.375,
+    "2021–22": 3.75,
+    "2022–23": 0.0
+   },
+   "total": 7.625,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 39,
+   "previousRank": 34,
+   "code": "LTU",
+   "name": "Lithuania",
+   "seasons": {
+    "2018–19": 2.625,
+    "2019–20": 1.625,
+    "2020–21": 1.625,
+    "2021–22": 1.75,
+    "2022–23": 0.0
+   },
+   "total": 7.625,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 40,
+   "previousRank": 41,
+   "code": "ARM",
+   "name": "Armenia",
+   "seasons": {
+    "2018–19": 1.5,
+    "2019–20": 2.75,
+    "2020–21": 1.375,
+    "2021–22": 1.875,
+    "2022–23": 0.0
+   },
+   "total": 7.5,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 41,
+   "previousRank": 42,
+   "code": "NIR",
+   "name": "Northern Ireland",
+   "seasons": {
+    "2018–19": 0.5,
+    "2019–20": 2.375,
+    "2020–21": 2.833,
+    "2021–22": 1.625,
+    "2022–23": 0.0
+   },
+   "total": 7.333,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 42,
+   "previousRank": 40,
+   "code": "IRL",
+   "name": "Republic of Ireland",
+   "seasons": {
+    "2018–19": 1.0,
+    "2019–20": 1.25,
+    "2020–21": 1.875,
+    "2021–22": 2.875,
+    "2022–23": 0.0
+   },
+   "total": 7.0,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 43,
+   "previousRank": 47,
+   "code": "GEO",
+   "name": "Georgia",
+   "seasons": {
+    "2018–19": 1.625,
+    "2019–20": 2.25,
+    "2020–21": 1.75,
+    "2021–22": 1.25,
+    "2022–23": 0.0
+   },
+   "total": 6.875,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 44,
+   "previousRank": 44,
+   "code": "FRO",
+   "name": "Faroe Islands",
+   "seasons": {
+    "2018–19": 1.125,
+    "2019–20": 1.125,
+    "2020–21": 2.75,
+    "2021–22": 1.5,
+    "2022–23": 0.0
+   },
+   "total": 6.5,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 45,
+   "previousRank": 45,
+   "code": "EST",
+   "name": "Estonia",
+   "seasons": {
+    "2018–19": 0.5,
+    "2019–20": 0.875,
+    "2020–21": 1.375,
+    "2021–22": 3.666,
+    "2022–23": 0.0
+   },
+   "total": 6.416,
+   "teamsActive": 3,
+   "teamsTotal": 3
+  },
+  {
+   "rank": 46,
+   "previousRank": 46,
+   "code": "MLT",
+   "name": "Malta",
+   "seasons": {
+    "2018–19": 1.5,
+    "2019–20": 0.75,
+    "2020–21": 1.5,
+    "2021–22": 1.875,
+    "2022–23": 0.0
+   },
+   "total": 5.625,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 47,
+   "previousRank": 43,
+   "code": "ALB",
+   "name": "Albania",
+   "seasons": {
+    "2018–19": 1.0,
+    "2019–20": 0.75,
+    "2020–21": 2.0,
+    "2021–22": 1.625,
+    "2022–23": 0.0
+   },
+   "total": 5.375,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 48,
+   "previousRank": 50,
+   "code": "WAL",
+   "name": "Wales",
+   "seasons": {
+    "2018–19": 1.0,
+    "2019–20": 1.0,
+    "2020–21": 1.5,
+    "2021–22": 1.5,
+    "2022–23": 0.0
+   },
+   "total": 5.0,
+   "teamsActive": 3,
+   "teamsTotal": 3
+  },
+  {
+   "rank": 49,
+   "previousRank": 52,
+   "code": "ISL",
+   "name": "Iceland",
+   "seasons": {
+    "2018–19": 1.5,
+    "2019–20": 0.625,
+    "2020–21": 0.625,
+    "2021–22": 1.5,
+    "2022–23": 0.666
+   },
+   "total": 4.916,
+   "teamsActive": 3,
+   "teamsTotal": 3
+  },
+  {
+   "rank": 50,
+   "previousRank": 51,
+   "code": "GIB",
+   "name": "Gibraltar",
+   "seasons": {
+    "2018–19": 1.0,
+    "2019–20": 1.0,
+    "2020–21": 1.666,
+    "2021–22": 1.25,
+    "2022–23": 0.0
+   },
+   "total": 4.916,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 51,
+   "previousRank": 54,
+   "code": "AND",
+   "name": "Andorra",
+   "seasons": {
+    "2018–19": 0.833,
+    "2019–20": 1.5,
+    "2020–21": 0.666,
+    "2021–22": 1.5,
+    "2022–23": 0.333
+   },
+   "total": 4.832,
+   "teamsActive": 3,
+   "teamsTotal": 3
+  },
+  {
+   "rank": 52,
+   "previousRank": 49,
+   "code": "LIE",
+   "name": "Liechtenstein",
+   "seasons": {
+    "2018–19": 1.5,
+    "2019–20": 2.5,
+    "2020–21": 0.5,
+    "2021–22": 0.0,
+    "2022–23": 0.0
+   },
+   "total": 4.5,
+   "teamsActive": 1,
+   "teamsTotal": 1
+  },
+  {
+   "rank": 53,
+   "previousRank": 48,
+   "code": "MKD",
+   "name": "North Macedonia",
+   "seasons": {
+    "2018–19": 1.0,
+    "2019–20": 0.5,
+    "2020–21": 1.75,
+    "2021–22": 0.625,
+    "2022–23": 0.0
+   },
+   "total": 3.875,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 54,
+   "previousRank": 53,
+   "code": "MNE",
+   "name": "Montenegro",
+   "seasons": {
+    "2018–19": 0.375,
+    "2019–20": 1.0,
+    "2020–21": 1.625,
+    "2021–22": 0.75,
+    "2022–23": 0.0
+   },
+   "total": 3.75,
+   "teamsActive": 4,
+   "teamsTotal": 4
+  },
+  {
+   "rank": 55,
+   "previousRank": 55,
+   "code": "SMR",
+   "name": "San Marino",
+   "seasons": {
+    "2018–19": 0.5,
+    "2019–20": 0.0,
+    "2020–21": 0.5,
+    "2021–22": 0.166,
+    "2022–23": 0.0
+   },
+   "total": 1.166,
+   "teamsActive": 3,
+   "teamsTotal": 3
+  }
+ ]
+}
