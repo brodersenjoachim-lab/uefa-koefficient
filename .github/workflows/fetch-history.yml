@@ -1,0 +1,23 @@
+name: Hent historiske kampsider
+on:
+  workflow_dispatch:
+    inputs:
+      seasons:
+        description: "Sæsoner (Wikipedia-format, mellemrum-separeret)"
+        default: "2022–23 2023–24 2024–25 2025–26"
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python3 -I scripts/fetch_history_pages.py data/raw-history ${{ inputs.seasons }}
+      - run: |
+          git config user.name "uefa-koefficient-bot"
+          git config user.email "uefa-koefficient-bot@users.noreply.github.com"
+          git add data/raw-history
+          git commit -m "Rå Wikipedia-sider til historik (CC BY-SA 4.0)" || echo "intet nyt"
+          git pull --rebase && git push
