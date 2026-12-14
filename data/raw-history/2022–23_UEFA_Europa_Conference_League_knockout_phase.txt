@@ -1,0 +1,1030 @@
+{{Short description|none}}
+The '''2022–23 UEFA Europa Conference League knockout phase''' began on 16 February with the knockout round play-offs and ended on 7 June 2023 with the [[2023 UEFA Europa Conference League final|final]] at the [[Fortuna Arena]] in [[Prague]], Czech Republic, to decide the champions of the [[2022–23 UEFA Europa Conference League]].<ref name="schedule">{{cite news |url=https://www.uefa.com/news-media/news/0271-1418c37e08e1-9c223aeae6cb-1000/ |title=2022 European football calendar: Match and draw dates for all UEFA competitions |website=[[UEFA]]|publisher=Union of European Football Associations |date=1 January 2022 |access-date=6 January 2022}}</ref> A total of 24 teams competed in the knockout phase.<ref name="regulations">{{cite web |url=https://documents.uefa.com/r/Regulations-of-the-UEFA-Europa-Conference-League-2021/22-Online |title=Regulations of the UEFA Europa Conference League, 2021/22 Season |website=[[UEFA]] |publisher=Union of European Football Associations |year=2021 |access-date=30 April 2021}}</ref>
+
+Times are [[Central European Time|CET]]/[[Central European Summer Time|CEST]],{{refn|group=note|[[Central European Time|CET]] ([[UTC+01:00|UTC+1]]) for dates up to 25 March 2023 (round of 16), and [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]]) for dates thereafter (quarter-finals, semi-finals and final).}} as listed by UEFA (local times, if different, are in parentheses).
+
+==Qualified teams==
+The knockout phase involved 24 teams: the 16 teams which qualified as winners and runners-up of each of the eight groups in the [[2022–23 UEFA Europa Conference League group stage|group stage]], and the eight third-placed teams from the [[2022–23 UEFA Europa League group stage|Europa League group stage]].
+
+=== Europa Conference League group stage winners and runners-up ===
+{| class="wikitable" style="white-space:nowrap"
+|-
+!Group
+!width=210|Winners<br />(advance to round of 16<br />and seeded in draw)
+!width=210|Runners-up<br />(advance to {{Abbr|KO|knockout round}} play-offs<br />and seeded in draw)
+|-
+![[2022–23 UEFA Europa Conference League group stage#Group A|A]]
+|bgcolor=#BBF3BB|{{fbaicon|TUR}} [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|bgcolor=#BBF3FF|{{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+|-
+![[2022–23 UEFA Europa Conference League group stage#Group B|B]]
+|bgcolor=#BBF3BB|{{fbaicon|ENG}} [[West Ham United F.C.|West Ham United]]
+|bgcolor=#BBF3FF|{{fbaicon|BEL}} [[R.S.C. Anderlecht|Anderlecht]]
+|-
+![[2022–23 UEFA Europa Conference League group stage#Group C|C]]
+|bgcolor=#BBF3BB|{{fbaicon|ESP}} [[Villarreal CF|Villarreal]]
+|bgcolor=#BBF3FF|{{fbaicon|POL}} [[Lech Poznań]]
+|-
+![[2022–23 UEFA Europa Conference League group stage#Group D|D]]
+|bgcolor=#BBF3BB|{{fbaicon|FRA}} [[OGC Nice|Nice]]
+|bgcolor=#BBF3FF|{{fbaicon|SRB}} [[FK Partizan|Partizan]]
+|-
+![[2022–23 UEFA Europa Conference League group stage#Group E|E]]
+|bgcolor=#BBF3BB|{{fbaicon|NED}} [[AZ Alkmaar|AZ]]
+|bgcolor=#BBF3FF|{{fbaicon|UKR}} [[SC Dnipro-1|Dnipro-1]]
+|-
+![[2022–23 UEFA Europa Conference League group stage#Group F|F]]
+|bgcolor=#BBF3BB|{{fbaicon|SWE}} [[Djurgårdens IF Fotboll|Djurgårdens IF]]
+|bgcolor=#BBF3FF|{{fbaicon|BEL}} [[KAA Gent|Gent]]
+|-
+![[2022–23 UEFA Europa Conference League group stage#Group G|G]]
+|bgcolor=#BBF3BB|{{fbaicon|TUR}} [[Sivasspor]]
+|bgcolor=#BBF3FF|{{fbaicon|ROU}} [[CFR Cluj]]
+|-
+![[2022–23 UEFA Europa Conference League group stage#Group H|H]]
+|bgcolor=#BBF3BB|{{fbaicon|SVK}} [[ŠK Slovan Bratislava|Slovan Bratislava]]
+|bgcolor=#BBF3FF|{{fbaicon|SUI}} [[FC Basel|Basel]]
+|}
+
+=== Europa League group stage third-placed teams ===
+{| class="wikitable"
+|-
+!Group
+!width=210|Third-placed teams<br />(advance to {{Abbr|KO|knockout round}} play-offs<br />and unseeded in draw)
+|-
+![[2022–23 UEFA Europa League group stage#Group A|A]]
+|bgcolor=#BBF3FF|{{fbaicon|NOR}} [[FK Bodø/Glimt|Bodø/Glimt]]
+|-
+![[2022–23 UEFA Europa League group stage#Group B|B]]
+|bgcolor=#BBF3FF|{{fbaicon|CYP}} [[AEK Larnaca FC|AEK Larnaca]]
+|-
+![[2022–23 UEFA Europa League group stage#Group C|C]]
+|bgcolor=#BBF3FF|{{fbaicon|BUL}} [[PFC Ludogorets Razgrad|Ludogorets Razgrad]]
+|-
+![[2022–23 UEFA Europa League group stage#Group D|D]]
+|bgcolor=#BBF3FF|{{fbaicon|POR}} [[S.C. Braga|Braga]]
+|-
+![[2022–23 UEFA Europa League group stage#Group E|E]]
+|bgcolor=#BBF3FF|{{fbaicon|MDA}} [[FC Sheriff Tiraspol|Sheriff Tiraspol]]
+|-
+![[2022–23 UEFA Europa League group stage#Group F|F]]
+|bgcolor=#BBF3FF|{{fbaicon|ITA}} [[SS Lazio|Lazio]]
+|-
+![[2022–23 UEFA Europa League group stage#Group G|G]]
+|bgcolor=#BBF3FF|{{fbaicon|AZE}} [[Qarabağ FK|Qarabağ]]
+|-
+![[2022–23 UEFA Europa League group stage#Group H|H]]
+|bgcolor=#BBF3FF|{{fbaicon|TUR}} [[Trabzonspor]]
+|}
+
+==Format==
+Each tie in the [[Single-elimination tournament|knockout phase]], apart from the final, was played over [[Two-legged tie|two legs]], with each team playing one leg at home. The team that scored more goals on aggregate over the two legs advanced to the next round. If the aggregate score was level, then 30 minutes of [[Overtime (sports)#Association football|extra time]] were played (the [[away goals rule]] was not applied). If the score was still level at the end of extra time, the winners were decided by a [[Penalty shoot-out (association football)|penalty shoot-out]]. In the final, which was played as a single match, if the score was level at the end of normal time, extra time would be played, followed by a penalty shoot-out if the score was still level.<ref name="regulations"/>
+<section begin=Format />
+The mechanism of the draws for each round was as follows:
+*In the draw for the knockout round play-offs, the eight group runners-up were seeded, and the eight Europa League group third-placed teams were unseeded. The seeded teams were drawn against the unseeded teams, with the seeded teams hosting the second leg. Teams from the same association could not be drawn against each other.
+*In the draw for the round of 16, the eight group winners were seeded, and the eight winners of the knockout round play-offs were unseeded. Again, the seeded teams were drawn against the unseeded teams, with the seeded teams hosting the second leg. Teams from the same association could not be drawn against each other.
+*In the draws for the quarter-finals and semi-finals, there were no seedings, and teams from the same association could be drawn against each other. As the draws for the quarter-finals and semi-finals were held together before the quarter-finals were played, the identity of the quarter-final winners was not known at the time of the semi-final draw. A draw was also held to determine which semi-final winner would be designated as the "home" team for the final (for administrative purposes as it was played at a neutral venue).<section end=Format />
+
+In the knockout phase, teams from the same or nearby cities (Roma and Lazio, Fenerbahçe and İstanbul Başakşehir, and Anderlecht and Union SG, who share the [[Constant Vanden Stock Stadium|same stadium]]), the first team listed played in the [[2022–23 UEFA Europa League|Europa League]] were not scheduled to play at home on the same day, due to logistics and crowd control. To avoid such scheduling conflicts, UEFA had to make adjustments. For the knockout round playoffs and a round of 16, since both teams were in the same pot and must play at home in a given leg, the home match of the team that was not the domestic cup or Europa Conference League winner, or lower domestic ranking (if neither is the domestic cup or Europa Conference League winner; i.e. Lazio and Anderlecht for this season), was moved from Thursday to Wednesday.<ref>{{Cite web |last=UEFA.com |title=UEFA Europa Conference League round of 16 draw {{!}} UEFA Europa Conference League 2022/23 |url=https://www.uefa.com/uefaconferenceleague/draws/2023/2001692/ |access-date=2024-03-19 |website=[[UEFA]] |language=en}}</ref> For the quarter-finals and semi-finals, if the two teams were drawn to play at home for the same leg, the order of legs of the tie involving the team with the lowest priority was reversed from the original draw.<ref>{{Cite web |date=June 28, 2023 |title=Principles set by the UEFA Club Competitions Committee for the 2022/23 season - City and stadium clashes |url=https://editorial.uefa.com/resources/027f-178bd3fd8351-9d0a126b96f7-1000/principles_city_and_stadium_clashes_2022-23.pdf |access-date=January 14, 2025 |website=[[UEFA]]}}</ref><ref>{{Cite web |last=UEFA.com |date=2023-03-17 |title=UEFA Europa Conference League quarter-final, semi-final and final draws: All you need to know {{!}} UEFA Europa Conference League |url=https://www.uefa.com/uefaconferenceleague/news/027c-16c1073365b8-dde25cf799a2-1000--uefa-europa-conference-league-quarter-final-semi-final-a/ |access-date=2024-03-19 |website=[[UEFA]] |language=en}}</ref>
+
+==Schedule==
+The schedule was as follows (all draws were held at the UEFA headquarters in [[Nyon]], Switzerland).<ref name="schedule"/>
+
+{| class="wikitable" style="text-align:center"
+|-
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|Knockout round play-offs
+|7 November 2022, 14:00
+|16 February 2023
+|23 February 2023
+|-
+|Round of 16
+|24 February 2023, 13:00
+|9 March 2023
+|16 March 2023
+|-
+|Quarter-finals
+|rowspan="3"|17 March 2023, 14:00
+|13 April 2023
+|20 April 2023
+|-
+|Semi-finals
+|11 May 2023
+|18 May 2023
+|-
+|Final
+|colspan="2"|7 June 2023 at [[Fortuna Arena]], [[Prague]]
+|}
+
+==Bracket==
+<section begin=Bracket />{{24TeamBracket-Info
+<!--Bracket settings-->
+|paramstyle=numbered
+|above=y
+|legs=2
+|RD5-legs=1
+|agg-width=40
+|score-width=20
+|aggregate=y
+|nowrap=y
+<!--Headings-->
+|RD1=[[#Knockout round play-offs|Knockout round play-offs]]
+|RD2=[[#Round of 16|Round of 16]]
+|RD3=[[#Quarter-finals|Quarter-finals]]
+|RD4=[[#Semi-finals|Semi-finals]]
+|RD5=[[#Final|Final]]
+<!--Knockout round play-offs-->
+||{{fbaicon|NOR}} [[FK Bodø/Glimt|Bodø/Glimt]]|0|0|'''0'''|{{fbaicon|POL}} '''[[Lech Poznań]]'''|0|1|'''1'''
+||{{fbaicon|POR}} [[S.C. Braga|Braga]]|0|2|'''2'''|{{fbaicon|ITA}} '''[[ACF Fiorentina|Fiorentina]]'''|4|3|'''7'''
+||{{fbaicon|TUR}} [[Trabzonspor]]|1|0|'''1'''|{{fbaicon|SUI}} '''[[FC Basel|Basel]]'''|0|2|'''2'''
+||{{fbaicon|MDA}} '''[[FC Sheriff Tiraspol|Sheriff Tiraspol]]'''|0|3|'''3'''|{{fbaicon|SRB}} [[FK Partizan|Partizan]]|1|1|'''2'''
+||{{fbaicon|AZE}} [[Qarabağ FK|Qarabağ]]|1|0|'''1 (3)'''|{{fbaicon|BEL}} '''[[KAA Gent|Gent]]''' {{pso}}|0|1|'''1 (5)'''
+||{{fbaicon|CYP}} '''[[AEK Larnaca FC|AEK Larnaca]]'''|1|0|'''1'''|{{fbaicon|UKR}} [[SC Dnipro-1|Dnipro-1]]|0|0|'''0'''
+||{{fbaicon|BUL}} [[PFC Ludogorets Razgrad|Ludogorets Razgrad]]|1|1|'''2 (0)'''|{{fbaicon|BEL}} '''[[R.S.C. Anderlecht|Anderlecht]]''' {{pso}}|0|2|'''2 (3)'''
+||{{fbaicon|ITA}} '''[[SS Lazio|Lazio]]'''|1|0|'''1'''|{{fbaicon|ROU}} [[CFR Cluj]]|0|0|'''0'''
+<!--Round of 16-->
+||{{fbaicon|POL}} '''[[Lech Poznań]]'''|2|3|'''5'''|{{fbaicon|SWE}} [[Djurgårdens IF Fotboll|Djurgårdens IF]]|0|0|'''0'''
+||{{fbaicon|ITA}} '''[[ACF Fiorentina|Fiorentina]]'''|1|4|'''5'''|{{fbaicon|TUR}} [[Sivasspor]]|0|1|'''1'''
+||{{fbaicon|SUI}} '''[[FC Basel|Basel]]''' {{pso}}|2|2|'''4 (4)'''|{{fbaicon|SVK}} [[ŠK Slovan Bratislava|Slovan Bratislava]]|2|2|'''4 (1)'''
+||{{fbaicon|MDA}} [[FC Sheriff Tiraspol|Sheriff Tiraspol]]|0|1|'''1'''|{{fbaicon|FRA}} '''[[OGC Nice|Nice]]'''|1|3|'''4'''
+||{{fbaicon|BEL}} '''[[KAA Gent|Gent]]'''|1|4|'''5'''|{{fbaicon|TUR}} [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]|1|1|'''2'''
+||{{fbaicon|CYP}} [[AEK Larnaca FC|AEK Larnaca]]|0|0|'''0'''|{{fbaicon|ENG}} '''[[West Ham United F.C.|West Ham United]]'''|2|4|'''6'''
+||{{fbaicon|BEL}} '''[[R.S.C. Anderlecht|Anderlecht]]'''|1|1|'''2'''|{{fbaicon|ESP}} [[Villarreal CF|Villarreal]]|1|0|'''1'''
+||{{fbaicon|ITA}} [[SS Lazio|Lazio]]|1|1|'''2'''|{{fbaicon|NED}} '''[[AZ Alkmaar|AZ]]'''|2|2|'''4'''
+<!--Quarter-finals-->
+||{{fbaicon|POL}} [[Lech Poznań]]|1|3|'''4'''|{{fbaicon|ITA}} '''[[ACF Fiorentina|Fiorentina]]'''|4|2|'''6'''
+||{{fbaicon|SUI}} '''[[FC Basel|Basel]]''' {{aet}}|2|2|'''4'''|{{fbaicon|FRA}} [[OGC Nice|Nice]]|2|1|'''3'''
+||{{fbaicon|BEL}} [[KAA Gent|Gent]]|1|1|'''2'''|{{fbaicon|ENG}} '''[[West Ham United F.C.|West Ham United]]'''|1|4|'''5'''
+||{{fbaicon|BEL}} [[R.S.C. Anderlecht|Anderlecht]]|2|0|'''2 (1)'''|{{fbaicon|NED}} '''[[AZ Alkmaar|AZ]]''' {{pso}}|0|2|'''2 (4)'''
+<!--Semi-finals-->
+||{{fbaicon|ITA}} '''[[ACF Fiorentina|Fiorentina]]''' {{aet}}|1|3|'''4'''|{{fbaicon|SUI}} [[FC Basel|Basel]]|2|1|'''3'''
+||{{fbaicon|ENG}} '''[[West Ham United F.C.|West Ham United]]'''|2|1|'''3'''|{{fbaicon|NED}} [[AZ Alkmaar|AZ]]|1|0|'''1'''
+<!--Final-->
+|7 June – [[Fortuna Arena|Prague]]|{{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]|'''1'''|{{fbaicon|ENG}} '''[[West Ham United F.C.|West Ham United]]'''|'''2'''
+}}<section end=Bracket />
+
+==Knockout round play-offs==
+<section begin=KRP />
+The draw for the knockout round play-offs was held on 7 November 2022, 14:00 [[Central European Time|CET]].<ref name="KRP_draw">{{cite web |url=https://www.uefa.com/uefaconferenceleague/draws/2023/2001691/ |title=UEFA Europa Conference League knockout round play-off draw |website=[[UEFA]] |publisher=Union of European Football Associations  |access-date=4 November 2022}}</ref><section end=KRP />
+
+===Summary===
+<section begin=KRP />
+The first legs were played on 16 February, and the second legs were played on 23 February 2023.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[Qarabağ FK|Qarabağ]]|AZE|1–1 (3–5 p)|[[KAA Gent|Gent]]|BEL|1–0|0–1 (aet)
+|[[Trabzonspor]]|TUR|1–2|[[FC Basel|Basel]]|SUI|1–0|0–2
+|[[SS Lazio|Lazio]]|ITA|1–0|[[CFR Cluj]]|ROU|1–0|0–0
+|[[FK Bodø/Glimt|Bodø/Glimt]]|NOR|0–1|[[Lech Poznań]]|POL|0–0|0–1
+|[[S.C. Braga|Braga]]|POR|2–7|[[ACF Fiorentina|Fiorentina]]|ITA|0–4|2–3
+|[[AEK Larnaca FC|AEK Larnaca]]|CYP|1–0|[[SC Dnipro-1|Dnipro-1]]|UKR|1–0|0–0
+|[[FC Sheriff Tiraspol|Sheriff Tiraspol]]|MDA|3–2|[[FK Partizan|Partizan]]|SRB|0–1|3–1
+|[[PFC Ludogorets Razgrad|Ludogorets Razgrad]]|BUL|2–2 (0–3 p)|[[R.S.C. Anderlecht|Anderlecht]]|BEL|1–0|1–2 (aet)
+}}<section end=KRP />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2023|2|16|df=y}}
+|time       = 18:45 {{small|(21:45 [[UTC+04:00|UTC+4]])}}
+|team1      = [[Qarabağ FK|Qarabağ]] {{fbaicon|AZE}}
+|score      = 1–0
+|team2      = {{fbaicon|BEL}} [[KAA Gent|Gent]]
+|goals1     =
+*[[Leandro Andrade (footballer)|Andrade]] {{goal|78}}
+|goals2     =
+|stadium    = [[Tofiq Bahramov Republican Stadium]], [[Baku]]
+|attendance = 25,452<ref>{{UEFA match attendance|2036614|Qarabağ vs. Gent|date=16 February 2023|access-date=16 February 2023}}</ref>
+|referee    = [[Mohammed Al-Hakim]] ([[Swedish Football Association|Sweden]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2036614/
+}}
+{{Football box
+|date       = {{Start date|2023|2|23|df=y}}
+|time       = 21:00
+|team1      = Gent {{fbaicon|BEL}}
+|score      = 1–0
+|aet        = yes
+|team2      = {{fbaicon|AZE}} Qarabağ
+|goals1     =
+*[[Gift Orban|Orban]] {{goal|74}}
+|goals2     =
+|stadium    = [[Ghelamco Arena]], [[Ghent]]
+|attendance = 11,724<ref>{{UEFA match attendance|2036626|Gent vs. Qarabağ|date=23 February 2023|access-date=23 February 2023}}</ref>
+|referee    = [[Willie Collum]] ([[Scottish Football Association|Scotland]])
+|penalties1 =
+*[[Julien De Sart|De Sart]] {{pengoal}}
+*[[Hugo Cuypers|Cuypers]] {{pengoal}}
+*[[Gift Orban|Orban]] {{pengoal}}
+*[[Sulayman Marreh|Marreh]] {{pengoal}}
+*[[Cederick Van Daele|Van Daele]] {{pengoal}}
+|penaltyscore = 5–3
+|penalties2 =
+*{{pengoal}} [[Richard Almeida|Richard]]
+*{{pengoal}} [[Adama Diakhaby|Diakhaby]]
+*{{pengoal}} [[Toral Bayramov|Bayramov]]
+*{{penmiss}} [[Yassine Benzia|Benzia]]
+|report     = https://www.uefa.com/uefaconferenceleague/match/2036626/
+}}
+''1–1 on aggregate; Gent won 5–3 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2023|2|16|df=y}}
+|time       = 18:45 {{small|(20:45 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Trabzonspor]] {{fbaicon|TUR}}
+|score      = 1–0
+|team2      = {{fbaicon|SUI}} [[FC Basel|Basel]]
+|goals1     =
+*[[Jens Stryger Larsen|Stryger Larsen]] {{goal|65}}
+|goals2     =
+|stadium    = [[Şenol Güneş Sports Complex]], [[Trabzon]]
+|attendance = 26,184<ref>{{UEFA match attendance|2036615|Trabzonspor vs. Basel|date=16 February 2023|access-date=16 February 2023}}</ref>
+|referee    = [[Donatas Rumšas]] ([[Lithuanian Football Federation|Lithuania]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2036615/
+}}
+{{Football box
+|date       = {{Start date|2023|2|23|df=y}}
+|time       = 21:00
+|team1      = Basel {{fbaicon|SUI}}
+|score      = 2–0
+|team2      = {{fbaicon|TUR}} Trabzonspor
+|goals1     =
+*[[Zeki Amdouni|Amdouni]] {{goal|13}}
+*[[Andi Zeqiri|Zeqiri]] {{goal|76}}
+|goals2     =
+|stadium    = [[St. Jakob-Park]], [[Basel]]
+|attendance = 24,428<ref>{{UEFA match attendance|2036627|Basel vs. Trabzonspor|date=23 February 2023|access-date=23 February 2023}}</ref>
+|referee    = [[Antonio Mateu Lahoz]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2036627/
+}}
+''Basel won 2–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|2|16|df=y}}
+|time       = 21:00
+|team1      = [[SS Lazio|Lazio]] {{fbaicon|ITA}}
+|score      = 1–0
+|team2      = {{fbaicon|ROU}} [[CFR Cluj]]
+|goals1     =
+*[[Ciro Immobile|Immobile]] {{goal|45+4}}
+|goals2     =
+|stadium    = [[Stadio Olimpico]], [[Rome]]
+|attendance = 11,690<ref>{{UEFA match attendance|2036618|Lazio vs. CFR Cluj|date=16 February 2023|access-date=16 February 2023}}</ref>
+|referee    = [[Craig Pawson]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2036618/
+}}
+{{Football box
+|date       = {{Start date|2023|2|23|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+02:00|UTC+2]])}}
+|team1      = CFR Cluj {{fbaicon|ROU}}
+|score      = 0–0
+|team2      = {{fbaicon|ITA}} Lazio
+|goals1     =
+|goals2     =
+|stadium    = [[Stadionul Dr. Constantin Rădulescu]], [[Cluj-Napoca]]
+|attendance = 15,955<ref>{{UEFA match attendance|2036622|CFR Cluj vs. Lazio|date=23 February 2023|access-date=23 February 2023}}</ref>
+|referee    = [[Felix Zwayer]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2036622/
+}}
+''Lazio won 1–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|2|16|df=y}}
+|time       = 18:45
+|team1      = [[FK Bodø/Glimt|Bodø/Glimt]] {{fbaicon|NOR}}
+|score      = 0–0
+|team2      = {{fbaicon|POL}} [[Lech Poznań]]
+|goals1     =
+|goals2     =
+|stadium    = [[Aspmyra Stadion]], [[Bodø (town)|Bodø]]
+|attendance = 6,925<ref>{{UEFA match attendance|2036616|Bodø/Glimt vs. Lech Poznań|date=16 February 2023|access-date=16 February 2023}}</ref>
+|referee    = [[Harald Lechner]] ([[Austrian Football Association|Austria]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2036616/
+}}
+{{Football box
+|date       = {{Start date|2023|2|23|df=y}}
+|time       = 21:00
+|team1      = Lech Poznań {{fbaicon|POL}}
+|score      = 1–0
+|team2      = {{fbaicon|NOR}} Bodø/Glimt
+|goals1     =
+*[[Mikael Ishak|Ishak]] {{goal|63}}
+|goals2     =
+|stadium    = [[Stadion Poznań]], [[Poznań]]
+|attendance = 34,017<ref>{{UEFA match attendance|2036628|Lech Poznań vs. Bodø/Glimt|date=23 February 2023|access-date=23 February 2023}}</ref>
+|referee    = [[Nikola Dabanović]] ([[Football Association of Montenegro|Montenegro]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2036628/
+}}
+''Lech Poznań won 1–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|2|16|df=y}}
+|time       = 18:45 {{small|(17:45 [[UTC+00:00|UTC+0]])}}
+|team1      = [[S.C. Braga|Braga]] {{fbaicon|POR}}
+|score      = 0–4
+|team2      = {{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+|goals1     =
+|goals2     =
+*[[Luka Jović|Jović]] {{goal|45+1||60}}
+*[[Arthur Cabral|Cabral]] {{goal|79||90}}
+|stadium    = [[Estádio Municipal de Braga|Estádio Municipal]], [[Braga]]
+|attendance = 13,041<ref>{{UEFA match attendance|2036617|Braga vs. Fiorentina|date=16 February 2023|access-date=16 February 2023}}</ref>
+|referee    = [[Carlos del Cerro Grande]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2036617/
+}}
+{{Football box
+|date       = {{Start date|2023|2|23|df=y}}
+|time       = 21:00
+|team1      = Fiorentina {{fbaicon|ITA}}
+|score      = 3–2
+|team2      = {{fbaicon|POR}} Braga
+|goals1     =
+*[[Rolando Mandragora|Mandragora]] {{goal|37}}
+*[[Riccardo Saponara|Saponara]] {{goal|58}}
+*[[Arthur Cabral|Cabral]] {{goal|83}}
+|goals2     =
+*[[André Castro|Castro]] {{goal|16}}
+*[[Álvaro Djaló|Djaló]] {{goal|34}}
+|stadium    = [[Stadio Artemio Franchi]], [[Florence]]
+|attendance = 13,603<ref>{{UEFA match attendance|2036629|Fiorentina vs. Braga|date=23 February 2023|access-date=23 February 2023}}</ref>
+|referee    = [[Benoît Bastien]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2036629/
+}}
+''Fiorentina won 7–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|2|16|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+02:00|UTC+2]])}}
+|team1      = [[AEK Larnaca FC|AEK Larnaca]] {{fbaicon|CYP}}
+|score      = 1–0
+|team2      = {{fbaicon|UKR}} [[SC Dnipro-1|Dnipro-1]]
+|goals1     =
+*[[Ángel García (footballer, born 1993)|García]] {{goal|84}}
+|goals2     =
+|stadium    = [[AEK Arena – Georgios Karapatakis]], [[Larnaca]]
+|attendance = 4,077<ref>{{UEFA match attendance|2036619|AEK Larnaca vs. Dnipro-1|date=16 February 2023|access-date=16 February 2023}}</ref>
+|referee    = [[Jakob Kehlet]] ([[Danish Football Association|Denmark]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2036619/
+}}
+{{Football box
+|date       = {{Start date|2023|2|23|df=y}}
+|time       = 18:45
+|team1      = Dnipro-1 {{fbaicon|UKR}}
+|score      = 0–0
+|team2      = {{fbaicon|CYP}} AEK Larnaca
+|goals1     =
+|goals2     =
+|stadium    = [[Košická futbalová aréna]], [[Košice]], Slovakia{{refn|group=note|name=Dnipro-1|Due to the [[2022 Russian invasion of Ukraine|Russian invasion of Ukraine]], Ukrainian teams were required to play their home matches at neutral venues until further notice.<ref>{{cite news |url=https://www.uefa.com/news-media/news/0272-148740475a92-1b97baa3e9d7-1000/ |title=Decisions from today's extraordinary UEFA Executive Committee meeting |work=[[UEFA]] |publisher=Union of European Football Associations |date=25 February 2022 |access-date=25 February 2022}}</ref> Therefore, Dnipro-1 played at Košická futbalová aréna, Košice, Slovakia, instead of their regular stadium [[Dnipro-Arena]], [[Dnipro]].}}
+|attendance = 3,527<ref>{{UEFA match attendance|2036623|Dnipro-1 vs. AEK Larnaca|date=23 February 2023|access-date=23 February 2023}}</ref>
+|referee    = [[Andris Treimanis]] ([[Latvian Football Federation|Latvia]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2036623/
+}}
+''AEK Larnaca won 1–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|2|16|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+02:00|UTC+2]])}}
+|team1      = [[FC Sheriff Tiraspol|Sheriff Tiraspol]] {{fbaicon|MDA}}
+|score      = 0–1
+|team2      = {{fbaicon|SRB}} [[FK Partizan|Partizan]]
+|goals1     =
+|goals2     =
+*[[Ricardo Gomes (Cape Verdean footballer)|Gomes]] {{goal|45}}
+|stadium    = [[Zimbru Stadium]], [[Chișinău]]{{refn|group=note|name=Sheriff|Sheriff Tiraspol played their home match at Zimbru Stadium, Chișinău, instead of their regular stadium, [[Sheriff Stadium]], [[Tiraspol]], due to Transnistria's involvement in the [[2022 Russian invasion of Ukraine|Russian invasion of Ukraine]].}}
+|attendance = 0<ref>{{UEFA match attendance|2036620|Sheriff Tiraspol vs. Partizan|date=16 February 2023|access-date=16 February 2023}}</ref>{{refn|group=note|The match was played [[Behind closed doors (sport)|behind closed doors]] due to the possibility of Russia attempting a [[2023 Moldovan coup d'état attempt allegations|coup plot in Moldova]].<ref>{{cite web|url=https://www.independent.co.uk/sport/football/moldova-russia-coup-partizan-belgrade-sheriff-tiraspol-b2282005.html|title=Fans banned from Europa Conference League match amid Moldovan fears of Russian coup|website=Independent.co.uk|date=16 February 2023|access-date=16 February 2023}}</ref>}}
+|referee    = [[Harm Osmers]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2036620/
+}}
+{{Football box
+|date       = {{Start date|2023|2|23|df=y}}
+|time       = 18:45
+|team1      = Partizan {{fbaicon|SRB}}
+|score      = 1–3
+|team2      = {{fbaicon|MDA}} Sheriff Tiraspol
+|goals1     =
+*[[Queensy Menig|Menig]] {{goal|13}}
+|goals2     =
+*[[Cedric Badolo|Badolo]] {{goal|22|pen.}}
+*[[Mouhamed Diop (footballer)|Diop]] {{goal|45+1||47}}
+|stadium    = [[Partizan Stadium]], [[Belgrade]]
+|attendance = 8,575<ref>{{UEFA match attendance|2036624|Partizan vs. Sheriff Tiraspol|date=23 February 2023|access-date=23 February 2023}}</ref>
+|referee    = [[Andreas Ekberg]] ([[Swedish Football Association|Sweden]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2036624/
+}}
+''Sheriff Tiraspol won 3–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|2|16|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+02:00|UTC+2]])}}
+|team1      = [[PFC Ludogorets Razgrad|Ludogorets Razgrad]] {{fbaicon|BUL}}
+|score      = 1–0
+|team2      = {{fbaicon|BEL}} [[R.S.C. Anderlecht|Anderlecht]]
+|goals1     =
+*[[Thiago (footballer, born 2001)|Thiago]] {{goal|9}}
+|goals2     =
+|stadium    = [[Huvepharma Arena|Ludogorets Arena]], [[Razgrad]]
+|attendance = 4,417<ref>{{UEFA match attendance|2036621|Ludogorets Razgrad vs. Anderlecht|date=16 February 2023|access-date=16 February 2023}}</ref>
+|referee    = [[Duje Strukan]] ([[Croatian Football Federation|Croatia]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2036621/
+}}
+{{Football box
+|date       = {{Start date|2023|2|23|df=y}}
+|time       = 18:45
+|team1      = Anderlecht {{fbaicon|BEL}}
+|score      = 2–1
+|aet        = yes
+|team2      = {{fbaicon|BUL}} Ludogorets Razgrad
+|goals1     =
+*[[Franco Russo|Russo]] {{goal|13|o.g.}}
+*[[Yari Verschaeren|Verschaeren]] {{goal|68}}
+|goals2     =
+*[[Thiago (footballer, born 2001)|Thiago]] {{goal|71}}
+|stadium    = [[Constant Vanden Stock Stadium]], [[Brussels]]
+|attendance = 15,822<ref>{{UEFA match attendance|2036625|Anderlecht vs. Ludogorets Razgrad|date=23 February 2023|access-date=23 February 2023}}</ref>
+|referee    = [[Daniel Siebert (referee)|Daniel Siebert]] ([[German Football Association|Germany]])
+|penalties1 =
+*[[Lior Refaelov|Refaelov]] {{pengoal}}
+*[[Jan Vertonghen|Vertonghen]] {{pengoal}}
+*[[Yari Verschaeren|Verschaeren]] {{pengoal}}
+|penaltyscore = 3–0
+|penalties2 =
+*{{penmiss}} [[Pipa (footballer)|Pipa]]
+*{{penmiss}} [[Dominik Yankov|Yankov]]
+*{{penmiss}} [[Pedro Naressi|Naressi]]
+|report     = https://www.uefa.com/uefaconferenceleague/match/2036625/
+}}
+''2–2 on aggregate; Anderlecht won 3–0 on penalties.''
+
+==Round of 16==
+<section begin=R16 />
+The draw for the round of 16 was held on 24 February 2023, 13:00 [[Central European Time|CET]].<ref name="R16_draw">{{cite web |url=https://www.uefa.com/uefaeuropaconferenceleague/draws/ |title=UEFA Europa Conference League round of 16 draw |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=4 November 2022}}{{dead link|date=March 2025|bot=medic}}{{cbignore|bot=medic}}</ref><section end=R16 />
+
+===Summary===
+<section begin=R16 />
+The first legs were played on 7 and 9 March, and the second legs were played on 15 and 16 March 2023.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[AEK Larnaca FC|AEK Larnaca]]|CYP|0–6|[[West Ham United F.C.|West Ham United]]|ENG|0–2|0–4
+|[[ACF Fiorentina|Fiorentina]]|ITA|5–1|[[Sivasspor]]|TUR|1–0|4–1
+|[[SS Lazio|Lazio]]|ITA|2–4|[[AZ Alkmaar|AZ]]|NED|1–2|1–2
+|[[Lech Poznań]]|POL|5–0|[[Djurgårdens IF Fotboll|Djurgårdens IF]]|SWE|2–0|3–0
+|[[FC Basel|Basel]]|SUI|4–4 (4–1 p)|[[ŠK Slovan Bratislava|Slovan Bratislava]]|SVK|2–2|2–2 (aet)
+|[[FC Sheriff Tiraspol|Sheriff Tiraspol]]|MDA|1–4|[[OGC Nice|Nice]]|FRA|0–1|1–3
+|[[R.S.C. Anderlecht|Anderlecht]]|BEL|2–1|[[Villarreal CF|Villarreal]]|ESP|1–1|1–0
+|[[KAA Gent|Gent]]|BEL|5–2|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]|TUR|1–1|4–1
+}}<section end=R16 />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2023|3|9|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+02:00|UTC+2]])}}
+|team1      = [[AEK Larnaca FC|AEK Larnaca]] {{fbaicon|CYP}}
+|score      = 0–2
+|team2      = {{fbaicon|ENG}} [[West Ham United F.C.|West Ham United]]
+|goals1     =
+|goals2     =
+*[[Michail Antonio|Antonio]] {{goal|36||45+2}}
+|stadium    = [[AEK Arena – Georgios Karapatakis]], [[Larnaca]]
+|attendance = 6,654<ref>{{UEFA match attendance|2037622|AEK Larnaca vs. West Ham United|date=9 March 2023|access-date=9 March 2023}}</ref>
+|referee    = [[Espen Eskås]] ([[Football Association of Norway|Norway]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037622/
+}}
+{{Football box
+|date       = {{Start date|2023|3|16|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = West Ham United {{fbaicon|ENG}}
+|score      = 4–0
+|team2      = {{fbaicon|CYP}} AEK Larnaca
+|goals1     =
+*[[Gianluca Scamacca|Scamacca]] {{goal|21}}
+*[[Jarrod Bowen|Bowen]] {{goal|46||49}}
+*[[Divin Mubama|Mubama]] {{goal|65}}
+|goals2     =
+|stadium    = [[London Stadium]], [[London]]
+|attendance = 40,482<ref>{{UEFA match attendance|2037630|West Ham United vs. AEK Larnaca|date=16 March 2023|access-date=16 March 2023}}</ref>
+|referee    = [[Georgi Kabakov]] ([[Bulgarian Football Union|Bulgaria]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037630/
+}}
+''West Ham United won 6–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|3|9|df=y}}
+|time       = 21:00
+|team1      = [[ACF Fiorentina|Fiorentina]] {{fbaicon|ITA}}
+|score      = 1–0
+|team2      = {{fbaicon|TUR}} [[Sivasspor]]
+|goals1     =
+*[[Antonín Barák|Barák]] {{goal|69}}
+|goals2     =
+|stadium    = [[Stadio Artemio Franchi]], [[Florence]]
+|attendance = 16,255<ref>{{UEFA match attendance|2037623|Fiorentina vs. Sivasspor|date=9 March 2023|access-date=9 March 2023}}</ref>
+|referee    = [[Enea Jorgji]] ([[Albanian Football Association|Albania]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037623/
+}}
+{{Football box
+|date       = {{Start date|2023|3|16|df=y}}
+|time       = 18:45 {{small|(20:45 [[UTC+03:00|UTC+3]])}}
+|team1      = Sivasspor {{fbaicon|TUR}}
+|score      = 1–4
+|team2      = {{fbaicon|ITA}} Fiorentina
+|goals1     =
+*[[Erdoğan Yeşilyurt|Yeşilyurt]] {{goal|35}}
+|goals2     =
+*[[Arthur Cabral|Cabral]] {{goal|44}}
+*[[Nikola Milenković|Milenković]] {{goal|62}}
+*[[Dimitrios Goutas|Goutas]] {{goal|78|o.g.}}
+*[[Gaetano Castrovilli|Castrovilli]] {{goal|89}}
+|stadium    = [[New Sivas 4 Eylül Stadium]], [[Sivas]]
+|attendance = 17,864<ref>{{UEFA match attendance|2037631|Sivasspor vs. Fiorentina|date=16 March 2023|access-date=16 March 2023}}</ref>
+|referee    = [[Nikola Dabanović]] ([[Football Association of Montenegro|Montenegro]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037631/
+}}
+''Fiorentina won 5–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|3|7|df=y}}
+|time       = 18:45
+|team1      = [[SS Lazio|Lazio]] {{fbaicon|ITA}}
+|score      = 1–2
+|team2      = {{fbaicon|NED}} [[AZ Alkmaar|AZ]]
+|goals1     =
+*[[Pedro (footballer, born 1987)|Pedro]] {{goal|18}}
+|goals2     =
+*[[Vangelis Pavlidis|Pavlidis]] {{goal|45}}
+*[[Milos Kerkez|Kerkez]] {{goal|62}}
+|stadium    = [[Stadio Olimpico]], [[Rome]]
+|attendance = 19,584<ref>{{UEFA match attendance|2037624|Lazio vs. AZ|date=7 March 2023|access-date=7 March 2023}}</ref>
+|referee    = [[Glenn Nyberg]] ([[Swedish Football Association|Sweden]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037624/
+}}
+{{Football box
+|date       = {{Start date|2023|3|16|df=y}}
+|time       = 21:00
+|team1      = AZ {{fbaicon|NED}}
+|score      = 2–1
+|team2      = {{fbaicon|ITA}} Lazio
+|goals1     =
+*[[Jesper Karlsson|Karlsson]] {{goal|28}}
+*[[Vangelis Pavlidis|Pavlidis]] {{goal|62}}
+|goals2     =
+*[[Felipe Anderson]] {{goal|21}}
+|stadium    = [[AFAS Stadion]], [[Alkmaar]]
+|attendance = 18,500<ref>{{UEFA match attendance|2037632|AZ vs. Lazio|date=16 March 2023|access-date=16 March 2023}}</ref>
+|referee    = [[Matej Jug]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037632/
+}}
+''AZ won 4–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|3|9|df=y}}
+|time       = 21:00
+|team1      = [[Lech Poznań]] {{fbaicon|POL}}
+|score      = 2–0
+|team2      = {{fbaicon|SWE}} [[Djurgårdens IF Fotboll|Djurgårdens IF]]
+|goals1     =
+*[[Antonio Milić|Milić]] {{goal|39}}
+*[[Filip Marchwiński|Marchwiński]] {{goal|82}}
+|goals2     =
+|stadium    = [[Stadion Poznań]], [[Poznań]]
+|attendance = 40,222<ref>{{UEFA match attendance|2037625|Lech Poznań vs. Djurgårdens IF|date=9 March 2023|access-date=9 March 2023}}</ref>
+|referee    = [[Stéphanie Frappart]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037625/
+}}
+{{Football box
+|date       = {{Start date|2023|3|16|df=y}}
+|time       = 18:45
+|team1      = Djurgårdens IF {{fbaicon|SWE}}
+|score      = 0–3
+|team2      = {{fbaicon|POL}} Lech Poznań
+|goals1     =
+|goals2     =
+*[[Filip Marchwiński|Marchwiński]] {{goal|77}}
+*[[Nika Kvekveskiri|Kvekveskiri]] {{goal|90+1}}
+*[[Michał Skóraś|Skóraś]] {{goal|90+2}}
+|stadium    = [[Tele2 Arena]], [[Stockholm]]
+|attendance = 25,115<ref>{{UEFA match attendance|2037633|Djurgårdens IF vs. Lech Poznań|date=16 March 2023|access-date=16 March 2023}}</ref>
+|referee    = [[Duje Strukan]] ([[Croatian Football Federation|Croatia]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037633/
+}}
+''Lech Poznań won 5–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|3|9|df=y}}
+|time       = 21:00
+|team1      = [[FC Basel|Basel]] {{fbaicon|SUI}}
+|score      = 2–2
+|team2      = {{fbaicon|SVK}} [[ŠK Slovan Bratislava|Slovan Bratislava]]
+|goals1     =
+*[[Zeki Amdouni|Amdouni]] {{goal|6}}
+*[[Andi Zeqiri|Zeqiri]] {{goal|40}}
+|goals2     =
+*[[Jurij Medveděv|Medveděv]] {{goal|17}}
+*[[Malik Abubakari|Abubakari]] {{goal|70}}
+|stadium    = [[St. Jakob-Park]], [[Basel]]
+|attendance = 13,202<ref>{{UEFA match attendance|2037626|Basel vs. Slovan Bratislava|date=9 March 2023|access-date=9 March 2023}}</ref>
+|referee    = [[Rade Obrenović]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037626/
+}}
+{{Football box
+|date       = {{Start date|2023|3|16|df=y}}
+|time       = 18:45
+|team1      = Slovan Bratislava {{fbaicon|SVK}}
+|score      = 2–2
+|aet        = yes
+|team2      = {{fbaicon|SUI}} Basel
+|goals1     =
+*[[Malik Abubakari|Abubakari]] {{goal|10}}
+*[[Juraj Kucka|Kucka]] {{goal|17}}
+|goals2     =
+*[[Riccardo Calafiori|Calafiori]] {{goal|53}}
+*[[Zeki Amdouni|Amdouni]] {{goal|90+3}}
+|stadium    = [[Tehelné pole]], [[Bratislava]]
+|attendance = 21,675<ref>{{UEFA match attendance|2037634|Slovan Bratislava vs. Basel|date=16 March 2023|access-date=16 March 2023}}</ref>
+|referee    = [[Jakob Kehlet]] ([[Danish Football Association|Denmark]])
+|penalties1 =
+*[[Juraj Kucka|Kucka]] {{penmiss}}
+*[[Tigran Barseghyan|Barseghyan]] {{penmiss}}
+*[[Lucas Lovat|Lovat]] {{pengoal}}
+|penaltyscore = 1–4
+|penalties2 =
+*{{pengoal}} [[Andy Diouf|Diouf]]
+*{{pengoal}} [[Zeki Amdouni|Amdouni]]
+*{{pengoal}} [[Riccardo Calafiori|Calafiori]]
+*{{pengoal}} [[Darian Males|Males]]
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037634/
+}}
+''4–4 on aggregate; Basel won 4–1 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2023|3|9|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+02:00|UTC+2]])}}
+|team1      = [[FC Sheriff Tiraspol|Sheriff Tiraspol]] {{fbaicon|MDA}}
+|score      = 0–1
+|team2      = {{fbaicon|FRA}} [[OGC Nice|Nice]]
+|goals1     =
+|goals2     =
+*[[Ayoub Amraoui|Amraoui]] {{goal|45+3}}
+|stadium    = [[Zimbru Stadium]], [[Chișinău]]{{refn|group=note|name=Sheriff}}
+|attendance = 5,326<ref>{{UEFA match attendance|2037627|Sheriff Tiraspol vs. Nice|date=9 March 2023|access-date=9 March 2023}}</ref>
+|referee    = [[Aliyar Aghayev]] ([[Association of Football Federations of Azerbaijan|Azerbaijan]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037627/
+}}
+{{Football box
+|date       = {{Start date|2023|3|16|df=y}}
+|time       = 21:00
+|team1      = Nice {{fbaicon|FRA}}
+|score      = 3–1
+|team2      = {{fbaicon|MDA}} Sheriff Tiraspol
+|goals1     =
+*[[Gaëtan Laborde|Laborde]] {{goal|30}}
+*[[Terem Moffi|Moffi]] {{goal|53}}
+*[[Billal Brahimi|Brahimi]] {{goal|79}}
+|goals2     =
+*[[Abdoul Tapsoba|Tapsoba]] {{goal|54}}
+|stadium    = [[Allianz Riviera]], [[Nice]]
+|attendance = 23,070<ref>{{UEFA match attendance|2037635|Nice vs. Sheriff Tiraspol|date=16 March 2023|access-date=16 March 2023}}</ref>
+|referee    = [[Lawrence Visser]] ([[Royal Belgian Football Association|Belgium]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037635/
+}}
+''Nice won 4–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|3|9|df=y}}
+|time       = 18:45
+|team1      = [[R.S.C. Anderlecht|Anderlecht]] {{fbaicon|BEL}}
+|score      = 1–1
+|team2      = {{fbaicon|ESP}} [[Villarreal CF|Villarreal]]
+|goals1     =
+*[[Anders Dreyer|Dreyer]] {{goal|57}}
+|goals2     =
+*[[Manu Trigueros|Trigueros]] {{goal|28}}
+|stadium    = [[Constant Vanden Stock Stadium]], [[Brussels]]
+|attendance = 15,265<ref>{{UEFA match attendance|2037628|Anderlecht vs. Villarreal|date=9 March 2023|access-date=9 March 2023}}</ref>
+|referee    = [[Bartosz Frankowski]] ([[Polish Football Association|Poland]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037628/
+}}
+{{Football box
+|date       = {{Start date|2023|3|16|df=y}}
+|time       = 21:00
+|team1      = Villarreal {{fbaicon|ESP}}
+|score      = 0–1
+|team2      = {{fbaicon|BEL}} Anderlecht
+|goals1     =
+|goals2     =
+*[[Islam Slimani|Slimani]] {{goal|73}}
+|stadium    = [[Estadio de la Cerámica]], [[Villarreal]]
+|attendance = 16,212<ref>{{UEFA match attendance|2037636|Villarreal vs. Anderlecht|date=16 March 2023|access-date=16 March 2023}}</ref>
+|referee    = [[Marco Di Bello]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037636/
+}}
+''Anderlecht won 2–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|3|9|df=y}}
+|time       = 21:00
+|team1      = [[KAA Gent|Gent]] {{fbaicon|BEL}}
+|score      = 1–1
+|team2      = {{fbaicon|TUR}} [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|goals1     =
+*[[Gift Orban|Orban]] {{goal|35}}
+|goals2     =
+*[[Stefano Okaka|Okaka]] {{goal|16}}
+|stadium    = [[Ghelamco Arena]], [[Ghent]]
+|attendance = 11,334<ref>{{UEFA match attendance|2037629|Gent vs. İstanbul Başakşehir|date=9 March 2023|access-date=9 March 2023}}</ref>
+|referee    = [[Kristo Tohver]] ([[Estonian Football Association|Estonia]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037629/
+}}
+{{Football box
+|date       = {{Start date|2023|3|15|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = İstanbul Başakşehir {{fbaicon|TUR}}
+|score      = 1–4
+|team2      = {{fbaicon|BEL}} Gent
+|goals1     =
+*[[Adnan Januzaj|Januzaj]] {{goal|88}}
+|goals2     =
+*[[Gift Orban|Orban]] {{goal|31||32||34}}
+*[[Hugo Cuypers|Cuypers]] {{goal|37}}
+|stadium    = [[Başakşehir Fatih Terim Stadium]], [[Istanbul]]
+|attendance = 8,216<ref>{{UEFA match attendance|2037637|İstanbul Başakşehir vs. Gent|date=15 March 2023|access-date=15 March 2023}}</ref>
+|referee    = [[Benoît Bastien]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037637/
+}}
+''Gent won 5–2 on aggregate.''
+
+==Quarter-finals==
+<section begin=QF />
+The draw for the quarter-finals was held on 17 March 2023, 14:00 [[Central European Time|CET]].<ref name="QF_SF_F_draw">{{cite web |title=UEFA Europa Conference League quarter-final and semi-final draw |url=https://www.uefa.com/uefaconferenceleague/news/027f-178e153d3025-5c6eea5e6864-1000--uefa-europa-conference-league-quarter-final-draw-west-ham-/ |access-date=18 March 2022 |website=[[UEFA]] |publisher=Union of European Football Associations}}</ref><section end=QF />
+
+===Summary===
+<section begin=QF />
+The first legs were played on 13 April, and the second legs were played on 20 April 2023.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[Lech Poznań]]|POL|4–6|[[ACF Fiorentina|Fiorentina]]|ITA|1–4|3–2
+|[[KAA Gent|Gent]]|BEL|2–5|[[West Ham United F.C.|West Ham United]]|ENG|1–1|1–4
+|[[R.S.C. Anderlecht|Anderlecht]]|BEL|2–2 (1–4 p)|[[AZ Alkmaar|AZ]]|NED|2–0|0–2 (aet)
+|[[FC Basel|Basel]]|SUI|4–3|[[OGC Nice|Nice]]|FRA|2–2|2–1 (aet)
+
+|note_agg_3=Order of legs reversed after original draw.
+}}<section end="QF" />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2023|4|13|df=y}}
+|time       = 21:00
+|team1      = [[Lech Poznań]] {{fbaicon|POL}}
+|score      = 1–4
+|team2      = {{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+|goals1     =
+*[[Kristoffer Velde|Velde]] {{goal|20}}
+|goals2     =
+*[[Arthur Cabral|Cabral]] {{goal|4}}
+*[[Nicolás González (footballer, born 1998)|González]] {{goal|41}}
+*[[Giacomo Bonaventura|Bonaventura]] {{goal|58}}
+*[[Jonathan Ikoné|Ikoné]] {{goal|63}}
+|stadium    = [[Stadion Poznań]], [[Poznań]]
+|attendance = 41,609<ref>{{UEFA match attendance|2037784|Lech Poznań vs. Fiorentina|date=13 April 2023|access-date=13 April 2023}}</ref>
+|referee    = [[Irfan Peljto]] ([[Football Federation of Bosnia and Herzegovina|Bosnia and Herzegovina]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037784/
+}}
+{{Football box
+|date       = {{Start date|2023|4|20|df=y}}
+|time       = 18:45
+|team1      = Fiorentina {{fbaicon|ITA}}
+|score      = 2–3
+|team2      = {{fbaicon|POL}} Lech Poznań
+|goals1     =
+*[[Riccardo Sottil|Sottil]] {{goal|78}}
+*[[Gaetano Castrovilli|Castrovilli]] {{goal|90+2}}
+|goals2     =
+*[[Afonso Sousa|Sousa]] {{goal|9}}
+*[[Kristoffer Velde|Velde]] {{goal|65|pen.}}
+*[[Artur Sobiech|Sobiech]] {{goal|69}}
+|stadium    = [[Stadio Artemio Franchi]], [[Florence]]
+|attendance = 23,110<ref>{{UEFA match attendance|2037788|Fiorentina vs. Lech Poznań|date=20 April 2023|access-date=20 April 2023}}</ref>
+|referee    = [[Rade Obrenovič]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037788/
+}}
+''Fiorentina won 6–4 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|4|13|df=y}}
+|time       = 18:45
+|team1      = [[KAA Gent|Gent]] {{fbaicon|BEL}}
+|score      = 1–1
+|team2      = {{fbaicon|ENG}} [[West Ham United F.C.|West Ham United]]
+|goals1     =
+*[[Hugo Cuypers|Cuypers]] {{goal|57}}
+|goals2     =
+*[[Danny Ings|Ings]] {{goal|45+3}}
+|stadium    = [[Ghelamco Arena]], [[Ghent]]
+|attendance = 19,037<ref>{{UEFA match attendance|2037785|Gent vs. West Ham United|date=13 April 2023|access-date=13 April 2023}}</ref>
+|referee    = [[Anastasios Sidiropoulos]] ([[Hellenic Football Federation|Greece]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037785/
+}}
+{{Football box
+|date       = {{Start date|2023|4|20|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = West Ham United {{fbaicon|ENG}}
+|score      = 4–1
+|team2      = {{fbaicon|BEL}} Gent
+|goals1     =
+*[[Michail Antonio|Antonio]] {{goal|37||63}}
+*[[Lucas Paquetá|Paquetá]] {{goal|56|pen.}}
+*[[Declan Rice|Rice]] {{goal|58}}
+|goals2     =
+*[[Hugo Cuypers|Cuypers]] {{goal|26}}
+|stadium    = [[London Stadium]], [[London]]
+|attendance = 53,475<ref>{{UEFA match attendance|2037789|West Ham United vs. Gent|date=20 April 2023|access-date=20 April 2023}}</ref>
+|referee    = [[Orel Grinfeld]] ([[Israel Football Association|Israel]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037789/
+}}
+''West Ham United won 5–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|4|13|df=y}}
+|time       = 21:00
+|team1      = [[R.S.C. Anderlecht|Anderlecht]] {{fbaicon|BEL}}
+|score      = 2–0
+|team2      = {{fbaicon|NED}} [[AZ Alkmaar|AZ]]
+|goals1     =
+*[[Michael Amir Murillo|Murillo]] {{goal|22}}
+*[[Majeed Ashimeru|Ashimeru]] {{goal|70}}
+|goals2     =
+|stadium    = [[Constant Vanden Stock Stadium]], [[Brussels]]
+|attendance = 18,157<ref>{{UEFA match attendance|2037786|Anderlecht vs. AZ|date=13 April 2023|access-date=13 April 2023}}</ref>
+|referee    = [[Daniel Siebert (referee)|Daniel Siebert]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037786/
+}}
+{{Football box
+|date       = {{Start date|2023|4|20|df=y}}
+|time       = 18:45
+|team1      = AZ {{fbaicon|NED}}
+|score      = 2–0
+|aet        = yes
+|team2      = {{fbaicon|BEL}} Anderlecht
+|goals1     =
+*[[Vangelis Pavlidis|Pavlidis]] {{goal|5|pen.|13}}
+|goals2     =
+|stadium    = [[AFAS Stadion]], [[Alkmaar]]
+|attendance = 19,500<ref>{{UEFA match attendance|2037790|AZ vs. Anderlecht|date=20 April 2023|access-date=20 April 2023}}</ref>
+|referee    = [[Davide Massa]] ([[Italian Football Federation|Italy]])
+|penalties1 =
+*[[Jordy Clasie|Clasie]] {{pengoal}}
+*[[Yukinari Sugawara|Sugawara]] {{pengoal}}
+*[[Tijjani Reijnders|Reijnders]] {{pengoal}}
+*[[Mexx Meerdink|Meerdink]] {{pengoal}}
+|penaltyscore = 4–1
+|penalties2 =
+*{{penmiss}} [[Jan Vertonghen|Vertonghen]]
+*{{pengoal}} [[Marco Kana|Kana]]
+*{{penmiss}} [[Killian Sardella|Sardella]]
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037790/
+}}
+''2–2 on aggregate; AZ won 4–1 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2023|4|13|df=y}}
+|time       = 21:00
+|team1      = [[FC Basel|Basel]] {{fbaicon|SUI}}
+|score      = 2–2
+|team2      = {{fbaicon|FRA}} [[OGC Nice|Nice]]
+|goals1     =
+*[[Zeki Amdouni|Amdouni]] {{goal|26|pen.|71}}
+|goals2     =
+*[[Terem Moffi|Moffi]] {{goal|38||45+1}}
+|stadium    = [[St. Jakob-Park]], [[Basel]]
+|attendance = 21,277<ref>{{UEFA match attendance|2037787|Basel vs. Nice|date=13 April 2023|access-date=13 April 2023}}</ref>
+|referee    = [[Glenn Nyberg]] ([[Swedish Football Association|Sweden]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037787/
+}}
+{{Football box
+|date       = {{Start date|2023|4|20|df=y}}
+|time       = 21:00
+|team1      = Nice {{fbaicon|FRA}}
+|score      = 1–2
+|aet        = yes
+|team2      = {{fbaicon|SUI}} Basel
+|goals1     =
+*[[Gaëtan Laborde|Laborde]] {{goal|9}}
+|goals2     =
+*[[Jean-Kévin Augustin|Augustin]] {{goal|86}}
+*[[Kasim Nuhu|Nuhu]] {{goal|98}}
+|stadium    = [[Allianz Riviera]], [[Nice]]
+|attendance = 29,716<ref>{{UEFA match attendance|2037791|Nice vs. Basel|date=20 April 2023|access-date=20 April 2023}}</ref>
+|referee    = [[Serdar Gözübüyük]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037791/
+}}
+''Basel won 4–3 on aggregate.''
+
+==Semi-finals==
+<section begin=SF />
+The draw for the semi-finals was held on 17 March 2023, 14:00 [[Central European Time|CET]], after the quarter-final draw.<ref name="QF_SF_F_draw"/><section end=SF />
+
+===Summary===
+<section begin=SF />
+The first legs were played on 11 May, and the second legs were played on 18 May 2023.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[ACF Fiorentina|Fiorentina]]|ITA|4–3|[[FC Basel|Basel]]|SUI|1–2|3–1 (aet)
+|[[West Ham United F.C.|West Ham United]]|ENG|3–1|[[AZ Alkmaar|AZ]]|NED|2–1|1–0
+}}<section end=SF />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2023|5|11|df=y}}
+|time       = 21:00
+|team1      = [[ACF Fiorentina|Fiorentina]] {{fbaicon|ITA}}
+|score      = 1–2
+|team2      = {{fbaicon|SUI}} [[FC Basel|Basel]]
+|goals1     =
+*[[Arthur Cabral|Cabral]] {{goal|25}}
+|goals2     =
+*[[Andy Diouf|Diouf]] {{goal|71}}
+*[[Zeki Amdouni|Amdouni]] {{goal|90+3}}
+|stadium    = [[Stadio Artemio Franchi]], [[Florence]]
+|attendance = 34,276<ref>{{UEFA match attendance|2037801|Fiorentina vs. Basel|date=11 May 2023|access-date=11 May 2023}}</ref>
+|referee    = [[François Letexier]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037801/
+}}
+{{Football box
+|date       = {{Start date|2023|5|18|df=y}}
+|time       = 21:00
+|team1      = Basel {{fbaicon|SUI}}
+|score      = 1–3
+|aet        = yes
+|team2      = {{fbaicon|ITA}} Fiorentina
+|goals1     =
+*[[Zeki Amdouni|Amdouni]] {{goal|55}}
+|goals2     =
+*[[Nicolás González (footballer, born 1998)|González]] {{goal|35||72}}
+*[[Antonín Barák|Barák]] {{goal|120+10}}
+|stadium    = [[St. Jakob-Park]], [[Basel]]
+|attendance = 36,000<ref>{{UEFA match attendance|2037803|Basel vs. Fiorentina|date=18 May 2023|access-date=18 May 2023}}</ref>
+|referee    = [[José María Sánchez Martínez]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037803/
+}}
+''Fiorentina won 4–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|5|11|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[West Ham United F.C.|West Ham United]] {{fbaicon|ENG}}
+|score      = 2–1
+|team2      = {{fbaicon|NED}} [[AZ Alkmaar|AZ]]
+|goals1     =
+*[[Saïd Benrahma|Benrahma]] {{goal|67|pen.}}
+*[[Michail Antonio|Antonio]] {{goal|76}}
+|goals2     =
+*[[Tijjani Reijnders|Reijnders]] {{goal|41}}
+|stadium    = [[London Stadium]], [[London]]
+|attendance = 59,412<ref>{{UEFA match attendance|2037802|West Ham United vs. AZ|date=11 May 2023|access-date=11 May 2023}}</ref>
+|referee    = [[Halil Umut Meler]] ([[Turkish Football Federation|Turkey]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037802/
+}}
+{{Football box
+|date       = {{Start date|2023|5|18|df=y}}
+|time       = 21:00
+|team1      = AZ {{fbaicon|NED}}
+|score      = 0–1
+|team2      = {{fbaicon|ENG}} West Ham United
+|goals1     =
+|goals2     =
+*[[Pablo Fornals|Fornals]] {{goal|90+4}}
+|stadium    = [[AFAS Stadion]], [[Alkmaar]]
+|attendance = 19,000<ref>{{UEFA match attendance|2037804|AZ vs. West Ham United|date=18 May 2023|access-date=18 May 2023}}</ref>
+|referee    = [[Ivan Kružliak]] ([[Slovak Football Association|Slovakia]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2037804/
+}}
+''West Ham United won 3–1 on aggregate.''
+
+==Final==
+<section begin=F />
+{{main|2023 UEFA Europa Conference League final}}
+
+The final was played on 7 June 2023 at the [[Fortuna Arena]] in [[Prague]]. A draw was held on 17 March 2023, after the quarter-final and semi-final draws, to determine the "home" team for administrative purposes.<ref name="QF_SF_F_draw"/>
+{{:2023 UEFA Europa Conference League final}}<section end=F />
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{reflist}}
+
+==External links==
+*{{Official website|https://www.uefa.com/uefaeuropaconferenceleague/}}
+
+{{UEFA Europa Conference League phases}}
+{{2022–23 in European football (UEFA)}}
+
+{{DEFAULTSORT:Uefa Europa Conference League Knockout Phase 2022-23}}
+[[Category:2022–23 UEFA Europa Conference League|*3]]
+[[Category:February 2023 sports events in Europe]]
+[[Category:March 2023 sports events in Europe]]
+[[Category:April 2023 sports events in Europe]]
+[[Category:May 2023 sports events in Europe]]
+[[Category:June 2023 sports events in Europe]]
+[[Category:UEFA Conference League knockout phases|2022-23]]

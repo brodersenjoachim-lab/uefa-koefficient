@@ -1,0 +1,2264 @@
+{{Short description|European football tournament}}
+'''2022–23 UEFA Champions League qualifying''' was the preliminary phase of the [[2022–23 UEFA Champions League]], prior to the competition proper. Qualification consisted of the qualifying phase (preliminary and first to third rounds) and the play-off round. It began on 21 June and ended on 24 August 2022.<ref name="schedule">{{cite magazine |url=https://editorial.uefa.com/resources/026b-12cc960662f6-a33fcea5d68a-1000/20210719_circular_2021_51_en.zip |title=International match calendar and access list for 2022/23 |magazine=UEFA Circular Letter |publisher=Union of European Football Associations |number=51/2021 |date=19 July 2021 |access-date=5 November 2021}}</ref>
+
+A total of 52 teams competed in the qualifying system of the 2022–23 UEFA Champions League, with 42 teams in Champions Path and 10 teams in League Path. The six winners in the play-off round (four from Champions Path, two from League Path) advanced to the [[2022–23 UEFA Champions League group stage|group stage]], to join the 26 teams that enter in the group stage.<ref name="regulations">{{cite web |url=https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2022/23-Online |title=Regulations of the UEFA Champions League, 2022/23 Season |website=[[UEFA]] |publisher=Union of European Football Associations |year=2022 |access-date=30 April 2021}}</ref>
+
+Times are [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]]), as listed by UEFA (local times, if different, are in parentheses).
+
+==Teams==
+===Champions Path===
+The Champions Path included all league champions which did not qualify directly for the group stage, and consisted of the following rounds:
+*'''Preliminary round (4 teams playing one-legged semi-finals and final)''': 4 teams which entered in this round.
+*'''First qualifying round (30 teams)''': 29 teams which entered in this round, and 1 winner of the preliminary round.
+*'''Second qualifying round (20 teams)''': 5 teams which entered in this round, and 15 winners of the first qualifying round.
+*'''Third qualifying round (12 teams)''': 2 teams which entered in this round, and 10 winners of the second qualifying round.
+*'''Play-off round (8 teams)''': 2 teams which entered in this round, and 6 winners of the third qualifying round.
+
+All teams eliminated from the Champions Path entered either the [[2022–23 UEFA Europa League|Europa League]] or the [[2022–23 UEFA Europa Conference League|Europa Conference League]]:
+*The 3 losers of the preliminary round and 13 losers of the first qualifying round entered the [[2022–23 UEFA Europa Conference League qualifying phase and play-off round#Second qualifying round|Europa Conference League Champions Path second qualifying round]].
+*The 2 drawn losers of the first qualifying round entered the [[2022–23 UEFA Europa Conference League qualifying phase and play-off round#Third qualifying round|Europa Conference League Champions Path third qualifying round]].
+*The 10 losers of the second qualifying round entered the [[2022–23 UEFA Europa League qualifying phase and play-off round#Third Qualifying round|Europa League Champions Path third qualifying round]]
+*The 6 losers of the third qualifying round entered the [[2022–23 UEFA Europa League qualifying phase and play-off round#Play-off round|Europa League play-off round]].
+*The 4 losers of the play-off round entered the [[2022–23 UEFA Europa League group stage|Europa League group stage]].
+
+Below are the participating teams of the Champions Path (with their [[UEFA coefficient#Men's Club coefficient|2022 UEFA club coefficients]]),<ref name="club coefficients">{{cite web |url=https://www.uefa.com/nationalassociations/uefarankings/club/#/yr/2022 |title=Club coefficients |website=[[UEFA]] |publisher=Union of European Football Associations |date=26 May 2022 |access-date=26 May 2022}}</ref> grouped by their starting rounds.
+
+{| class="wikitable"
+|-
+!Key to colours
+|-bgcolor=#BBF3BB
+|Winners of play-off round advance to '''[[2022–23 UEFA Champions League group stage|group stage]]'''
+|-bgcolor=#BBF3FF
+|Losers of play-off round entered '''[[2022–23 UEFA Europa League group stage|Europa League group stage]]'''
+|-bgcolor=#FFBBFF
+|Losers of third qualifying round entered '''[[2022–23 UEFA Europa League qualifying phase and play-off round#Play-off round|Europa League play-off round]]'''
+|-bgcolor=#FFFFBB
+|Losers of second qualifying round entered '''[[2022–23 UEFA Europa League qualifying phase and play-off round#Third Qualifying round|Europa League third qualifying round]]'''
+|-bgcolor=#DDDDDD
+|Drawn losers of the first qualifying round entered '''[[2022–23 UEFA Europa Conference League qualifying phase and play-off round#Third qualifying round|Europa Conference League third qualifying round]]'''
+|-bgcolor=#BBBBBB
+|Losers of the preliminary round and first qualifying round entered '''[[2022–23 UEFA Europa Conference League qualifying phase and play-off round#Second qualifying round|Europa Conference League second qualifying round]]'''
+|}
+{|
+|-valign=top
+|
+{| class="wikitable"
+|+[[#Play-off round|Play-off round]]
+|-
+!width=200|Team
+!width=50|{{Tooltip|Coeff.|UEFA Club Coefficient}}<ref name="club coefficients"/>
+|-bgcolor=#BBF3BB
+|{{fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]]
+|align=right|40.500
+|-bgcolor=#BBF3FF
+|{{fbaicon|TUR}} [[Trabzonspor]]
+|align=right|5.500
+|}
+{| class="wikitable"
+|+[[#Third qualifying round|Third qualifying round]]
+|-
+!width=200|Team
+!width=50|{{Tooltip|Coeff.|UEFA Club Coefficient}}<ref name="club coefficients"/>
+|-bgcolor=#BBF3FF
+|{{fbaicon|SRB}} [[Red Star Belgrade]]
+|align=right|46.000
+|-bgcolor=#FFBBFF
+|{{fbaicon|CYP}} [[Apollon Limassol FC|Apollon Limassol]]
+|align=right|14.000
+|}
+{| class="wikitable"
+|+[[#Second qualifying round|Second qualifying round]]
+|-
+!width=200|Team
+!width=50|{{Tooltip|Coeff.|UEFA Club Coefficient}}<ref name="club coefficients"/>
+|-bgcolor=#BBF3BB
+|{{fbaicon|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]]
+|align=right|49.500
+|-bgcolor=#FFFFBB
+|{{fbaicon|GRE}} [[Olympiacos F.C.|Olympiacos]]
+|align=right|41.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|CZE}} [[FC Viktoria Plzeň|Viktoria Plzeň]]
+|align=right|31.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|ISR}} [[Maccabi Haifa F.C.|Maccabi Haifa]]
+|align=right|7.000
+|-bgcolor=#FFFFBB
+|{{fbaicon|SUI}} [[FC Zürich|Zürich]]
+|align=right|7.000
+|}
+|
+{| class="wikitable"
+|+[[#First qualifying round|First qualifying round]]
+|-
+!width=200|Team
+!width=50|{{Tooltip|Coeff.|UEFA Club Coefficient}}<ref name="club coefficients"/>
+|-bgcolor=#BBF3FF
+|{{fbaicon|AZE}} [[Qarabağ FK|Qarabağ]]
+|align=right|25.000
+|-bgcolor=#FFFFBB
+|{{fbaicon|SWE}} [[Malmö FF]]
+|align=right|23.500
+|-bgcolor=#FFBBFF
+|{{fbaicon|BUL}} [[PFC Ludogorets Razgrad|Ludogorets Razgrad]]
+|align=right|23.000
+|-bgcolor=#FFBBFF
+|{{fbaicon|MDA}} [[FC Sheriff Tiraspol|Sheriff Tiraspol]]
+|align=right|22.500
+|-bgcolor=#BBBBBB
+|{{fbaicon|ROU}} [[CFR Cluj]]
+|align=right|19.500
+|-bgcolor=#BBF3FF
+|{{fbaicon|NOR}} [[FK Bodø/Glimt|Bodø/Glimt]]
+|align=right|17.000
+|-bgcolor=#FFBBFF
+|{{fbaicon|HUN}} [[Ferencvárosi TC|Ferencváros]]
+|align=right|15.500
+|-bgcolor=#FFFFBB
+|{{fbaicon|SVN}} [[NK Maribor|Maribor]]
+|align=right|14.000
+|-bgcolor=#FFFFBB
+|{{fbaicon|SVK}} [[ŠK Slovan Bratislava|Slovan Bratislava]]
+|align=right|13.000
+|-bgcolor=#FFFFBB
+|{{fbaicon|FIN}} [[Helsingin Jalkapalloklubi|HJK]]
+|align=right|8.500
+|-bgcolor=#BBBBBB
+|{{fbaicon|WAL}} [[The New Saints F.C.|The New Saints]]
+|align=right|8.500
+|-bgcolor=#FFFFBB
+|{{fbaicon|LUX}} [[F91 Dudelange]]
+|align=right|8.500
+|-bgcolor=#FFBBFF
+|{{fbaicon|LTU}} [[FK Žalgiris|Žalgiris]]
+|align=right|8.000
+|-bgcolor=#BBBBBB
+|{{fbaicon|GIB}} [[Lincoln Red Imps F.C.|Lincoln Red Imps]]
+|align=right|7.250
+|-bgcolor=#FFFFBB
+|{{fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]]
+|align=right|7.000
+|-bgcolor=#FFFFBB
+|{{fbaicon|NIR}} [[Linfield F.C.|Linfield]]
+|align=right|7.000
+|-bgcolor=#BBBBBB
+|{{fbaicon|BIH}} [[HŠK Zrinjski Mostar|Zrinjski Mostar]]
+|align=right|7.000
+|-bgcolor=#DDDDDD
+|{{fbaicon|BLR}} [[FC Shakhtyor Soligorsk|Shakhtyor Soligorsk]]
+|align=right|6.250
+|-bgcolor=#BBBBBB
+|{{fbaicon|MNE}} [[FK Sutjeska Nikšić|Sutjeska]]
+|align=right|6.250
+|-bgcolor=#BBBBBB
+|{{fbaicon|FRO}} [[Klaksvíkar Ítróttarfelag|KÍ]]
+|align=right|6.250
+|-bgcolor=#BBBBBB
+|{{fbaicon|POL}} [[Lech Poznań]]
+|align=right|6.000
+|-bgcolor=#BBBBBB
+|{{fbaicon|MLT}} [[Hibernians F.C.|Hibernians]]
+|align=right|5.500
+|-bgcolor=#BBBBBB
+|{{fbaicon|KAZ}} [[FC Tobol|Tobol]]
+|align=right|4.500
+|-bgcolor=#FFFFBB
+|{{fbaicon|MKD}} [[KF Shkupi|Shkupi]]
+|align=right|4.500
+|-bgcolor=#FFBBFF
+|{{fbaicon|ARM}} [[FC Pyunik|Pyunik]]
+|align=right|4.250
+|-bgcolor=#DDDDDD
+|{{fbaicon|LVA}} [[FK RFS|RFS]]
+|align=right|4.000
+|-bgcolor=#BBBBBB
+|{{fbaicon|GEO}} [[FC Dinamo Batumi|Dinamo Batumi]]
+|align=right|3.250
+|-bgcolor=#BBBBBB
+|{{fbaicon|ALB}} [[KF Tirana|Tirana]]
+|align=right|2.750
+|-bgcolor=#BBBBBB
+|{{fbaicon|KOS}} [[FC Ballkani|Ballkani]]
+|align=right|1.633
+|}
+|
+{| class="wikitable"
+|+[[#Preliminary round|Preliminary round]]
+|-
+!width=200|Team
+!width=50|{{Tooltip|Coeff.|UEFA Club Coefficient}}<ref name="club coefficients"/>
+|-bgcolor=#BBBBBB
+|{{fbaicon|EST}} [[FCI Levadia Tallinn|FCI Levadia]]
+|align=right|4.750
+|-bgcolor=#BBBBBB
+|{{fbaicon|SMR}} [[SP La Fiorita|La Fiorita]]
+|align=right|4.000
+|-bgcolor=#BBBBBB
+|{{fbaicon|AND}} [[Inter Club d'Escaldes]]
+|align=right|3.000
+|-bgcolor=#BBBBBB
+|{{fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]
+|align=right|1.075
+|}
+|}
+
+===League Path===
+The League Path included all league non-champions which did not qualify directly for the group stage, and consisted of the following rounds:{{Cref2|Note}}
+*'''Second qualifying round (4 teams)''': 4 teams which entered in this round.
+*'''Third qualifying round (8 teams)''': 6 teams which entered in this round, and 2 winners of the second qualifying round.
+*'''Play-off round (4 teams)''': 4 winners of the third qualifying round.
+
+All teams eliminated from the League Path entered the [[2022–23 UEFA Europa League|Europa League]]:
+*The 2 losers of the second qualifying round entered the [[2022–23 UEFA Europa League qualifying phase and play-off round#Third Qualifying round|Main Path third qualifying round]].
+*The 4 losers of the third qualifying round and the 2 losers of the play-off round entered the [[2022–23 UEFA Europa League group stage|group stage]].
+
+Below are the participating teams of the League Path (with their 2022 [[UEFA coefficient#Men's Club coefficient|UEFA club coefficients]]),<ref name="club coefficients"/> grouped by their starting rounds.
+
+{| class="wikitable"
+|-
+!Key to colours
+|-bgcolor=#BBF3BB
+|Winners of play-off round advance to '''[[2022–23 UEFA Champions League group stage|group stage]]'''
+|-bgcolor=#BBF3FF
+|Losers of play-off round entered '''[[2022–23 UEFA Europa League group stage|Europa League group stage]]'''
+|-bgcolor=#FFBBFF
+|Losers of third qualifying round entered '''[[2022–23 UEFA Europa League group stage|Europa League group stage]]'''
+|-bgcolor=#FFFFBB
+|Losers of second qualifying round entered '''[[2022–23 UEFA Europa League qualifying phase and play-off round#Third Qualifying round|Europa League third qualifying round]]'''
+|}
+{|
+|-valign=top
+|
+{| class="wikitable"
+|+[[#Third qualifying round|Third qualifying round]]
+|-
+!width=200|Team
+!width=50|{{Tooltip|Coeff.|UEFA Club Coefficient}}<ref name="club coefficients"/>
+|-bgcolor=#BBF3BB
+|{{fbaicon|POR}} [[S.L. Benfica|Benfica]]
+|align=right|61.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|SCO}} [[Rangers F.C.|Rangers]]
+|align=right|50.250
+|-bgcolor=#BBF3FF
+|{{fbaicon|NED}} [[PSV Eindhoven]]
+|align=right|33.000
+|-bgcolor=#FFBBFF
+|{{fbaicon|FRA}} [[AS Monaco FC|Monaco]]
+|align=right|26.000
+|-bgcolor=#FFBBFF
+|{{fbaicon|AUT}} [[SK Sturm Graz|Sturm Graz]]
+|align=right|7.770
+|-bgcolor=#FFBBFF
+|{{fbaicon|BEL}} [[Royale Union Saint-Gilloise|Union Saint-Gilloise]]
+|align=right|6.120
+|}
+|
+{| class="wikitable"
+|+[[#Second qualifying round|Second qualifying round]]
+|-
+!width=200|Team
+!width=50|{{Tooltip|Coeff.|UEFA Club Coefficient}}<ref name="club coefficients"/>
+|-bgcolor=#BBF3FF
+|{{fbaicon|UKR}} [[FC Dynamo Kyiv|Dynamo Kyiv]]
+|align=right|44.000
+|-bgcolor=#FFBBFF
+|{{fbaicon|DEN}} [[FC Midtjylland|Midtjylland]]
+|align=right|19.000
+|-bgcolor=#FFFFBB
+|{{fbaicon|TUR}} [[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|align=right|14.500
+|-bgcolor=#FFFFBB
+|{{fbaicon|CYP}} [[AEK Larnaca FC|AEK Larnaca]]
+|align=right|7.500
+|}
+|}
+
+==Format==
+Each tie, apart from the preliminary round, was played over [[Two-legged tie|two legs]], with each team playing one leg at home. The team that scored more goals on aggregate over the two legs advanced to the next round. If the aggregate score was level at the end of normal time of the second leg, [[Overtime (sports)#Association football|extra time]] was played, and if the same number of goals were scored by both teams during extra time, the tie was decided by a [[Penalty shoot-out (association football)|penalty shoot-out]].<ref>{{cite web |url=https://www.uefa.com/news-media/news/026a-1298aeb73a7a-5b64cb68d920-1000--abolition-of-the-away-goals-rule-in-all-uefa-club-competitions/ |title=Abolition of the away goals rule in all UEFA club competitions |website=[[UEFA]] |publisher=Union of European Football Associations |date=24 June 2021}}</ref>
+
+In the preliminary round, the semi-finals and final were played as a single match hosted by one of the participating teams. If the score was level at the end of normal time, extra time was played, and if the same number of goals were scored by both teams during extra time, the tie was decided by a penalty shoot-out.
+
+The 2022–23 season saw the [[video assistant referee]] (VAR) used for the first time during the qualification phase following its introduction in the third qualifying round.<ref>{{cite news |url=https://www.uefa.com/uefachampionsleague/news/0277-15bd55398d5d-5781e609df94-1000--var-for-third-qualifying-round/ |title=VAR to be used in UEFA Champions League third qualifying round |website=[[UEFA]] |publisher=Union of European Football Associations |date=29 July 2022|access-date=2 August 2022}}</ref>
+
+In the draws for each round, teams were seeded based on their [[UEFA coefficient#Men's Club coefficient|UEFA club coefficients]] at the beginning of the season, with the teams divided into seeded and unseeded pots containing the same number of teams. A seeded team was drawn against an unseeded team, with the order of legs (or the administrative "home" team in the preliminary round matches) in each tie decided by draw. As the identity of the winners of the previous round was not known at the time of the draws, the seeding was carried out under the assumption that the team with the higher coefficient of an undecided tie advanced to this round, which means if the team with the lower coefficient was to advance, it simply took the seeding of its opponent. Prior to the draws, UEFA formed "groups" in accordance with the principles set by the Club Competitions Committee, but they were purely for convenience of the draw and did not resemble any real groupings in the sense of the competition. Teams from associations with political conflicts as decided by UEFA should not be drawn into the same tie. After the draws, the order of legs of a tie could be reversed by UEFA due to scheduling or venue conflicts.
+
+==Schedule==
+The schedule of the competition was as follows (all draws were held at the UEFA headquarters in Nyon, Switzerland).<ref name="schedule"/>
+
+{| class="wikitable" style="text-align:center"
+|+Schedule for the qualifying phase of the 2022–23 UEFA Champions League
+|-
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|Preliminary round
+|7 June 2022
+|21 June 2022 (semi-finals)
+|24 June 2022 (final)
+|-
+|First qualifying round
+|14 June 2022
+|5–6 July 2022
+|12–13 July 2022
+|-
+|Second qualifying round
+|15 June 2022
+|19–20 July 2022
+|26–27 July 2022
+|-
+|Third qualifying round
+|18 July 2022
+|2–3 August 2022
+|9 August 2022
+|-
+|Play-offs
+|2 August 2022
+|16–17 August 2022
+|23–24 August 2022
+|}
+
+==Preliminary round==
+The preliminary round consisted of two semi-finals on 21 June 2022 and the final on 24 June 2022. The draw for the preliminary round was held on 7 June 2022.
+
+===Seeding===
+<section begin=PR />
+A total of four teams played in the preliminary round. Seeding of teams was based on their 2022 [[UEFA coefficient#Men's Club coefficient|UEFA club coefficients]],<ref name="club coefficients"/> with two seeded teams and two unseeded teams in the semi-final round. The matches took place at [[Víkingsvöllur]] in [[Reykjavík]], Iceland so the first team drawn in each tie in the semi-final round, and also the final round (between the two winners of the semi-finals, whose identity was not known at the time of draw), would be the "home" team for administrative purposes. <section end=PR />
+
+{| class="wikitable" style="font-size:80%"
+|-
+!width=50%|Seeded
+!width=50%|Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|EST}} [[FCI Levadia Tallinn|FCI Levadia]]
+*{{fbaicon|SMR}} [[SP La Fiorita|La Fiorita]]
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|AND}} [[Inter Club d'Escaldes]]
+*{{fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]
+}}
+|}
+
+===Bracket===
+{{4TeamBracket-Info
+<!--Bracket settings-->
+|paramstyle=numbered
+|score-width=40
+|nowrap=y
+|boldwinner=y
+<!--Headings-->
+|RD1=[[#Semi-final round|Semi-final round]]
+|RD2=[[#Final round|Final round]]
+<!--Semi-final round-->
+|21 June – [[Víkingsvöllur|Reykjavík]]|{{fbaicon|SMR}} [[SP La Fiorita|La Fiorita]]|1|{{fbaicon|AND}} [[Inter Club d'Escaldes]]|2
+|21 June – [[Víkingsvöllur|Reykjavík]]|{{fbaicon|EST}} [[FCI Levadia Tallinn|FCI Levadia]]|1|{{fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]|6
+<!--Final round-->
+|24 June – [[Víkingsvöllur|Reykjavík]]|{{fbaicon|AND}} [[Inter Club d'Escaldes]]|0|{{fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]|1
+}}
+
+===Summary===
+The preliminary round matches consisted of two semi-finals on 21 June 2022 and the final on 24 June 2022.
+
+<section begin=PR />The winner of the preliminary round final advanced to the first qualifying round. The losers of the semi-finals and final were transferred to the [[2022–23 UEFA Europa Conference League qualifying phase and play-off round#Second qualifying round|Europa Conference League Champions Path second qualifying round]].
+
+{{#invoke:Sports series|main|legs=0|generate_links=y
+|heading1=Semi-final round
+|[[FCI Levadia Tallinn|FCI Levadia]]|EST|1–6|[[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]|ISL
+|[[SP La Fiorita|La Fiorita]]|SMR|1–2|[[Inter Club d'Escaldes]]|AND
+|heading3=Final round
+|[[Inter Club d'Escaldes]]|AND|0–1|[[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]|ISL
+}}<section end=PR />
+
+===Semi-final round===
+{{Football box
+|date       = {{Start date|2022|6|21|df=y}}
+|time       = 21:30 {{small|(19:30 [[UTC+00:00|UTC+0]])}}
+|team1      = [[FCI Levadia Tallinn|FCI Levadia]] {{fbaicon|EST}}
+|score      = 1–6
+|team2      = {{fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]
+|goals1     =
+*[[Zakaria Beglarishvili|Beglarishvili]] {{goal|5|pen.}}
+|goals2     =
+*[[Kyle McLagan|McLagan]] {{goal|10}}
+*[[Kristall Máni Ingason|K. Ingason]] {{goal|27}}
+*[[Halldór Smári Sigurðsson|Sigurðsson]] {{goal|45+1}}
+*[[Nikolaj Hansen (footballer, born 1993)|Hansen]] {{goal|49}}
+*[[Helgi Gudjónsson|Gudjónsson]] {{goal|71}}
+*[[Júlíus Magnússon|Magnússon]] {{goal|77}}
+|stadium    = [[Víkingsvöllur]], [[Reykjavík]]
+|attendance = 725<ref>{{UEFA match attendance|2034941|FCI Levadia vs. Víkingur Reykjavík|date=21 June 2022|access-date=21 June 2022}}</ref>
+|referee    = [[Tomasz Musiał]] ([[Polish Football Association|Poland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034941/ |title=Levadia-Víkingur Reykjavík |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+----
+{{Football box
+|date       = {{Start date|2022|6|21|df=y}}
+|time       = 15:00 {{small|(13:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[SP La Fiorita|La Fiorita]] {{fbaicon|SMR}}
+|score      = 1–2
+|team2      = {{fbaicon|AND}} [[Inter Club d'Escaldes]]
+|goals1     =
+*[[Danilo Rinaldi|Rinaldi]] {{goal|45+2}}
+|goals2     =
+*[[Genis Soldevila|Soldevila]] {{goal|55||66}}
+|stadium    = [[Víkingsvöllur]], [[Reykjavík]]
+|attendance = 39<ref>{{UEFA match attendance|2034942|La Fiorita vs. Inter Club d'Escaldes|date=21 June 2022|access-date=21 June 2022}}</ref>
+|referee    = [[Rohit Saggi]] ([[Norwegian Football Federation|Norway]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034942/ |title=La Fiorita-Inter Escaldes |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+
+===Final round===
+{{Football box
+|date       = {{Start date|2022|6|24|df=y}}
+|time       = 21:30 {{small|(19:30 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Inter Club d'Escaldes]] {{fbaicon|AND}}
+|score      = 0–1
+|team2      = {{fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]
+|goals1     =
+|goals2     =
+*[[Kristall Máni Ingason|K. Ingason]] {{goal|68}}
+|stadium    = [[Víkingsvöllur]], [[Reykjavík]]
+|attendance = 925<ref>{{UEFA match attendance|2034943|Inter Club d'Escaldes vs. Víkingur Reykjavík|date=24 June 2022|access-date=24 June 2022}}</ref>
+|referee    = [[Urs Schnyder]] ([[Swiss Football Association|Switzerland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034943/ |title=Inter Escaldes-Víkingur Reykjavík |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+
+==First qualifying round==
+<section begin=Q1 />
+The draw for the first qualifying round was held on 14 June 2022.<ref>{{Cite web |last=UEFA.com |date=2022-06-14 |title=UEFA Champions League first qualifying round draw |url=https://www.uefa.com/uefachampionsleague/news/0276-154cc25545c1-6471a679f56f-1000--first-qualifying-round-draw-results/ |access-date=2022-06-14 |website=[[UEFA]] |language=en}}</ref> <section end=Q1 />
+
+===Seeding===
+A total of 30 teams played in the first qualifying round: 29 teams which enter in this round, and 1 winner of the preliminary round. Seeding of teams was based on their [[UEFA coefficient#Men's Club coefficient|2022 UEFA club coefficients]].<ref name="club coefficients"/> For the winner of the preliminary round, whose identity was not known at the time of draw, the club coefficient of the highest-ranked remaining team was used. Prior to the draw, UEFA formed three groups of five seeded teams and five unseeded teams in accordance with the principles set by the Club Competitions Committee. The first team drawn in each tie would be the home team of the first leg.
+
+{| class="wikitable" style="font-size:80%"
+|-
+!colspan="2"|Group 1
+!colspan="2"|Group 2
+!colspan="2"|Group 3
+|-
+!width=16.7%|Seeded
+!width=16.7%|Unseeded
+!width=16.7%|Seeded
+!width=16.7%|Unseeded
+!width=16.6%|Seeded
+!width=16.6%|Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|BUL}} [[PFC Ludogorets Razgrad|Ludogorets Razgrad]]
+*{{fbaicon|ROU}} [[CFR Cluj]]
+*{{fbaicon|HUN}} [[Ferencvárosi TC|Ferencváros]]
+*{{fbaicon|SVN}} [[NK Maribor|Maribor]]
+*{{fbaicon|LUX}} [[F91 Dudelange]]
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|MNE}} [[FK Sutjeska Nikšić|Sutjeska]]
+*{{fbaicon|BLR}} [[FC Shakhtyor Soligorsk|Shakhtyor Soligorsk]]
+*{{fbaicon|KAZ}} [[FC Tobol|Tobol]]
+*{{fbaicon|ARM}} [[FC Pyunik|Pyunik]]
+*{{fbaicon|ALB}} [[KF Tirana|Tirana]]
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|SWE}} [[Malmö FF]]
+*{{fbaicon|NOR}} [[FK Bodø/Glimt|Bodø/Glimt]]
+*{{fbaicon|FIN}} [[Helsingin Jalkapalloklubi|HJK]]
+*{{fbaicon|WAL}} [[The New Saints F.C.|The New Saints]]
+*{{fbaicon|LTU}} [[FK Žalgiris|Žalgiris]]
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|NIR}} [[Linfield F.C.|Linfield]]
+*{{fbaicon|FRO}} [[Klaksvíkar Ítróttarfelag|KÍ]]
+*{{fbaicon|ISL}} ''[[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]''{{Cref2|†|group=Q1}}
+*{{fbaicon|KOS}} [[FC Ballkani|Ballkani]]
+*{{fbaicon|LVA}} [[FK RFS|RFS]]
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|AZE}} [[Qarabağ FK|Qarabağ]]
+*{{fbaicon|MDA}} [[FC Sheriff Tiraspol|Sheriff Tiraspol]]
+*{{fbaicon|SVK}} [[ŠK Slovan Bratislava|Slovan Bratislava]]
+*{{fbaicon|GIB}} [[Lincoln Red Imps F.C.|Lincoln Red Imps]]
+*{{fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]]
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|BIH}} [[HŠK Zrinjski Mostar|Zrinjski Mostar]]
+*{{fbaicon|POL}} [[Lech Poznań]]
+*{{fbaicon|MLT}} [[Hibernians F.C.|Hibernians]]
+*{{fbaicon|MKD}} [[KF Shkupi|Shkupi]]
+*{{fbaicon|GEO}} [[FC Dinamo Batumi|Dinamo Batumi]]
+}}
+|}
+;Notes
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|†|n=0|group=Q1|<sup>†</sup> Winner of the preliminary round, whose identity was not known at the time of draw. Teams in ''italics'' defeated a team with a higher coefficient, thus effectively taking the coefficient of their opponent in the draw.}}
+{{Cnote2 End}}
+
+===Summary===
+<section begin=Q1 />The first legs were played on 5 and 6 July, and the second legs were played on 12 and 13 July 2022.
+
+The winners of the ties advanced to the Champions Path second qualifying round. The losers were transferred to the [[2022–23 UEFA Europa Conference League qualifying phase and play-off round#Second qualifying round|Europa Conference League Champions Path second qualifying round]].
+
+{{#invoke:Sports series|main|generate_links=y
+|[[FC Pyunik|Pyunik]]|ARM|2–2 (4–3 p)|[[CFR Cluj]]|ROU|0–0|2–2 (aet)
+|[[NK Maribor|Maribor]]|SVN|2–0|[[FC Shakhtyor Soligorsk|Shakhtyor Soligorsk]]|BLR|0–0|2–0
+|[[PFC Ludogorets Razgrad|Ludogorets Razgrad]]|BUL|3–0|[[FK Sutjeska Nikšić|Sutjeska]]|MNE|2–0|1–0
+|[[F91 Dudelange]]|LUX|3–1|[[KF Tirana|Tirana]]|ALB|1–0|2–1
+|[[FC Tobol|Tobol]]|KAZ|1–5|[[Ferencvárosi TC|Ferencváros]]|HUN|0–0|1–5
+|[[Malmö FF]]|SWE|6–5|[[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]|ISL|3–2|3–3
+|[[FC Ballkani|Ballkani]]|KOS|1–2|[[FK Žalgiris|Žalgiris]]|LTU|1–1|0–1 (aet)
+|[[Helsingin Jalkapalloklubi|HJK]]|FIN|2–2 (5–4 p)|[[FK RFS|RFS]]|LVA|1–0|1–2 (aet)
+|[[FK Bodø/Glimt|Bodø/Glimt]]|NOR|4–3|[[Klaksvíkar Ítróttarfelag|KÍ]]|FRO|3–0|1–3
+|[[The New Saints F.C.|The New Saints]]|WAL|1–2|[[Linfield F.C.|Linfield]]|NIR|1–0|0–2 (aet)
+|[[Shamrock Rovers F.C.|Shamrock Rovers]]|IRL|3–0|[[Hibernians F.C.|Hibernians]]|MLT|3–0|0–0
+|[[Lech Poznań]]|POL|2–5|[[Qarabağ FK|Qarabağ]]|AZE|1–0|1–5
+|[[KF Shkupi|Shkupi]]|MKD|3–2|[[Lincoln Red Imps F.C.|Lincoln Red Imps]]|GIB|3–0|0–2
+|[[HŠK Zrinjski Mostar|Zrinjski Mostar]]|BIH|0–1|[[FC Sheriff Tiraspol|Sheriff Tiraspol]]|MDA|0–0|0–1
+|[[ŠK Slovan Bratislava|Slovan Bratislava]]|SVK|2–1|[[FC Dinamo Batumi|Dinamo Batumi]]|GEO|0–0|2–1 (aet)
+
+|note_agg_2=Losers drawn to receive a bye to the [[2022–23 UEFA Europa Conference League qualifying phase and play-off round#Third qualifying round|Europa Conference League third qualifying round]].
+|note_agg_8=agg_2
+}}<section end=Q1 />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2022|7|5|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+04:00|UTC+4]])}}
+|team1      = [[FC Pyunik|Pyunik]] {{fbaicon|ARM}}
+|score      = 0–0
+|team2      = {{fbaicon|ROU}} [[CFR Cluj]]
+|goals1     =
+|goals2     =
+|stadium    = [[Vazgen Sargsyan Republican Stadium]], [[Yerevan]]
+|attendance = 8,000<ref>{{UEFA match attendance|2034946|Pyunik vs. CFR Cluj|date=5 July 2022|access-date=5 July 2022}}</ref>
+|referee    = [[Bastian Dankert]] ([[German Football Association|Germany]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034946/ |title=Pyunik-CFR Cluj |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|13|df=y}}
+|time       = 20:30 {{small|(21:30 [[UTC+03:00|UTC+3]])}}
+|team1      = CFR Cluj {{fbaicon|ROU}}
+|score      = 2–2
+|aet        = yes
+|team2      = {{fbaicon|ARM}} Pyunik
+|goals1     =
+*[[Bismark Adjei-Boateng|Adjei-Boateng]] {{goal|6}}
+*[[Claudiu Petrila|Petrila]] {{goal|94}}
+|goals2     =
+*[[Zoran Gajić (footballer)|Gajić]] {{goal|89||119}}
+|stadium    = [[Stadionul Dr. Constantin Rădulescu]], [[Cluj-Napoca|Cluj]]
+|attendance = 7,017<ref>{{UEFA match attendance|2034961|CFR Cluj vs. Pyunik|date=13 July 2022|access-date=13 July 2022}}</ref>
+|referee    = [[Michael Fabbri (referee)|Michael Fabbri]] ([[Italian Football Federation|Italy]])
+|penalties1 =
+*[[Marko Dugandžić|Dugandžić]] {{pengoal}}
+*[[Claudiu Petrila|Petrila]] {{penmiss}}
+*[[Andrei Burcă|Burcă]] {{pengoal}}
+*[[Karlo Muhar|Muhar]] {{pengoal}}
+*[[Camora (footballer)|Camora]] {{penmiss}}
+|penaltyscore = 3–4
+|penalties2 =
+*{{pengoal}} [[Eugeniu Cociuc|Cociuc]]
+*{{pengoal}} [[Artak Dashyan|Dashyan]]
+*{{pengoal}} [[Hovhannes Harutyunyan|Harutyunyan]]
+*{{pengoal}} [[Arthur Avagyan|Avagyan]]
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034961/ |title=CFR Cluj-Pyunik |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''2–2 on aggregate; Pyunik won 4–3 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2022|7|6|df=y}}
+|time       = 20:15
+|team1      = [[NK Maribor|Maribor]] {{fbaicon|SVN}}
+|score      = 0–0
+|team2      = {{fbaicon|BLR}} [[FC Shakhtyor Soligorsk|Shakhtyor Soligorsk]]
+|goals1     =
+|goals2     =
+|stadium    = [[Ljudski vrt]], [[Maribor]]
+|attendance = 6,450<ref>{{UEFA match attendance|2034947|Maribor vs. Shakhtyor Soligorsk|date=6 July 2022|access-date=6 July 2022}}</ref>
+|referee    = [[Anastasios Papapetrou]] ([[Hellenic Football Federation|Greece]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034947/ |title=Maribor-Shakhtyor |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|13|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Shakhtyor Soligorsk {{fbaicon|BLR}}
+|score      = 0–2
+|team2      = {{fbaicon|SVN}} Maribor
+|goals1     =
+|goals2     =
+*[[Roko Baturina|Baturina]] {{goal|12||56}}
+|stadium    = [[New Sakarya Stadium]], [[Adapazarı]], Turkey{{refn|group=note|name=Belarus|Due to the country's involvement in the [[2022 Russian invasion of Ukraine|Russian invasion of Ukraine]], Belarusian teams were required to play their home matches at neutral venues and [[Behind closed doors (sport)|behind closed doors]] until further notice.<ref>{{cite news |url=https://www.uefa.com/news-media/news/0273-1493944bb9c8-f5773a44dabd-1000/ |title=Belarus teams to play on neutral ground in UEFA competitions |work=[[UEFA]] |publisher=Union of European Football Associations |date=3 March 2022 |access-date=3 March 2022}}</ref>}}
+|attendance = 0<ref>{{UEFA match attendance|2034962|Shakhtyor Soligorsk vs. Maribor|date=13 July 2022|access-date=13 July 2022}}</ref>{{refn|group=note|name=Belarus}}
+|referee    = [[Enea Jorgji]] ([[Albanian Football Association|Albania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034962/ |title=Shakhtyor-Maribor |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Maribor won 2–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|7|5|df=y}}
+|time       = 19:45 {{small|(20:45 [[UTC+03:00|UTC+3]])}}
+|team1      = [[PFC Ludogorets Razgrad|Ludogorets Razgrad]] {{fbaicon|BUL}}
+|score      = 2–0
+|team2      = {{fbaicon|MNE}} [[FK Sutjeska Nikšić|Sutjeska]]
+|goals1     =
+*[[Alex Santana|Santana]] {{goal|74}}
+*[[Matías Tissera|Tissera]] {{goal|90+1}}
+|goals2     =
+|stadium    = [[Huvepharma Arena|Ludogorets Arena]], [[Razgrad]]
+|attendance = 3,963<ref>{{UEFA match attendance|2034948|Ludogorets Razgrad vs. Sutjeska Nikšić|date=5 July 2022|access-date=5 July 2022}}</ref>
+|referee    = [[Vítor Ferreira (referee)|Vítor Ferreira]] ([[Portuguese Football Federation|Portugal]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034948/ |title=Ludogorets-Sutjeska |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|12|df=y}}
+|time       = 21:00
+|team1      = Sutjeska {{fbaicon|MNE}}
+|score      = 0–1
+|team2      = {{fbaicon|BUL}} Ludogorets Razgrad
+|goals1     =
+|goals2     =
+*[[Pieros Sotiriou|Sotiriou]] {{goal|53}}
+|stadium    = [[DG Arena]], [[Podgorica]]{{refn|group=note|name=Sutjeska Nikšić|Sutjeska Nikšić played their home match at the DG Arena in Podgorica, instead of their regular stadium, the [[Gradski stadion (Nikšić)|Gradski stadion]], in [[Nikšić]], which did not meet UEFA requirements.}}
+|attendance = 1,000<ref>{{UEFA match attendance|2034963|Sutjeska Nikšić vs. Ludogorets Razgrad|date=12 July 2022|access-date=12 July 2022}}</ref>
+|referee    = [[Gergő Bogár]] ([[Hungarian Football Federation|Hungary]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034963/ |title=Sutjeska-Ludogorets |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Ludogorets Razgrad won 3–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|7|6|df=y}}
+|time       = 19:30
+|team1      = [[F91 Dudelange]] {{fbaicon|LUX}}
+|score      = 1–0
+|team2      = {{fbaicon|ALB}} [[KF Tirana|Tirana]]
+|goals1     =
+*[[Mohcine Nader|Nader]] {{goal|71}}
+|goals2     =
+|stadium    = [[Stade Jos Nosbaum]], [[Dudelange]]
+|attendance = 1,555<ref>{{UEFA match attendance|2034949|F91 Dudelange vs. Tirana|date=6 July 2022|access-date=6 July 2022}}</ref>
+|referee    = [[Rohit Saggi]] ([[Norwegian Football Federation|Norway]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034949/ |title=Diddeleng-Tirana |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|12|df=y}}
+|time       = 20:00
+|team1      = Tirana {{fbaicon|ALB}}
+|score      = 1–2
+|team2      = {{fbaicon|LUX}} F91 Dudelange
+|goals1     =
+*[[Redon Xhixha|Xhixha]] {{goal|78}}
+|goals2     =
+*[[Filip Bojić|Bojić]] {{goal|49}}
+*[[Dejvid Sinani|Sinani]] {{goal|61}}
+|stadium    = [[Arena Kombëtare]], [[Tirana]]{{refn|group=note|name=Tirana|Tirana played their home match at the Arena Kombëtare, instead of their regular stadium, the [[Selman Stërmasi Stadium]], which did not meet UEFA requirements.}}
+|attendance = 6,000<ref>{{UEFA match attendance|2034964|Tirana vs. F91 Dudelange|date=12 July 2022|access-date=12 July 2022}}</ref>
+|referee    = [[César Soto Grado]] ([[Royal Spanish Football Federation|Spain]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034964/ |title=Tirana-Diddeleng |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''F91 Dudelange won 3–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|7|6|df=y}}
+|time       = 16:00 {{small|(20:00 [[UTC+06:00|UTC+6]])}}
+|team1      = [[FC Tobol|Tobol]] {{fbaicon|KAZ}}
+|score      = 0–0
+|team2      = {{fbaicon|HUN}} [[Ferencvárosi TC|Ferencváros]]
+|goals1     =
+|goals2     =
+|stadium    = [[Kostanay Central Stadium|Central Stadium]], [[Kostanay]]
+|attendance = 8,420<ref>{{UEFA match attendance|2034950|Tobol vs. Ferencváros|date=6 July 2022|access-date=6 July 2022}}</ref>
+|referee    = [[Dario Bel]] ([[Croatian Football Federation|Croatia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034950/ |title=Tobol-Ferencváros |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|13|df=y}}
+|time       = 20:00
+|team1      = Ferencváros {{fbaicon|HUN}}
+|score      = 5–1
+|team2      = {{fbaicon|KAZ}} Tobol
+|goals1     =
+*[[Adama Traoré (footballer, born 5 June 1995)|Traoré]] {{goal|4||17}}
+*[[Aïssa Laïdouni|Laïdouni]] {{goal|21}}
+*[[Fortune Bassey|Bassey]] {{goal|74||90+1}}
+|goals2     =
+*[[Igor Sergeyev (Uzbekistani footballer)|Sergeyev]] {{goal|23}}
+|stadium    = [[Ferencváros Stadion]], [[Budapest]]
+|attendance = 17,347<ref>{{UEFA match attendance|2034965|Ferencváros vs. Tobol|date=13 July 2022|access-date=13 July 2022}}</ref>
+|referee    = [[Krzysztof Jakubik]] ([[Polish Football Association|Poland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034965/ |title=Ferencváros-Tobol |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Ferencváros won 5–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|7|5|df=y}}
+|time       = 19:00
+|team1      = [[Malmö FF]] {{fbaicon|SWE}}
+|score      = 3–2
+|team2      = {{fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]
+|goals1     =
+*[[Martin Olsson|Olsson]] {{goal|16}}
+*[[Ola Toivonen|Toivonen]] {{goal|42}}
+*[[Veljko Birmančević|Birmančević]] {{goal|84}}
+|goals2     =
+*[[Kristall Máni Ingason|K. Ingason]] {{goal|38}}
+*[[Helgi Gudjónsson|Gudjónsson]] {{goal|90+3}}
+|stadium    = [[Stadion, Malmö|Eleda Stadion]], [[Malmö]]
+|attendance = 11,830<ref>{{UEFA match attendance|2034951|Malmö FF vs. Víkingur Reykjavík|date=5 July 2022|access-date=5 July 2022}}</ref>
+|referee    = [[Dumitri Muntean]] ([[Moldovan Football Federation|Moldova]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034951/ |title=Malmö-Víkingur Reykjavík |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|12|df=y}}
+|time       = 21:30 {{small|(19:30 [[UTC+00:00|UTC+0]])}}
+|team1      = Víkingur Reykjavík {{fbaicon|ISL}}
+|score      = 3–3
+|team2      = {{fbaicon|SWE}} Malmö FF
+|goals1     =
+*[[Karl Fridleifur Gunnarsson|K. Gunnarsson]] {{goal|15||75}}
+*[[Nikolaj Hansen (footballer, born 1993)|Hansen]] {{goal|56}}
+|goals2     =
+*[[Veljko Birmančević|Birmančević]] {{goal|34}}
+*[[Felix Beijmo|Beijmo]] {{goal|44}}
+*[[Anders Christiansen|Christiansen]] {{goal|47}}
+|stadium    = [[Víkingsvöllur]], [[Reykjavík]]
+|attendance = 1,080<ref>{{UEFA match attendance|2034966|Víkingur Reykjavík vs. Malmö FF|date=12 July 2022|access-date=12 July 2022}}</ref>
+|referee    = [[John Beaton]] ([[Scottish Football Association|Scotland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034966/ |title=Víkingur Reykjavík-Malmö |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Malmö FF won 6–5 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|7|5|df=y}}
+|time       = 20:00
+|team1      = [[FC Ballkani|Ballkani]] {{fbaicon|KOS}}
+|score      = 1–1
+|team2      = {{fbaicon|LTU}} [[FK Žalgiris|Žalgiris]]
+|goals1     =
+*[[Nazmi Gripshi|Gripshi]] {{goal|15}}
+|goals2     =
+*[[Oliver Buff|Buff]] {{goal|25}}
+|stadium    = [[Fadil Vokrri Stadium]], [[Pristina]]{{refn|group=note|name=Ballkani|Ballkani played their home match at the Fadil Vokrri Stadium in Pristina, instead of their regular stadium, the [[Theranda City Stadium]], [[Suva Reka]], which did not meet UEFA requirements.}}
+|attendance = 4,000<ref>{{UEFA match attendance|2034952|Ballkani vs. Žalgiris|date=5 July 2022|access-date=5 July 2022}}</ref>
+|referee    = [[Rob Harvey (referee)|Rob Harvey]] ([[Football Association of Ireland|Republic of Ireland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034952/ |title=Ballkani-Žalgiris |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|12|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Žalgiris {{fbaicon|LTU}}
+|score      = 1–0
+|aet        = yes
+|team2      = {{fbaicon|KOS}} Ballkani
+|goals1     =
+*[[Mathias Oyewusi|Oyewusi]] {{goal|97}}
+|goals2     =
+|stadium    = [[LFF Stadium]], [[Vilnius]]
+|attendance = 3,542<ref>{{UEFA match attendance|2034967|Žalgiris vs. Ballkani|date=12 July 2022|access-date=12 July 2022}}</ref>
+|referee    = [[Espen Eskås]] ([[Norwegian Football Federation|Norway]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034967/ |title=Žalgiris-Ballkani |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Žalgiris won 2–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|7|6|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Helsingin Jalkapalloklubi|HJK]] {{fbaicon|FIN}}
+|score      = 1–0
+|team2      = {{fbaicon|LVA}} [[FK RFS|RFS]]
+|goals1     =
+*[[Manuel Martic|Martic]] {{goal|11}}
+|goals2     =
+|stadium    = [[Bolt Arena]], [[Helsinki]]
+|attendance = 3,874<ref>{{UEFA match attendance|2034953|HJK vs. RFS|date=6 July 2022|access-date=6 July 2022}}</ref>
+|referee    = [[Juxhin Xhaja]] ([[Albanian Football Association|Albania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034953/ |title=HJK-FC RFS |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|12|df=y}}
+|time       = 17:30 {{small|(18:30 [[UTC+03:00|UTC+3]])}}
+|team1      = RFS {{fbaicon|LVA}}
+|score      = 2–1
+|aet        = yes
+|team2      = {{fbaicon|FIN}} HJK
+|goals1     =
+*[[Artūrs Zjuzins|Zjuzins]] {{goal|48}}
+*[[Stefan Panić|Panić]] {{goal|56}}
+|goals2     =
+*[[Murilo (footballer, born December 1995)|Murilo]] {{goal|75}}
+|stadium    = [[Slokas Stadium]], [[Jūrmala]]{{refn|group=note|name=RFS|RFS played their home match at the Slokas Stadium in Jūrmala, instead of their regular stadium, LNK Sports Parks, in [[Riga]], which did not meet UEFA requirements.}}
+|attendance = 1,631<ref>{{UEFA match attendance|2034968|RFS vs. HJK|date=12 July 2022|access-date=12 July 2022}}</ref>
+|referee    = [[David Fuxman]] ([[Israel Football Association|Israel]])
+|penalties1 =
+*[[Vitālijs Jagodinskis|Jagodinskis]] {{pengoal}}
+*[[Tomislav Šarić|Šarić]] {{pengoal}}
+*[[Stefan Panić|Panić]] {{penmiss}}
+*[[Žiga Lipušček|Lipušček]] {{pengoal}}
+*[[Petr Mareš|Mareš]] {{pengoal}}
+|penaltyscore = 4–5
+|penalties2 =
+*{{pengoal}} [[Santeri Väänänen|Väänänen]]
+*{{pengoal}} [[Murilo (footballer, born December 1995)|Murilo]]
+*{{pengoal}} [[Bojan Radulović (footballer)|Radulović]]
+*{{pengoal}} [[Fabian Serrarens|Serrarens]]
+*{{pengoal}} [[Casper Terho|Terho]]
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034968/ |title=FC RFS-HJK |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''2–2 on aggregate; HJK won 5–4 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2022|7|6|df=y}}
+|time       = 18:00
+|team1      = [[FK Bodø/Glimt|Bodø/Glimt]] {{fbaicon|NOR}}
+|score      = 3–0
+|team2      = {{fbaicon|FRO}} [[Klaksvíkar Ítróttarfelag|KÍ]]
+|goals1     =
+*[[Victor Boniface|Boniface]] {{goal|11||31||58|pen.}}
+|goals2     =
+|stadium    = [[Aspmyra Stadion]], [[Bodø (town)|Bodø]]
+|attendance = 4,227<ref>{{UEFA match attendance|2034954|Bodø/Glimt vs. KÍ Klaksvík|date=6 July 2022|access-date=6 July 2022}}</ref>
+|referee    = [[Mohammed Al-Hakim]] ([[Swedish Football Association|Sweden]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034954/ |title=Bodø/Glimt-KÍ |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|13|df=y}}
+|time       = 19:00 {{small|(18:00 [[UTC+01:00|UTC+1]])}}{{refn|group=note|The KÍ Klaksvík v Bodø/Glimt match, originally scheduled for 12 July 2022, 20:00 (19:00 [[UTC+01:00|UTC+1]]), was rescheduled to the following day, 19:00 (18:00 [[UTC+01:00|UTC+1]]), as Bodo/Glimt's flight to the Faroe Islands arrived late due to bad weather conditions.<ref>{{cite news |url=https://ki.fo/tidindi/434/dysturin-er-utsettur-til-i-annadkvold |title=Dysturin er útsettur til í annaðkvøld |work=ki.fo |publisher=Klaksvíkar Ítróttarfelag |date=12 July 2022 |access-date=12 July 2022}}</ref>}}
+|team1      = KÍ {{fbaicon|FRO}}
+|score      = 3–1
+|team2      = {{fbaicon|NOR}} Bodø/Glimt
+|goals1     =
+*[[Mads Boe Mikkelsen|Mikkelsen]] {{goal|12}}
+*[[Jákup Andreasen|J. Andreasen]] {{goal|20||85}}
+|goals2     =
+*[[Victor Boniface|Boniface]] {{goal|55|pen.}}
+|stadium    = [[Við Djúpumýrar]], [[Klaksvík]]
+|attendance = 883<ref>{{UEFA match attendance|2034969|KÍ Klaksvík vs. Bodø/Glimt|date=13 July 2022|access-date=13 July 2022}}</ref>
+|referee    = [[Horațiu Feșnic]] ([[Romanian Football Federation|Romania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034969/ |title=KÍ-Bodø/Glimt |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Bodø/Glimt won 4–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|7|5|df=y}}
+|time       = 20:00 {{small|(19:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[The New Saints F.C.|The New Saints]] {{fbaicon|WAL}}
+|score      = 1–0
+|team2      = {{fbaicon|NIR}} [[Linfield F.C.|Linfield]]
+|goals1     =
+*[[Ryan Brobbel|Brobbel]] {{goal|57}}
+|goals2     =
+|stadium    = [[Park Hall (Oswestry)|Park Hall]], [[Oswestry]]
+|attendance = 1,034<ref>{{UEFA match attendance|2034955|The New Saints vs. Linfield|date=5 July 2022|access-date=5 July 2022}}</ref>
+|referee    = [[Andrei Chivulete]] ([[Romanian Football Federation|Romania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034955/ |title=TNS-Linfield |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|13|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = Linfield {{fbaicon|NIR}}
+|score      = 2–0
+|aet        = yes
+|team2      = {{fbaicon|WAL}} The New Saints
+|goals1     =
+*[[Jamie Mulgrew|Mulgrew]] {{goal|90+4}}
+*[[Ethan Devine|Devine]] {{goal|95}}
+|goals2     =
+|stadium    = [[Windsor Park]], [[Belfast]]
+|attendance = 2,971<ref>{{UEFA match attendance|2034970|Linfield vs. The New Saints|date=13 July 2022|access-date=13 July 2022}}</ref>
+|referee    = [[Duje Strukan]] ([[Croatian Football Federation|Croatia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034970/ |title=Linfield-TNS |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Linfield won 2–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|7|5|df=y}}
+|time       = 20:30 {{small|(19:30 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Shamrock Rovers F.C.|Shamrock Rovers]] {{fbaicon|IRL}}
+|score      = 3–0
+|team2      = {{fbaicon|MLT}} [[Hibernians F.C.|Hibernians]]
+|goals1     =
+*[[Ronan Finn|Finn]] {{goal|25}}
+*[[Dylan Watts|Watts]] {{goal|40}}
+*[[Rory Gaffney|Gaffney]] {{goal|78}}
+|goals2     =
+|stadium    = [[Tallaght Stadium]], [[Tallaght]]
+|attendance = 7,019<ref>{{UEFA match attendance|2034956|Shamrock Rovers vs. Hibernians|date=5 July 2022|access-date=5 July 2022}}</ref>
+|referee    = [[Morten Krogh (referee)|Morten Krogh]] ([[Danish Football Association|Denmark]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034956/ |title=Shamrock Rovers-Hibernians |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|12|df=y}}
+|time       = 20:00
+|team1      = Hibernians {{fbaicon|MLT}}
+|score      = 0–0
+|team2      = {{fbaicon|IRL}} Shamrock Rovers
+|goals1     =
+|goals2     =
+|stadium    = [[Centenary Stadium]], [[Ta' Qali]]{{refn|group=note|name=Hibernians|Hibernians played their home match at the Centenary Stadium in Ta'Qali, instead of their regular stadium, the [[Hibernians Stadium]], in [[Paola, Malta|Paola]], which did not meet UEFA requirements.}}
+|attendance = 979<ref>{{UEFA match attendance|2034971|Hibernians vs. Shamrock Rovers|date=12 July 2022|access-date=12 July 2022}}</ref>
+|referee    = [[Manfredas Lukjančukas]] ([[Lithuanian Football Federation|Lithuania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034971/ |title=Hibernians-Shamrock Rovers |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Shamrock Rovers won 3–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|7|5|df=y}}
+|time       = 20:00
+|team1      = [[Lech Poznań]] {{fbaicon|POL}}
+|score      = 1–0
+|team2      = {{fbaicon|AZE}} [[Qarabağ FK|Qarabağ]]
+|goals1     =
+*[[Mikael Ishak|Ishak]] {{goal|41}}
+|goals2     =
+|stadium    = [[Stadion Poznań]], [[Poznań]]
+|attendance = 25,118<ref>{{UEFA match attendance|2034957|Lech Poznań vs. Qarabağ|date=5 July 2022|access-date=5 July 2022}}</ref>
+|referee    = [[José Luis Munuera (referee)|José Luis Munuera]] ([[Royal Spanish Football Federation|Spain]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034957/ |title=Lech-Qarabağ |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|12|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+04:00|UTC+4]])}}
+|team1      = Qarabağ {{fbaicon|AZE}}
+|score      = 5–1
+|team2      = {{fbaicon|POL}} Lech Poznań
+|goals1     =
+*[[Kady (footballer)|Kady]] {{goal|14||74}}
+*[[Filip Ozobić|Ozobić]] {{goal|42}}
+*[[Kevin Medina (Colombian footballer)|Medina]] {{goal|56}}
+*[[Abbas Hüseynov|A. Hüseynov]] {{goal|77}}
+|goals2     =
+*[[Kristoffer Velde|Velde]] {{goal|1}}
+|stadium    = [[Tofiq Bahramov Republican Stadium]], [[Baku]]
+|attendance = 27,652<ref>{{UEFA match attendance|2034972|Qarabağ vs. Lech Poznań|date=12 July 2022|access-date=12 July 2022}}</ref>
+|referee    = [[Andrew Madley]] ([[The Football Association|England]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034972/ |title=Qarabağ-Lech |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Qarabağ won 5–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|7|5|df=y}}
+|time       = 20:45
+|team1      = [[KF Shkupi|Shkupi]] {{fbaicon|MKD}}
+|score      = 3–0
+|team2      = {{fbaicon|GIB}} [[Lincoln Red Imps F.C.|Lincoln Red Imps]]
+|goals1     =
+*[[Mamadou Danfa|Danfa]] {{goal|11}}
+*[[Sunday Adetunji|Adetunji]] {{goal|29}}
+*[[Scott Wiseman|Wiseman]] {{goal|62|o.g.}}
+|goals2     =
+|stadium    = [[Toše Proeski Arena]], [[Skopje]]{{refn|group=note|name=Shkupi|Shkupi played their home matches at the Toše Proeski Arena, instead of their regular stadium, the [[Čair Stadium (North Macedonia)|Čair Stadium]], which did not meet UEFA requirements.}}
+|attendance = 2,500<ref>{{UEFA match attendance|2034958|Shkupi vs. Lincoln Red Imps|date=5 July 2022|access-date=5 July 2022}}</ref>
+|referee    = [[Sebastian Gishamer]] ([[Austrian Football Association|Austria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034958/ |title=Shkupi-Lincoln Red Imps |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|12|df=y}}
+|time       = 18:00
+|team1      = Lincoln Red Imps {{fbaicon|GIB}}
+|score      = 2–0
+|team2      = {{fbaicon|MKD}} Shkupi
+|goals1     =
+*[[Juanfri]] {{goal|32}}
+*[[Lee Casciaro|Casciaro]] {{goal|69}}
+|goals2     =
+|stadium    = [[Victoria Stadium, Gibraltar|Victoria Stadium]], [[Gibraltar]]
+|attendance = 896<ref>{{UEFA match attendance|2034973|Lincoln Red Imps vs. Shkupi|date=12 July 2022|access-date=12 July 2022}}</ref>
+|referee    = [[Filip Glova]] ([[Slovak Football Association|Slovakia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034973/ |title=Lincoln Red Imps-Shkupi |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Shkupi won 3–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|7|6|df=y}}
+|time       = 20:00
+|team1      = [[HŠK Zrinjski Mostar|Zrinjski Mostar]] {{fbaicon|BIH}}
+|score      = 0–0
+|team2      = {{fbaicon|MDA}} [[FC Sheriff Tiraspol|Sheriff Tiraspol]]
+|goals1     =
+|goals2     =
+|stadium    = [[Stadion pod Bijelim Brijegom]], [[Mostar]]
+|attendance = 5,400<ref>{{UEFA match attendance|2034959|Zrinjski vs. Sheriff Tiraspol|date=6 July 2022|access-date=6 July 2022}}</ref>
+|referee    = [[Fabio Maresca]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034959/ |title=Zrinjski-Sheriff |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|12|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Sheriff Tiraspol {{fbaicon|MDA}}
+|score      = 1–0
+|team2      = {{fbaicon|BIH}} Zrinjski Mostar
+|goals1     =
+*[[Igor Savić (Bosnian footballer)|Savić]] {{goal|22|o.g.}}
+|goals2     =
+|stadium    = [[Zimbru Stadium]], [[Chișinău]]{{refn|group=note|name=Sheriff|Sheriff Tiraspol played their home matches at the Zimbru Stadium in Chișinău, instead of their regular stadium, the [[Sheriff Stadium]], in [[Tiraspol]], due to Transnistria's involvement in the [[2022 Russian invasion of Ukraine|Russian invasion of Ukraine]].}}
+|attendance = 4,242<ref>{{UEFA match attendance|2034974|Sheriff Tiraspol vs. Zrinjski|date=12 July 2022|access-date=12 July 2022}}</ref>
+|referee    = [[Radu Petrescu (referee, born 1982)|Radu Petrescu]] ([[Romanian Football Federation|Romania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034974/ |title=Sheriff-Zrinjski |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Sheriff Tiraspol won 1–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|7|6|df=y}}
+|time       = 20:30
+|team1      = [[ŠK Slovan Bratislava|Slovan Bratislava]] {{fbaicon|SVK}}
+|score      = 0–0
+|team2      = {{fbaicon|GEO}} [[FC Dinamo Batumi|Dinamo Batumi]]
+|goals1     =
+|goals2     =
+|stadium    = [[Tehelné pole]], [[Bratislava]]
+|attendance = 10,589<ref>{{UEFA match attendance|2034960|Slovan Bratislava vs. Dinamo Batumi|date=6 July 2022|access-date=6 July 2022}}</ref>
+|referee    = [[David Coote (referee)|David Coote]] ([[The Football Association|England]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034960/ |title=Slovan Bratislava-Dinamo Batumi |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|13|df=y}}
+|time       = 19:00 {{small|(21:00 [[UTC+04:00|UTC+4]])}}
+|team1      = Dinamo Batumi {{fbaicon|GEO}}
+|score      = 1–2
+|aet        = yes
+|team2      = {{fbaicon|SVK}} Slovan Bratislava
+|goals1     =
+*[[Zuriko Davitashvili|Davitashvili]] {{goal|104}}
+|goals2     =
+*[[Tigran Barseghyan|Barseghyan]] {{goal|115}}
+*[[Vladimír Weiss (footballer, born 1989)|Weiss]] {{goal|120+3}}
+|stadium    = [[Batumi Stadium]], [[Batumi]]
+|attendance = 20,022<ref>{{UEFA match attendance|2034975|Dinamo Batumi vs. Slovan Bratislava|date=13 July 2022|access-date=13 July 2022}}</ref>
+|referee    = [[António Nobre (referee)|António Nobre]] ([[Portuguese Football Federation|Portugal]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2034975/ |title=Dinamo Batumi-Slovan Bratislava |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Slovan Bratislava won 2–1 on aggregate.''
+
+==Second qualifying round==
+<section begin=Q2 />
+The draw for the second qualifying round was held on 15 June 2022.<ref>{{Cite web |last=UEFA.com |date=2022-06-15 |title=UEFA Champions League second qualifying round draw |url=https://www.uefa.com/uefachampionsleague/news/0276-154cc64bc0ba-584fac8baef8-1000--second-qualifying-round-draw/ |access-date=2022-07-01 |website=[[UEFA]] |language=en}}</ref> <section end=Q2 />
+
+===Seeding===
+A total of 24 teams played in the second qualifying round. They were divided into two paths:
+*'''Champions Path''' (20 teams): 5 teams which enter in this round, and 15 winners of the first qualifying round.
+*'''League Path''' (4 teams): 4 teams which enter in this round.
+Seeding of teams was based on their [[UEFA coefficient#Men's Club coefficient|2022 UEFA club coefficients]].<ref name="club coefficients"/> For the winners of the first qualifying round, whose identity was not known at the time of draw, the club coefficient of the highest-ranked remaining team in each tie was used. Prior to the draw, UEFA formed three groups for the champions path draw in accordance with the principles set by the Club Competitions Committee: two groups that produce three ties each (Groups 1 and 2) and one with four ties (Group 3). The first team drawn in each tie would be the home team of the first leg.
+
+{| class="wikitable" style="font-size:80%"
+|+Champions Path
+|-
+!colspan="2"|Group 1
+!colspan="2"|Group 2
+!colspan="2"|Group 3
+|-
+!width=16.7%|Seeded
+!width=16.7%|Unseeded
+!width=16.7%|Seeded
+!width=16.7%|Unseeded
+!width=16.6%|Seeded
+!width=16.6%|Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]]
+*{{fbaicon|AZE}} [[Qarabağ FK|Qarabağ]]{{Cref2|†|group=Q2}}
+*{{fbaicon|HUN}} [[Ferencvárosi TC|Ferencváros]]{{Cref2|†|group=Q2}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|SVK}} [[ŠK Slovan Bratislava|Slovan Bratislava]]{{Cref2|†|group=Q2}}
+*{{fbaicon|MKD}} ''[[KF Shkupi|Shkupi]]''{{Cref2|†|group=Q2}}
+*{{fbaicon|SUI}} [[FC Zürich|Zürich]]
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|CZE}} [[FC Viktoria Plzeň|Viktoria Plzeň]]
+*{{fbaicon|SWE}} [[Malmö FF]]{{Cref2|†|group=Q2}}
+*{{fbaicon|NOR}} [[FK Bodø/Glimt|Bodø/Glimt]]{{Cref2|†|group=Q2}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|FIN}} [[Helsingin Jalkapalloklubi|HJK]]{{Cref2|†|group=Q2}}
+*{{fbaicon|NIR}} ''[[Linfield F.C.|Linfield]]''{{Cref2|†|group=Q2}}
+*{{fbaicon|LTU}} [[FK Žalgiris|Žalgiris]]{{Cref2|†|group=Q2}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|GRE}} [[Olympiacos F.C.|Olympiacos]]
+*{{nowrap|{{fbaicon|BUL}} [[PFC Ludogorets Razgrad|Ludogorets Razgrad]]{{Cref2|†|group=Q2}}}}
+*{{fbaicon|MDA}} [[FC Sheriff Tiraspol|Sheriff Tiraspol]]{{Cref2|†|group=Q2}}
+*{{fbaicon|ARM}} ''[[FC Pyunik|Pyunik]]''{{Cref2|†|group=Q2}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|SVN}} [[NK Maribor|Maribor]]{{Cref2|†|group=Q2}}
+*{{fbaicon|LUX}} [[F91 Dudelange]]{{Cref2|†|group=Q2}}
+*{{fbaicon|ISR}} [[Maccabi Haifa F.C.|Maccabi Haifa]]
+*{{fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]]{{Cref2|†|group=Q2}}
+}}
+|}
+;Notes
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|†|n=0|group=Q2|<sup>†</sup> Winner of the first qualifying round, whose identity was not known at the time of draw. Teams in ''italics'' defeated a team with a higher coefficient, thus effectively taking the coefficient of their opponent in the draw.}}
+{{Cnote2 End}}
+
+{| class="wikitable" style="font-size:80%"
+|+League Path
+|-
+!width=50%|Seeded
+!width=50%|Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|UKR}} [[FC Dynamo Kyiv|Dynamo Kyiv]]
+*{{fbaicon|DEN}} [[FC Midtjylland|Midtjylland]]
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|TUR}} [[Fenerbahçe S.K. (football)|Fenerbahçe]]
+*{{fbaicon|CYP}} [[AEK Larnaca FC|AEK Larnaca]]
+}}
+|}
+
+===Summary===
+<section begin=Q2 />
+The first legs were played on 19 and 20 July, and the second legs were played on 26 and 27 July 2022.
+
+The winners of the ties advanced to the third qualifying round of their respective path. The Champions Path losers were transferred to the [[2022–23 UEFA Europa League qualifying phase and play-off round#Third qualifying round|Europa League Champions Path third qualifying round]], while the League Path losers were transferred to the [[2022–23 UEFA Europa League qualifying phase and play-off round#Third qualifying round|Europa League Main Path third qualifying round]].
+
+{{#invoke:Sports series|main|generate_links=y
+|heading1=Champions Path
+|[[Ferencvárosi TC|Ferencváros]]|HUN|5–3|[[ŠK Slovan Bratislava|Slovan Bratislava]]|SVK|1–2|4–1
+|[[GNK Dinamo Zagreb|Dinamo Zagreb]]|CRO|3–2|[[KF Shkupi|Shkupi]]|MKD|2–2|1–0
+|[[Qarabağ FK|Qarabağ]]|AZE|5–4|[[FC Zürich|Zürich]]|SUI|3–2|2–2 (aet)
+|[[Helsingin Jalkapalloklubi|HJK]]|FIN|1–7|[[FC Viktoria Plzeň|Viktoria Plzeň]]|CZE|1–2|0–5
+|[[Linfield F.C.|Linfield]]|NIR|1–8|[[FK Bodø/Glimt|Bodø/Glimt]]|NOR|1–0|0–8
+|[[FK Žalgiris|Žalgiris]]|LTU|3–0|[[Malmö FF]]|SWE|1–0|2–0
+|[[PFC Ludogorets Razgrad|Ludogorets Razgrad]]|BUL|4–2|[[Shamrock Rovers F.C.|Shamrock Rovers]]|IRL|3–0|1–2
+|[[NK Maribor|Maribor]]|SVN|0–1|[[FC Sheriff Tiraspol|Sheriff Tiraspol]]|MDA|0–0|0–1
+|[[Maccabi Haifa F.C.|Maccabi Haifa]]|ISR|5–1|[[Olympiacos F.C.|Olympiacos]]|GRE|1–1|4–0
+|[[FC Pyunik|Pyunik]]|ARM|4–2|[[F91 Dudelange]]|LUX|0–1|4–1
+|heading11=League Path
+|[[FC Midtjylland|Midtjylland]]|DEN|2–2 (4–3 p)|[[AEK Larnaca FC|AEK Larnaca]]|CYP|1–1|1–1 (aet)
+|[[FC Dynamo Kyiv|Dynamo Kyiv]]|UKR|2–1|[[Fenerbahçe S.K. (football)|Fenerbahçe]]|TUR|0–0|2–1 (aet)
+}}<section end=Q2 />
+
+===Champions Path matches===
+{{Football box
+|date       = {{Start date|2022|7|20|df=y}}
+|time       = 20:00
+|team1      = [[Ferencvárosi TC|Ferencváros]] {{fbaicon|HUN}}
+|score      = 1–2
+|team2      = {{fbaicon|SVK}} [[ŠK Slovan Bratislava|Slovan Bratislava]]
+|goals1     =
+*[[Kristoffer Zachariassen|Zachariassen]] {{goal|70}}
+|goals2     =
+*[[Guram Kashia|Kashia]] {{goal|81}}
+*[[Tigran Barseghyan|Barseghyan]] {{goal|86}}
+|stadium    = [[Ferencváros Stadion]], [[Budapest]]
+|attendance = 20,459<ref>{{UEFA match attendance|2035036|Ferencváros vs. Slovan Bratislava|date=20 July 2022|access-date=20 July 2022}}</ref>
+|referee    = [[Ricardo de Burgos Bengoetxea]] ([[Royal Spanish Football Federation|Spain]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035036/ |title=Ferencváros-Slovan Bratislava |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|27|df=y}}
+|time       = 20:30
+|team1      = Slovan Bratislava {{fbaicon|SVK}}
+|score      = 1–4
+|team2      = {{fbaicon|HUN}} Ferencváros
+|goals1     =
+*[[Vernon De Marco|De Marco]] {{goal|70}}
+|goals2     =
+*[[Franck Boli|Boli]] {{goal|20}}
+*[[Kristoffer Zachariassen|Zachariassen]] {{goal|31}}
+*[[Adama Traoré (footballer, born 5 June 1995)|Traoré]] {{goal|89}}
+*[[Aïssa Laïdouni|Laïdouni]] {{goal|90+5}}
+|stadium    = [[Tehelné pole]], [[Bratislava]]
+|attendance = 21,500<ref>{{UEFA match attendance|2035048|Slovan Bratislava vs. Ferencváros|date=27 July 2022|access-date=27 July 2022}}</ref>
+|referee    = [[Marco Di Bello]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035048/ |title=Slovan Bratislava-Ferencváros |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Ferencváros won 5–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|7|19|df=y}}
+|time       = 21:00
+|team1      = [[GNK Dinamo Zagreb|Dinamo Zagreb]] {{fbaicon|CRO}}
+|score      = 2–2
+|team2      = {{fbaicon|MKD}} [[KF Shkupi|Shkupi]]
+|goals1     =
+*[[Arijan Ademi|Ademi]] {{goal|44}}
+*[[Bruno Petković|Petković]] {{goal|86}}
+|goals2     =
+*[[Queven (footballer)|Queven]] {{goal|25}}
+*[[Renaldo Cephas|Cephas]] {{goal|89}}
+|stadium    = [[Stadion Maksimir]], [[Zagreb]]
+|attendance = 7,912<ref>{{UEFA match attendance|2035037|Dinamo Zagreb vs. Shkupi|date=19 July 2022|access-date=19 July 2022}}</ref>
+|referee    = [[Radu Petrescu (referee, born 1982)|Radu Petrescu]] ([[Romanian Football Federation|Romania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035037/ |title=Dinamo Zagreb-Shkupi |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|26|df=y}}
+|time       = 21:00
+|team1      = Shkupi {{fbaicon|MKD}}
+|score      = 0–1
+|team2      = {{fbaicon|CRO}} Dinamo Zagreb
+|goals1     =
+|goals2     =
+*[[Arijan Ademi|Ademi]] {{goal|47}}
+|stadium    = [[Toše Proeski Arena]], [[Skopje]]{{refn|group=note|name=Shkupi}}
+|attendance = 12,500<ref>{{UEFA match attendance|2035049|Shkupi vs. Dinamo Zagreb|date=26 July 2022|access-date=26 July 2022}}</ref>
+|referee    = [[Jakob Kehlet]] ([[Danish Football Association|Denmark]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035049/ |title=Shkupi-Dinamo Zagreb |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Dinamo Zagreb won 3–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|7|19|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+04:00|UTC+4]])}}
+|team1      = [[Qarabağ FK|Qarabağ]] {{fbaicon|AZE}}
+|score      = 3–2
+|team2      = {{fbaicon|SUI}} [[FC Zürich|Zürich]]
+|goals1     =
+*[[Kady (footballer)|Kady]] {{goal|17}}
+*[[Ibrahima Wadji|Wadji]] {{goal|36||66}}
+|goals2     =
+*[[Lindrit Kamberi|Kamberi]] {{goal|65}}
+*[[Mirlind Kryeziu|Kryeziu]] {{goal|85|pen.}}
+|stadium    = [[Tofiq Bahramov Republican Stadium]], [[Baku]]
+|attendance = 30,782<ref>{{UEFA match attendance|2035038|Qarabağ vs. Zürich|date=19 July 2022|access-date=19 July 2022}}</ref>
+|referee    = [[Irfan Peljto]] ([[Football Association of Bosnia and Herzegovina|Bosnia and Herzegovina]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035038/ |title=Qarabağ-Zürich |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|27|df=y}}
+|time       = 19:00
+|team1      = Zürich {{fbaicon|SUI}}
+|score      = 2–2
+|aet        = yes
+|team2      = {{fbaicon|AZE}} Qarabağ
+|goals1     =
+*[[Maksim Medvedev|Medvedev]] {{goal|4|o.g.}}
+*[[Ivan Santini|Santini]] {{goal|90+6}}
+|goals2     =
+*[[Kady (footballer)|Kady]] {{goal|56}}
+*[[Owusu Kwabena|Owusu]] {{goal|98}}
+|stadium    = [[Letzigrund]], [[Zürich]]
+|attendance = 10,237<ref>{{UEFA match attendance|2035050|Zürich vs. Qarabağ|date=27 July 2022|access-date=27 July 2022}}</ref>
+|referee    = [[Allard Lindhout]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035050/ |title=Zürich-Qarabağ |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Qarabağ won 5–4 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|7|20|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Helsingin Jalkapalloklubi|HJK]] {{fbaicon|FIN}}
+|score      = 1–2
+|team2      = {{fbaicon|CZE}} [[FC Viktoria Plzeň|Viktoria Plzeň]]
+|goals1     =
+*[[Bojan Radulović (footballer)|Radulović]] {{goal|50}}
+|goals2     =
+*[[Tomáš Chorý|Chorý]] {{goal|6|pen.}}
+*[[Jan Kopic|Kopic]] {{goal|57}}
+|stadium    = [[Bolt Arena]], [[Helsinki]]
+|attendance = 5,236<ref>{{UEFA match attendance|2035039|HJK vs. Viktoria Plzeň|date=20 July 2022|access-date=20 July 2022}}</ref>
+|referee    = [[Nikola Dabanović]] ([[Football Association of Montenegro|Montenegro]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035039/ |title=HJK-Plzeň |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|26|df=y}}
+|time       = 19:00
+|team1      = Viktoria Plzeň {{fbaicon|CZE}}
+|score      = 5–0
+|team2      = {{fbaicon|FIN}} HJK
+|goals1     =
+*[[Luděk Pernica|Pernica]] {{goal|11}}
+*[[Jan Sýkora|Sýkora]] {{goal|21||73}}
+*[[Lukáš Hejda|Hejda]] {{goal|31}}
+*[[Jan Kliment|Kliment]] {{goal|84}}
+|goals2     =
+|stadium    = [[Doosan Arena]], [[Plzeň]]
+|attendance = 10,810<ref>{{UEFA match attendance|2035051|Viktoria Plzeň vs. HJK|date=26 July 2022|access-date=26 July 2022}}</ref>
+|referee    = [[Aleksandar Stavrev]] ([[Football Federation of Macedonia|North Macedonia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035051/ |title=Plzeň-HJK |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Viktoria Plzeň won 7–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|7|19|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Linfield F.C.|Linfield]] {{fbaicon|NIR}}
+|score      = 1–0
+|team2      = {{fbaicon|NOR}} [[FK Bodø/Glimt|Bodø/Glimt]]
+|goals1     =
+*[[Kirk Millar|Millar]] {{goal|83}}
+|goals2     =
+|stadium    = [[Windsor Park]], [[Belfast]]
+|attendance = 3,168<ref>{{UEFA match attendance|2035040|Linfield vs. Bodø/Glimt|date=19 July 2022|access-date=19 July 2022}}</ref>
+|referee    = [[Andris Treimanis]] ([[Latvian Football Federation|Latvia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035040/ |title=Linfield-Bodø/Glimt |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|27|df=y}}
+|time       = 18:00
+|team1      = Bodø/Glimt {{fbaicon|NOR}}
+|score      = 8–0
+|team2      = {{fbaicon|NIR}} Linfield
+|goals1     =
+*[[Hugo Vetlesen|Vetlesen]] {{goal|7}}
+*[[Victor Boniface|Boniface]] {{goal|21|pen.}}
+*[[Amahl Pellegrino|Pellegrino]] {{goal|25||54|pen.}}
+*[[Ulrik Saltnes|Saltnes]] {{goal|29}}
+*[[Runar Espejord|Espejord]] {{goal|52||88}}
+*[[Alfons Sampsted|Sampsted]] {{goal|73}}
+|goals2     =
+|stadium    = [[Aspmyra Stadion]], [[Bodø (town)|Bodø]]
+|attendance = 5,110<ref>{{UEFA match attendance|2035052|Bodø/Glimt vs. Linfield|date=27 July 2022|access-date=27 July 2022}}</ref>
+|referee    = [[Roi Reinshreiber]] ([[Israel Football Association|Israel]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035052/ |title=Bodø/Glimt-Linfield |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Bodø/Glimt won 8–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|7|19|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FK Žalgiris|Žalgiris]] {{fbaicon|LTU}}
+|score      = 1–0
+|team2      = {{fbaicon|SWE}} [[Malmö FF]]
+|goals1     =
+*[[Fabien Ourega|Ourega]] {{goal|49}}
+|goals2     =
+|stadium    = [[LFF Stadium]], [[Vilnius]]
+|attendance = 4,918<ref>{{UEFA match attendance|2035041|Žalgiris vs. Malmö FF|date=19 July 2022|access-date=19 July 2022}}</ref>
+|referee    = [[Georgi Kabakov]] ([[Bulgarian Football Union|Bulgaria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035041/ |title=Žalgiris-Malmö |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|27|df=y}}
+|time       = 19:00
+|team1      = Malmö FF {{fbaicon|SWE}}
+|score      = 0–2
+|team2      = {{fbaicon|LTU}} Žalgiris
+|goals1     =
+|goals2     =
+*[[Kehinde Oyewusi|Oyewusi]] {{goal|34}}
+*[[Renan Oliveira (footballer, born 1997)|Oliveira]] {{goal|52}}
+|stadium    = [[Stadion, Malmö|Eleda Stadion]], [[Malmö]]
+|attendance = 17,234<ref>{{UEFA match attendance|2035053|Malmö FF vs. Žalgiris|date=27 July 2022|access-date=27 July 2022}}</ref>
+|referee    = [[Kristo Tohver]] ([[Estonian Football Association|Estonia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035053/ |title=Malmö-Žalgiris |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Žalgiris won 3–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|7|19|df=y}}
+|time       = 19:45 {{small|(20:45 [[UTC+03:00|UTC+3]])}}
+|team1      = [[PFC Ludogorets Razgrad|Ludogorets Razgrad]] {{fbaicon|BUL}}
+|score      = 3–0
+|team2      = {{fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]]
+|goals1     =
+*[[Pieros Sotiriou|Sotiriou]] {{goal|26||35}}
+*[[Thiago (footballer, born 2001)|Igor Thiago]] {{goal|90+4}}
+|goals2     =
+|stadium    = [[Huvepharma Arena|Ludogorets Arena]], [[Razgrad]]
+|attendance = 4,983<ref>{{UEFA match attendance|2035042|Ludogorets Razgrad vs. Shamrock Rovers|date=19 July 2022|access-date=19 July 2022}}</ref>
+|referee    = [[João Pinheiro (referee)|João Pinheiro]] ([[Portuguese Football Federation|Portugal]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035042/ |title=Ludogorets-Shamrock Rovers |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|26|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = Shamrock Rovers {{fbaicon|IRL}}
+|score      = 2–1
+|team2      = {{fbaicon|BUL}} Ludogorets Razgrad
+|goals1     =
+*[[Aaron Greene|Greene]] {{goal|21}}
+*[[Aidomo Emakhu|Emakhu]] {{goal|88}}
+|goals2     =
+*[[Cauly]] {{goal|90+1}}
+|stadium    = [[Tallaght Stadium]], [[Tallaght]]
+|attendance = 6,322<ref>{{UEFA match attendance|2035054|Shamrock Rovers vs. Ludogorets Razgrad|date=26 July 2022|access-date=26 July 2022}}</ref>
+|referee    = [[Fabio Maresca]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035054/ |title=Shamrock Rovers-Ludogorets |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Ludogorets Razgrad won 4–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|7|20|df=y}}
+|time       = 20:15
+|team1      = [[NK Maribor|Maribor]] {{fbaicon|SVN}}
+|score      = 0–0
+|team2      = {{fbaicon|MDA}} [[FC Sheriff Tiraspol|Sheriff Tiraspol]]
+|goals1     =
+|goals2     =
+|stadium    = [[Ljudski vrt]], [[Maribor]]
+|attendance = 7,150<ref>{{UEFA match attendance|2035043|Maribor vs. Sheriff Tiraspol|date=20 July 2022|access-date=20 July 2022}}</ref>
+|referee    = [[Harald Lechner]] ([[Austrian Football Association|Austria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035043/ |title=Maribor-Sheriff |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|26|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Sheriff Tiraspol {{fbaicon|MDA}}
+|score      = 1–0
+|team2      = {{fbaicon|SVN}} Maribor
+|goals1     =
+*[[Momo Yansané|Yansané]] {{goal|88}}
+|goals2     =
+|stadium    = [[Zimbru Stadium]], [[Chișinău]]{{refn|group=note|name=Sheriff}}
+|attendance = 6,738<ref>{{UEFA match attendance|2035055|Sheriff Tiraspol vs. Maribor|date=26 July 2022|access-date=26 July 2022}}</ref>
+|referee    = [[Tamás Bognár]] ([[Hungarian Football Federation|Hungary]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035055/ |title=Sheriff-Maribor |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Sheriff Tiraspol won 1–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|7|20|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Maccabi Haifa F.C.|Maccabi Haifa]] {{fbaicon|ISR}}
+|score      = 1–1
+|team2      = {{fbaicon|GRE}} [[Olympiacos F.C.|Olympiacos]]
+|goals1     =
+*[[Dolev Haziza|Haziza]] {{goal|90+2}}
+|goals2     =
+*[[Philip Zinckernagel|Zinckernagel]] {{goal|7}}
+|stadium    = [[Sammy Ofer Stadium]], [[Haifa]]
+|attendance = 29,654<ref>{{UEFA match attendance|2035044|Maccabi Haifa vs. Olympiacos|date=20 July 2022|access-date=20 July 2022}}</ref>
+|referee    = [[Sascha Stegemann]] ([[German Football Association|Germany]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035044/ |title=M. Haifa-Olympiacos |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|27|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Olympiacos {{fbaicon|GRE}}
+|score      = 0–4
+|team2      = {{fbaicon|ISR}} Maccabi Haifa
+|goals1     =
+|goals2     =
+*[[Tjaronn Chery|Chery]] {{goal|5}}
+*[[Frantzdy Pierrot|Pierrot]] {{goal|61||65}}
+*[[Mohammad Abu Fani|Abu Fani]] {{goal|87}}
+|stadium    = [[Karaiskakis Stadium]], [[Piraeus]]
+|attendance = 21,705<ref>{{UEFA match attendance|2035056|Olympiacos vs. Maccabi Haifa|date=27 July 2022|access-date=27 July 2022}}</ref>
+|referee    = [[Daniel Stefański]] ([[Polish Football Association|Poland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035056/ |title=Olympiacos-M. Haifa |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Maccabi Haifa won 5–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|7|19|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+04:00|UTC+4]])}}
+|team1      = [[FC Pyunik|Pyunik]] {{fbaicon|ARM}}
+|score      = 0–1
+|team2      = {{fbaicon|LUX}} [[F91 Dudelange]]
+|goals1     =
+|goals2     =
+*[[Samir Hadji|Hadji]] {{goal|72|pen.}}
+|stadium    = [[Vazgen Sargsyan Republican Stadium]], [[Yerevan]]
+|attendance = 9,000<ref>{{UEFA match attendance|2035045|Pyunik vs. F91 Dudelange|date=19 July 2022|access-date=19 July 2022}}</ref>
+|referee    = [[Craig Pawson]] ([[The Football Association|England]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035045/ |title=Pyunik-Diddeleng |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|26|df=y}}
+|time       = 19:30
+|team1      = F91 Dudelange {{fbaicon|LUX}}
+|score      = 1–4
+|team2      = {{fbaicon|ARM}} Pyunik
+|goals1     =
+*[[Mohcine Nader|Hassan]] {{goal|21}}
+|goals2     =
+*[[Juninho (footballer, born July 1995)|Juninho]] {{goal|24}}
+*[[Luka Juričić (footballer)|Juričić]] {{goal|54||85}}
+*[[Yusuf Otubanjo|Otubanjo]] {{goal|76}}
+|stadium    = [[Stade Jos Nosbaum]], [[Dudelange]]
+|attendance = 1,495<ref>{{UEFA match attendance|2035057|F91 Dudelange vs. Pyunik|date=26 July 2022|access-date=26 July 2022}}</ref>
+|referee    = [[José Luis Munuera (referee)|José Luis Munuera]] ([[Royal Spanish Football Federation|Spain]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035057/ |title=Diddeleng-Pyunik |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Pyunik won 4–2 on aggregate.''
+
+===League Path matches===
+{{Football box
+|date       = {{Start date|2022|7|19|df=y}}
+|time       = 19:45
+|team1      = [[FC Midtjylland|Midtjylland]] {{fbaicon|DEN}}
+|score      = 1–1
+|team2      = {{fbaicon|CYP}} [[AEK Larnaca FC|AEK Larnaca]]
+|goals1     =
+*[[Erik Sviatchenko|Sviatchenko]] {{goal|84}}
+|goals2     =
+*[[Ádám Gyurcsó|Gyurcsó]] {{goal|81}}
+|stadium    = [[MCH Arena]], [[Herning]]
+|attendance = 7,008<ref>{{UEFA match attendance|2035046|Midtjylland vs. AEK Larnaca|date=19 July 2022|access-date=19 July 2022}}</ref>
+|referee    = [[Novak Simović]] ([[Football Association of Serbia|Serbia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035046/ |title=Midtjylland-AEK Larnaca |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|26|df=y}}
+|time       = 17:30 {{small|(18:30 [[UTC+03:00|UTC+3]])}}
+|team1      = AEK Larnaca {{fbaicon|CYP}}
+|score      = 1–1
+|aet        = yes
+|team2      = {{fbaicon|DEN}} Midtjylland
+|goals1     =
+*[[Victor Olatunji|Olatunji]] {{goal|9}}
+|goals2     =
+*[[Henrik Dalsgaard|Dalsgaard]] {{goal|12}}
+|stadium    = [[AEK Arena – Georgios Karapatakis]], [[Larnaca]]
+|attendance = 6,163<ref>{{UEFA match attendance|2035058|AEK Larnaca vs. Midtjylland|date=26 July 2022|access-date=26 July 2022}}</ref>
+|referee    = [[István Vad]] ([[Hungarian Football Federation|Hungary]])
+|penalties1 =
+*[[Omri Altman|Altman]] {{penmiss}}
+*[[Hrvoje Miličević|Miličević]] {{pengoal}}
+*[[José Romo|Romo]] {{pengoal}}
+*[[Bruno Gama|Gama]] {{pengoal}}
+*[[Luís Gustavo Ledes|Gustavo]] {{penmiss}}
+|penaltyscore = 3–4
+|penalties2 =
+*{{pengoal}} [[Anders Dreyer|Dreyer]]
+*{{pengoal}} [[Pione Sisto|Sisto]]
+*{{pengoal}} [[Oliver Sørensen|Sørensen]]
+*{{pengoal}} [[Nikolas Dyhr|Dyhr]]
+*{{penmiss}} [[Sory Kaba|Kaba]]
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035058/ |title=AEK Larnaca-Midtjylland |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''2–2 on aggregate; Midtjylland won 4–3 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2022|7|20|df=y}}
+|time       = 20:00
+|team1      = [[FC Dynamo Kyiv|Dynamo Kyiv]] {{fbaicon|UKR}}
+|score      = 0–0
+|team2      = {{fbaicon|TUR}} [[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|goals1     =
+|goals2     =
+|stadium    = [[Stadion Miejski im. Władysława Króla]], [[Łódź]], Poland{{refn|group=note|name=Dynamo Kyiv|Due to the [[2022 Russian invasion of Ukraine|Russian invasion of Ukraine]], Ukrainian teams were required to play their home matches at neutral venues until further notice.<ref>{{cite news |url=https://www.uefa.com/news-media/news/0272-148740475a92-1b97baa3e9d7-1000/ |title=Decisions from today's extraordinary UEFA Executive Committee meeting |work=[[UEFA]] |publisher=Union of European Football Associations |date=25 February 2022 |access-date=25 February 2022}}</ref>}}
+|attendance = 11,603<ref>{{UEFA match attendance|2035047|Dynamo Kyiv vs. Fenerbahçe|date=20 July 2022|access-date=20 July 2022}}</ref>
+|referee    = [[Glenn Nyberg]] ([[Swedish Football Association|Sweden]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035047/ |title=Dynamo Kyiv-Fenerbahçe |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|7|27|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Fenerbahçe {{fbaicon|TUR}}
+|score      = 1–2
+|aet        = yes
+|team2      = {{fbaicon|UKR}} Dynamo Kyiv
+|goals1     =
+*[[Attila Szalai|Szalai]] {{goal|89}}
+|goals2     =
+*[[Vitaliy Buyalskyi|Buyalskyi]] {{goal|57}}
+*[[Oleksandr Karavayev|Karavayev]] {{goal|114}}
+|stadium    = [[Şükrü Saracoğlu Stadium]], [[Istanbul]]
+|attendance = 40,000<ref>{{UEFA match attendance|2035059|Fenerbahçe vs. Dynamo Kyiv|date=27 July 2022|access-date=27 July 2022}}</ref>
+|referee    = [[Massimiliano Irrati]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035059/ |title=Fenerbahçe-Dynamo Kyiv |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Dynamo Kyiv won 2–1 on aggregate.''
+
+==Third qualifying round==
+<section begin=Q3 />
+The draw for the third qualifying round was held on 18 July 2022.<ref>{{Cite web |last=UEFA.com |date=2022-07-18 |title=UEFA Champions League third qualifying round draw |url=https://www.uefa.com/uefachampionsleague/news/0276-154cc72f6335-4042bdd5ec00-1000--third-qualifying-round-draw/ |access-date=2022-07-29 |website=[[UEFA]] |language=en}}</ref> <section end=Q3 />
+
+===Seeding===
+A total of 20 teams played in the third qualifying round. They were divided into two paths:
+*'''Champions Path''' (12 teams): 2 teams which enter in this round, and 10 winners of the second qualifying round (Champions Path).
+*'''League Path''' (8 teams): 6 teams which enter in this round, and 2 winners of the second qualifying round (League Path).
+Seeding of teams was based on their [[UEFA coefficient#Men's Club coefficient|2022 UEFA club coefficients]].<ref name="club coefficients"/> For the winners of the second qualifying round, whose identity was not known at the time of draw, the club coefficient of the highest-ranked remaining team in each tie was used. Prior to the draw, UEFA formed two groups of three seeded teams and three unseeded teams in accordance with the principles set by the Club Competitions Committee.<ref>{{cite news |url=https://www.uefa.com/uefachampionsleague/draws/2023/2001671/ |title=UEFA Champions League third qualifying round draw |website=[[UEFA]] |publisher=Union of European Football Associations |date=15 July 2022 |access-date=16 July 2022}}</ref> The first team drawn in each tie would be the home team of the first leg.
+
+{| class="wikitable" style="font-size:80%"
+|+Champions Path
+|-
+!colspan="2"|Group 1
+!colspan="2"|Group 2
+|-
+!width=25%|Seeded
+!width=25%|Unseeded
+!width=25%|Seeded
+!width=25%|Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]]{{Cref2|†|group=Q3}}
+*{{fbaicon|ISR}} ''[[Maccabi Haifa F.C.|Maccabi Haifa]]''{{Cref2|†|group=Q3}}
+*{{fbaicon|AZE}} [[Qarabağ FK|Qarabağ]]{{Cref2|†|group=Q3}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|BUL}} [[PFC Ludogorets Razgrad|Ludogorets Razgrad]]{{Cref2|†|group=Q3}}
+*{{fbaicon|HUN}} [[Ferencvárosi TC|Ferencváros]]{{Cref2|†|group=Q3}}
+*{{fbaicon|CYP}} [[Apollon Limassol FC|Apollon Limassol]]
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|SRB}} [[Red Star Belgrade]]
+*{{fbaicon|CZE}} [[FC Viktoria Plzeň|Viktoria Plzeň]]{{Cref2|†|group=Q3}}
+*{{fbaicon|LTU}} ''[[FK Žalgiris|Žalgiris]]''{{Cref2|†|group=Q3}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|MDA}} [[FC Sheriff Tiraspol|Sheriff Tiraspol]]{{Cref2|†|group=Q3}}
+*{{fbaicon|NOR}} [[FK Bodø/Glimt|Bodø/Glimt]]{{Cref2|†|group=Q3}}
+*{{fbaicon|ARM}} ''[[FC Pyunik|Pyunik]]''{{Cref2|†|group=Q3}}
+}}
+|}
+
+{| class="wikitable" style="font-size:80%"
+|+League Path
+|-
+!width=50%|Seeded
+!width=50%|Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|POR}} [[S.L. Benfica|Benfica]]
+*{{fbaicon|SCO}} [[Rangers F.C.|Rangers]]
+*{{fbaicon|UKR}} [[FC Dynamo Kyiv|Dynamo Kyiv]]{{Cref2|†|group=Q3}}
+*{{fbaicon|NED}} [[PSV Eindhoven]]
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|FRA}} [[AS Monaco FC|Monaco]]
+*{{fbaicon|DEN}} [[FC Midtjylland|Midtjylland]]{{Cref2|†|group=Q3}}
+*{{fbaicon|AUT}} [[SK Sturm Graz|Sturm Graz]]
+*{{fbaicon|BEL}} [[Royale Union Saint-Gilloise|Union Saint-Gilloise]]
+}}
+|}
+
+;Notes
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|†|n=0|group=Q3|<sup>†</sup> Winner of the second qualifying round, whose identity was not known at the time of draw. Teams in ''italics'' defeated a team with a higher coefficient, thus effectively taking the coefficient of their opponent in the draw.}}
+{{Cnote2 End}}<section end=Q3 />
+
+===Summary===
+<section begin=Q3 />
+The first legs were played on 2 and 3 August, and the second legs were played on 9 August 2022.
+
+The winners of the ties advanced to the play-off round of their respective path. The Champions Path losers were transferred to the [[2022–23 UEFA Europa League qualifying phase and play-off round#Play-off round|Europa League play-off round]], while the League Path losers were transferred to the [[2022–23 UEFA Europa League group stage|Europa League group stage]].
+
+{{#invoke:Sports series|main|generate_links=y
+|heading1=Champions Path
+|[[Maccabi Haifa F.C.|Maccabi Haifa]]|ISR|4–2|[[Apollon Limassol FC|Apollon Limassol]]|CYP|4–0|0–2
+|[[Qarabağ FK|Qarabağ]]|AZE|4–2|[[Ferencvárosi TC|Ferencváros]]|HUN|1–1|3–1
+|[[PFC Ludogorets Razgrad|Ludogorets Razgrad]]|BUL|3–6|[[GNK Dinamo Zagreb|Dinamo Zagreb]]|CRO|1–2|2–4
+|[[FC Sheriff Tiraspol|Sheriff Tiraspol]]|MDA|2–4|[[FC Viktoria Plzeň|Viktoria Plzeň]]|CZE|1–2|1–2
+|[[FK Bodø/Glimt|Bodø/Glimt]]|NOR|6–1|[[FK Žalgiris|Žalgiris]]|LTU|5–0|1–1
+|[[Red Star Belgrade]]|SRB|7–0|[[FC Pyunik|Pyunik]]|ARM|5–0|2–0
+|heading7=League Path
+|[[AS Monaco FC|Monaco]]|FRA|3–4|[[PSV Eindhoven]]|NED|1–1|2–3 (aet)
+|[[FC Dynamo Kyiv|Dynamo Kyiv]]|UKR|3–1|[[SK Sturm Graz|Sturm Graz]]|AUT|1–0|2–1 (aet)
+|[[Royale Union Saint-Gilloise|Union Saint-Gilloise]]|BEL|2–3|[[Rangers F.C.|Rangers]]|SCO|2–0|0–3
+|[[S.L. Benfica|Benfica]]|POR|7–2|[[FC Midtjylland|Midtjylland]]|DEN|4–1|3–1
+}}<section end=Q3 />
+
+===Champions Path matches===
+{{Football box
+|date       = {{Start date|2022|8|3|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Maccabi Haifa F.C.|Maccabi Haifa]] {{fbaicon|ISR}}
+|score      = 4–0
+|team2      = {{fbaicon|CYP}} [[Apollon Limassol FC|Apollon Limassol]]
+|goals1     =
+*[[Mathieu Peybernes|Peybernes]] {{goal|38|o.g.}}
+*[[Ali Mohamed (footballer)|Mohamed]] {{goal|54||62}}
+*[[Frantzdy Pierrot|Pierrot]] {{goal|79}}
+|goals2     =
+|stadium    = [[Sammy Ofer Stadium]], [[Haifa]]
+|attendance = 30,000<ref>{{UEFA match attendance|2035374|Maccabi Haifa vs. Apollon Limassol|date=3 August 2022|access-date=3 August 2022}}</ref>
+|referee    = [[Maurizio Mariani]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035374/ |title=M. Haifa-Apollon |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|8|9|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Apollon Limassol {{fbaicon|CYP}}
+|score      = 2–0
+|team2      = {{fbaicon|ISR}} Maccabi Haifa
+|goals1     =
+*[[Hervin Ongenda|Ongenda]] {{goal|19}}
+*[[Israel Coll|Coll]] {{goal|27}}
+|goals2     =
+|stadium    = [[GSP Stadium]], [[Nicosia]]{{refn|group=note|name=Apollon Limassol|Apollon Limassol played their home match at the GSP Stadium in Nicosia, instead of their regular stadium, the [[Tsirio Stadium]], in [[Limassol]], which did not meet UEFA requirements.}}
+|attendance = 3,936<ref>{{UEFA match attendance|2035384|Apollon Limassol vs. Maccabi Haifa|date=9 August 2022|access-date=9 August 2022}}</ref>
+|referee    = [[Felix Zwayer]] ([[German Football Association|Germany]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035384/ |title=Apollon-M. Haifa |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Maccabi Haifa won 4–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|8|3|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+04:00|UTC+4]])}}
+|team1      = [[Qarabağ FK|Qarabağ]] {{fbaicon|AZE}}
+|score      = 1–1
+|team2      = {{fbaicon|HUN}} [[Ferencvárosi TC|Ferencváros]]
+|goals1     =
+*[[Owusu Kwabena|Owusu]] {{goal|34}}
+|goals2     =
+*[[Franck Boli|Boli]] {{goal|17}}
+|stadium    = [[Tofiq Bahramov Republican Stadium]], [[Baku]]
+|attendance = 31,200<ref>{{UEFA match attendance|2035375|Qarabağ vs. Ferencváros|date=3 August 2022|access-date=3 August 2022}}</ref>
+|referee    = [[Andreas Ekberg]] ([[Swedish Football Association|Sweden]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035375/ |title=Qarabağ-Ferencváros |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|8|9|df=y}}
+|time       = 20:00
+|team1      = Ferencváros {{fbaicon|HUN}}
+|score      = 1–3
+|team2      = {{fbaicon|AZE}} Qarabağ
+|goals1     =
+*[[Adama Traoré (footballer, born 5 June 1995)|Traoré]] {{goal|86}}
+|goals2     =
+*[[Abdellah Zoubir|Zoubir]] {{goal|7}}
+*[[Ibrahima Wadji|Wadji]] {{goal|54||78}}
+|stadium    = [[Ferencváros Stadion]], [[Budapest]]
+|attendance = 18,875<ref>{{UEFA match attendance|2035385|Ferencváros vs. Qarabağ|date=9 August 2022|access-date=9 August 2022}}</ref>
+|referee    = [[Carlos del Cerro Grande]] ([[Royal Spanish Football Federation|Spain]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035385/ |title=Ferencváros-Qarabağ |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Qarabağ won 4–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|8|2|df=y}}
+|time       = 19:45 {{small|(20:45 [[UTC+03:00|UTC+3]])}}
+|team1      = [[PFC Ludogorets Razgrad|Ludogorets Razgrad]] {{fbaicon|BUL}}
+|score      = 1–2
+|team2      = {{fbaicon|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]]
+|goals1     =
+*[[Bernard Tekpetey|Tekpetey]] {{goal|22}}
+|goals2     =
+*[[Dino Perić|Perić]] {{goal|6}}
+*[[Sergio Padt|Padt]] {{goal|9|o.g.}}
+|stadium    = [[Huvepharma Arena|Ludogorets Arena]], [[Razgrad]]
+|attendance = 7,505<ref>{{UEFA match attendance|2035376|Ludogorets Razgrad vs. AEK Dinamo Zagreb|date=2 August 2022|access-date=2 August 2022}}</ref>
+|referee    = [[Cüneyt Çakır]] ([[Turkish Football Federation|Turkey]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035376/ |title=Ludogorets-Dinamo Zagreb |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|8|9|df=y}}
+|time       = 20:00
+|team1      = Dinamo Zagreb {{fbaicon|CRO}}
+|score      = 4–2
+|team2      = {{fbaicon|BUL}} Ludogorets Razgrad
+|goals1     =
+*[[Josip Drmić|Drmić]] {{goal|12}}
+*[[Mislav Oršić|Oršić]] {{goal|27|pen.|44}}
+*[[Bruno Petković|Petković]] {{goal|87|pen.}}
+|goals2     =
+*[[Kiril Despodov|Despodov]] {{goal|45+4||49|pen.}}
+|stadium    = [[Stadion Maksimir]], [[Zagreb]]
+|attendance = 13,658<ref>{{UEFA match attendance|2035386|Dinamo Zagreb vs. Ludogorets Razgrad|date=9 August 2022|access-date=9 August 2022}}</ref>
+|referee    = [[Benoît Bastien]] ([[French Football Federation|France]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035386/ |title=Dinamo Zagreb-Ludogorets |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Dinamo Zagreb won 6–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|8|2|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FC Sheriff Tiraspol|Sheriff Tiraspol]] {{fbaicon|MDA}}
+|score      = 1–2
+|team2      = {{fbaicon|CZE}} [[FC Viktoria Plzeň|Viktoria Plzeň]]
+|goals1     =
+*[[Rasheed Akanbi|Akanbi]] {{goal|36|pen.}}
+|goals2     =
+*[[Tomáš Chorý|Chorý]] {{goal|41|pen.}}
+*[[Pavel Bucha|Bucha]] {{goal|55}}
+|stadium    = [[Zimbru Stadium]], [[Chișinău]]{{refn|group=note|name=Sheriff}}
+|attendance = 8,153<ref>{{UEFA match attendance|2035377|Sheriff Tiraspol vs. Viktoria Plzeň|date=2 August 2022|access-date=2 August 2022}}</ref>
+|referee    = [[Danny Makkelie]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035377/ |title=Sheriff-Plzeň |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|8|9|df=y}}
+|time       = 19:00
+|team1      = Viktoria Plzeň {{fbaicon|CZE}}
+|score      = 2–1
+|team2      = {{fbaicon|MDA}} Sheriff Tiraspol
+|goals1     =
+*[[Jan Kliment|Kliment]] {{goal|10}}
+*[[Jhon Mosquera (footballer, born 1990)|Mosquera]] {{goal|62}}
+|goals2     =
+*[[Rasheed Akanbi|Akanbi]] {{goal|47|pen.}}
+|stadium    = [[Doosan Arena]], [[Plzeň]]
+|attendance = 10,770<ref>{{UEFA match attendance|2035387|Viktoria Plzeň vs. Sheriff Tiraspol|date=9 August 2022|access-date=9 August 2022}}</ref>
+|referee    = [[Orel Grinfeld]] ([[Israel Football Association|Israel]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035387/ |title=Plzeň-Sheriff |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Viktoria Plzeň won 4–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|8|3|df=y}}
+|time       = 18:00
+|team1      = [[FK Bodø/Glimt|Bodø/Glimt]] {{fbaicon|NOR}}
+|score      = 5–0
+|team2      = {{fbaicon|LTU}} [[FK Žalgiris|Žalgiris]]
+|goals1     =
+*[[Hugo Vetlesen|Vetlesen]] {{goal|33|pen.}}
+*[[Amahl Pellegrino|Pellegrino]] {{goal|36}}
+*[[Lars-Jørgen Salvesen|Salvesen]] {{goal|58}}
+*[[Marius Høibråten|Høibråten]] {{goal|61}}
+*[[Runar Espejord|Espejord]] {{goal|90+3}}
+|goals2     =
+|stadium    = [[Aspmyra Stadion]], [[Bodø (town)|Bodø]]
+|attendance = 6,117<ref>{{UEFA match attendance|2035378|Bodø/Glimt vs. Žalgiris|date=3 August 2022|access-date=3 August 2022}}</ref>
+|referee    = [[István Vad]] ([[Hungarian Football Federation|Hungary]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035378/ |title=Bodø/Glimt-Žalgiris |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|8|9|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Žalgiris {{fbaicon|LTU}}
+|score      = 1–1
+|team2      = {{fbaicon|NOR}} Bodø/Glimt
+|goals1     =
+*[[Francis Kyeremeh|Kyeremeh]] {{goal|39}}
+|goals2     =
+*[[Joel Mvuka|Mvuka]] {{goal|51}}
+|stadium    = [[LFF Stadium]], [[Vilnius]]
+|attendance = 4,629<ref>{{UEFA match attendance|2035388|Žalgiris vs. Bodø/Glimt|date=9 August 2022|access-date=9 August 2022}}</ref>
+|referee    = [[Sandro Schärer]] ([[Swiss Football Association|Switzerland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035388/ |title=Žalgiris-Bodø/Glimt |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Bodø/Glimt won 6–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|8|3|df=y}}
+|time       = 20:45
+|team1      = [[Red Star Belgrade]] {{fbaicon|SRB}}
+|score      = 5–0
+|team2      = {{fbaicon|ARM}} [[FC Pyunik|Pyunik]]
+|goals1     =
+*[[Osman Bukari|Bukari]] {{goal|29||44||70}}
+*[[Kings Kangwa|Kangwa]] {{goal|33}}
+*[[Stefan Mitrović (footballer, born August 2002)|Mitrović]] {{goal|77}}
+|goals2     =
+|stadium    = [[Red Star Stadium]], [[Belgrade]]
+|attendance = 40,456<ref>{{UEFA match attendance|2035379|Red Star Belgrade vs. Pyunik|date=3 August 2022|access-date=3 August 2022}}</ref>
+|referee    = [[Artur Soares Dias]] ([[Portuguese Football Federation|Portugal]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035379/ |title=Crvena zvezda-Pyunik |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|8|9|df=y}}
+|time       = 19:00 {{small|(21:00 [[UTC+04:00|UTC+4]])}}
+|team1      = Pyunik {{fbaicon|ARM}}
+|score      = 0–2
+|team2      = {{fbaicon|SRB}} Red Star Belgrade
+|goals1     =
+|goals2     =
+*[[Guélor Kanga|Kanga]] {{goal|44|pen.}}
+*[[Milan Pavkov|Pavkov]] {{goal|60}}
+|stadium    = [[Vazgen Sargsyan Republican Stadium]], [[Yerevan]]
+|attendance = 6,000<ref>{{UEFA match attendance|2035389|Pyunik vs. Red Star Belgrade|date=9 August 2022|access-date=9 August 2022}}</ref>
+|referee    = [[Willie Collum]] ([[Scottish Football Association|Scotland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035389/ |title=Pyunik-Crvena Zvezda |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Red Star Belgrade won 7–0 on aggregate.''
+
+===League Path matches===
+{{Football box
+|date       = {{Start date|2022|8|2|df=y}}
+|time       = 20:00
+|team1      = [[AS Monaco FC|Monaco]] {{fbaicon|FRA}}
+|score      = 1–1
+|team2      = {{fbaicon|NED}} [[PSV Eindhoven]]
+|goals1     =
+*[[Axel Disasi|Disasi]] {{goal|80}}
+|goals2     =
+*[[Joey Veerman|Veerman]] {{goal|38}}
+|stadium    = [[Stade Louis II]], [[Monaco]]
+|attendance = 10,802<ref>{{UEFA match attendance|2035380|Monaco vs. PSV Eindhoven|date=2 August 2022|access-date=2 August 2022}}</ref>
+|referee    = [[Davide Massa]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035380/ |title=Monaco-PSV |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|8|9|df=y}}
+|time       = 20:30
+|team1      = PSV Eindhoven {{fbaicon|NED}}
+|score      = 3–2
+|aet        = yes
+|team2      = {{fbaicon|FRA}} Monaco
+|goals1     =
+*[[Joey Veerman|Veerman]] {{goal|21}}
+*[[Érick Gutiérrez|Gutiérrez]] {{goal|89}}
+*[[Luuk de Jong|De Jong]] {{goal|109}}
+|goals2     =
+*[[Guillermo Maripán|Maripán]] {{goal|58}}
+*[[Wissam Ben Yedder|Ben Yedder]] {{goal|70}}
+|stadium    = [[Philips Stadion]], [[Eindhoven]]
+|attendance = 35,000<ref>{{UEFA match attendance|2035390|PSV Eindhoven vs. Monaco|date=9 August 2022|access-date=9 August 2022}}</ref>
+|referee    = [[Jesús Gil Manzano]] ([[Royal Spanish Football Federation|Spain]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035390/ |title=PSV-Monaco |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''PSV Eindhoven won 4–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|8|3|df=y}}
+|time       = 20:00
+|team1      = [[FC Dynamo Kyiv|Dynamo Kyiv]] {{fbaicon|UKR}}
+|score      = 1–0
+|team2      = {{fbaicon|AUT}} [[SK Sturm Graz|Sturm Graz]]
+|goals1     =
+*[[Oleksandr Karavayev|Karavayev]] {{goal|28}}
+|goals2     =
+|stadium    = [[Stadion Miejski im. Władysława Króla]], [[Łódź]], Poland{{refn|group=note|name=Dynamo Kyiv}}
+|attendance = 6,092<ref>{{UEFA match attendance|2035381|Dynamo Kyiv vs. Sturm Graz|date=3 August 2022|access-date=3 August 2022}}</ref>
+|referee    = [[François Letexier]] ([[French Football Federation|France]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035381/ |title=Dynamo Kyiv-Sturm |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|8|9|df=y}}
+|time       = 20:30
+|team1      = Sturm Graz {{fbaicon|AUT}}
+|score      = 1–2
+|aet        = yes
+|team2      = {{fbaicon|UKR}} Dynamo Kyiv
+|goals1     =
+*[[Rasmus Højlund|Højlund]] {{goal|27}}
+|goals2     =
+*[[Kostyantyn Vivcharenko|Vivcharenko]] {{goal|97}}
+*[[Viktor Tsyhankov|Tsyhankov]] {{goal|112}}
+|stadium    = [[Liebenauer Stadium]], [[Graz]]
+|attendance = 14,007<ref>{{UEFA match attendance|2035391|Sturm Graz vs. Dynamo Kyiv|date=9 August 2022|access-date=9 August 2022}}</ref>
+|referee    = [[Ivan Kružliak]] ([[Slovak Football Association|Slovakia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035391/ |title=Sturm-Dynamo Kyiv |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Dynamo Kyiv won 3–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|8|2|df=y}}
+|time       = 20:45
+|team1      = [[Royale Union Saint-Gilloise|Union Saint-Gilloise]] {{fbaicon|BEL}}
+|score      = 2–0
+|team2      = {{fbaicon|SCO}} [[Rangers F.C.|Rangers]]
+|goals1     =
+*[[Teddy Teuma|Teuma]] {{goal|27}}
+*[[Dante Vanzeir|Vanzeir]] {{goal|76|pen.}}
+|goals2     =
+|stadium    = [[Den Dreef]], [[Leuven]]{{refn|group=note|name=Union Saint-Gilloise|Union Saint-Gilloise played their home match at Den Dreef in Leuven, instead of their regular stadium, the [[Joseph Marien Stadium]], in [[Brussels]], which did not meet UEFA requirements.}}
+|attendance = 1,100<ref>{{UEFA match attendance|2035382|Union Saint-Gilloise vs. Rangers|date=2 August 2022|access-date=2 August 2022}}</ref>
+|referee    = [[Irfan Peljto]] ([[Football Association of Bosnia and Herzegovina|Bosnia and Herzegovina]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035382/ |title=Union SG-Rangers |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|8|9|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = Rangers {{fbaicon|SCO}}
+|score      = 3–0
+|team2      = {{fbaicon|BEL}} Union Saint-Gilloise
+|goals1     =
+*[[James Tavernier|Tavernier]] {{goal|45|pen.}}
+*[[Antonio Čolak|Čolak]] {{goal|58}}
+*[[Malik Tillman|Tillman]] {{goal|79}}
+|goals2     =
+|stadium    = [[Ibrox Stadium]], [[Glasgow]]
+|attendance = 48,454<ref>{{UEFA match attendance|2035392|Rangers vs. Union Saint-Gilloise|date=9 August 2022|access-date=9 August 2022}}</ref>
+|referee    = [[Anastasios Sidiropoulos]] ([[Hellenic Football Federation|Greece]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035392/ |title=Rangers-Union SG |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Rangers won 3–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|8|2|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[S.L. Benfica|Benfica]] {{fbaicon|POR}}
+|score      = 4–1
+|team2      = {{fbaicon|DEN}} [[FC Midtjylland|Midtjylland]]
+|goals1     =
+*[[Gonçalo Ramos|Ramos]] {{goal|17||33||61}}
+*[[Enzo Fernández (footballer, born 2001)|Fernández]] {{goal|40}}
+|goals2     =
+*[[Pione Sisto|Sisto]] {{goal|78|pen.}}
+|stadium    = [[Estádio da Luz]], [[Lisbon]]
+|attendance = 53,346<ref>{{UEFA match attendance|2035383|Benfica vs. Midtjylland|date=2 August 2022|access-date=2 August 2022}}</ref>
+|referee    = [[Alejandro Hernández Hernández]] ([[Royal Spanish Football Federation|Spain]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035383/ |title=Benfica-Midtjylland |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|8|9|df=y}}
+|time       = 19:45
+|team1      = Midtjylland {{fbaicon|DEN}}
+|score      = 1–3
+|team2      = {{fbaicon|POR}} Benfica
+|goals1     =
+*[[Pione Sisto|Sisto]] {{goal|63}}
+|goals2     =
+*[[Enzo Fernández (footballer, born 2001)|Fernández]] {{goal|23}}
+*[[Henrique Araújo|Araújo]] {{goal|56}}
+*[[Diogo Gonçalves|Gonçalves]] {{goal|88}}
+|stadium    = [[Randers Stadium|Cepheus Park]], [[Randers]]{{refn|group=note|name=Midtjylland|Midtjylland played their third qualifying round home match at Randers Stadium in Randers as their regular stadium, the MCH Arena in Herning, was being used for the [[2022 FEI World Equestrian Games]].<ref>{{cite web |url=https://www.fcm.dk/nyheder/saesonkort-og-billetflex-kan-traekke-billet-til-benfica-kampen/ |title=Sæsonkort og Billetflex kan trække billet til Benfica-kampen |trans-title=Season ticket holders and Billetflexers can draw tickets for the Benfica match |publisher=FC Midtjylland |date=27 July 2022 |access-date=27 July 2022 |language=da}}</ref>}}
+|attendance = 5,111<ref>{{UEFA match attendance|2035393|Midtjylland vs. Benfica|date=9 August 2022|access-date=9 August 2022}}</ref>
+|referee    = [[Srđan Jovanović (referee)|Srđan Jovanović]] ([[Football Association of Serbia|Serbia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035393/ |title=Midtjylland-Benfica |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Benfica won 7–2 on aggregate.''
+
+==Play-off round==
+<section begin=PO />
+The draw for the play-off round was held on 2 August 2022.<ref>{{cite news |date=2 August 2022 |title=UEFA Champions League play-off round draw |url=https://www.uefa.com/uefachampionsleague/news/0276-154cc9074a7d-2f5f879b2ba5-1000--play-off-round-draw/ |access-date=3 August 2022 |website=[[UEFA]]}}</ref> <section end=PO />
+
+===Seeding===
+A total of 12 teams played in the play-off round. They were divided into two paths:
+*'''Champions Path''' (8 teams): 2 teams which entered in this round, and 6 winners of the third qualifying round (Champions Path).
+*'''League Path''' (4 teams): 4 winners of the third qualifying round (League Path).
+Seeding of teams was based on their [[UEFA coefficient#Men's Club coefficient|2022 UEFA club coefficients]].<ref name="club coefficients"/> For the winners of the third qualifying round, whose identity was not known at the time of draw, the club coefficient of the highest-ranked remaining team in each tie was used. The first team drawn in each tie would be the home team of the first leg.
+
+{| class="wikitable" style="font-size:80%"
+|+Champions Path
+|-
+!Seeded
+!Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]]{{Cref2|†|group=PO}}
+*{{fbaicon|SRB}} [[Red Star Belgrade]]{{Cref2|†|group=PO}}
+*{{fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]]
+*{{fbaicon|CZE}} [[FC Viktoria Plzeň|Viktoria Plzeň]]{{Cref2|†|group=PO}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|AZE}} [[Qarabağ FK|Qarabağ]]{{Cref2|†|group=PO}}
+*{{fbaicon|NOR}} [[FK Bodø/Glimt|Bodø/Glimt]]{{Cref2|†|group=PO}}
+*{{fbaicon|ISR}} ''[[Maccabi Haifa F.C.|Maccabi Haifa]]''{{Cref2|†|group=PO}}
+*{{fbaicon|TUR}} [[Trabzonspor]]
+}}
+|}
+
+{| class="wikitable" style="font-size:80%"
+|+League Path
+|-
+!Seeded
+!Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|POR}} [[S.L. Benfica|Benfica]]{{Cref2|†|group=PO}}
+*{{fbaicon|SCO}} [[Rangers F.C.|Rangers]]{{Cref2|†|group=PO}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|UKR}} [[FC Dynamo Kyiv|Dynamo Kyiv]]{{Cref2|†|group=PO}}
+*{{fbaicon|NED}} [[PSV Eindhoven]]{{Cref2|†|group=PO}}
+}}
+|}
+
+;Notes
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|†|n=0|group=PO|<sup>†</sup> Winner of the third qualifying round, whose identity was not known at the time of draw. Teams in ''italics'' defeated a team with a higher coefficient, thus effectively taking the coefficient of their opponent in the draw.}}
+{{Cnote2 End}}
+
+===Summary===
+<section begin=PO />
+The first legs were played on 16 and 17 August, and the second legs were played on 23 and 24 August 2022.
+
+The winners of the ties advanced to the [[2022–23 UEFA Champions League group stage|group stage]]. The losers were transferred to the [[2022–23 UEFA Europa League group stage|Europa League group stage]].
+
+{{#invoke:Sports series|main|generate_links=y
+|heading1=Champions Path
+|[[Qarabağ FK|Qarabağ]]|AZE|1–2|[[FC Viktoria Plzeň|Viktoria Plzeň]]|CZE|0–0|1–2
+|[[FK Bodø/Glimt|Bodø/Glimt]]|NOR|2–4|[[GNK Dinamo Zagreb|Dinamo Zagreb]]|CRO|1–0|1–4 (aet)
+|[[Maccabi Haifa F.C.|Maccabi Haifa]]|ISR|5–4|[[Red Star Belgrade]]|SRB|3–2|2–2
+|[[F.C. Copenhagen|Copenhagen]]|DEN|2–1|[[Trabzonspor]]|TUR|2–1|0–0
+|heading5=League Path
+|[[FC Dynamo Kyiv|Dynamo Kyiv]]|UKR|0–5|[[S.L. Benfica|Benfica]]|POR|0–2|0–3
+|[[Rangers F.C.|Rangers]]|SCO|3–2|[[PSV Eindhoven]]|NED|2–2|1–0
+}}<section end=PO />
+
+===Champions Path matches===
+{{Football box
+|date       = {{Start date|2022|8|17|df=y}}
+|time       = 18:45 {{small|(20:45 [[UTC+04:00|UTC+4]])}}
+|team1      = [[Qarabağ FK|Qarabağ]] {{fbaicon|AZE}}
+|score      = 0–0
+|team2      = {{fbaicon|CZE}} [[FC Viktoria Plzeň|Viktoria Plzeň]]
+|goals1     =
+|goals2     =
+|stadium    = [[Tofiq Bahramov Republican Stadium]], [[Baku]]
+|attendance = 31,150<ref>{{cite web |url=https://www.uefa.com/newsfiles/ucl/2023/2035480_fr.pdf |archive-url=https://web.archive.org/web/20220817184615/https://www.uefa.com/newsfiles/ucl/2023/2035480_fr.pdf |url-status=dead |archive-date=August 17, 2022 |title=Full Time Summary Play-Offs 1st Leg – Qarabağ v Viktoria Plzeň |work=[[UEFA]] |publisher=Union of European Football Associations |date=17 August 2022 |access-date=17 August 2022}}</ref>
+|referee    = [[Slavko Vinčić]] ([[Football Association of Slovenia|Slovenia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035480/ |title=Qarabağ-Plzeň |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|8|23|df=y}}
+|time       = 21:00
+|team1      = Viktoria Plzeň {{fbaicon|CZE}}
+|score      = 2–1
+|team2      = {{fbaicon|AZE}} Qarabağ
+|goals1     =
+*[[Jan Kopic|Kopic]] {{goal|58}}
+*[[Jan Kliment|Kliment]] {{goal|73}}
+|goals2     =
+*[[Filip Ozobić|Ozobić]] {{goal|38}}
+|stadium    = [[Doosan Arena]], [[Plzeň]]
+|attendance = 10,963<ref>{{cite web |url=https://www.uefa.com/newsfiles/ucl/2023/2035486_fr.pdf |archive-url=https://web.archive.org/web/20220823205651/https://www.uefa.com/newsfiles/ucl/2023/2035486_fr.pdf |url-status=dead |archive-date=August 23, 2022 |title=Full Time Summary Play-Offs 2nd Leg – Viktoria Plzeň v Qarabağ |work=[[UEFA]] |publisher=Union of European Football Associations |date=23 August 2022 |access-date=23 August 2022}}</ref>
+|referee    = [[Artur Soares Dias]] ([[Portuguese Football Federation|Portugal]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035486/ |title=Plzeň-Qarabağ |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Viktoria Plzeň won 2–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|8|16|df=y}}
+|time       = 21:00
+|team1      = [[FK Bodø/Glimt|Bodø/Glimt]] {{fbaicon|NOR}}
+|score      = 1–0
+|team2      = {{fbaicon|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]]
+|goals1     =
+*[[Amahl Pellegrino|Pellegrino]] {{goal|37}}
+|goals2     =
+|stadium    = [[Aspmyra Stadion]], [[Bodø (town)|Bodø]]
+|attendance = 7,762<ref>{{cite web |url=https://www.uefa.com/newsfiles/ucl/2023/2035481_fr.pdf |archive-url=https://web.archive.org/web/20220816210306/https://www.uefa.com/newsfiles/ucl/2023/2035481_fr.pdf |url-status=dead |archive-date=August 16, 2022 |title=Full Time Summary Play-Offs 1st Leg – Bodø/Glimt v Dinamo Zagreb |work=[[UEFA]] |publisher=Union of European Football Associations |date=16 August 2022 |access-date=16 August 2022}}</ref>
+|referee    = [[Danny Makkelie]] ([[Dutch Football Association|Netherlands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035481/ |title=Bodø/Glimt-Dinamo Zagreb |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|8|24|df=y}}
+|time       = 21:00
+|team1      = Dinamo Zagreb {{fbaicon|CRO}}
+|score      = 4–1
+|aet        = yes
+|team2      = {{fbaicon|NOR}} Bodø/Glimt
+|goals1     =
+*[[Mislav Oršić|Oršić]] {{goal|4}}
+*[[Bruno Petković|Petković]] {{goal|35}}
+*[[Josip Drmić|Drmić]] {{goal|117}}
+*[[Petar Bočkaj|Bočkaj]] {{goal|120}}
+|goals2     =
+*[[Albert Grønbæk|Grønbæk]] {{goal|70}}
+|stadium    = [[Stadion Maksimir]], [[Zagreb]]
+|attendance = 18,349<ref>{{cite web |url=https://www.uefa.com/newsfiles/ucl/2023/2035487_fr.pdf |archive-url=https://web.archive.org/web/20220824213858/https://www.uefa.com/newsfiles/ucl/2023/2035487_fr.pdf |url-status=dead |archive-date=August 24, 2022 |title=Full Time Summary Play-Offs 2nd Leg – Dinamo Zagreb v Bodø/Glimt |work=[[UEFA]] |publisher=Union of European Football Associations |date=24 August 2022 |access-date=24 August 2022}}</ref>
+|referee    = [[Antonio Mateu Lahoz]] ([[Royal Spanish Football Federation|Spain]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035487/ |title=Dinamo Zagreb-Bodø/Glimt |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Dinamo Zagreb won 4–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|8|17|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Maccabi Haifa F.C.|Maccabi Haifa]] {{fbaicon|ISR}}
+|score      = 3–2
+|team2      = {{fbaicon|SRB}} [[Red Star Belgrade]]
+|goals1     =
+*[[Frantzdy Pierrot|Pierrot]] {{goal|18||51}}
+*[[Tjaronn Chery|Chery]] {{goal|61}}
+|goals2     =
+*[[Aleksandar Pešić|Pešić]] {{goal|27}}
+*[[Guélor Kanga|Kanga]] {{goal|39}}
+|stadium    = [[Sammy Ofer Stadium]], [[Haifa]]
+|attendance = 29,132<ref>{{cite web |url=https://www.uefa.com/newsfiles/ucl/2023/2035482_fr.pdf |archive-url=https://web.archive.org/web/20220817205632/https://www.uefa.com/newsfiles/ucl/2023/2035482_fr.pdf |url-status=dead |archive-date=August 17, 2022 |title=Full Time Summary Play-Offs 1st Leg – Maccabi Haifa v Red Star Belgrade |work=[[UEFA]] |publisher=Union of European Football Associations |date=17 August 2022 |access-date=17 August 2022}}</ref>
+|referee    = [[Carlos del Cerro Grande]] ([[Royal Spanish Football Federation|Spain]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035482/ |title=M. Haifa-Crvena zvezda |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|8|23|df=y}}
+|time       = 21:00
+|team1      = Red Star Belgrade {{fbaicon|SRB}}
+|score      = 2–2
+|team2      = {{fbaicon|ISR}} Maccabi Haifa
+|goals1     =
+*[[Aleksandar Pešić|Pešić]] {{goal|27}}
+*[[Mirko Ivanić|Ivanić]] {{goal|43}}
+|goals2     =
+*[[Daniel Sundgren|Sundgren]] {{goal|45+5}}
+*[[Milan Pavkov|Pavkov]] {{goal|90|o.g.}}
+|stadium    = [[Red Star Stadium]], [[Belgrade]]
+|attendance = 47,731<ref>{{cite web |url=https://www.uefa.com/newsfiles/ucl/2023/2035488_fr.pdf |archive-url=https://web.archive.org/web/20220823210320/https://www.uefa.com/newsfiles/ucl/2023/2035488_fr.pdf |url-status=dead |archive-date=August 23, 2022 |title=Full Time Summary Play-Offs 2nd Leg – Red Star Belgrade v Maccabi Haifa |work=[[UEFA]] |publisher=Union of European Football Associations |date=23 August 2022 |access-date=23 August 2022}}</ref>
+|referee    = [[Anthony Taylor (referee)|Anthony Taylor]] ([[The Football Association|England]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035488/ |title=Crvena zvezda-M. Haifa |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Maccabi Haifa won 5–4 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|8|16|df=y}}
+|time       = 21:00
+|team1      = [[F.C. Copenhagen|Copenhagen]] {{fbaicon|DEN}}
+|score      = 2–1
+|team2      = {{fbaicon|TUR}} [[Trabzonspor]]
+|goals1     =
+*[[Viktor Claesson|Claesson]] {{goal|9}}
+*[[Lukas Lerager|Lerager]] {{goal|48}}
+|goals2     =
+*[[Anastasios Bakasetas|Bakasetas]] {{goal|79}}
+|stadium    = [[Parken Stadium]], [[Copenhagen]]
+|attendance = 27,520<ref>{{cite web |url=https://www.uefa.com/newsfiles/ucl/2023/2035483_fr.pdf |archive-url=https://web.archive.org/web/20220816210306/https://www.uefa.com/newsfiles/ucl/2023/2035483_fr.pdf |url-status=dead |archive-date=August 16, 2022 |title=Full Time Summary Play-Offs 1st Leg – Copenhagen v Trabzonspor |work=[[UEFA]] |publisher=Union of European Football Associations |date=16 August 2022 |access-date=16 August 2022}}</ref>
+|referee    = [[Michael Oliver (referee)|Michael Oliver]] ([[English Football Association|England]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035483/ |title=Copenhagen-Trabzonspor |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|8|24|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Trabzonspor {{fbaicon|TUR}}
+|score      = 0–0
+|team2      = {{fbaicon|DEN}} Copenhagen
+|goals1     =
+|goals2     =
+|stadium    = [[Şenol Güneş Sports Complex]], [[Trabzon]]
+|attendance = 36,128<ref>{{cite web |url=https://www.uefa.com/newsfiles/ucl/2023/2035489_fr.pdf |archive-url=https://web.archive.org/web/20220824210040/https://www.uefa.com/newsfiles/ucl/2023/2035489_fr.pdf |url-status=dead |archive-date=August 24, 2022 |title=Full Time Summary Play-Offs 2nd Leg – Trabzonspor v Copenhagen |work=[[UEFA]] |publisher=Union of European Football Associations |date=24 August 2022 |access-date=24 August 2022}}</ref>
+|referee    = [[Danny Makkelie]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035489/ |title=Trabzonspor-Copenhagen |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Copenhagen won 2–1 on aggregate.''
+
+===League Path matches===
+{{Football box
+|date       = {{Start date|2022|8|17|df=y}}
+|time       = 21:00
+|team1      = [[FC Dynamo Kyiv|Dynamo Kyiv]] {{fbaicon|UKR}}
+|score      = 0–2
+|team2      = {{fbaicon|POR}} [[S.L. Benfica|Benfica]]
+|goals1     =
+|goals2     =
+*[[Gilberto (footballer, born 1993)|Gilberto]] {{goal|9}}
+*[[Gonçalo Ramos|Ramos]] {{goal|37}}
+|stadium    = [[Stadion Miejski im. Władysława Króla]], [[Łódź]], Poland{{refn|group=note|name=Dynamo Kyiv}}
+|attendance = 16,450<ref>{{cite web |url=https://www.uefa.com/newsfiles/ucl/2023/2035484_fr.pdf |archive-url=https://web.archive.org/web/20220817205633/https://www.uefa.com/newsfiles/ucl/2023/2035484_fr.pdf |url-status=dead |archive-date=August 17, 2022 |title=Full Time Summary Play-Offs 1st Leg – Dynamo Kyiv v Benfica |work=[[UEFA]] |publisher=Union of European Football Associations |date=17 August 2022 |access-date=17 August 2022}}</ref>
+|referee    = [[Felix Zwayer]] ([[German Football Association|Germany]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035484/ |title=Dynamo Kyiv-Benfica |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|8|23|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = Benfica {{fbaicon|POR}}
+|score      = 3–0
+|team2      = {{fbaicon|UKR}} Dynamo Kyiv
+|goals1     =
+*[[Nicolás Otamendi|Otamendi]] {{goal|27}}
+*[[Rafa Silva|R. Silva]] {{goal|40}}
+*[[David Neres|Neres]] {{goal|42}}
+|goals2     =
+|stadium    = [[Estádio da Luz]], [[Lisbon]]
+|attendance = 58,705<ref>{{cite web |url=https://www.uefa.com/newsfiles/ucl/2023/2035490_fr.pdf |archive-url=https://web.archive.org/web/20220823205857/https://www.uefa.com/newsfiles/ucl/2023/2035490_fr.pdf |url-status=dead |archive-date=August 23, 2022 |title=Full Time Summary Play-Offs 2nd Leg – Benfica v Dynamo Kyiv |work=[[UEFA]] |publisher=Union of European Football Associations |date=23 August 2022 |access-date=23 August 2022}}</ref>
+|referee    = [[Clément Turpin]] ([[French Football Federation|France]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035490/ |title=Benfica-Dynamo Kyiv |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Benfica won 5–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2022|8|16|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Rangers F.C.|Rangers]] {{fbaicon|SCO}}
+|score      = 2–2
+|team2      = {{fbaicon|NED}} [[PSV Eindhoven]]
+|goals1     =
+*[[Antonio Čolak|Čolak]] {{goal|40}}
+*[[Tom Lawrence|Lawrence]] {{goal|70}}
+|goals2     =
+*[[Ibrahim Sangaré (Ivorian footballer)|Sangaré]] {{goal|37}}
+*[[Armando Obispo|Obispo]] {{goal|78}}
+|stadium    = [[Ibrox Stadium]], [[Glasgow]]
+|attendance = 49,097<ref>{{cite web |url=https://www.uefa.com/newsfiles/ucl/2023/2035485_fr.pdf |archive-url=https://web.archive.org/web/20220816205438/https://www.uefa.com/newsfiles/ucl/2023/2035485_fr.pdf |url-status=dead |archive-date=August 16, 2022 |title=Full Time Summary Play-Offs 1st Leg – Rangers v PSV Eindhoven |work=[[UEFA]] |publisher=Union of European Football Associations |date=16 August 2022 |access-date=16 August 2022}}</ref>
+|referee    = [[Daniele Orsato]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035485/ |title=Rangers-PSV |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2022|8|24|df=y}}
+|time       = 21:00
+|team1      = PSV Eindhoven {{fbaicon|NED}}
+|score      = 0–1
+|team2      = {{fbaicon|SCO}} Rangers
+|goals1     =
+|goals2     =
+*[[Antonio Čolak|Čolak]] {{goal|60}}
+|stadium    = [[Philips Stadion]], [[Eindhoven]]
+|attendance = 34,893<ref>{{cite web |url=https://www.uefa.com/newsfiles/ucl/2023/2035491_fr.pdf |archive-url=https://web.archive.org/web/20220824205843/https://www.uefa.com/newsfiles/ucl/2023/2035491_fr.pdf |url-status=dead |archive-date=August 24, 2022 |title=Full Time Summary Play-Offs 2nd Leg – PSV Eindhoven v Rangers |work=[[UEFA]] |publisher=Union of European Football Associations |date=24 August 2022 |access-date=24 August 2022}}</ref>
+|referee    = [[Szymon Marciniak]] ([[Polish Football Association|Poland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/match/2035491/ |title=PSV-Rangers |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=27 June 2023}}</ref>
+}}
+''Rangers won 3–2 on aggregate.''
+
+==Notes==
+{{Reflist|group=note}}
+
+==References==
+{{reflist}}
+
+==External links==
+*{{Official website|https://www.uefa.com/uefachampionsleague/}}
+
+{{UEFA Champions League phases}}
+{{2022–23 in European football (UEFA)}}
+
+{{DEFAULTSORT:Uefa Champions League qualifying phase and play-off round 2022-23}}
+[[Category:2022–23 UEFA Champions League|*1]]
+[[Category:UEFA Champions League qualifying rounds|2022-23]]
+[[Category:June 2022 sports events in Europe]]
+[[Category:July 2022 sports events in Europe]]
+[[Category:August 2022 sports events in Europe]]

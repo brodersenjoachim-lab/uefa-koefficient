@@ -1,0 +1,1259 @@
+{{Short description|Europa Conference League}}
+'''2022–23 UEFA Europa Conference League qualifying''' was the preliminary phase of the [[2022–23 UEFA Europa Conference League]], prior to the competition proper. Qualification consisted of the qualifying phase (first to third rounds) and the play-off round. It began on 5 July and ended on 25 August 2022.<ref name="schedule">{{cite web |url=https://www.uefa.com/news-media/news/0255-0e99f578e557-a64ea0ed91c9-1000--format-change-for-2020-21-uefa-nations-league/ |title=Format change for 2020/21 UEFA Nations League |website=[[UEFA]] |publisher=Union of European Football Associations |date=24 September 2019 |access-date=17 February 2020 |archive-date=26 September 2019 |archive-url=https://web.archive.org/web/20190926223650/https://www.uefa.com/insideuefa/about-uefa/news/newsid=2625412.html |url-status=live }}</ref>
+
+A total of 166 teams competed in the qualifying system, with 25 teams in Champions Path and 141 teams in Main Path. The 22 winners in the play-off round advanced to the [[2022–23 UEFA Europa Conference League group stage|group stage]], to join the 10 losers of the [[2022–23 UEFA Europa League qualifying phase and play-off round#Play-off round|Europa League play-off round]].<ref name="regulations">{{cite web |url=https://documents.uefa.com/r/Regulations-of-the-UEFA-Europa-Conference-League-2021/22-Online |title=Regulations of the UEFA Europa Conference League, 2021/22 Season |website=[[UEFA]] |publisher=Union of European Football Associations |year=2021 |access-date=30 April 2021}}</ref>
+
+Times are [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]]), as listed by UEFA (local times, if different, are in parentheses).
+
+==Teams==
+
+===Champions Path===
+The Champions Path included league champions which were eliminated from the [[2022–23 UEFA Champions League qualifying phase and play-off round#Champions Path|Champions Path]] qualifying phase of the [[2022–23 UEFA Champions League|Champions League]] and the [[2022–23 UEFA Europa League qualifying phase and play-off round#Champions Path|Champions Path]] qualifying phase of the [[2022–23 UEFA Europa League|Europa League]], and consisted of the following rounds:
+*'''Second qualifying round (16 teams)''': 16 teams which entered this round (including 13 losers of the [[2022–23 UEFA Champions League qualifying phase and play-off round#First qualifying round|Champions League first qualifying round]] and 3 losers of the [[2022–23 UEFA Champions League qualifying phase and play-off round#Preliminary round|Champions League preliminary qualifying round]]).
+*'''Third qualifying round (10 teams)''': 8 winners of the second qualifying round and 2 losers of the [[2022–23 UEFA Champions League qualifying phase and play-off round#First qualifying round|Champions League first qualifying round]] which were drawn to receive a bye.
+*'''Play-off round (10 teams)''': 5 teams which entered this round (including 5 losers of the [[2022–23 UEFA Europa League qualifying phase and play-off round#Third qualifying round|Europa League Champions Path third qualifying round]]), and 5 winners of the third qualifying round.
+
+Below are the participating teams of the Champions Path (with their 2022 [[UEFA coefficient#Men's Club coefficient|UEFA club coefficients]], not to be used as seeding for the Champions Path, however),<ref name="club coefficients">{{cite web |url=https://www.uefa.com/nationalassociations/uefarankings/club/#/yr/2022 |title=Club coefficients |website=[[UEFA]] |publisher=Union of European Football Associations |date=27 May 2022 |access-date=27 May 2022}}</ref> grouped by their starting rounds.
+
+{| class="wikitable"
+|-
+!Key to colours
+|-bgcolor=#BBF3BB
+|Winners of play-off round advance to '''[[2022–23 UEFA Europa Conference League group stage|group stage]]'''
+|}
+{|
+|-valign=top
+|
+{| class="wikitable"
+|+[[#Play-off round|Play-off round]]
+|-
+!width=228|Team
+!width=50|{{Tooltip|Coeff.|UEFA Club Coefficient}}<ref name="club coefficients"/>
+|-
+|{{fbaicon|SVN}} [[NK Maribor|Maribor]] {{Cref2|UEL CH Q3}}
+|align=right|14.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|SVK}} [[ŠK Slovan Bratislava|Slovan Bratislava]] {{Cref2|UEL CH Q3}}
+|align=right|13.000
+|-
+|{{fbaicon|LUX}} [[F91 Dudelange]] {{Cref2|UEL CH Q3}}
+|align=right|8.500
+|-
+|{{fbaicon|NIR}} [[Linfield F.C.|Linfield]] {{Cref2|UEL CH Q3}}
+|align=right|7.000
+|-
+|{{fbaicon|MKD}} [[KF Shkupi|Shkupi]] {{Cref2|UEL CH Q3}}
+|align=right|4.500
+|}
+|
+{| class="wikitable"
+|+[[#Third qualifying round|Third qualifying round]]
+|-
+!width=228|Team
+!width=50|{{Tooltip|Coeff.|UEFA Club Coefficient}}<ref name="club coefficients"/>
+|-
+|{{fbaicon|BLR}} [[FC Shakhtyor Soligorsk|Shakhtyor Soligorsk]] {{Cref2|UCL Q1}}
+|align=right|6.250
+|-bgcolor=#BBF3BB
+|{{fbaicon|LVA}} [[FK RFS|RFS]] {{Cref2|UCL Q1}}
+|align=right|4.000
+|}
+|
+{| class="wikitable"
+|+[[#Second qualifying round|Second qualifying round]]
+|-
+!width=228|Team
+!width=50|{{Tooltip|Coeff.|UEFA Club Coefficient}}<ref name="club coefficients"/>
+|-bgcolor=#BBF3BB
+|{{fbaicon|ROU}} [[CFR Cluj]] {{Cref2|UCL Q1}}
+|align=right|19.500
+|-
+|{{fbaicon|WAL}} [[The New Saints F.C.|The New Saints]] {{Cref2|UCL Q1}}
+|align=right|8.500
+|-
+|{{fbaicon|GIB}} [[Lincoln Red Imps F.C.|Lincoln Red Imps]] {{Cref2|UCL Q1}}
+|align=right|7.250
+|-
+|{{fbaicon|BIH}} [[HŠK Zrinjski Mostar|Zrinjski Mostar]] {{Cref2|UCL Q1}}
+|align=right|7.000
+|-
+|{{fbaicon|MNE}} [[FK Sutjeska Nikšić|Sutjeska]] {{Cref2|UCL Q1}}
+|align=right|6.250
+|-
+|{{fbaicon|FRO}} [[Klaksvíkar Ítróttarfelag|KÍ]] {{Cref2|UCL Q1}}
+|align=right|6.250
+|-bgcolor=#BBF3BB
+|{{fbaicon|POL}} [[Lech Poznań]] {{Cref2|UCL Q1}}
+|align=right|6.000
+|-
+|{{fbaicon|MLT}} [[Hibernians F.C.|Hibernians]] {{Cref2|UCL Q1}}
+|align=right|5.500
+|-
+|{{fbaicon|EST}} [[FCI Levadia Tallinn|FCI Levadia]] {{Cref2|UCL PR SF}}
+|align=right|4.750
+|-
+|{{fbaicon|KAZ}} [[FC Tobol|Tobol]] {{Cref2|UCL Q1}}
+|align=right|4.500
+|-
+|{{fbaicon|SMR}} [[SP La Fiorita|La Fiorita]] {{Cref2|UCL PR SF}}
+|align=right|4.000
+|-
+|{{fbaicon|GEO}} [[FC Dinamo Batumi|Dinamo Batumi]] {{Cref2|UCL Q1}}
+|align=right|3.250
+|-
+|{{nowrap|{{fbaicon|AND}} [[Inter Club d'Escaldes]] {{Cref2|UCL PR F}}}}
+|align=right|3.000
+|-
+|{{fbaicon|ALB}} [[KF Tirana|Tirana]] {{Cref2|UCL Q1}}
+|align=right|2.750
+|-bgcolor=#BBF3BB
+|{{fbaicon|KOS}} [[FC Ballkani|Ballkani]] {{Cref2|UCL Q1}}
+|align=right|1.633
+|-
+|{{fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]] {{Cref2|UCL Q1}}
+|align=right|1.075
+|}
+|}
+
+;Notes
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|UEL CH Q3|n=0|<sup>UEL CH Q3</sup> Losers of Europa League third qualifying round (Champions Path).}}
+{{Cnote2|UCL Q1|n=0|<sup>UCL Q1</sup> Losers of Champions League first qualifying round.}}
+{{Cnote2|UCL PR F|n=0|<sup>UCL PR F</sup> Loser of Champions League preliminary round final.}}
+{{Cnote2|UCL PR SF|n=0|<sup>UCL PR SF</sup> Losers of Champions League preliminary round semi-finals.}}
+{{Cnote2 End}}
+
+===Main Path===
+The Main Path included league non-champions, and consisted of the following rounds:
+*'''First qualifying round (60 teams)''': 60 teams which entered in this round.
+*'''Second qualifying round (90 teams)''': 60 teams which entered in this round, and 30 winners of the first qualifying round.
+*'''Third qualifying round (54 teams)''': nine teams which entered in this round, and 45 winners of the second qualifying round.
+*'''Play-off round (34 teams)''': seven teams which entered this round (including two losers of the [[2022–23 UEFA Europa League qualifying phase and play-off round#Third qualifying round|Europa League Main Path third qualifying round]]), and 27 winners of the third qualifying round.
+
+Below are the participating teams of the League Path (with their 2022 [[UEFA coefficient#Men's Club coefficient|UEFA club coefficients]]),<ref name="club coefficients"/> grouped by their starting rounds.
+
+{| class="wikitable"
+|-
+!Key to colours
+|-bgcolor=#BBF3BB
+|Winners of play-off round advance to '''[[2022–23 UEFA Europa Conference League group stage|group stage]]'''
+|}
+{|
+|-valign=top
+|
+{| class="wikitable"
+|+[[#Play-off round|Play-off round]]
+|-
+!width=200|Team
+!width=50|{{Tooltip|Coeff.|UEFA Club Coefficient}}<ref name="club coefficients"/>
+|-bgcolor=#BBF3BB
+|{{fbaicon|ESP}} [[Villarreal CF|Villarreal]]
+|align=right|78.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|SRB}} [[FK Partizan|Partizan]] {{Cref2|UEL MP Q3}}
+|align=right|24.500
+|-bgcolor=#BBF3BB
+|{{fbaicon|ENG}} [[West Ham United F.C.|West Ham United]]
+|align=right|21.328
+|-bgcolor=#BBF3BB
+|{{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+|align=right|15.380
+|-bgcolor=#BBF3BB
+|{{fbaicon|GER}} [[1. FC Köln]]
+|align=right|15.042
+|-bgcolor=#BBF3BB
+|{{fbaicon|FRA}} [[OGC Nice|Nice]]
+|align=right|12.016
+|-bgcolor=#BBF3BB
+|{{fbaicon|CZE}} [[1. FC Slovácko|Slovácko]] {{Cref2|UEL MP Q3}}
+|align=right|5.560
+|}
+{| class="wikitable"
+|+[[#Third qualifying round|Third qualifying round]]
+|-
+!width=200|Team
+!width=50|{{Tooltip|Coeff.|UEFA Club Coefficient}}<ref name="club coefficients"/>
+|-
+|{{fbaicon|UKR}} [[FC Zorya Luhansk|Zorya Luhansk]]
+|align=right|18.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|BEL}} [[R.S.C. Anderlecht|Anderlecht]]
+|align=right|11.500
+|-
+|{{fbaicon|AUT}} [[Wolfsberger AC]]
+|align=right|11.000
+|-
+|{{fbaicon|POR}} [[Gil Vicente F.C.|Gil Vicente]]
+|align=right|10.676
+|-
+|{{fbaicon|NED}} [[FC Twente|Twente]]
+|align=right|9.860
+|-
+|{{fbaicon|SUI}} [[FC Lugano|Lugano]]
+|align=right|9.000
+|-
+|{{fbaicon|CRO}} [[HNK Hajduk Split|Hajduk Split]]
+|align=right|8.000
+|-
+|{{fbaicon|SCO}} [[Dundee United F.C.|Dundee United]]
+|align=right|7.380
+|-
+|{{fbaicon|GRE}} [[Panathinaikos F.C.|Panathinaikos]]
+|align=right|5.640
+|-
+|}
+|
+{| class="wikitable"
+|+[[#Second qualifying round|Second qualifying round]]
+|-
+!width=200|Team
+!width=50|{{Tooltip|Coeff.|UEFA Club Coefficient}}<ref name="club coefficients"/>
+|-bgcolor=#BBF3BB
+|{{fbaicon|SUI}} [[FC Basel|Basel]]
+|align=right|55.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|CZE}} [[SK Slavia Prague|Slavia Prague]]
+|align=right|52.000
+|-
+|{{fbaicon|SUI}} [[BSC Young Boys|Young Boys]]
+|align=right|37.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|NED}} [[AZ Alkmaar|AZ]]
+|align=right|28.500
+|-
+|{{fbaicon|GRE}} [[PAOK FC|PAOK]]
+|align=right|25.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|TUR}} [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|align=right|25.000
+|-
+|{{fbaicon|ISR}} [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]]
+|align=right|24.500
+|-
+|{{fbaicon|KAZ}} [[FC Astana|Astana]]
+|align=right|20.500
+|-bgcolor=#BBF3BB
+|{{fbaicon|NOR}} [[Molde FK|Molde]]
+|align=right|19.000
+|-
+|{{fbaicon|CYP}} [[APOEL FC|APOEL]]
+|align=right|18.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|ROU}} [[FCSB]]
+|align=right|17.500
+|-
+|{{fbaicon|BLR}} [[FC BATE Borisov|BATE Borisov]]
+|align=right|17.500
+|-
+|{{fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]]
+|align=right|16.000
+|-
+|{{fbaicon|CRO}} [[HNK Rijeka|Rijeka]]
+|align=right|15.000
+|-
+|{{fbaicon|BEL}} [[Royal Antwerp F.C.|Antwerp]]
+|align=right|14.500
+|-bgcolor=#BBF3BB
+|{{fbaicon|ISR}} [[Hapoel Be'er Sheva F.C.|Hapoel Be'er Sheva]]
+|align=right|14.000
+|-
+|{{fbaicon|CZE}} [[AC Sparta Prague|Sparta Prague]]
+|align=right|13.500
+|-
+|{{fbaicon|HUN}} [[Fehérvár FC|MOL Fehérvár]]
+|align=right|11.500
+|-
+|{{fbaicon|POR}} [[Vitória S.C.|Vitória de Guimarães]]
+|align=right|10.676
+|-
+|{{fbaicon|BUL}} [[PFC CSKA Sofia|CSKA Sofia]]
+|align=right|10.500
+|-
+|{{fbaicon|LTU}} [[FK Sūduva|Sūduva]]
+|align=right|10.000
+|-
+|{{fbaicon|DEN}} [[Brøndby IF|Brøndby]]
+|align=right|8.500
+|-
+|{{fbaicon|SVK}} [[FC Spartak Trnava|Spartak Trnava]]
+|align=right|8.500
+|-
+|{{fbaicon|KAZ}} [[FC Kairat|Kairat]]
+|align=right|8.000
+|-
+|{{fbaicon|CRO}} [[NK Osijek|Osijek]]
+|align=right|8.000
+|-
+|{{fbaicon|ROU}} [[CS Universitatea Craiova|Universitatea Craiova]]
+|align=right|7.500
+|-
+|{{fbaicon|SCO}} [[Motherwell F.C.|Motherwell]]
+|align=right|7.380
+|-
+|{{fbaicon|AZE}} [[Neftçi PFK|Neftçi]]
+|align=right|7.000
+|-
+|{{fbaicon|SRB}} [[FK Čukarički|Čukarički]]
+|align=right|6.675
+|-
+|{{fbaicon|SRB}} [[FK Radnički Niš|Radnički Niš]]
+|align=right|6.675
+|-bgcolor=#BBF3BB
+|{{fbaicon|LIE}} [[FC Vaduz|Vaduz]]
+|align=right|6.500
+|-
+|{{fbaicon|UKR}} [[FC Vorskla Poltava|Vorskla Poltava]]
+|align=right|6.360
+|-
+|{{fbaicon|GRE}} [[Aris Thessaloniki F.C.|Aris]]
+|align=right|5.640
+|-
+|{{fbaicon|NOR}} [[Viking FK|Viking]]
+|align=right|5.450
+|-
+|{{fbaicon|NOR}} [[Lillestrøm SK|Lillestrøm]]
+|align=right|5.450
+|-
+|{{fbaicon|DEN}} [[Viborg FF|Viborg]]
+|align=right|5.435
+|-
+|{{fbaicon|TUR}} [[Konyaspor]]
+|align=right|5.420
+|-
+|{{fbaicon|CYP}} [[Aris Limassol FC|Aris Limassol]]
+|align=right|5.275
+|-
+|{{fbaicon|ARM}} [[FC Ararat-Armenia|Ararat-Armenia]]
+|align=right|5.000
+|-
+|{{fbaicon|SWE}} [[AIK Fotboll|AIK]]
+|align=right|5.000
+|-
+|{{fbaicon|ISR}} [[Maccabi Netanya F.C.|Maccabi Netanya]]
+|align=right|4.875
+|-bgcolor=#BBF3BB
+|{{fbaicon|SWE}} [[Djurgårdens IF Fotboll|Djurgårdens IF]]
+|align=right|4.575
+|-
+|{{fbaicon|SWE}} [[IF Elfsborg]]
+|align=right|4.575
+|-
+|{{fbaicon|BUL}} [[Botev Plovdiv]]
+|align=right|3.900
+|-
+|{{fbaicon|BUL}} [[PFC Levski Sofia|Levski Sofia]]
+|align=right|3.900
+|-
+|{{fbaicon|AZE}} [[Gabala SC|Gabala]]
+|align=right|3.500
+|-
+|{{fbaicon|ROU}} [[Sepsi OSK Sfântu Gheorghe|Sepsi OSK]]
+|align=right|3.430
+|-
+|{{fbaicon|AZE}} [[Zira FK|Zira]]
+|align=right|3.400
+|-
+|{{fbaicon|HUN}} [[Puskás Akadémia FC|Puskás Akadémia]]
+|align=right|3.275
+|-
+|{{fbaicon|HUN}} [[Kisvárda FC|Kisvárda]]
+|align=right|3.275
+|-
+|{{fbaicon|POL}} [[Raków Częstochowa]]
+|align=right|3.175
+|-
+|{{fbaicon|KAZ}} [[FC Kyzylzhar|Kyzylzhar]]
+|align=right|3.150
+|-
+|{{fbaicon|SVN}} [[FC Koper|Koper]]
+|align=right|3.000
+|-
+|{{fbaicon|BLR}} [[FC Gomel|Gomel]]
+|align=right|2.500
+|-
+|{{fbaicon|BIH}} [[FK Velež Mostar|Velež Mostar]]
+|align=right|2.000
+|-
+|{{fbaicon|LVA}} [[Valmiera FC|Valmiera]]
+|align=right|2.000
+|-
+|{{fbaicon|LUX}} [[Racing FC Union Luxembourg|Racing Union]]
+|align=right|2.000
+|-
+|{{fbaicon|IRL}} [[St Patrick's Athletic F.C.|St Patrick's Athletic]]
+|align=right|1.625
+|-
+|{{fbaicon|ALB}} [[KF Vllaznia Shkodër|Vllaznia]]
+|align=right|1.600
+|-
+|{{fbaicon|MKD}} [[FK Makedonija G.P.|Makedonija GP]]
+|align=right|1.400
+|-
+|}
+|
+{| class="wikitable"
+|+[[#First qualifying round|First qualifying round]]
+|-
+!width=200|Team
+!width=50|{{Tooltip|Coeff.|UEFA Club Coefficient}}<ref name="club coefficients"/>
+|-
+|{{fbaicon|EST}} [[FC Flora|Flora]]
+|align=right|9.750
+|-
+|{{fbaicon|MKD}} [[KF Shkëndija|Shkëndija]]
+|align=right|9.000
+|-
+|{{fbaicon|LVA}} [[Riga FC|Riga]]
+|align=right|8.000
+|-
+|{{fbaicon|ARM}} [[FC Alashkert|Alashkert]]
+|align=right|8.000
+|-
+|{{fbaicon|SVN}} [[NK Olimpija Ljubljana|Olimpija Ljubljana]]
+|align=right|7.750
+|-
+|{{fbaicon|FIN}} [[Kuopion Palloseura|KuPS]]
+|align=right|7.500
+|-
+|{{fbaicon|LUX}} [[CS Fola Esch|Fola Esch]]
+|align=right|7.500
+|-
+|{{fbaicon|MNE}} [[FK Budućnost Podgorica|Budućnost Podgorica]]
+|align=right|7.000
+|-
+|{{fbaicon|GEO}} [[FC Dinamo Tbilisi|Dinamo Tbilisi]]
+|align=right|6.500
+|-
+|{{fbaicon|SVK}} [[FC DAC 1904 Dunajská Streda|DAC Dunajská Streda]]
+|align=right|6.500
+|-
+|{{fbaicon|ALB}} [[KF Laçi|Laçi]]
+|align=right|6.000
+|-
+|{{fbaicon|SVN}} [[NŠ Mura|Mura]]
+|align=right|5.500
+|-
+|{{fbaicon|KOS}} [[FC Drita|Drita]]
+|align=right|5.000
+|-
+|{{fbaicon|BLR}} [[FC Dinamo Minsk|Dinamo Minsk]]
+|align=right|5.000
+|-
+|{{fbaicon|FRO}} [[B36 Tórshavn|B36]]
+|align=right|4.750
+|-
+|{{fbaicon|MDA}} [[FC Petrocub Hîncești|Petrocub Hîncești]]
+|align=right|4.500
+|-
+|{{fbaicon|LVA}} [[FK Liepāja|Liepāja]]
+|align=right|4.500
+|-
+|{{fbaicon|GIB}} [[Europa F.C.|Europa]]
+|align=right|4.500
+|-
+|{{fbaicon|ALB}} [[FK Partizani Tirana|Partizani]]
+|align=right|4.250
+|-
+|{{fbaicon|ISL}} [[Breiðablik (men's football)|Breiðablik]]
+|align=right|4.000
+|-
+|{{fbaicon|FRO}} [[Havnar Bóltfelag|HB]]
+|align=right|4.000
+|-
+|{{fbaicon|MLT}} [[Gżira United F.C.|Gżira United]]
+|align=right|4.000
+|-
+|{{fbaicon|MDA}} [[FC Milsami Orhei|Milsami Orhei]]
+|align=right|3.750
+|-
+|{{fbaicon|LTU}} [[FK Kauno Žalgiris|Kauno Žalgiris]]
+|align=right|3.500
+|-
+|{{fbaicon|WAL}} [[Bala Town F.C.|Bala Town]]
+|align=right|3.250
+|-
+|{{fbaicon|SMR}} [[SP Tre Penne|Tre Penne]]
+|align=right|3.250
+|-
+|{{fbaicon|GIB}} [[St Joseph's F.C.|St Joseph's]]
+|align=right|3.250
+|-
+|{{fbaicon|NIR}} [[Crusaders F.C.|Crusaders]]
+|align=right|3.250
+|-
+|{{fbaicon|POL}} [[Pogoń Szczecin]]
+|align=right|3.175
+|-
+|{{fbaicon|POL}} [[Lechia Gdańsk]]
+|align=right|3.175
+|-
+|{{fbaicon|SVK}} [[MFK Ružomberok|Ružomberok]]
+|align=right|3.125
+|-
+|{{fbaicon|BIH}} [[FK Borac Banja Luka|Borac Banja Luka]]
+|align=right|3.000
+|-
+|{{fbaicon|FIN}} [[FC Inter Turku|Inter Turku]]
+|align=right|3.000
+|-
+|{{fbaicon|ISL}} [[Knattspyrnufélag Reykjavíkur|KR]]
+|align=right|3.000
+|-
+|{{fbaicon|SMR}} [[Tre Fiori FC|Tre Fiori]]
+|align=right|3.000
+|-
+|{{fbaicon|GEO}} [[FC Iberia 1999|Saburtalo Tbilisi]]
+|align=right|3.000
+|-
+|{{fbaicon|MDA}} [[FC Sfîntul Gheorghe|Sfîntul Gheorghe]]
+|align=right|2.500
+|-
+|{{fbaicon|FRO}} [[Víkingur Gøta]]
+|align=right|2.500
+|-
+|{{fbaicon|MLT}} [[Floriana F.C.|Floriana]]
+|align=right|2.250
+|-
+|{{fbaicon|IRL}} [[Derry City F.C.|Derry City]]
+|align=right|2.250
+|-
+|{{fbaicon|NIR}} [[Larne F.C.|Larne]]
+|align=right|2.000
+|-
+|{{fbaicon|LTU}} [[FK Panevėžys|Panevėžys]]
+|align=right|2.000
+|-
+|{{fbaicon|EST}} [[Paide Linnameeskond]]
+|align=right|2.000
+|-
+|{{fbaicon|NIR}} [[Cliftonville F.C.|Cliftonville]]
+|align=right|2.000
+|-
+|{{fbaicon|BIH}} [[FK Tuzla City|Tuzla City]]
+|align=right|1.825
+|-
+|{{fbaicon|FIN}} [[Seinäjoen Jalkapallokerho|SJK]]
+|align=right|1.775
+|-
+|{{fbaicon|LUX}} [[FC Differdange 03|Differdange 03]]
+|align=right|1.750
+|-
+|{{fbaicon|KOS}} [[KF Llapi|Llapi]]
+|align=right|1.633
+|-
+|{{fbaicon|KOS}} [[SC Gjilani|Gjilani]]
+|align=right|1.633
+|-
+|{{fbaicon|ARM}} [[FC Ararat Yerevan|Ararat Yerevan]]
+|align=right|1.625
+|-
+|{{fbaicon|IRL}} [[Sligo Rovers F.C.|Sligo Rovers]]
+|align=right|1.625
+|-
+|{{fbaicon|GEO}} [[FC Dila Gori|Dila Gori]]
+|align=right|1.400
+|-
+|{{fbaicon|MKD}} [[FC AP Brera Strumica|Akademija Pandev]]
+|align=right|1.400
+|-
+|{{fbaicon|MLT}} [[Hamrun Spartans F.C.|Hamrun Spartans]]
+|align=right|1.400
+|-
+|{{fbaicon|WAL}} [[Newtown A.F.C.|Newtown]]
+|align=right|1.100
+|-
+|{{fbaicon|GIB}} [[F.C. Magpies|FCB Magpies]]
+|align=right|1.083
+|-
+|{{fbaicon|MNE}} [[FK Dečić|Dečić]]
+|align=right|1.000
+|-
+|{{fbaicon|MNE}} [[FK Iskra Danilovgrad|Iskra]]
+|align=right|1.000
+|-
+|{{fbaicon|AND}} [[UE Santa Coloma]]
+|align=right|0.933
+|-
+|{{fbaicon|AND}} [[Atlètic Club d'Escaldes]]
+|align=right|0.933
+|-
+|}
+|}
+
+;Notes
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|UEL MP Q3|n=0|<sup>UEL MP Q3</sup> Losers of Europa League third qualifying round (Main Path).}}
+{{Cnote2 End}}
+
+==Format==
+Each tie was played over [[Two-legged tie|two legs]], with each team playing one leg at home. The team that scored more goals on aggregate over the two legs advanced to the next round. If the aggregate score was level at the end of normal time of the second leg, [[Overtime (sports)#Association football|extra time]] was played, and if the same number of goals were scored by both teams during extra time, the tie was decided by a [[Penalty shoot-out (association football)|penalty shoot-out]].<ref>{{cite news|url=https://www.uefa.com/news-media/news/026a-1298aeb73a7a-5b64cb68d920-1000--abolition-of-the-away-goals-rule-in-all-uefa-club-competitions/|title=Abolition of the away goals rule in all UEFA club competitions|publisher=[[UEFA]]|date=24 June 2021}}</ref>
+
+==Schedule==
+The schedule of the competition was as follows (all draws were held at the UEFA headquarters in Nyon, Switzerland).<ref name="schedule"/>
+
+{| class="wikitable" style="text-align:center"
+|+Schedule for the qualifying phase of the 2022–23 UEFA Europa Conference League
+|-
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|First qualifying round
+|14 June 2022
+|7 July 2022
+|14 July 2022
+|-
+|Second qualifying round
+|15 June 2022
+|21 July 2022
+|28 July 2022
+|-
+|Third qualifying round
+|18 July 2022
+|4 August 2022
+|11 August 2022
+|-
+|Play-offs
+|2 August 2022
+|18 August 2022
+|25 August 2022
+|}
+
+==First qualifying round==
+<section begin=Q1 />
+The draw for the first qualifying round was held on 14 June 2022.<section end=Q1 />
+
+===Seeding===
+A total of 60 teams played in the first qualifying round. Seeding of teams was based on their 2022 [[UEFA coefficient#Men's Club coefficient|UEFA club coefficients]].<ref name="club coefficients"/> Teams from the same association could not be drawn against each other. Prior to the draw, UEFA formed six groups of five seeded teams and five unseeded teams in accordance with the principles set by the Club Competitions Committee. Numbers were pre-assigned for each team by UEFA. The first team drawn in each tie was the home team of the first leg.
+
+{| class="wikitable" style="font-size:80%"
+!colspan="2"|Group 1
+!colspan="2"|Group 2
+!colspan="2"|Group 3
+|-
+!width=16.7%|Seeded
+!width=16.7%|Unseeded
+!width=16.7%|Seeded
+!width=16.7%|Unseeded
+!width=16.6%|Seeded
+!width=16.6%|Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|ARM}} [[FC Alashkert|Alashkert]] {{small|(2)}}
+*{{fbaicon|GEO}} [[FC Dinamo Tbilisi|Dinamo Tbilisi]] {{small|(1)}}
+*{{fbaicon|KOS}} [[FC Drita|Drita]] {{small|(3)}}
+*{{fbaicon|MDA}} [[FC Milsami Orhei|Milsami Orhei]] {{small|(5)}}
+*{{fbaicon|POL}} [[Lechia Gdańsk]] {{small|(4)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|FIN}} [[FC Inter Turku|Inter Turku]] {{small|(6)}}
+*{{fbaicon|LTU}} [[FK Panevėžys|Panevėžys]] {{small|(7)}}
+*{{fbaicon|EST}} [[Paide Linnameeskond]] {{small|(8)}}
+*{{fbaicon|MKD}} [[FC AP Brera Strumica|Akademija Pandev]] {{small|(9)}}
+*{{fbaicon|MLT}} [[Hamrun Spartans F.C.|Hamrun Spartans]] {{small|(10)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|FIN}} [[Kuopion Palloseura|KuPS]] {{small|(1)}}
+*{{fbaicon|ALB}} [[KF Laçi|Laçi]] {{small|(2)}}
+*{{fbaicon|SVN}} [[NŠ Mura|Mura]] {{small|(3)}}
+*{{fbaicon|LVA}} [[FK Liepāja|Liepāja]] {{small|(4)}}
+*{{fbaicon|LTU}} [[FK Kauno Žalgiris|Kauno Žalgiris]] {{small|(5)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|SVK}} [[MFK Ružomberok|Ružomberok]] {{small|(7)}}
+*{{fbaicon|MDA}} [[FC Sfîntul Gheorghe|Sfîntul Gheorghe]] {{small|(6)}}
+*{{fbaicon|KOS}} [[SC Gjilani|Gjilani]] {{small|(9)}}
+*{{fbaicon|GEO}} [[FC Dila Gori|Dila Gori]] {{small|(8)}}
+*{{fbaicon|MNE}} [[FK Iskra Danilovgrad|Iskra]] {{small|(10)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|SVN}} [[NK Olimpija Ljubljana|Olimpija Ljubljana]] {{small|(1)}}
+*{{fbaicon|MNE}} [[FK Budućnost Podgorica|Budućnost Podgorica]] {{small|(2)}}
+*{{fbaicon|FRO}} [[B36 Tórshavn|B36]] {{small|(3)}}
+*{{fbaicon|MLT}} [[Gżira United F.C.|Gżira United]] {{small|(4)}}
+*{{fbaicon|GIB}} [[St Joseph's F.C.|St Joseph's]] {{small|(5)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|BIH}} [[FK Borac Banja Luka|Borac Banja Luka]] {{small|(6)}}
+*{{fbaicon|NIR}} [[Larne F.C.|Larne]] {{small|(7)}}
+*{{fbaicon|LUX}} [[FC Differdange 03|Differdange 03]] {{small|(8)}}
+*{{fbaicon|KOS}} [[KF Llapi|Llapi]] {{small|(10)}}
+*{{fbaicon|AND}} [[Atlètic Club d'Escaldes]] {{small|(9)}}
+}}
+|-
+!colspan="2"|Group 4
+!colspan="2"|Group 5
+!colspan="2"|Group 6
+|-
+!Seeded
+!Unseeded
+!Seeded
+!Unseeded
+!Seeded
+!Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|LUX}} [[CS Fola Esch|Fola Esch]] {{small|(5)}}
+*{{fbaicon|SVK}} [[FC DAC 1904 Dunajská Streda|DAC Dunajská Streda]] {{small|(4)}}
+*{{fbaicon|GIB}} [[Europa F.C.|Europa]] {{small|(3)}}
+*{{fbaicon|ISL}} [[Breiðablik (men's football)|Breiðablik]] {{small|(2)}}
+*{{fbaicon|WAL}} [[Bala Town F.C.|Bala Town]] {{small|(1)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|SMR}} [[Tre Fiori FC|Tre Fiori]] {{small|(7)}}
+*{{fbaicon|FRO}} [[Víkingur Gøta]] {{small|(6)}}
+*{{fbaicon|NIR}} [[Cliftonville F.C.|Cliftonville]] {{small|(9)}}
+*{{fbaicon|IRL}} [[Sligo Rovers F.C.|Sligo Rovers]] {{small|(8)}}
+*{{fbaicon|AND}} [[UE Santa Coloma]] {{small|(10)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|MKD}} [[KF Shkëndija|Shkëndija]] {{small|(1)}}
+*{{fbaicon|BLR}} [[FC Dinamo Minsk|Dinamo Minsk]] {{small|(2)}}
+*{{fbaicon|MDA}} [[FC Petrocub Hîncești|Petrocub Hîncești]] {{small|(5)}}
+*{{fbaicon|ALB}} [[FK Partizani Tirana|Partizani]] {{small|(3)}}
+*{{fbaicon|SMR}} [[SP Tre Penne|Tre Penne]] {{small|(4)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|GEO}} [[FC Iberia 1999|Saburtalo Tbilisi]] {{small|(6)}}
+*{{fbaicon|MLT}} [[Floriana F.C.|Floriana]] {{small|(7)}}
+*{{fbaicon|BIH}} [[FK Tuzla City|Tuzla City]] {{small|(9)}}
+*{{fbaicon|ARM}} [[FC Ararat Yerevan|Ararat Yerevan]] {{small|(8)}}
+*{{fbaicon|MNE}} [[FK Dečić|Dečić]] {{small|(10)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|EST}} [[FC Flora|Flora]] {{small|(1)}}
+*{{fbaicon|LVA}} [[Riga FC|Riga]] {{small|(5)}}
+*{{fbaicon|FRO}} [[Havnar Bóltfelag|HB]] {{small|(4)}}
+*{{fbaicon|NIR}} [[Crusaders F.C.|Crusaders]] {{small|(3)}}
+*{{fbaicon|POL}} [[Pogoń Szczecin]] {{small|(2)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|ISL}} [[Knattspyrnufélag Reykjavíkur|KR]] {{small|(10)}}
+*{{fbaicon|IRL}} [[Derry City F.C.|Derry City]] {{small|(7)}}
+*{{fbaicon|FIN}} [[Seinäjoen Jalkapallokerho|SJK]] {{small|(8)}}
+*{{fbaicon|WAL}} [[Newtown A.F.C.|Newtown]] {{small|(9)}}
+*{{fbaicon|GIB}} [[F.C. Magpies|FCB Magpies]] {{small|(6)}}
+}}
+|}
+
+===Summary===
+<section begin=Q1 />{{#lst:2022–23 UEFA Europa Conference League qualifying (first and second round matches)|Q1}}<section end=Q1 />
+
+===Matches===
+{{Main|1=2022–23 UEFA Europa Conference League qualifying (first and second round matches)#Matches|l1=2022–23 UEFA Europa Conference League first qualifying round matches}}
+
+==Second qualifying round==
+<section begin=Q2 />
+The draw for the second qualifying round was held on 15 June 2022.<section end=Q2 />
+
+===Seeding===
+A total of 106 teams played in the second qualifying round. They were divided into two paths:
+*'''Champions Path''' (16 teams): The teams, whose identity was not  known at the time of draw, was seeded as following:
+**''Seeded:'' 13 of the 15 losers of the 2022–23 UEFA Champions League first qualifying round (two of the teams received a bye to the third qualifying round).
+**''Unseeded:'' 3 losers of the 2022–23 UEFA Champions League preliminary round.
+*'''Main Path''' (90 teams): 60 teams which entered in this round, and 30 winners of the first qualifying round. Seeding of teams was based on their 2022 [[UEFA coefficient#Men's Club coefficient|UEFA club coefficients]].<ref name="club coefficients"/> For the winner of the first qualifying round, whose identity was not known at the time of draw, the club coefficient of the highest-ranked remaining team in each tie was used. Teams from the same association could not be drawn against each other.
+
+Prior to the draw, UEFA formed three groups in the Champions Path with two groups of five seeded teams and one unseeded team and one group of three seeded teams and one unseeded team and nine groups in the Main Path of five seeded teams and five unseeded teams, in accordance with the principles set by the Club Competitions Committee. In each group of the Champions Path, firstly, a seeded team was drawn against the only unseeded team, and then, the remaining seeded teams were drawn against each other. In the Main Path, numbers were pre-assigned for each team by UEFA, with the draw held in one run for Groups 1–9 with ten teams. The first team drawn in each tie was the home team of the first leg.
+
+On 27 May 2022, the UEFA executive committee decided to prevent teams from Belarus and Ukraine from being drawn against each other in any future UEFA competitions with immediate effect and until further notice due to the Belarusian involvement in the [[2022 Russian invasion of Ukraine|Russian invasion of Ukraine]].<ref>{{cite news |url=https://www.uefa.com/news-media/news/0275-153ea78d3e8e-5758f9cec33b-1000--teams-from-belarus-and-ukraine-prevented-from-being-drawn-again/ |title=Teams from Belarus and Ukraine prevented from being drawn against each other |website=[[UEFA]] |publisher=Union of European Football Associations |date=27 May 2022 |access-date=31 May 2022}}</ref>
+
+{| class="wikitable" style="font-size:80%"
+|+Champions Path
+|-
+!colspan="2"|Group 1
+!colspan="2"|Group 2
+!colspan="2"|Group 3
+|-
+!width=16.7%|Seeded
+!width=16.7%|Unseeded
+!width=16.7%|Seeded
+!width=16.7%|Unseeded
+!width=16.6%|Seeded
+!width=16.6%|Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]
+*{{fbaicon|MNE}} [[FK Sutjeska Nikšić|Sutjeska]]
+*{{fbaicon|FRO}} [[Klaksvíkar Ítróttarfelag|KÍ]]
+*{{fbaicon|WAL}} [[The New Saints F.C.|The New Saints]]
+*{{fbaicon|KOS}} [[FC Ballkani|Ballkani]]
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|SMR}} [[SP La Fiorita|La Fiorita]]
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|POL}} [[Lech Poznań]]
+*{{fbaicon|BIH}} [[HŠK Zrinjski Mostar|Zrinjski Mostar]]
+*{{fbaicon|GEO}} [[FC Dinamo Batumi|Dinamo Batumi]]
+*{{fbaicon|ALB}} [[KF Tirana|Tirana]]
+*{{fbaicon|MLT}} [[Hibernians F.C.|Hibernians]]
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|EST}} [[FCI Levadia Tallinn|FCI Levadia]]
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|ROU}} [[CFR Cluj]]
+*{{fbaicon|KAZ}} [[FC Tobol|Tobol]]
+*{{fbaicon|GIB}} [[Lincoln Red Imps F.C.|Lincoln Red Imps]]
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|AND}} [[Inter Club d'Escaldes]]
+}}
+|}
+
+{| class="wikitable" style="font-size:80%"
+|+Main Path
+|-
+!colspan="2"|Group 1
+!colspan="2"|Group 2
+!colspan="2"|Group 3
+|-
+!width=16.7%|Seeded
+!width=16.7%|Unseeded
+!width=16.7%|Seeded
+!width=16.7%|Unseeded
+!width=16.6%|Seeded
+!width=16.6%|Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|TUR}} [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]] {{small|(2)}}
+*{{fbaicon|CYP}} [[APOEL FC|APOEL]] {{small|(1)}}
+*{{fbaicon|HUN}} [[Fehérvár FC|MOL Fehérvár]] {{small|(3)}}
+*{{fbaicon|SRB}} [[FK Radnički Niš|Radnički Niš]] {{small|(5)}}
+*{{fbaicon|GRE}} [[Aris Thessaloniki F.C.|Aris]] {{small|(4)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|ISR}} [[Maccabi Netanya F.C.|Maccabi Netanya]] {{small|(6)}}
+*{{fbaicon|MLT}} [[Gżira United F.C.|Gżira United]]{{Cref2|†|group=Q2}} {{small|(7)}}
+*{{fbaicon|BUL}} [[Botev Plovdiv]] {{small|(8)}}
+*{{fbaicon|AZE}} [[Gabala SC|Gabala]] {{small|(9)}}
+*{{fbaicon|BLR}} [[FC Gomel|Gomel]] {{small|(10)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|ROU}} [[FCSB]] {{small|(1)}}
+*{{fbaicon|ISR}} [[Hapoel Be'er Sheva F.C.|Hapoel Be'er Sheva]] {{small|(2)}}
+*{{fbaicon|BUL}} [[PFC CSKA Sofia|CSKA Sofia]] {{small|(3)}}
+*{{fbaicon|MLT}} ''[[Hamrun Spartans F.C.|Hamrun Spartans]]''{{Cref2|†|group=Q2}} {{small|(4)}}
+*{{fbaicon|AZE}} [[Neftçi PFK|Neftçi]] {{small|(5)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|CYP}} [[Aris Limassol FC|Aris Limassol]] {{small|(7)}}
+*{{fbaicon|BLR}} [[FC Dinamo Minsk|Dinamo Minsk]]{{Cref2|†|group=Q2}} {{small|(6)}}
+*{{fbaicon|GEO}} ''[[FC Iberia 1999|Saburtalo Tbilisi]]''{{Cref2|†|group=Q2}} {{small|(8)}}
+*{{fbaicon|BIH}} [[FK Velež Mostar|Velež Mostar]] {{small|(10)}}
+*{{fbaicon|MKD}} [[FK Makedonija G.P.|Makedonija GP]] {{small|(9)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|ISR}} [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]] {{small|(5)}}
+*{{fbaicon|BLR}} [[FC BATE Borisov|BATE Borisov]] {{small|(2)}}
+*{{fbaicon|KAZ}} [[FC Kairat|Kairat]] {{small|(3)}}
+*{{fbaicon|ROU}} [[CS Universitatea Craiova|Universitatea Craiova]] {{small|(4)}}
+*{{fbaicon|EST}} ''[[Paide Linnameeskond]]''{{Cref2|†|group=Q2}} {{small|(1)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|TUR}} [[Konyaspor]] {{small|(6)}}
+*{{fbaicon|ARM}} [[FC Ararat-Armenia|Ararat-Armenia]] {{small|(8)}}
+*{{fbaicon|AZE}} [[Zira FK|Zira]] {{small|(7)}}
+*{{fbaicon|HUN}} [[Kisvárda FC|Kisvárda]] {{small|(9)}}
+*{{fbaicon|ALB}} [[KF Vllaznia Shkodër|Vllaznia]] {{small|(10)}}
+}}
+|-
+!colspan="2"|Group 4
+!colspan="2"|Group 5
+!colspan="2"|Group 6
+|-
+!Seeded
+!Unseeded
+!Seeded
+!Unseeded
+!Seeded
+!Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|SUI}} [[BSC Young Boys|Young Boys]] {{small|(1)}}
+*{{fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]] {{small|(3)}}
+*{{fbaicon|FIN}} ''[[Seinäjoen Jalkapallokerho|SJK]]''{{Cref2|†|group=Q2}} {{small|(2)}}
+*{{fbaicon|CRO}} [[NK Osijek|Osijek]] {{small|(4)}}
+*{{fbaicon|SVN}} [[NK Olimpija Ljubljana|Olimpija Ljubljana]]{{Cref2|†|group=Q2}} {{small|(5)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|NOR}} [[Lillestrøm SK|Lillestrøm]] {{small|(6)}}
+*{{fbaicon|LVA}} [[FK Liepāja|Liepāja]]{{Cref2|†|group=Q2}} {{small|(8)}}
+*{{fbaicon|ROU}} [[Sepsi OSK Sfântu Gheorghe|Sepsi OSK]] {{small|(7)}}
+*{{fbaicon|POL}} [[Lechia Gdańsk]]{{Cref2|†|group=Q2}}{{small|(9)}}
+*{{fbaicon|KAZ}} [[FC Kyzylzhar|Kyzylzhar]] {{small|(10)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|CZE}} [[SK Slavia Prague|Slavia Prague]] {{small|(1)}}
+*{{fbaicon|LTU}} [[FK Sūduva|Sūduva]] {{small|(2)}}
+*{{fbaicon|SVK}} [[FC Spartak Trnava|Spartak Trnava]] {{small|(3)}}
+*{{fbaicon|MNE}} [[FK Budućnost Podgorica|Budućnost Podgorica]]{{Cref2|†|group=Q2}} {{small|(5)}}
+*{{fbaicon|SVN}} [[NŠ Mura|Mura]]{{Cref2|†|group=Q2}} {{small|(4)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|DEN}} [[Viborg FF|Viborg]] {{small|(6)}}
+*{{fbaicon|ISL}} [[Breiðablik (men's football)|Breiðablik]]{{Cref2|†|group=Q2}} {{small|(7)}}
+*{{fbaicon|WAL}} ''[[Newtown A.F.C.|Newtown]]''{{Cref2|†|group=Q2}} {{small|(9)}}
+*{{fbaicon|GIB}} [[St Joseph's F.C.|St Joseph's]]{{Cref2|†|group=Q2}} {{small|(8)}}
+*{{fbaicon|IRL}} [[St Patrick's Athletic F.C.|St Patrick's Athletic]] {{small|(10)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|NED}} [[AZ Alkmaar|AZ]] {{small|(1)}}
+*{{fbaicon|NOR}} [[Molde FK|Molde]] {{small|(2)}}
+*{{fbaicon|DEN}} [[Brøndby IF|Brøndby]] {{small|(4)}}
+*{{fbaicon|SCO}} [[Motherwell F.C.|Motherwell]] {{small|(3)}}
+*{{fbaicon|SVK}} [[FC DAC 1904 Dunajská Streda|DAC Dunajská Streda]]{{Cref2|†|group=Q2}} {{small|(5)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|SWE}} [[IF Elfsborg]] {{small|(6)}}
+*{{fbaicon|FRO}} ''[[Víkingur Gøta]]''{{Cref2|†|group=Q2}} {{small|(7)}}
+*{{fbaicon|IRL}} ''[[Sligo Rovers F.C.|Sligo Rovers]]''{{Cref2|†|group=Q2}} {{small|(9)}}
+*{{fbaicon|BIH}} ''[[FK Tuzla City|Tuzla City]]''{{Cref2|†|group=Q2}} {{small|(8)}}
+*{{fbaicon|POL}} [[Pogoń Szczecin]]{{Cref2|†|group=Q2}} {{small|(10)}}
+}}
+|-
+!colspan="2"|Group 7
+!colspan="2"|Group 8
+!colspan="2"|Group 9
+|-
+!Seeded
+!Unseeded
+!Seeded
+!Unseeded
+!Seeded
+!Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|SUI}} [[FC Basel|Basel]] {{small|(3)}}
+*{{fbaicon|BEL}} [[Royal Antwerp F.C.|Antwerp]] {{small|(2)}}
+*{{fbaicon|LVA}} [[Riga FC|Riga]]{{Cref2|†|group=Q2}} {{small|(1)}}
+*{{fbaicon|SMR}} ''[[Tre Fiori FC|Tre Fiori]]''{{Cref2|†|group=Q2}} {{small|(4)}}
+*{{fbaicon|LIE}} [[FC Vaduz|Vaduz]] {{small|(5)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|KOS}} [[FC Drita|Drita]]{{Cref2|†|group=Q2}} {{small|(6)}}
+*{{fbaicon|FRO}} [[B36 Tórshavn|B36]]{{Cref2|†|group=Q2}} {{small|(10)}}
+*{{fbaicon|SVK}} ''[[MFK Ružomberok|Ružomberok]]''{{Cref2|†|group=Q2}} {{small|(8)}}
+*{{fbaicon|NIR}} [[Crusaders F.C.|Crusaders]]{{Cref2|†|group=Q2}} {{small|(9)}}
+*{{fbaicon|SVN}} [[FC Koper|Koper]] {{small|(7)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|GRE}} [[PAOK FC|PAOK]] {{small|(1)}}
+*{{fbaicon|CRO}} [[HNK Rijeka|Rijeka]] {{small|(2)}}
+*{{fbaicon|POR}} [[Vitória S.C.|Vitória de Guimarães]] {{small|(3)}}
+*{{fbaicon|SRB}} [[FK Čukarički|Čukarički]] {{small|(4)}}
+*{{fbaicon|ALB}} [[KF Laçi|Laçi]]{{Cref2|†|group=Q2}} {{small|(5)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|SWE}} [[Djurgårdens IF Fotboll|Djurgårdens IF]] {{small|(6)}}
+*{{fbaicon|MDA}} [[FC Petrocub Hîncești|Petrocub Hîncești]]{{Cref2|†|group=Q2}} {{small|(7)}}
+*{{fbaicon|BUL}} [[PFC Levski Sofia|Levski Sofia]] {{small|(8)}}
+*{{fbaicon|HUN}} [[Puskás Akadémia FC|Puskás Akadémia]] {{small|(9)}}
+*{{fbaicon|LUX}} [[Racing FC Union Luxembourg|Racing Union]] {{small|(10)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|KAZ}} [[FC Astana|Astana]] {{small|(1)}}
+*{{fbaicon|CZE}} [[AC Sparta Prague|Sparta Prague]] {{small|(2)}}
+*{{fbaicon|MKD}} [[KF Shkëndija|Shkëndija]]{{Cref2|†|group=Q2}} {{small|(4)}}
+*{{fbaicon|FIN}} [[Kuopion Palloseura|KuPS]]{{Cref2|†|group=Q2}} {{small|(3)}}
+*{{fbaicon|UKR}} [[FC Vorskla Poltava|Vorskla Poltava]] {{small|(5)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|NOR}} [[Viking FK|Viking]] {{small|(6)}}
+*{{fbaicon|SWE}} [[AIK Fotboll|AIK]] {{small|(7)}}
+*{{fbaicon|MDA}} [[FC Milsami Orhei|Milsami Orhei]]{{Cref2|†|group=Q2}} {{small|(9)}}
+*{{fbaicon|POL}} [[Raków Częstochowa]] {{small|(8)}}
+*{{fbaicon|LVA}} [[Valmiera FC|Valmiera]] {{small|(10)}}
+}}
+|}
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|†|n=0|group=Q2|<sup>†</sup> Winner of the first qualifying round, whose identity was not known at the time of draw. Teams in ''italics'' defeated a team with a higher coefficient, thus effectively taking the coefficient of their opponent in the draw.}}
+{{Cnote2 End}}
+
+===Summary===
+<section begin=Q2 />{{#lst:2022–23 UEFA Europa Conference League qualifying (first and second round matches)|Q2}}<section end=Q2 />
+
+===Matches===
+{{Main|1=2022–23 UEFA Europa Conference League qualifying (first and second round matches)#Champions Path matches|l1=2022–23 UEFA Europa Conference League second qualifying round matches (Champions Path)|2=2022–23 UEFA Europa Conference League qualifying (first and second round matches)#Main Path matches|l2=2022–23 UEFA Europa Conference League second qualifying round matches (Main Path)}}
+
+==Third qualifying round==
+<section begin=Q3 />
+The draw for the third qualifying round was held on 18 July 2022.<section end=Q3 />
+
+===Seeding===
+A total of 64 teams played in the third qualifying round. They were divided into two paths:
+*'''Champions Path''' (10 teams): eight winners of the second qualifying round (Champions Path), whose identity was not known at the time of the draw, and two losers from the [[2022–23 UEFA Champions League qualifying phase and play-off round#First qualifying round|first qualifying round]] of the Champions League which received a bye to this round. There was no seeding.
+*'''Main Path''' (54 teams): nine teams that entered in this round, and 45 winners of the second qualifying round (Main Path). Seeding of teams was based on their 2022 [[UEFA coefficient#Men's Club coefficient|UEFA club coefficients]].<ref name="club coefficients"/> For the winners of the second qualifying round, whose identity was not known at the time of draw, the club coefficient of the highest-ranked remaining team in each tie was used. Teams from the same association could not be drawn against each other.
+Prior to the draw, UEFA formed two groups in the Champions Path with one group of six teams and one group of four teams and six groups in the Main Path with three groups of four seeded teams and four unseeded teams, and with three groups of five seeded teams and five unseeded teams. in accordance with the principles set by the Club Competitions Committee. In each group of the Champions Path, the teams were drawn into ties without seeding. The first ball drawn designated the home team for the first leg. In the Main Path, numbers were pre-assigned for each team by UEFA, with the draw held in one run for Groups 1–3 with eight teams, and in one run for Groups 4–6 with ten teams. The first team drawn in each tie was the home team of the first leg.
+
+{| class="wikitable" style="font-size:80%"
+|+Champions Path
+|-
+!Group 1
+!Group 2
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|LVA}} [[FK RFS|RFS]]
+*{{fbaicon|KOS}} [[FC Ballkani|Ballkani]]{{Cref2|††|group=Q3}}
+*{{fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]{{Cref2|††|group=Q3}}
+*{{fbaicon|FRO}} [[Klaksvíkar Ítróttarfelag|KÍ]]{{Cref2|††|group=Q3}}
+*{{fbaicon|MLT}} [[Hibernians F.C.|Hibernians]]{{Cref2|††|group=Q3}}
+*{{fbaicon|POL}} [[Lech Poznań]]{{Cref2|††|group=Q3}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|BLR}} [[FC Shakhtyor Soligorsk|Shakhtyor Soligorsk]]
+*{{fbaicon|BIH}} [[HŠK Zrinjski Mostar|Zrinjski Mostar]]{{Cref2|††|group=Q3}}
+*{{fbaicon|ROU}} [[CFR Cluj]]{{Cref2|††|group=Q3}}
+*{{fbaicon|KAZ}} [[FC Tobol|Tobol]]{{Cref2|††|group=Q3}}
+}}
+|}
+
+{| class="wikitable" style="font-size:80%"
+|+Main Path
+|-
+!colspan="2"|Group 1
+!colspan="2"|Group 2
+!colspan="2"|Group 3
+|-
+!width=16.7%|Seeded
+!width=16.7%|Unseeded
+!width=16.7%|Seeded
+!width=16.7%|Unseeded
+!width=16.6%|Seeded
+!width=16.6%|Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|TUR}} [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]{{Cref2|†|group=Q3}} {{small|(2)}}
+*{{fbaicon|POL}} ''[[Raków Częstochowa]]''{{Cref2|†|group=Q3}} {{small|(1)}}
+*{{fbaicon|NOR}} ''[[Viking FK|Viking]]''{{Cref2|†|group=Q3}} {{small|(4)}}
+*{{fbaicon|MKD}} [[KF Shkëndija|Shkëndija]]{{Cref2|†|group=Q3}} {{small|(3)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|SVK}} [[FC Spartak Trnava|Spartak Trnava]]{{Cref2|†|group=Q3}} {{small|(5)}}
+*{{fbaicon|IRL}} ''[[Sligo Rovers F.C.|Sligo Rovers]]''{{Cref2|†|group=Q3}} {{small|(7)}}
+*{{fbaicon|ISL}} ''[[Breiðablik (men's football)|Breiðablik]]''{{Cref2|†|group=Q3}} {{small|(6)}}
+*{{fbaicon|SWE}} ''[[AIK Fotboll|AIK]]''{{Cref2|†|group=Q3}} {{small|(8)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|SUI}} [[BSC Young Boys|Young Boys]]{{Cref2|†|group=Q3}} {{small|(1)}}
+*{{fbaicon|BEL}} [[R.S.C. Anderlecht|Anderlecht]] {{small|(3)}}
+*{{fbaicon|POR}} [[Vitória S.C.|Vitória de Guimarães]]{{Cref2|†|group=Q3}} {{small|(2)}}
+*{{fbaicon|DEN}} ''[[Viborg FF|Viborg]]''{{Cref2|†|group=Q3}} {{small|(4)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|CRO}} [[HNK Hajduk Split|Hajduk Split]] {{small|(6)}}
+*{{fbaicon|FIN}} [[Kuopion Palloseura|KuPS]]{{Cref2|†|group=Q3}} {{small|(5)}}
+*{{fbaicon|EST}} ''[[Paide Linnameeskond]]''{{Cref2|†|group=Q3}} {{small|(8)}}
+*{{fbaicon|FRO}} [[B36 Tórshavn|B36]]{{Cref2|†|group=Q3}} {{small|(7)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|SUI}} [[FC Basel|Basel]]{{Cref2|†|group=Q3}} {{small|(1)}}
+*{{fbaicon|NED}} [[AZ Alkmaar|AZ]]{{Cref2|†|group=Q3}} {{small|(2)}}
+*{{fbaicon|BEL}} [[Royal Antwerp F.C.|Antwerp]]{{Cref2|†|group=Q3}} {{small|(3)}}
+*{{fbaicon|BUL}} [[PFC CSKA Sofia|CSKA Sofia]]{{Cref2|†|group=Q3}} {{small|(4)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|DEN}} [[Brøndby IF|Brøndby]]{{Cref2|†|group=Q3}} {{small|(5)}}
+*{{fbaicon|SCO}} [[Dundee United F.C.|Dundee United]] {{small|(6)}}
+*{{fbaicon|IRL}} ''[[St Patrick's Athletic F.C.|St Patrick's Athletic]]''{{Cref2|†|group=Q3}} {{small|(7)}}
+*{{fbaicon|NOR}} [[Lillestrøm SK|Lillestrøm]]{{Cref2|†|group=Q3}} {{small|(8)}}
+}}
+|-
+!colspan="2"|Group 4
+!colspan="2"|Group 5
+!colspan="2"|Group 6
+|-
+!Seeded
+!Unseeded
+!Seeded
+!Unseeded
+!Seeded
+!Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|ISR}} [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]]{{Cref2|†|group=Q3}} {{small|(1)}}
+*{{fbaicon|CYP}} [[APOEL FC|APOEL]]{{Cref2|†|group=Q3}} {{small|(2)}}
+*{{fbaicon|ROU}} [[FCSB]]{{Cref2|†|group=Q3}} {{small|(3)}}
+*{{fbaicon|AUT}} [[Wolfsberger AC]] {{small|(5)}}
+*{{fbaicon|POR}} [[Gil Vicente F.C.|Gil Vicente]] {{small|(4)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|LVA}} [[Riga FC|Riga]]{{Cref2|†|group=Q3}} {{small|(6)}}
+*{{fbaicon|KAZ}} ''[[FC Kyzylzhar|Kyzylzhar]]''{{Cref2|†|group=Q3}} {{small|(7)}}
+*{{fbaicon|MLT}} ''[[Gżira United F.C.|Gżira United]]''{{Cref2|†|group=Q3}} {{small|(9)}}
+*{{fbaicon|SVK}} [[FC DAC 1904 Dunajská Streda|DAC Dunajská Streda]]{{Cref2|†|group=Q3}} {{small|(8)}}
+*{{fbaicon|GRE}} [[Aris Thessaloniki F.C.|Aris]]{{Cref2|†|group=Q3}} {{small|(10)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|BUL}} ''[[PFC Levski Sofia|Levski Sofia]]''{{Cref2|†|group=Q3}} {{small|(5)}}
+*{{fbaicon|NOR}} [[Molde FK|Molde]]{{Cref2|†|group=Q3}} {{small|(2)}}
+*{{fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]]{{Cref2|†|group=Q3}} {{small|(3)}}
+*{{fbaicon|ISR}} [[Hapoel Be'er Sheva F.C.|Hapoel Be'er Sheva]]{{Cref2|†|group=Q3}} {{small|(4)}}
+*{{fbaicon|NED}} [[FC Twente|Twente]] {{small|(1)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|SUI}} [[FC Lugano|Lugano]] {{small|(6)}}
+*{{fbaicon|HUN}} ''[[Kisvárda FC|Kisvárda]]''{{Cref2|†|group=Q3}} {{small|(7)}}
+*{{fbaicon|AZE}} [[Neftçi PFK|Neftçi]]{{Cref2|†|group=Q3}} {{small|(8)}}
+*{{fbaicon|SRB}} [[FK Čukarički|Čukarički]]{{Cref2|†|group=Q3}} {{small|(10)}}
+*{{fbaicon|MLT}} ''[[Hamrun Spartans F.C.|Hamrun Spartans]]''{{Cref2|†|group=Q3}} {{small|(9)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|CZE}} [[SK Slavia Prague|Slavia Prague]]{{Cref2|†|group=Q3}} {{small|(1)}}
+*{{fbaicon|UKR}} [[FC Zorya Luhansk|Zorya Luhansk]] {{small|(2)}}
+*{{fbaicon|TUR}} ''[[Konyaspor]]''{{Cref2|†|group=Q3}} {{small|(3)}}
+*{{fbaicon|SWE}} ''[[Djurgårdens IF Fotboll|Djurgårdens IF]]''{{Cref2|†|group=Q3}} {{small|(4)}}
+*{{fbaicon|HUN}} [[Fehérvár FC|MOL Fehérvár]]{{Cref2|†|group=Q3}} {{small|(5)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|ROU}} ''[[Sepsi OSK Sfântu Gheorghe|Sepsi OSK]]''{{Cref2|†|group=Q3}} {{small|(6)}}
+*{{fbaicon|ROU}} [[CS Universitatea Craiova|Universitatea Craiova]]{{Cref2|†|group=Q3}} {{small|(7)}}
+*{{fbaicon|LIE}} [[FC Vaduz|Vaduz]]{{Cref2|†|group=Q3}} {{small|(8)}}
+*{{fbaicon|MDA}} ''[[FC Petrocub Hîncești|Petrocub Hîncești]]''{{Cref2|†|group=Q3}} {{small|(9)}}
+*{{fbaicon|GRE}} [[Panathinaikos F.C.|Panathinaikos]] {{small|(10)}}
+}}
+|}
+;Notes
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|†|<sup>†</sup> Winner of the main path second qualifying round, whose identity was not known at the time of draw. Teams in ''italics'' defeated a team with a higher coefficient, thus effectively taking the coefficient of their opponent in the draw.|n=0|group=Q3}}
+{{Cnote2|††|<sup>††</sup> Winner of the champions path second qualifying round, whose identity was not known at the time of draw.|n=0|group=Q3}}
+{{Cnote2 End}}
+
+===Summary===
+<section begin=Q3 />{{#lst:2022–23 UEFA Europa Conference League qualifying (third and play-off round matches)|Q3}}<section end=Q3 />
+
+===Matches===
+{{Main|1=2022–23 UEFA Europa Conference League qualifying (third and play-off round matches)#Champions Path matches|l1=2022–23 UEFA Europa Conference League second qualifying round matches (Champions Path)|2=2022–23 UEFA Europa Conference League qualifying (third and play-off round matches)#Main Path matches|l2=2022–23 UEFA Europa Conference League second qualifying round matches (Main Path)}}
+
+==Play-off round==
+<section begin=PO />
+The draw for the play-off round was held on 2 August 2022.<section end=PO />
+
+===Seeding===
+A total of 44 teams played in the play-off round. They were divided into two paths:
+*'''Champions Path''' (10 teams): The teams, whose identity was not known at the time of the draw, were seeded as follows:
+**''Seeded:'' five losers of the 2022–23 UEFA Europa League third qualifying round (Champions Path).
+**''Unseeded:'' five winners of the third qualifying round (Champions Path).
+*'''Main Path''' (34 teams): five teams which entered in this round, 27 winners of the third qualifying round (Main Path), and two losers of the 2022–23 UEFA Europa League third qualifying round (Main Path). Seeding of teams was based on their 2022 [[UEFA coefficient#Men's Club coefficient|UEFA club coefficients]].<ref name="club coefficients"/> For the winners of the third qualifying round and losers of the Europa League third qualifying round, whose identity was not known at the time of draw, the club coefficient of the highest-ranked remaining team in each tie was used. Teams from the same association could not be drawn against each other.
+Prior to the draw, UEFA formed four groups in the Main Path, three of four seeded teams and four unseeded teams, and one of five seeded teams and five unseeded teams, in accordance with the principles set by the Club Competitions Committee. In the Main Path, numbers were pre-assigned for each team by UEFA, with the draw held in two runs, one for Groups 1–3 with eight teams and one for Group 4 with ten teams. The first team drawn in each tie was the home team of the first leg.
+
+{| class="wikitable" style="font-size:80%"
+|+Champions Path
+|-
+!width=50%|Seeded
+!width=50%|Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|LUX}} [[F91 Dudelange]]
+*{{fbaicon|MKD}} [[KF Shkupi|Shkupi]]
+*{{fbaicon|NIR}} [[Linfield F.C.|Linfield]]
+*{{fbaicon|SVK}} [[ŠK Slovan Bratislava|Slovan Bratislava]]
+*{{fbaicon|SVN}} [[NK Maribor|Maribor]]
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|POL}} [[Lech Poznań]]
+*{{fbaicon|LVA}} [[FK RFS|RFS]]
+*{{fbaicon|KOS}} [[FC Ballkani|Ballkani]]
+*{{fbaicon|BIH}} [[HŠK Zrinjski Mostar|Zrinjski Mostar]]
+*{{fbaicon|ROU}} [[CFR Cluj]]
+}}
+|}
+
+{| class="wikitable" style="font-size:80%"
+|+Main Path
+|-
+!colspan="2"|Group 1
+!colspan="2"|Group 2
+|-
+!width=25%|Seeded
+!width=25%|Unseeded
+!width=25%|Seeded
+!width=25%|Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|SUI}} [[FC Basel|Basel]] {{Cref2|†|group=PO}} {{small|(1)}}
+*{{fbaicon|TUR}} [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]{{Cref2|†|group=PO}} {{small|(2)}}
+*{{fbaicon|CYP}} [[APOEL FC|APOEL]]{{Cref2|†|group=PO}} {{small|(3)}}
+*{{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]] {{small|(4)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|BEL}} [[Royal Antwerp F.C.|Antwerp]]{{Cref2|†|group=PO}} {{small|(8)}}
+*{{fbaicon|BUL}} [[PFC CSKA Sofia|CSKA Sofia]] {{Cref2|†|group=PO}} {{small|(7)}}
+*{{fbaicon|NED}} [[FC Twente|Twente]]{{Cref2|†|group=PO}} {{small|(6)}}
+*{{fbaicon|SWE}} [[Djurgårdens IF Fotboll|Djurgårdens IF]]{{Cref2|†|group=PO}} {{small|(5)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|ESP}} [[Villarreal CF|Villarreal]] {{small|(4)}}
+*{{fbaicon|ISR}} [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]]{{Cref2|†|group=PO}} {{small|(3)}}
+*{{fbaicon|ROU}} [[FCSB]]{{Cref2|†|group=PO}} {{small|(2)}}
+*{{fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]]{{Cref2|†|group=PO}} {{small|(1)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|FRA}} [[OGC Nice|Nice]] {{small|(5)}}
+*{{fbaicon|CRO}} ''[[HNK Hajduk Split|Hajduk Split]]''{{Cref2|†|group=PO}} {{small|(6)}}
+*{{fbaicon|LIE}} [[FC Vaduz|Vaduz]]{{Cref2|†|group=PO}} {{small|(7)}}
+*{{fbaicon|NOR}} [[Viking FK|Viking]]{{Cref2|†|group=PO}} {{small|(8)}}
+}}
+|-
+!colspan="2"|Group 3
+!colspan="2"|Group 4
+|-
+!Seeded
+!Unseeded
+!Seeded
+!Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|CZE}} [[SK Slavia Prague|Slavia Prague]]{{Cref2|†|group=PO}} {{small|(1)}}
+*{{fbaicon|SRB}} [[FK Partizan|Partizan]]{{Cref2|††|group=PO}} {{small|(2)}}
+*{{fbaicon|ROU}} ''[[CS Universitatea Craiova|Universitatea Craiova]]''{{Cref2|†|group=PO}} {{small|(3)}}
+*{{fbaicon|GER}} [[1. FC Köln]] {{small|(4)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|ISR}} [[Hapoel Be'er Sheva F.C.|Hapoel Be'er Sheva]]{{Cref2|†|group=PO}} {{small|(5)}}
+*{{fbaicon|HUN}} [[Fehérvár FC|MOL Fehérvár]]{{Cref2|†|group=PO}} {{small|(6)}}
+*{{fbaicon|POL}} ''[[Raków Częstochowa]]''{{Cref2|†|group=PO}} {{small|(7)}}
+*{{fbaicon|MLT}} ''[[Hamrun Spartans F.C.|Hamrun Spartans]]''{{Cref2|†|group=PO}} {{small|(8)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|SUI}} [[BSC Young Boys|Young Boys]]{{Cref2|†|group=PO}} {{small|(1)}}
+*{{fbaicon|NED}} [[AZ Alkmaar|AZ]]{{Cref2|†|group=PO}} {{small|(2)}}
+*{{fbaicon|ENG}} [[West Ham United F.C.|West Ham United]] {{small|(3)}}
+*{{fbaicon|NOR}} [[Molde FK|Molde]]{{Cref2|†|group=PO}} {{small|(4)}}
+*{{fbaicon|CZE}} ''[[1. FC Slovácko|Slovácko]]''{{Cref2|††|group=PO}} {{small|(5)}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|BEL}} [[R.S.C. Anderlecht|Anderlecht]]{{Cref2|†|group=PO}} {{small|(6)}}
+*{{fbaicon|AUT}} [[Wolfsberger AC]]{{Cref2|†|group=PO}} {{small|(7)}}
+*{{fbaicon|POR}} [[Gil Vicente F.C.|Gil Vicente]]{{Cref2|†|group=PO}} {{small|(8)}}
+*{{fbaicon|SWE}} ''[[AIK Fotboll|AIK]]''{{Cref2|†|group=PO}} {{small|(9)}}
+*{{fbaicon|DEN}} [[Viborg FF|Viborg]]{{Cref2|†|group=PO}} {{small|(10)}}
+}}
+|}
+;Notes
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|†|n=0|group=PO|<sup>†</sup> Winner of the third qualifying round, whose identity was not known at the time of draw. Teams in ''italics'' defeated a team with a higher coefficient, thus effectively taking the coefficient of their opponent in the draw.}}
+{{Cnote2|††|n=0|group=PO|<sup>††</sup> Loser of the UEFA Europa League third qualifying round, whose identity was not known at the time of draw. Teams in ''italics'' lost against a team with a higher coefficient, thus effectively taking the coefficient of their opponent in the draw.}}
+{{Cnote2 End}}
+
+===Summary===
+<section begin=PO />{{#lst:2022–23 UEFA Europa Conference League qualifying (third and play-off round matches)|PO}}<section end=PO />
+
+===Matches===
+{{Main|1=2022–23 UEFA Europa Conference League qualifying (third and play-off round matches)#Champions Path matches 2|l1=2022–23 UEFA Europa Conference League second qualifying round matches (Champions Path)|2=2022–23 UEFA Europa Conference League qualifying (third and play-off round matches)#Main Path matches 2|l2=2022–23 UEFA Europa Conference League second qualifying round matches (Main Path)}}
+
+==References==
+{{reflist}}
+
+==External links==
+*{{Official website|https://www.uefa.com/uefaeuropaconferenceleague/}}
+
+{{UEFA Europa Conference League phases}}
+{{2022–23 in European football (UEFA)}}
+
+{{DEFAULTSORT:Uefa Europa Conference League qualifying phase and play-off round 2022-23}}
+[[Category:2022–23 UEFA Europa Conference League|*1]]
+[[Category:July 2022 sports events in Europe]]
+[[Category:August 2022 sports events in Europe]]
+[[Category:UEFA Conference League qualifying rounds|2022-23]]

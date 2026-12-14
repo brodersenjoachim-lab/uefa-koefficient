@@ -1,0 +1,1146 @@
+{{Short description|European football tournament}}
+{{Use dmy dates|date=August 2022}}
+{{Use British English|date=August 2022}}
+{{Infobox international football competition
+| name           = UEFA Europa Conference League
+| year           = 2023–24
+| image          = AEK fans during AEK-Marseille game.jpg
+| image_size     = 275px
+| caption        = {{nowrap|The [[Agia Sophia Stadium]] in [[Athens]] hosted the final}}
+| dates          = {{nowrap|''Qualifying:''<br />12 July – 31 August 2023<br />''Competition proper:''<br />20 September 2023 – 29 May 2024}}
+| num_teams      = ''Competition proper:'' 32''+8''<br />''Total:'' 135''+43''
+| associations   = 54
+| champions_other = {{fbaicon|GRE}} [[Olympiacos F.C.|Olympiacos]]
+| count          = 1
+| runner_up_other = {{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+| matches        = 141
+| goals          = 411
+| attendance     = {{#expr:<!--Group A-->+ 13817 + 12454 + 5064 + 2191 + 19610 + 1121 + 21544 + 2296 + 4053 + 1249 + 14387 + 20061<!--Group B-->+ 18558 + 539 + 1738 + 10503 + 9907 + 1211 + 763 + 0 + 629 + 10303 + 0 + 442<!--Group C-->+ 9562 + 10005 + 24421 + 9654 + 7208 + 8407 + 15337 + 11084 + 20313 + 2200 + 8135 + 6048<!--Group D-->+ 18442 + 1384 + 7481 + 24648 + 4037 + 7115 + 17314 + 16493 + 6295 + 13021 + 15835 + 5476<!--Group E-->+ 27801 + 5100 + 14239 + 37327 + 16633 + 6300 + 24616 + 35156 + 17132 + 37866 + 27369 + 6610<!--Group F-->+ 11243 + 17859 + 20367 + 2447 + 10597 + 15357 + 20127 + 3402 + 16666 + 1389 + 10423 + 20657<!--Group G-->+ 55500 + 8532 + 21549 + 16316 + 55500 + 16089 + 19019 + 10121 + 9053 + 58000 + 13696 + 14474<!--Group H-->+ 6358 + 36130 + 4069 + 17528 + 35595 + 12539 + 5262 + 10363 + 7323 + 10158 + 6464 + 33936<!--Knockout round play-offs 1st leg-->+ 12817 + 13847 + 9015 + 25091 + 30300 + 52267 + 3996 + 1274<!--Knockout round play-offs 2nd leg-->+ 19870 + 6487 + 57300 + 18002 + 21057 + 7885 + 27459 + 60<!--Round of 16 1st leg-->+ 15354 + 52197 + 9267 + 13522 + 18562 + 13825 + 1589 + 31054<!--Round of 16 2nd leg-->+ 11225 + 37916 + 11858 + 35605 + 19701 + 17888 + 6838 + 370<!--Quarter-finals 1st leg-->+ 19917 + 32000 + 37220 + 11470<!--Quarter-finals 2nd leg-->+ 24738 + 44040 + 47093 + 19418<!--Semi-finals 1st leg-->+ 41220 + 27516<!--Semi-finals 2nd leg-->+ 33000 + 26936<!--Final-->+ 26842}}<!--Starting from group stage, exclude qualifying rounds and play-off round-->
+| top_scorer     ={{flagicon|MAR}} [[Ayoub El Kaabi]] (Olympiacos)<br />11 goals
+| best_player    = {{nowrap| {{flagicon|MAR}} Ayoub El Kaabi  (Olympiacos)}}<ref name="UECL player"/>
+| best_young_player = {{nowrap|{{flagicon|BRA}} [[Igor Thiago]] ([[Club Brugge KV|Club Brugge]])}}<ref name="UECL Young Player"/>
+| prev_season    = [[2022–23 UEFA Europa Conference League|2022–23]]
+| next_season    = [[2024–25 UEFA Conference League|2024–25]]
+}}
+
+The '''2023–24 UEFA Europa Conference League''' was the third season of the [[UEFA Europa Conference League]], Europe's tertiary club [[association football|football]] tournament organised by [[UEFA]].
+
+The [[2024 UEFA Europa Conference League final|final]] was played at the [[Agia Sophia Stadium]] in [[Athens]], Greece.<ref>{{cite news |url=https://www.uefa.com/news-media/news/0282-185d513bd18e-32f59d9c7dea-1000/ |title=Lisbon to host UEFA Women's Champions League final in 2025 |publisher=Union of European Football Associations |date=28 June 2023 |access-date=28 June 2023}}</ref> It was won by [[Olympiacos F.C.|Olympiacos]], who defeated [[ACF Fiorentina|Fiorentina]] 1–0 after [[Overtime (sports)#Association football|extra time]], and qualified for the [[2024–25 UEFA Europa League]] league stage as a result.
+
+This edition was the final season under this name, as it was renamed to the UEFA Conference League from the 2024–25 season onwards. According to UEFA, the new denomination of the competition would enable further development as a stand-alone competition in their research amongst fans and commercial partners.<ref>{{cite news |last=Burrows |first=Ben |date=28 June 2023 |title=UEFA Europa Conference League to be renamed |url=https://www.nytimes.com/athletic/4647809/2023/06/28/uefa-europa-conference-league-name/ |access-date=28 June 2023 |website=The Athletic}}</ref><ref>{{cite news |date=28 June 2023 |title=UEFA Europa Conference League to be renamed UEFA Conference League next season |publisher=Union of European Football Associations |url=https://www.uefa.com/uefaconferenceleague/news/0282-185d6b03cbe4-4763e115dd7f-1000--uefa-europa-conference-league-to-be-renamed-uefa-conferenc/ |access-date=29 June 2023 |website=[[UEFA]]}}</ref> This was also the final season with the format of 32 teams participating in the [[2023–24 UEFA Europa Conference League group stage|group stage]], after UEFA announced that a brand-new [[Swiss-system tournament|Swiss-system]] format would be introduced for the [[2024–25 UEFA Conference League|following]] edition.<ref>{{cite news |title=UEFA approves final format and access list for its club competitions as of the 2024/25 season |website=[[UEFA]] |date=10 May 2022 |url=https://www.uefa.com/news-media/news/0275-151c779310c3-b92bbf0d24f9-1000--uefa-approves-final-format-and-access-list-for-its-club-competi/ |access-date=8 March 2023}}</ref> Due to the change, no clubs could be transferred from the Europa League group stage to the Conference League, so starting with this edition the winners would no longer be able to defend their title.<ref>{{cite news |last=Wilson |first=Jonathan |date=13 March 2021 |title=New-look Champions League is a pointless waste of time that will destroy the drama |work=The Observer |url=https://www.theguardian.com/football/2021/mar/13/new-look-champions-league-pointless-waste-of-time-agnelli-swiss-system |access-date=3 June 2023 |issn=0029-7712}}</ref>
+
+As the title holders, [[West Ham United F.C.|West Ham United]] qualified for the [[2023–24 UEFA Europa League]]. They were unable to defend their title after advancing to the [[2023–24 UEFA Europa League knockout phase|Europa League knockout phase]].
+
+==Association team allocation==
+A total of 178 teams from 54 of the 55 [[UEFA]] member associations (excluding Russia) participated in the 2023–24 UEFA Europa Conference League. The association ranking based on the [[UEFA coefficient#Men's association coefficient|UEFA country coefficients]] was used to determine the number of participating teams for each association:<ref name="regulations">{{cite web |url=https://documents.uefa.com/r/Regulations-of-the-UEFA-Europa-Conference-League-2023/24-Online |title=Regulations of the UEFA Europa Conference League, 2023/24 Season |website=[[UEFA]] |publisher=Union of European Football Associations |date=1 May 2022 |access-date=10 May 2022}}</ref>
+* Associations 1–5 each had one team qualify.
+* Associations 6–16 (except [[Russian Football Union|Russia]]){{Cref2|Note RUS}} and 51–55 each had two teams qualify.
+* Associations 17–50 (except [[Liechtenstein Football Association|Liechtenstein]]) each had three teams qualify.
+* Liechtenstein had only one team that qualified as they organized only a domestic cup and no domestic league.
+* Moreover, 18 teams eliminated from the 2023–24 UEFA Champions League and 25 teams eliminated from the 2023–24 UEFA Europa League were transferred to the Europa Conference League.
+
+===Association ranking===
+For the 2023–24 UEFA Europa Conference League, the associations were allocated places according to their 2022 [[UEFA coefficient#Men's association coefficient|UEFA country coefficients]], which took into account their performance in European competitions from 2017–18 to 2021–22.<ref name="country coefficients">{{cite web |url=https://www.uefa.com/nationalassociations/uefarankings/country/#/yr/2022 |title=Country coefficients 2021/22 |website=[[UEFA]] |publisher=Union of European Football Associations |year=2022 |access-date=16 February 2020}}</ref>
+
+Apart from the allocation based on the country coefficients, associations could have additional teams participating in the Europa Conference League, as noted below:
+* {{small|(UCL)}} – Additional teams transferred from the UEFA Champions League
+* {{small|(UEL)}} – Additional teams transferred from the UEFA Europa League
+
+<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
+<!-- DO NOT CHANGE RANKINGS! THEY ARE FINAL AND CORRECT!! -->
+<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
+{|
+|+'''Association ranking for 2023–24 UEFA Europa Conference League'''
+|-valign=top style="font-size:90%"
+|
+{| class="wikitable"
+|-
+!Rank
+!Association
+!Coeff.
+!Teams
+!Notes
+|-
+!1
+|{{fba|ENG}}
+|align=right|106.641
+|align=center rowspan=5|1
+|
+|-
+!2
+|{{fba|ESP}}
+|align=right|96.141
+|{{small|+1 ([[2023–24 UEFA Europa League|UEL]])}}
+|-
+!3
+|{{fba|ITA}}
+|align=right|76.902
+|
+|-
+!4
+|{{fba|GER}}
+|align=right|75.213
+|
+|-
+!5
+|{{fba|FRA}}
+|align=right|60.081
+|
+|-
+!6
+|{{fba|POR}}
+|align=right|53.382
+|align=center rowspan=4|2
+|
+|-
+!7
+|{{fba|NED}}
+|align=right|49.300
+|{{small|+1 ([[2023–24 UEFA Europa League|UEL]])}}
+|-
+!8
+|{{fba|AUT}}
+|align=right|38.850
+|{{small|+1 ([[2023–24 UEFA Europa League|UEL]])}}
+|-
+!9
+|{{fba|SCO}}
+|align=right|36.900
+|{{small|+1 ([[2023–24 UEFA Europa League|UEL]])}}
+|-
+!10
+|{{fba|RUS}}
+|align=right|34.482
+|align=center|0
+|{{Cref2|Note RUS}}
+|-
+!11
+|{{fba|SRB}}
+|align=right|33.375
+|align=center rowspan=6|2
+|{{small|+1 ([[2023–24 UEFA Europa League|UEL]])}}
+|-
+!12
+|{{fba|UKR}}
+|align=right|31.800
+|{{small|+2 ([[2023–24 UEFA Europa League|UEL]])}}
+|-
+!13
+|{{fba|BEL}}
+|align=right|30.600
+|{{small|+2 ([[2023–24 UEFA Europa League|UEL]])}}
+|-
+!14
+|{{fba|SUI}}
+|align=right|29.675
+|{{small|+2 ([[2023–24 UEFA Europa League|UEL]])}}
+|-
+!15
+|{{fba|GRE}}
+|align=right|28.200
+|{{small|+1 ([[2023–24 UEFA Europa League|UEL]])}}
+|-
+!16
+|{{fba|CZE}}
+|align=right|27.800
+|
+|-
+!17
+|{{fba|NOR}}
+|align=right|27.250
+|align=center rowspan=3|3
+|{{small|+1 ([[2023–24 UEFA Europa League|UEL]])}}
+|-
+!18
+|{{fba|DEN}}
+|align=right|27.175
+|
+|-
+!19
+|{{fba|CRO}}
+|align=right|27.150
+|{{small|+1 ([[2023–24 UEFA Europa League|UEL]])}}
+|}
+|
+{| class="wikitable"
+|-
+!Rank
+!Association
+!Coeff.
+!Teams
+!Notes
+|-
+!20
+|{{fba|TUR}}
+|align=right|27.100
+|align=center rowspan=19|3
+|
+|-
+!21
+|{{fba|CYP}}
+|align=right|26.375
+|
+|-
+!22
+|{{fba|ISR}}
+|align=right|24.375
+|{{small|+1 ([[2023–24 UEFA Europa League|UEL]])}}
+|-
+!23
+|{{fba|SWE}}
+|align=right|22.875
+|
+|-
+!24
+|{{fba|BUL}}
+|align=right|19.500
+|{{small|+1 ([[2023–24 UEFA Europa League|UEL]])}}
+|-
+!25
+|{{fba|ROU}}
+|align=right|17.150
+|{{small|+1 ([[2023–24 UEFA Champions League|UCL]])}}
+|-
+!26
+|{{fba|AZE}}
+|align=right|17.000
+|
+|-
+!27
+|{{fba|HUN}}
+|align=right|16.375
+|{{small|+1 ([[2023–24 UEFA Champions League|UCL]])}}
+|-
+!28
+|{{fba|POL}}
+|align=right|15.875
+|
+|-
+!29
+|{{fba|KAZ}}
+|align=right|15.750
+|{{small|+1 ([[2023–24 UEFA Europa League|UEL]])}}
+|-
+!30
+|{{fba|SVK}}
+|align=right|15.625
+|{{small|+1 ([[2023–24 UEFA Europa League|UEL]])}}
+|-
+!31
+|{{fba|SVN}}
+|align=right|15.000
+|{{small|+1 ([[2023–24 UEFA Europa League|UEL]])}}
+|-
+!32
+|{{fba|BLR}}
+|align=right|12.500
+|{{small|+1 ([[2023–24 UEFA Europa League|UEL]])}}
+|-
+!33
+|{{fba|MDA}}
+|align=right|11.250
+|
+|-
+!34
+|{{fba|LTU}}
+|align=right|10.000
+|{{small|+1 ([[2023–24 UEFA Europa League|UEL]])}}
+|-
+!35
+|{{fba|BIH}}
+|align=right|9.125
+|{{small|+1 ([[2023–24 UEFA Europa League|UEL]])}}
+|-
+!36
+|{{fba|FIN}}
+|align=right|8.875
+|{{small|+1 ([[2023–24 UEFA Europa League|UEL]])}}
+|-
+!37
+|{{fba|LUX}}
+|align=right|8.750
+|{{small|+1 ([[2023–24 UEFA Champions League|UCL]])}}
+|-
+!38
+|{{fba|LVA}}
+|align=right|8.625
+|{{small|+1 ([[2023–24 UEFA Champions League|UCL]])}}
+|}
+|
+{| class="wikitable"
+|-
+!Rank
+!Association
+!Coeff.
+!Teams
+!Notes
+|-
+!39
+|{{fba|KOS}}
+|align=right|8.166
+|align=center rowspan=10|3
+|{{small|+1 ([[2023–24 UEFA Champions League|UCL]])}}
+|-
+!40
+|{{fba|IRL}}
+|align=right|8.125
+|{{small|+1 ([[2023–24 UEFA Champions League|UCL]])}}
+|-
+!41
+|{{fba|ARM}}
+|align=right|8.125
+|{{small|+1 ([[2023–24 UEFA Champions League|UCL]])}}
+|-
+!42
+|{{fba|NIR}}
+|align=right|8.083
+|{{small|+1 ([[2023–24 UEFA Champions League|UCL]])}}
+|-
+!43
+|{{fba|ALB}}
+|align=right|8.000
+|{{small|+1 ([[2023–24 UEFA Champions League|UCL]])}}
+|-
+!44
+|{{fba|FRO}}
+|align=right|7.250
+|{{small|+1 ([[2023–24 UEFA Europa League|UEL]])}}
+|-
+!45
+|{{fba|EST}}
+|align=right|7.041
+|{{small|+1 ([[2023–24 UEFA Champions League|UCL]])}}
+|-
+!46
+|{{fba|MLT}}
+|align=right|7.000
+|{{small|+1 ([[2023–24 UEFA Champions League|UCL]])}}
+|-
+!47
+|{{fba|GEO}}
+|align=right|7.000
+|{{small|+1 ([[2023–24 UEFA Champions League|UCL]])}}
+|-
+!48
+|{{fba|MKD}}
+|align=right|7.000
+|{{small|+1 ([[2023–24 UEFA Champions League|UCL]])}}
+|-
+!49
+|{{fba|LIE}}
+|align=right|6.500
+|align=center rowspan=1|1
+|{{Cref2|Note LIE}}
+|-
+!50
+|{{fba|WAL}}
+|align=right|5.500
+|align=center rowspan=1|3
+|{{small|+1 ([[2023–24 UEFA Champions League|UCL]])}}
+|-
+!51
+|{{fba|GIB}}
+|align=right|5.416
+|align=center rowspan=5|2
+|{{small|+1 ([[2023–24 UEFA Champions League|UCL]])}}
+|-
+!52
+|{{fba|ISL}}
+|align=right|5.375
+|{{small|+1 ([[2023–24 UEFA Europa League|UEL]])}}
+|-
+!53
+|{{fba|MNE}}
+|align=right|4.875
+|{{small|+1 ([[2023–24 UEFA Champions League|UCL]])}}
+|-
+!54
+|{{fba|AND}}
+|align=right|4.665
+|{{small|+1 ([[2023–24 UEFA Champions League|UCL]])}}
+|-
+!55
+|{{fba|SMR}}
+|align=right|1.332
+|{{small|+1 ([[2023–24 UEFA Champions League|UCL]])}}
+|}
+|}
+
+===Distribution===
+The following is the access list for this season.<ref>{{cite web |url=https://www.uefa.com/MultimediaFiles/Download/uefaorg/General/02/58/61/42/2586142_DOWNLOAD.pdf |title=Access list 2021–24 |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 February 2020 |archive-date=4 December 2018 |archive-url=https://web.archive.org/web/20181204074949/https://www.uefa.com/MultimediaFiles/Download/uefaorg/General/02/58/61/42/2586142_DOWNLOAD.pdf |url-status=live}}</ref>
+
+{| class="wikitable"
+|+Access list for 2023–24 UEFA Europa Conference League
+|-
+!colspan=2|
+!Teams entering in this round
+!Teams advancing from previous round
+!Teams transferred from Champions League
+!Teams transferred from Europa League
+|-
+!colspan=2|First qualifying round<br />(62 teams)
+|
+* 16 domestic cup winners from associations 40–55
+* 25 domestic league runners-up from associations 30–55 (except Liechtenstein){{Cref2|Note LIE}}
+* 21 domestic league third-placed teams from associations 29–50 (except Liechtenstein){{Cref2|Note LIE}}
+|{{N/A}}
+|{{N/A}}
+|{{N/A}}
+|-
+!rowspan=2|Second qualifying round<br />(106 teams)
+!Champions Path<br />(16 teams)
+|{{N/A}}
+|{{N/A}}
+|
+* 13 teams eliminated from Champions League first qualifying round
+* 3 teams eliminated from Champions League preliminary round
+|{{N/A}}
+|-
+!Main Path<br />(90 teams)
+|
+* 20 domestic cup winners from associations 20–39
+* 14 domestic league runners-up from associations 16–29
+* 16 domestic league third-placed teams from associations 13–28
+* 8 domestic league fourth-placed teams from associations 7–15 (except Russia){{Cref2|Note RUS}}
+* 1 domestic league fifth-placed team from association 6
+|
+* 31 winners from the first qualifying round
+|{{N/A}}
+|{{N/A}}
+|-
+!rowspan=2|Third qualifying round<br />(64 teams)
+!Champions Path<br />(10 teams)
+|{{N/A}}
+|
+* 8 winners from the second qualifying round (Champions Path)
+|
+* 2 teams eliminated from Champions League first qualifying round
+|{{N/A}}
+|-
+!Main Path<br />(54 teams)
+|
+* 3 domestic cup winners from associations 17–19
+* 5 domestic league third-placed teams from associations 7–12 (except Russia){{Cref2|Note RUS}}
+* 1 domestic league fourth-placed team from association 6
+|
+* 45 winners from the second qualifying round (Main Path)
+|{{N/A}}
+|{{N/A}}
+|-
+!rowspan=2|Play-off round<br />(44 teams)
+!Champions Path<br />(10 teams)
+|{{N/A}}
+|
+* 5 winners from the third qualifying round (Champions Path)
+|{{N/A}}
+|
+* 5 teams eliminated from Europa League third qualifying round (Champions Path)
+|-
+!Main Path<br />(34 teams)
+|
+* 1 domestic league fifth-placed team from association 5
+* 3 domestic league sixth-placed teams from associations 2–4
+* 1 league cup winner from England
+|
+* 27 winners from the third qualifying round (Main Path)
+|{{N/A}}
+|
+* 2 teams eliminated from Europa League third qualifying round (Main Path)
+|-
+!colspan=2|Group stage<br />(32 teams)
+|{{N/A}}
+|
+* 5 winners from the play-off round (Champions Path)
+* 17 winners from the play-off round for (Main Path)
+|{{N/A}}
+|
+* 10 teams eliminated from Europa League play-off round
+|-
+!colspan=2|Preliminary knockout round<br />(16 teams)
+|{{N/A}}
+|
+* 8 group runners-up from the group stage
+|{{N/A}}
+|
+* 8 group third-placed teams from Europa League group stage
+|-
+!colspan=2|Knockout phase<br />(16 teams)
+|{{N/A}}
+|
+* 8 group winners from the group stage
+* 8 winners from the preliminary knockout round
+|{{N/A}}
+|{{N/A}}
+|}
+
+Due to the suspension of Russia for the 2023–24 European season, the following changes to the access list were made:
+* The cup winners of association 16 (Czech Republic) entered the Europa League third qualifying round instead of the second qualifying round.
+* The cup winners of associations 17 to 19 (Norway, Denmark and Croatia) entered the third qualifying round instead of the second qualifying round.
+* The cup winners of associations 30 to 39 (Slovakia, Slovenia, Belarus, Moldova, Lithuania, Bosnia and Herzegovina, Finland, Luxembourg, Latvia and Kosovo) entered the second qualifying round instead of the first qualifying round.
+Combining with the Champions League title holder ([[Manchester City F.C.|Manchester City]]) qualifying for the Champions League group stage via their domestic league, the following changes to the access list were made:
+* Two of the Champions League first qualifying round losers received byes and entered the third qualifying round instead of the second qualifying round.
+
+===Teams===
+The labels in the parentheses show how each team qualified for the place of its starting round:
+
+* CW: Domestic cup winners
+* 2nd, 3rd, 4th, 5th, 6th, etc.: League position of the previous season
+* LC: League cup winners
+*RW: Regular season winners
+* PW: End-of-season Europa Conference League play-offs winners
+* UCL: Transferred from the Champions League
+** Q1: Losers from the first qualifying round
+** PR: Losers from the preliminary round (F: final; SF: semi-finals)
+* UEL: Transferred from the Europa League
+** GS: Third-placed teams from the group stage
+** PO: Losers from the play-off round
+** CH/MP Q3: Losers from the third qualifying round (Champions/Main Path)
+
+The second qualifying round, third qualifying round and play-off round were divided into Champions Path ('''CH''') and Main Path ('''MP''').
+
+{| class="wikitable"
+|+Qualified teams for 2023–24 UEFA Europa Conference League
+|-
+!colspan=2|Entry round
+!colspan=4|Teams
+|-
+!colspan=2 rowspan=2|[[2023–24 UEFA Europa Conference League knockout phase#Knockout round play-offs|Knockout round play-offs]]
+|style="min-width:10em"|{{fbaicon|GRE}} [[Olympiacos F.C.|Olympiacos]] {{small|([[2023–24 UEFA Europa League group stage|UEL GS]])}}
+|style="min-width:10em"|{{fbaicon|NED}} [[AFC Ajax|Ajax]] {{small|([[2023–24 UEFA Europa League group stage|UEL GS]])}}
+|style="min-width:10em"|{{fbaicon|ESP}} [[Real Betis]] {{small|([[2023–24 UEFA Europa League group stage|UEL GS]])}}
+|style="min-width:10em"|{{fbaicon|AUT}} [[SK Sturm Graz|Sturm Graz]] {{small|([[2023–24 UEFA Europa League group stage|UEL GS]])}}
+|-
+|style="min-width:10em"|{{fbaicon|BEL}} [[Royale Union Saint-Gilloise|Union Saint-Gilloise]] {{small|([[2023–24 UEFA Europa League group stage|UEL GS]])}}
+|style="min-width:10em"|{{fbaicon|ISR}} [[Maccabi Haifa F.C.|Maccabi Haifa]] {{small|([[2023–24 UEFA Europa League group stage|UEL GS]])}}
+|style="min-width:10em"|{{fbaicon|SUI}} [[Servette FC|Servette]] {{small|([[2023–24 UEFA Europa League group stage|UEL GS]])}}
+|style="min-width:10em"|{{fbaicon|NOR}} [[Molde FK|Molde]] {{small|([[2023–24 UEFA Europa League group stage|UEL GS]])}}
+|-
+!colspan=6|
+|-
+!colspan=2 rowspan=3|[[2023–24 UEFA Europa Conference League group stage|Group stage]]
+|{{fbaicon|SCO}} [[Aberdeen F.C.|Aberdeen]] {{small|([[2023–24 UEFA Europa League qualifying phase and play-off round#Play-off round|UEL PO]])}}
+|{{fbaicon|SRB}} [[FK Čukarički|Čukarički]] {{small|([[2023–24 UEFA Europa League qualifying phase and play-off round#Play-off round|UEL PO]])}}
+|{{fbaicon|UKR}} [[FC Zorya Luhansk|Zorya Luhansk]] {{small|([[2023–24 UEFA Europa League qualifying phase and play-off round#Play-off round|UEL PO]])}}
+|{{fbaicon|SUI}} [[FC Lugano|Lugano]] {{small|([[2023–24 UEFA Europa League qualifying phase and play-off round#Play-off round|UEL PO]])}}
+|-
+|{{fbaicon|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]] {{small|([[2023–24 UEFA Europa League qualifying phase and play-off round#Play-off round|UEL PO]])}}
+|{{fbaicon|BUL}} [[PFC Ludogorets Razgrad|Ludogorets Razgrad]] {{small|([[2023–24 UEFA Europa League qualifying phase and play-off round#Play-off round|UEL PO]])}}
+|{{fbaicon|SVK}} [[ŠK Slovan Bratislava|Slovan Bratislava]] {{small|([[2023–24 UEFA Europa League qualifying phase and play-off round#Play-off round|UEL PO]])}}
+|{{fbaicon|SVN}} [[NK Olimpija Ljubljana|Olimpija Ljubljana]] {{small|([[2023–24 UEFA Europa League qualifying phase and play-off round#Play-off round|UEL PO]])}}
+|-
+|{{fbaicon|BIH}} [[HŠK Zrinjski Mostar|Zrinjski Mostar]] {{small|([[2023–24 UEFA Europa League qualifying phase and play-off round#Play-off round|UEL PO]])}}
+|{{fbaicon|FRO}} [[Klaksvíkar Ítróttarfelag|KÍ]] {{small|([[2023–24 UEFA Europa League qualifying phase and play-off round#Play-off round|UEL PO]])}}
+|colspan=2|
+|-
+!colspan=6|
+|-
+!rowspan=4|[[2023–24 UEFA Europa Conference League qualifying phase and play-off round#Play-off round|Play-off round]]
+!rowspan=2|{{Abbr|CH|Champions Path}}
+|{{fbaicon|KAZ}} [[FC Astana|Astana]] {{small|([[2023–24 UEFA Europa League qualifying phase and play-off round#Third qualifying round|UEL CH Q3]])}}
+|{{fbaicon|BLR}} [[FC BATE Borisov|BATE Borisov]] {{small|([[2023–24 UEFA Europa League qualifying phase and play-off round#Third qualifying round|UEL CH Q3]])}}
+|{{fbaicon|LTU}} [[FK Žalgiris|Žalgiris]] {{small|([[2023–24 UEFA Europa League qualifying phase and play-off round#Third qualifying round|UEL CH Q3]])}}
+|{{fbaicon|FIN}} [[Helsingin Jalkapalloklubi|HJK]] {{small|([[2023–24 UEFA Europa League qualifying phase and play-off round#Third qualifying round|UEL CH Q3]])}}
+|-
+|{{fbaicon|ISL}} [[Breiðablik (men's football)|Breiðablik]] {{small|([[2023–24 UEFA Europa League qualifying phase and play-off round#Third qualifying round|UEL CH Q3]])}}
+|colspan=3|
+|-
+!rowspan=2|{{Abbr|MP|Main Path}}
+|{{fbaicon|ENG}} [[Aston Villa F.C.|Aston Villa]] {{small|([[2022–23 Premier League|7th]])}}
+|{{fbaicon|ESP}} [[CA Osasuna|Osasuna]] {{small|([[2022–23 La Liga|7th]])}}
+|{{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]] {{small|([[2022–23 Serie A|8th]])}}{{Cref2|Note ITA}}
+|{{fbaicon|GER}} [[Eintracht Frankfurt]] {{small|([[2022–23 Bundesliga|7th]])}}
+|-
+|{{fbaicon|FRA}} [[Lille OSC|Lille]] {{small|([[2022–23 Ligue 1|5th]])}}
+|{{fbaicon|UKR}} [[SC Dnipro-1|Dnipro-1]] {{small|([[2023–24 UEFA Europa League qualifying phase and play-off round#Third qualifying round|UEL MP Q3]])}}
+|{{fbaicon|BEL}} [[KRC Genk|Genk]] {{small|([[2023–24 UEFA Europa League qualifying phase and play-off round#Third qualifying round|UEL MP Q3]])}}
+|
+|-
+!colspan=6|
+|-
+!rowspan=4|[[2023–24 UEFA Europa Conference League qualifying phase and play-off round#Third qualifying round|Third qualifying round]]
+!{{Abbr|CH|Champions Path}}
+|{{fbaicon|EST}} [[FC Flora|Flora]] {{small|([[2023–24 UEFA Champions League qualifying phase and play-off round#First qualifying round|UCL Q1]])}}{{Cref2|Note UCL Q1}}
+|{{fbaicon|GIB}} [[Lincoln Red Imps F.C.|Lincoln Red Imps]] {{small|([[2023–24 UEFA Champions League qualifying phase and play-off round#First qualifying round|UCL Q1]])}}{{Cref2|Note UCL Q1}}
+|colspan=2|
+|-
+!rowspan=3|{{Abbr|MP|Main Path}}
+|{{fbaicon|POR}} [[F.C. Arouca|Arouca]] {{small|([[2022–23 Primeira Liga|5th]])}}
+|{{fbaicon|NED}} [[AZ Alkmaar|AZ]] {{small|([[2022–23 Eredivisie|4th]])}}
+|{{fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]] {{small|([[2022–23 Austrian Football Bundesliga|4th]])}}
+|{{fbaicon|SCO}} [[Heart of Midlothian F.C.|Heart of Midlothian]] {{small|([[2022–23 Scottish Premiership|4th]])}}
+|-
+|{{fbaicon|SRB}} [[FK Partizan|Partizan]] {{small|([[2022–23 Serbian SuperLiga|4th]])}}
+|{{fbaicon|UKR}} [[FC Dynamo Kyiv|Dynamo Kyiv]] {{small|([[2022–23 Ukrainian Premier League|4th]])}}{{Cref2|Note UKR}}
+|{{fbaicon|NOR}} [[SK Brann|Brann]] {{small|([[2022 Norwegian Football Cup|CW]])}}
+|{{fbaicon|DEN}} [[FC Nordsjælland|Nordsjælland]] {{small|([[2022–23 Danish Superliga|2nd]])}}
+|-
+|{{fbaicon|CRO}} [[HNK Hajduk Split|Hajduk Split]] {{small|([[2022–23 Croatian Football Cup|CW]])}}
+|colspan=3|
+|-
+!colspan=6|
+|-
+!rowspan=19|[[2023–24 UEFA Europa Conference League qualifying phase and play-off round#Second qualifying round|Second qualifying round]]
+!rowspan=4|{{Abbr|CH|Champions Path}}
+|{{fbaicon|ROU}} [[FCV Farul Constanța|Farul Constanța]] {{small|([[2023–24 UEFA Champions League qualifying phase and play-off round#First qualifying round|UCL Q1]])}}
+|{{fbaicon|HUN}} [[Ferencvárosi TC|Ferencváros]] {{small|([[2023–24 UEFA Champions League qualifying phase and play-off round#First qualifying round|UCL Q1]])}}
+|{{fbaicon|LUX}} [[FC Swift Hesperange|Swift Hesperange]] {{small|([[2023–24 UEFA Champions League qualifying phase and play-off round#First qualifying round|UCL Q1]])}}
+|{{fbaicon|LVA}} [[Valmiera FC|Valmiera]] {{small|([[2023–24 UEFA Champions League qualifying phase and play-off round#First qualifying round|UCL Q1]])}}
+|-
+|{{fbaicon|KOS}} [[FC Ballkani|Ballkani]] {{small|([[2023–24 UEFA Champions League qualifying phase and play-off round#First qualifying round|UCL Q1]])}}
+|{{fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]] {{small|([[2023–24 UEFA Champions League qualifying phase and play-off round#First qualifying round|UCL Q1]])}}
+|{{fbaicon|ARM}} [[FC Urartu|Urartu]] {{small|([[2023–24 UEFA Champions League qualifying phase and play-off round#First qualifying round|UCL Q1]])}}
+|{{fbaicon|NIR}} [[Larne F.C.|Larne]] {{small|([[2023–24 UEFA Champions League qualifying phase and play-off round#First qualifying round|UCL Q1]])}}
+|-
+|{{fbaicon|ALB}} [[FK Partizani Tirana|Partizani]] {{small|([[2023–24 UEFA Champions League qualifying phase and play-off round#First qualifying round|UCL Q1]])}}
+|{{fbaicon|MLT}} [[Hamrun Spartans F.C.|Hamrun Spartans]] {{small|([[2023–24 UEFA Champions League qualifying phase and play-off round#First qualifying round|UCL Q1]])}}
+|{{fbaicon|GEO}} [[FC Dinamo Tbilisi|Dinamo Tbilisi]] {{small|([[2023–24 UEFA Champions League qualifying phase and play-off round#First qualifying round|UCL Q1]])}}
+|{{fbaicon|MKD}} [[FC Struga|Struga]] {{small|([[2023–24 UEFA Champions League qualifying phase and play-off round#First qualifying round|UCL Q1]])}}
+|-
+|{{fbaicon|WAL}} [[The New Saints F.C.|The New Saints]] {{small|([[2023–24 UEFA Champions League qualifying phase and play-off round#First qualifying round|UCL Q1]])}}
+|{{fbaicon|MNE}} [[FK Budućnost Podgorica|Budućnost Podgorica]] {{small|([[2023–24 UEFA Champions League qualifying phase and play-off round#Preliminary round|UCL PR F]])}}
+|{{fbaicon|AND}} [[Atlètic Club d'Escaldes]] {{small|([[2023–24 UEFA Champions League qualifying phase and play-off round#Preliminary round|UCL PR SF]])}}
+|{{fbaicon|SMR}} [[SP Tre Penne|Tre Penne]] {{small|([[2023–24 UEFA Champions League qualifying phase and play-off round#Preliminary round|UCL PR SF]])}}
+|-
+!rowspan=15|{{Abbr|MP|Main Path}}
+|{{fbaicon|POR}} [[Vitória S.C.|Vitória de Guimarães]] {{small|([[2022–23 Primeira Liga|6th]])}}
+|{{fbaicon|NED}} [[FC Twente|Twente]] {{small|([[2022–23 Eredivisie#European competition play-offs|PW]])}}
+|{{fbaicon|AUT}} [[FK Austria Wien|Austria Wien]] {{small|([[2022–23 Austrian Football Bundesliga#Europa Conference League play-offs|PW]])}}
+|{{fbaicon|SCO}} [[Hibernian F.C.|Hibernian]] {{small|([[2022–23 Scottish Premiership|5th]])}}
+|-
+|{{fbaicon|SRB}} [[FK Vojvodina|Vojvodina]] {{small|([[2022–23 Serbian SuperLiga|5th]])}}
+|{{fbaicon|UKR}} [[FC Vorskla Poltava|Vorskla Poltava]] {{small|([[2022–23 Ukrainian Premier League|5th]])}}{{Cref2|Note UKR}}
+|{{fbaicon|BEL}} [[Club Brugge KV|Club Brugge]] {{small|([[2022–23 Belgian Pro League#Play-off I|4th]])}}
+|{{fbaicon|BEL}} [[KAA Gent|Gent]] {{small|([[2022–23 Belgian Pro League#Play-off II|5th]])}}
+|-
+|{{fbaicon|SUI}} [[FC Luzern|Luzern]] {{small|([[2022–23 Swiss Super League|4th]])}}
+|{{fbaicon|SUI}} [[FC Basel|Basel]] {{small|([[2022–23 Swiss Super League|5th]])}}
+|{{fbaicon|GRE}} [[PAOK FC|PAOK]] {{small|([[2022–23 Super League Greece|4th]])}}
+|{{fbaicon|GRE}} [[Aris Thessaloniki F.C.|Aris]] {{small|([[2022–23 Super League Greece|5th]])}}
+|-
+|{{fbaicon|CZE}} [[FC Viktoria Plzeň|Viktoria Plzeň]] {{small|([[2022–23 Czech First League|3rd]])}}
+|{{fbaicon|CZE}} [[Bohemians 1905]] {{small|([[2022–23 Czech First League|4th]])}}
+|{{fbaicon|NOR}} [[FK Bodø/Glimt|Bodø/Glimt]] {{small|([[2022 Eliteserien|2nd]])}}
+|{{fbaicon|NOR}} [[Rosenborg BK|Rosenborg]] {{small|([[2022 Eliteserien|3rd]])}}
+|-
+|{{fbaicon|DEN}} [[Aarhus Gymnastikforening|AGF]] {{small|([[2022–23 Danish Superliga|3rd]])}}
+|{{fbaicon|DEN}} [[FC Midtjylland|Midtjylland]] {{small|([[2022–23 Danish Superliga|PW]])}}
+|{{fbaicon|CRO}} [[NK Osijek|Osijek]] {{small|([[2022–23 Croatian Football League|3rd]])}}
+|{{fbaicon|CRO}} [[HNK Rijeka|Rijeka]] {{small|([[2022–23 Croatian Football League|4th]])}}
+|-
+|{{fbaicon|TUR}} [[Fenerbahçe S.K. (football)|Fenerbahçe]] {{small|([[2022–23 Turkish Cup|CW]])}}
+|{{fbaicon|TUR}} [[Beşiktaş J.K.|Beşiktaş]] {{small|([[2022–23 Süper Lig|3rd]])}}
+|{{fbaicon|TUR}} [[Adana Demirspor]] {{small|([[2022–23 Süper Lig|4th]])}}
+|{{fbaicon|CYP}} [[AC Omonia|Omonia]] {{small|([[2022–23 Cypriot Cup|CW]])}}
+|-
+|{{fbaicon|CYP}} [[APOEL FC|APOEL]] {{small|([[2022–23 Cypriot First Division|2nd]])}}
+|{{fbaicon|CYP}} [[AEK Larnaca FC|AEK Larnaca]] {{small|([[2022–23 Cypriot First Division|3rd]])}}
+|{{fbaicon|ISR}} [[Beitar Jerusalem F.C.|Beitar Jerusalem]] {{small|([[2022–23 Israel State Cup|CW]])}}
+|{{fbaicon|ISR}} [[Hapoel Be'er Sheva F.C.|Hapoel Be'er Sheva]] {{small|([[2022–23 Israeli Premier League|2nd]])}}
+|-
+|{{fbaicon|ISR}} [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]] {{small|([[2022–23 Israeli Premier League|3rd]])}}
+|{{fbaicon|SWE}} [[Djurgårdens IF Fotboll|Djurgårdens IF]] {{small|([[2022 Allsvenskan|2nd]])}}
+|{{fbaicon|SWE}} [[Hammarby Fotboll|Hammarby IF]] {{small|([[2022 Allsvenskan|3rd]])}}
+|{{fbaicon|SWE}} [[Kalmar FF]] {{small|([[2022 Allsvenskan|4th]])}}
+|-
+|{{fbaicon|BUL}} [[PFC CSKA Sofia|CSKA Sofia]] {{small|([[2022–23 First Professional Football League (Bulgaria)|2nd]])}}
+|{{fbaicon|BUL}} [[FC CSKA 1948 Sofia|CSKA 1948]] {{small|([[2022–23 First Professional Football League (Bulgaria)|3rd]])}}
+|{{fbaicon|BUL}} [[PFC Levski Sofia|Levski Sofia]] {{small|([[2022–23 First Professional Football League (Bulgaria)#Europa Conference League play-off|PW]])}}
+|{{fbaicon|ROU}} [[Sepsi OSK Sfântu Gheorghe|Sepsi OSK]] {{small|([[2022–23 Cupa României|CW]])}}
+|-
+|{{fbaicon|ROU}} [[FCSB]] {{small|([[2022–23 Liga I|2nd]])}}
+|{{fbaicon|ROU}} [[CFR Cluj]] {{small|([[2022–23 Liga I|PW]])}}
+|{{fbaicon|AZE}} [[Gabala SC|Gabala]] {{small|([[2022–23 Azerbaijan Cup|CW]])}}
+|{{fbaicon|AZE}} [[Sabah FC (Azerbaijan)|Sabah]] {{small|([[2022–23 Azerbaijan Premier League|2nd]])}}
+|-
+|{{fbaicon|AZE}} [[Neftçi PFK|Neftçi]] {{small|([[2022–23 Azerbaijan Premier League|3rd]])}}
+|{{fbaicon|HUN}} [[Zalaegerszegi TE|Zalaegerszeg]] {{small|([[2022–23 Magyar Kupa|CW]])}}
+|{{fbaicon|HUN}} [[Kecskeméti TE|Kecskemét]] {{small|([[2022–23 Nemzeti Bajnokság I|2nd]])}}
+|{{fbaicon|HUN}} [[Debreceni VSC|Debrecen]] {{small|([[2022–23 Nemzeti Bajnokság I|3rd]])}}
+|-
+|{{fbaicon|POL}} [[Legia Warsaw]] {{small|([[2022–23 Polish Cup|CW]])}}
+|{{fbaicon|POL}} [[Lech Poznań]] {{small|([[2022–23 Ekstraklasa|3rd]])}}
+|{{fbaicon|POL}} [[Pogoń Szczecin]] {{small|([[2022–23 Ekstraklasa|4th]])}}
+|{{fbaicon|KAZ}} [[FC Ordabasy|Ordabasy]] {{small|([[2022 Kazakhstan Cup|CW]])}}
+|-
+|{{fbaicon|KAZ}} [[FC Aktobe|Aktobe]] {{small|([[2022 Kazakhstan Premier League|2nd]])}}
+|{{fbaicon|SVK}} [[FC Spartak Trnava|Spartak Trnava]] {{small|([[2022–23 Slovak Cup|CW]])}}
+|{{fbaicon|SVN}} [[NK Celje|Celje]] {{small|([[2022–23 Slovenian PrvaLiga|2nd]])}}
+|{{fbaicon|BLR}} [[FC Torpedo-BelAZ Zhodino|Torpedo-BelAZ Zhodino]] {{small|([[2022–23 Belarusian Cup|CW]])}}
+|-
+|{{fbaicon|MDA}} [[FC Petrocub Hîncești|Petrocub Hîncești]] {{small|([[2022–23 Moldovan Super Liga|2nd]])}}
+|{{fbaicon|LTU}} [[FK Kauno Žalgiris|Kauno Žalgiris]] {{small|([[2022 A Lyga|2nd]])}}
+|{{fbaicon|BIH}} [[FK Borac Banja Luka|Borac Banja Luka]] {{small|([[2022–23 Premier League of Bosnia and Herzegovina|2nd]])}}
+|{{fbaicon|FIN}} [[Kuopion Palloseura|KuPS]] {{small|([[2022 Finnish Cup|CW]])}}
+|-
+|{{fbaicon|LUX}} [[FC Differdange 03|Differdange 03]] {{small|([[2022–23 Luxembourg Cup|CW]])}}
+|{{fbaicon|LVA}} [[FK Auda|Auda]] {{small|([[2022 Latvian Football Cup|CW]])}}
+|{{fbaicon|KOS}} [[FC Drita|Drita]] {{small|([[2022–23 Football Superleague of Kosovo|2nd]])}}{{Cref2|Note KOS}}
+|colspan=1|
+|-
+!colspan=6|
+|-
+!colspan=2 rowspan=16|[[2023–24 UEFA Europa Conference League qualifying phase and play-off round#First qualifying round|First qualifying round]]
+|{{fbaicon|KAZ}} [[FC Tobol|Tobol]] {{small|([[2022 Kazakhstan Premier League|3rd]])}}
+|{{fbaicon|SVK}} [[FC DAC 1904 Dunajská Streda|DAC Dunajská Streda]] {{small|([[2022–23 Slovak First Football League|2nd]])}}
+|{{fbaicon|SVK}} [[MŠK Žilina|Žilina]] {{small|([[2022–23 Slovak First Football League#Europa Conference League play-offs|PW]])}}
+|{{fbaicon|SVN}} [[NK Maribor|Maribor]] {{small|([[2022–23 Slovenian PrvaLiga|3rd]])}}
+|-
+|{{fbaicon|SVN}} [[NK Domžale|Domžale]] {{small|([[2022–23 Slovenian PrvaLiga|4th]])}}
+|{{fbaicon|BLR}} [[FC Dinamo Minsk|Dinamo Minsk]] {{small|([[2022 Belarusian Premier League|4th]])}}{{Cref2|Note BLR}}
+|{{fbaicon|BLR}} [[FC Neman Grodno|Neman Grodno]] {{small|([[2022 Belarusian Premier League|9th]])}}{{Cref2|Note BLR}}
+|{{fbaicon|MDA}} [[FC Zimbru Chișinău|Zimbru Chișinău]] {{small|([[2022–23 Moldovan Super Liga|3rd]])}}
+|-
+|{{fbaicon|MDA}} [[FC Milsami Orhei|Milsami Orhei]] {{small|([[2022–23 Moldovan Super Liga|4th]])}}
+|{{fbaicon|LTU}} [[FK Panevėžys|Panevėžys]] {{small|([[2022 A Lyga|3rd]])}}
+|{{fbaicon|LTU}} [[FC Hegelmann|Hegelmann]] {{small|([[2022 A Lyga|4th]])}}
+|{{fbaicon|BIH}} [[FK Željezničar Sarajevo|Željezničar]] {{small|([[2022–23 Premier League of Bosnia and Herzegovina|3rd]])}}
+|-
+|{{fbaicon|BIH}} [[FK Sarajevo|Sarajevo]] {{small|([[2022–23 Premier League of Bosnia and Herzegovina|4th]])}}
+|{{fbaicon|FIN}} [[FC Honka|Honka]] {{small|([[2022 Veikkausliiga|3rd]])}}
+|{{fbaicon|FIN}} [[FC Haka|Haka]] {{small|([[2022 Veikkausliiga|4th]])}}
+|{{fbaicon|LUX}} [[FC Progrès Niederkorn|Progrès Niederkorn]] {{small|([[2022–23 Luxembourg National Division|2nd]])}}
+|-
+|{{fbaicon|LUX}} [[F91 Dudelange]] {{small|([[2022–23 Luxembourg National Division|3rd]])}}
+|{{fbaicon|LVA}} [[Riga FC|Riga]] {{small|([[2022 Latvian Higher League|2nd]])}}
+|{{fbaicon|LVA}} [[FK RFS|RFS]] {{small|([[2022 Latvian Higher League|3rd]])}}
+|{{fbaicon|KOS}} [[SC Gjilani|Gjilani]] {{small|([[2022–23 Football Superleague of Kosovo|3rd]])}}
+|-
+|{{fbaicon|KOS}} [[KF Dukagjini|Dukagjini]] {{small|([[2022–23 Football Superleague of Kosovo|4th]])}}{{Cref2|Note KOS}}
+|{{fbaicon|IRL}} [[Derry City F.C.|Derry City]] {{small|([[2022 FAI Cup|CW]])}}
+|{{fbaicon|IRL}} [[Dundalk F.C.|Dundalk]] {{small|([[2022 League of Ireland Premier Division|3rd]])}}
+|{{fbaicon|IRL}} [[St Patrick's Athletic F.C.|St Patrick's Athletic]] {{small|([[2022 League of Ireland Premier Division|4th]])}}
+|-
+|{{fbaicon|ARM}} [[FC Pyunik|Pyunik]] {{small|([[2022–23 Armenian Premier League|2nd]])}}
+|{{fbaicon|ARM}} [[FC Ararat-Armenia|Ararat-Armenia]] {{small|([[2022–23 Armenian Premier League|3rd]])}}
+|{{fbaicon|ARM}} [[FC Alashkert|Alashkert]] {{small|([[2022–23 Armenian Premier League|4th]])}}
+|{{fbaicon|NIR}} [[Crusaders F.C.|Crusaders]] {{small|([[2022–23 Irish Cup|CW]])}}
+|-
+|{{fbaicon|NIR}} [[Linfield F.C.|Linfield]] {{small|([[2022–23 NIFL Premiership|2nd]])}}
+|{{fbaicon|NIR}} [[Glentoran F.C.|Glentoran]] {{small|([[2022–23 NIFL Premiership#UEFA Europa Conference League play-offs|PW]])}}
+|{{fbaicon|ALB}} [[KF Egnatia Rrogozhinë|Egnatia]] {{small|([[2022–23 Albanian Cup|CW]])}}
+|{{fbaicon|ALB}} [[KF Tirana|Tirana]] {{small|([[2022–23 Kategoria Superiore|2nd]])}}
+|-
+|{{fbaicon|ALB}} [[KF Vllaznia Shkodër|Vllaznia]] {{small|([[2022–23 Kategoria Superiore|4th]])}}
+|{{fbaicon|FRO}} [[Víkingur Gøta]] {{small|([[2022 Faroe Islands Premier League|2nd]])}}
+|{{fbaicon|FRO}} [[Havnar Bóltfelag|HB]] {{small|([[2022 Faroe Islands Premier League|3rd]])}}
+|{{fbaicon|FRO}} [[B36 Tórshavn|B36]] {{small|([[2022 Faroe Islands Premier League|4th]])}}
+|-
+|{{fbaicon|EST}} [[JK Narva Trans|Narva Trans]] {{small|([[2022–23 Estonian Cup|CW]])}}
+|{{fbaicon|EST}} [[FCI Levadia Tallinn|FCI Levadia]] {{small|([[2022 Meistriliiga|2nd]])}}
+|{{fbaicon|EST}} [[Paide Linnameeskond]] {{small|([[2022 Meistriliiga|3rd]])}}
+|{{fbaicon|MLT}} [[Birkirkara F.C.|Birkirkara]] {{small|([[2022–23 Maltese FA Trophy|CW]])}}
+|-
+|{{fbaicon|MLT}} [[Gżira United F.C.|Gżira United]] {{small|([[2022–23 Maltese Premier League|3rd]])}}
+|{{fbaicon|MLT}} [[Balzan F.C.|Balzan]] {{small|([[2022–23 Maltese Premier League|4th]])}}
+|{{fbaicon|GEO}} [[FC Torpedo Kutaisi|Torpedo Kutaisi]] {{small|([[2022 Georgian Cup|CW]])}}
+|{{fbaicon|GEO}} [[FC Dinamo Batumi|Dinamo Batumi]] {{small|([[2022 Erovnuli Liga|2nd]])}}
+|-
+|{{fbaicon|GEO}} [[FC Dila Gori|Dila Gori]] {{small|([[2022 Erovnuli Liga|3rd]])}}
+|{{fbaicon|MKD}} [[FK Makedonija G.P.|Makedonija GP]] {{small|([[2022–23 Macedonian Football Cup|CW]])}}
+|{{fbaicon|MKD}} [[KF Shkupi|Shkupi]] {{small|([[2022–23 Macedonian First Football League|2nd]])}}
+|{{fbaicon|MKD}} [[KF Shkëndija|Shkëndija]] {{small|([[2022–23 Macedonian First Football League|3rd]])}}
+|-
+|{{fbaicon|LIE}} [[FC Vaduz|Vaduz]] {{small|([[2022–23 Liechtenstein Cup|CW]])}}
+|{{fbaicon|WAL}} [[Connah's Quay Nomads F.C.|Connah's Quay Nomads]] {{small|([[2022–23 Cymru Premier|2nd]])}}
+|{{fbaicon|WAL}} [[Penybont F.C.|Penybont]] {{small|([[2022–23 Cymru Premier|3rd]])}}
+|{{fbaicon|WAL}} [[Haverfordwest County A.F.C.|Haverfordwest County]] {{small|([[2022–23 Cymru Premier|PW]])}}
+|-
+|{{fbaicon|GIB}} [[F.C. Magpies|FCB Magpies]] {{small|([[2022–23 Rock Cup|CW]])}}
+|{{fbaicon|GIB}} [[Europa F.C.|Europa]] {{small|([[2022–23 Gibraltar Football League|2nd]])}}
+|{{fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]] {{small|([[2022 Icelandic Cup|CW]])}}
+|{{fbaicon|ISL}} [[Knattspyrnufélag Akureyrar|KA]] {{small|([[2022 Besta deild karla|2nd]])}}
+|-
+|{{fbaicon|MNE}} [[FK Sutjeska Nikšić|Sutjeska]] {{small|([[2022–23 Montenegrin Cup|CW]])}}
+|{{fbaicon|MNE}} [[FK Arsenal Tivat|Arsenal Tivat]] {{small|([[2022–23 Montenegrin First League|3rd]])}}
+|{{fbaicon|AND}} [[Inter Club d'Escaldes]] {{small|([[2023 Copa Constitució|CW]])}}
+|{{fbaicon|AND}} [[FC Santa Coloma]] {{small|([[2022–23 Primera Divisió|3rd]])}}
+|-
+|{{fbaicon|SMR}} [[S.S. Cosmos|Cosmos]] {{small|([[2022–23 Campionato Sammarinese di Calcio#Play-offs|PW]])}}{{Cref2|Note SMR}}
+|{{fbaicon|SMR}} [[SP La Fiorita|La Fiorita]] {{small|([[2022–23 Campionato Sammarinese di Calcio|3rd]])}}{{Cref2|Note SMR}}
+
+|colspan=2|
+|}
+One team not playing in a national top division took part in the competition: [[FC Vaduz|Vaduz]] ([[2023–24 Swiss Challenge League|2nd tier]]).
+
+'''Notes'''
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|Note UCL Q1|'''Champions League (UCL Q1):''' Two of the Champions League first qualifying round losers were drawn to receive byes to the third qualifying round (Champions Path), as two fewer losers were transferred to the second qualifying round (Champions Path), due to Champions League group stage berths vacated following the UCL title holders qualifying via league position and the suspension of Russia from the 2023–24 European season.}}
+{{Cnote2|Note BLR|'''Belarus (BLR):''' The winners ([[FC Shakhtyor Soligorsk|Shakhtyor Soligorsk]]) and runners-up ([[FC Energetik-BGU Minsk|Energetik-BGU Minsk]]) of the [[2022 Belarusian Premier League]] were both found guilty of match-fixing by the [[Football Federation of Belarus]] and were denied UEFA licences. Fifth-placed [[FC Isloch Minsk Raion|Isloch Minsk Raion]] were also denied a UEFA licence due to their involvement in another match-fixing scandal. The sixth- and seventh-placed teams, [[FC Minsk|Minsk]] and [[FC Gomel|Gomel]] did not apply for UEFA licences. As eighth-placed [[FC Torpedo-BelAZ Zhodino|Torpedo-BelAZ Zhodino]] had already qualified for the second qualifying round as cup winners, the Europa Conference League berth reserved for the usual third-placed team was passed down to the highest-placed team who were granted a UEFA licence, [[FC Neman Grodno|Neman Grodno]], who finished ninth.<ref>{{cite news |url=https://by.tribuna.com/be/football/1112961553-bate-ne-stanet-chempionom-belarusi-no-budet-zayavlyatsya-v-/ |title=БАТЭ не стане чэмпіёнам Беларусі, але будзе заяўляцца ў Лігу чэмпіёнаў |publisher=Tribuna |date=11 May 2023 |access-date=11 May 2023}}</ref><ref>{{cite news |url=https://abff.by/news/article/resenie-komiteta-po-klubnomu-licenzirovaniu-abff |title=Решение Комитета по клубному лицензированию АБФФ |publisher=ABFF |date=11 May 2023|access-date=16 June 2023}}</ref><ref>{{cite news |url=https://fcisloch.by/article.asp?id=%C2%ABA%D1%81loch%C2%BB-prop%D1%83%D1%81tit-pred%D1%81tojashhij-evrok%D1%83bkovyj-%D1%81ezon-3576 |title=«Ислочь» пропустит предстоящий еврокубковый сезон |publisher=FC Isloch |date=13 June 2023|access-date=16 June 2023}}</ref>}}
+{{Cnote2|Note ITA|'''Italy (ITA):''' Due to a violation of UEFA's financial regulations, the seventh-placed [[Juventus FC|Juventus]] were excluded from UEFA men's club competitions. Subsequently, [[ACF Fiorentina|Fiorentina]], the eighth-placed team, took its place in the Europa Conference League.<ref>{{cite news |url=https://www.uefa.com/news-media/news/0283-1899ede31dd4-3e4a12d922fd-1000/ |title=The CFCB concludes its proceedings against Juventus and Chelsea FC |publisher=UEFA |date=28 July 2023 |access-date=28 July 2023}}</ref>}}
+{{Cnote2|Note KOS|'''Kosovo (KOS):''' [[FC Prishtina|Prishtina]] would have qualified for the Europa Conference League second qualifying round as the winners of the [[2022–23 Kosovar Cup]], but failed to obtain a UEFA licence. As a result, the berth reserved for the second qualifying round was given to the runner-up of the [[2022–23 Football Superleague of Kosovo]], [[FC Drita|Drita]], who originally entered the first qualifying round, and the berth reserved for the first qualifying round was given to the fourth-placed team, [[KF Dukagjini|Dukagjini]].<ref>{{cite news |url=http://www.ffk-kosova.com/komisioni-i-shkalles-se-dyte-refuzon-ankesen-e-fc-prishtina/ |title=Komisioni i Shkallës së Dytë refuzon ankesën e FC Prishtina |publisher=FFKosovo |date=26 May 2023|access-date=11 May 2023}}</ref>}}
+{{Cnote2|Note LIE|'''Liechtenstein (LIE):''' The seven teams affiliated with the [[Liechtenstein Football Association]] (LFV) all played in the [[Swiss football league system]]. The only competition organised by the LFV was the [[Liechtenstein Football Cup]] – the winners of which qualified for the [[UEFA Europa Conference League]].}}
+{{Cnote2|Note RUS|'''Russia (RUS):''' On 28 February 2022, Russian football clubs and national teams were suspended from FIFA and UEFA competitions due to the [[Russian invasion of Ukraine]].<ref>{{cite news |url=https://www.bbc.com/sport/athletics/60560567/ |title=Ukraine crisis: Fifa and Uefa suspend all Russian clubs and national teams |website=BBC.co.uk |publisher=British Broadcasting Corporation |date=28 February 2022 |access-date=28 February 2022}}</ref> The tables reflected Russia's ongoing suspension from UEFA competitions.<ref name="rus-susp-22/23">{{cite press release |url=https://www.uefa.com/news-media/news/0275-150c9887cacb-882c686f407f-1000/ |title=UEFA decisions for upcoming competitions relating to the ongoing suspension of Russian national teams and clubs |publisher=[[UEFA]] |location=[[Nyon]] |date=2 May 2022 |access-date=2 May 2022}}</ref>}}
+{{Cnote2|Note SMR|'''San Marino (SMR):''' Cup winners [[AC Virtus|Virtus]] were found guilty of match-fixing and denied a UEFA licence. The third-placed team of the league, La Fiorita, were selected as their replacement by the [[San Marino Football Federation]].<ref>{{cite web |url=https://www.acvirtus.com/2023/06/15/la-uefa-ci-esclude-dalla-conference-league-23-24/ |title=La UEFA ci esclude dalla Conference League 23/24 |language=it |date=15 June 2023 |accessdate=10 July 2023}}</ref>}}
+{{Cnote2|Note UKR|'''Ukraine (UKR):''' The [[2022–23 Ukrainian Cup]] was abandoned due to the ongoing [[Russian invasion of Ukraine]]. The berths reserved for the third and fourth-placed teams in the league were transferred to the fourth and fifth-placed teams in the league respectively.}}
+{{Cnote2 End}}
+
+==Schedule==
+The schedule of the competition was as follows.<ref name="schedule">{{cite web |url=https://www.uefa.com/uefaconferenceleague/news/027a-1641db958909-46702780984f-1000/ |title=2023/24 UEFA Europa Conference League: Matches, final, key dates |publisher=[[UEFA]] |date=20 December 2022 |access-date=1 January 2023}}</ref><ref>{{cite magazine |url=https://editorial.uefa.com/resources/0279-163596ae271e-e04faa20e08e-1000/20220926_circular_2022_65_en.zip |title=International match calendar and access list for the 2023/24 season |number=65/2022 |magazine=UEFA Circular Letter |publisher=[[UEFA|Union of European Football Associations]] |date=26 September 2022 |access-date=27 September 2022}}</ref><ref>{{cite web |url=https://www.uefa.com/news-media/news/027c-16dee2d0b98f-a5040858c501-1000/ |title=2023 European football calendar: Match and draw dates for all UEFA competitions |publisher=[[UEFA]] |date=20 December 2022 |access-date=1 January 2023}}</ref> Matches were scheduled for Thursdays apart from the final, which took place on a Wednesday, though exceptionally could take place on Tuesdays or Wednesdays due to scheduling conflicts.
+
+{| class="wikitable" style="text-align:center"
+|+Schedule for 2023–24 UEFA Europa Conference League
+|-
+!Phase
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|rowspan="3"|Qualifying
+|First qualifying round
+|20 June 2023
+|13 July 2023
+|20 July 2023
+|-
+|Second qualifying round
+|21 June 2023
+|27 July 2023
+|3 August 2023
+|-
+|Third qualifying round
+|24 July 2023
+|10 August 2023
+|17 August 2023
+|-
+|Play-offs
+|Play-off round
+|7 August 2023
+|24 August 2023
+|31 August 2023
+|-
+|rowspan="6"|Group stage
+|Matchday 1
+|rowspan="6"|1 September 2023
+|colspan="2"|21 September 2023
+|-
+|Matchday 2
+|colspan="2"|5 October 2023
+|-
+|Matchday 3
+|colspan="2"|26 October 2023
+|-
+|Matchday 4
+|colspan="2"|9 November 2023
+|-
+|Matchday 5
+|colspan="2"|30 November 2023
+|-
+|Matchday 6
+|colspan="2"|14 December 2023
+|-
+|rowspan="5"|Knockout phase
+|Knockout round play-offs
+|18 December 2023
+|15 February 2024
+|22 February 2024
+|-
+|Round of 16
+|23 February 2024
+|7 March 2024
+|14 March 2024
+|-
+|Quarter-finals
+|rowspan="3"|15 March 2024
+|11 April 2024
+|18 April 2024
+|-
+|Semi-finals
+|2 May 2024
+|9 May 2024
+|-
+|Final
+|colspan="2"|29 May 2024 at [[Agia Sophia Stadium]], [[Athens]]
+|}
+
+==Qualifying rounds==
+{{main|1=2023–24 UEFA Europa Conference League qualifying phase and play-off round|l1=2023–24 UEFA Europa Conference League qualifying rounds}}
+
+===First qualifying round===
+{{#lst:2023–24 UEFA Europa Conference League qualifying phase and play-off round|Q1}}
+
+===Second qualifying round===
+{{#lst:2023–24 UEFA Europa Conference League qualifying phase and play-off round|Q2}}
+
+===Third qualifying round===
+{{#lst:2023–24 UEFA Europa Conference League qualifying phase and play-off round|Q3}}
+
+==Play-off round==
+{{main|1 = 2023–24 UEFA Europa Conference League qualifying phase and play-off round#Play-off round|l1 = 2023–24 UEFA Europa Conference League play-off round}}
+
+{{#lst:2023–24 UEFA Europa Conference League qualifying phase and play-off round|PO}}
+
+==Group stage==
+{{main|2023–24 UEFA Europa Conference League group stage}}
+
+{{Location map+ |Europe |width=550 |float=right |caption=Location of teams of the '''2023–24 UEFA Europa Conference League''' group stage<br />[[File:Brown pog.svg|8px]] Brown: Group A; [[File:Red pog.svg|8px]] Red: Group B; [[File:Orange pog.svg|8px]] Orange: Group C; [[File:Yellow pog.svg|8px]] Yellow: Group D;<br />[[File:Green pog.svg|8px]] Green: Group E; [[File:Blue pog.svg|8px]] Blue: Group F; [[File:Purple pog.svg|8px]] Purple: Group G; [[File:Pink pog.svg|8px]] Pink: Group H.
+|places=
+<!--Bosnia and Herzegovina-->
+{{Location map~|Europe|lat=43.345556|long=17.795278|label_size=80|label=[[HŠK Zrinjski Mostar|Zrinjski]]|mark=Green pog.svg |position=bottom}}
+<!--Bulgaria-->
+{{Location map~|Europe|lat=43.53456|long=26.52771|label_size=80|label=[[PFC Ludogorets Razgrad|Ludogorets]]|mark=Pink pog.svg |position=right}}
+<!--Croatia-->
+{{Location map~|Europe|lat=45.818858|long=16.018078|label_size=80|label=[[GNK Dinamo Zagreb|Dinamo]]|mark=Orange pog.svg|position=bottom}}
+<!--Czechia-->
+{{Location map~|Europe|lat=49.75|long=13.385556|label_size=80|label=[[FC Viktoria Plzeň|Plzeň]]|mark=Orange pog.svg|position=top}}
+<!--Denmark-->
+{{Location map~|Europe|lat=55.815847|long=12.353289|label_size=80|label=[[FC Nordsjælland|Nordsjælland]]|mark=Pink pog.svg|position=right}}
+<!--England-->
+{{Location map~|Europe|lat=52.4862|long=-1.8904|label_size=80|label=[[Aston Villa F.C.|Aston Villa]]|mark=Green pog.svg|position=left}}
+<!--Faroe Islands-->
+{{Location map~|Europe|lat=62.225246|long=-6.579201|label_size=80|label=[[Klaksvíkar Ítróttarfelag|KÍ]]|mark=Brown pog.svg|position=right}}
+<!--Finland-->
+{{Location map~|Europe|lat=60.1875|long=24.9225|label_size=80|label=[[Helsingin Jalkapalloklubi|HJK]]|mark=Purple pog.svg|position=left}}
+<!--France-->
+{{Location map~|Europe|lat=50.6333|long=3.0667|label_size=75|label=[[Lille OSC|Lille]]|mark=Brown pog.svg|position=bottom}}
+<!--Germany-->
+{{Location map~|Europe|lat=50.0686|long=8.6455|label_size=80|label=[[Eintracht Frankfurt|Frankfurt]]|mark=Purple pog.svg|position=bottom}}
+<!--Greece-->
+{{Location map~|Europe|lat=40.613839|long=22.972422|label_size=80|label=[[PAOK FC|PAOK]]|mark=Purple pog.svg|position=bottom}}
+<!--Hungary-->
+{{Location map~|Europe|lat=47.497912|long=19.040235|label_size=80|label=[[Ferencvárosi TC|Ferencváros]]|mark=Blue pog.svg|position=right}}
+<!--Iceland-->
+{{Location map~|Europe|lat=64.111389|long=-21.904722|label_size=80|label=[[Breiðablik (men's football)|Breiðablik]]|mark=Red pog.svg|position=right}}
+<!--Israel-->	
+{{Location map~|Europe|lat=32.109333|long=34.855499|label_size=80|label=[[Maccabi Tel Aviv F.C.|M. Tel Aviv]]|mark=Red pog.svg|position=top}}
+<!--Italy-->
+{{Location map~|Europe|lat=43.780792|long=11.282725|label_size=80|label=[[ACF Fiorentina|Fiorentina]]|mark=Blue pog.svg|position=left}}
+<!--Kazakhstan-->
+{{Location map~|Europe|lat=47.88403|long=52.410000|label_size=75|label=[[FC Astana|Astana]]<br />{{small|(not on map)}}|mark=Orange pog.svg|position=left}}
+{{Location map~|Europe|lat=47.46000|long=53.260000|mark=Right arrow.svg|position=right}}
+<!--Kosovo-->
+{{Location map~|Europe|lat=42.353253|long=20.822536|label_size=80|label=[[FC Ballkani|Ballkani]]|mark=Orange pog.svg|position=right}}
+<!--Netherlands-->
+{{Location map~|Europe|lat=52.630860|long=4.750430|label_size=75|label=[[AZ Alkmaar|AZ]]|mark=Green pog.svg|position=left}}
+<!--Norway-->
+{{Location map~|Europe|lat=67.276639|long=14.384333|label_size=80|label=[[FK Bodø/Glimt|Bodø/Glimt]]|mark=Yellow pog.svg|position=left}}
+<!--Poland-->
+{{Location map~|Europe|lat=52.220461|long=21.040628|label_size=80|label=[[Legia Warsaw|Legia]]|mark=Green pog.svg |position=bottom}}
+<!--Scotland-->
+{{Location map~|Europe|lat=57.159167|long=-2.088889|label_size=80|label=[[Aberdeen F.C.|Aberdeen]]|mark=Purple pog.svg|position=top}}
+<!--Serbia-->
+{{Location map~|Europe|lat=44.772658|long=20.421639|label_size=80|label=[[FK Čukarički|Čukarički]]|mark=Blue pog.svg|position=right}}
+<!--Slovakia-->
+{{Location map~|Europe|lat=48.1636|long=17.1369|label_size=80|label=[[ŠK Slovan Bratislava|Slovan]]|mark=Brown pog.svg|position=left}}
+{{Location map~|Europe|lat=48.373333|long=17.591667|label_size=80|label=[[FC Spartak Trnava|Spartak]]|mark=Pink pog.svg|position=top}}
+<!--Slovenia-->
+{{Location map~|Europe|lat=46.080444|long=14.524306|label_size=80|label=[[NK Olimpija Ljubljana|Olimpija]]|mark=Brown pog.svg|position=top}}
+<!--Switzerland-->
+{{Location map~|Europe|lat=46.023611|long=8.961667|label_size=80|label=[[FC Lugano|Lugano]]|mark=Yellow pog.svg|position=left}}
+<!--Turkiye-->
+{{Location map~|Europe|lat=41.122889|long=28.808583|label_size=80|label='''Istanbul'''|mark=Black pog.svg|position=right}}
+<!--Ukraine-->
+{{Location map~|Europe|lat=48.559444|long=39.321111|label_size=80|label=[[FC Zorya Luhansk|Zorya]]|mark=Red pog.svg|position=left}}
+
+{{Location map~ |Europe |mark=TransparentPlaceholder.png |marksize=1 |lat=65 |long=55 |label_size=80 |label=
+{{nowrap|'''Istanbul teams'''}}<br />
+{{nowrap|[[File:Yellow pog.svg|8px]] [[Beşiktaş J.K.|Beşiktaş]]<br />
+[[File:Pink pog.svg|8px]] [[Fenerbahçe S.K. (football)|Fenerbahçe]]}}
+|position=right}}
+}}
+
+{{Location map+ |Belgium|width=215 |float=left|caption=Location of [[Benelux]] and nearby team of the '''2023–24 UEFA Europa Conference League''' group stage.<br />[[File:Red pog.svg|8px]] Red: Group B; [[File:Yellow pog.svg|8px]] Yellow: Group D;<br />[[File:Green pog.svg|8px]] Green: Group E; [[File:Blue pog.svg|8px]] Blue: Group F.
+|places=
+<!--Belgium-->
+{{Location map~|Belgium |lat=51.05|long=3.733333|label_size=75|label=[[KAA Gent|Gent]]|mark=Red pog.svg|position=right}}
+{{Location map~|Belgium |lat=50.966667|long=5.5|label_size=75|label=[[KRC Genk|Genk]]|mark=Blue pog.svg|position=left}}
+{{Location map~|Belgium |lat=51.193272|long=3.180583|label_size=80|label=[[Club Brugge KV|Brugge]]|mark=Yellow pog.svg|position=top}}
+<!--Nearby-->
+{{Location map~|Belgium |lat=50.6333|long=3.0667|label_size=75|label=[[Lille OSC|Lille]]|mark=Brown pog.svg|position=bottom}}
+}}
+
+The draw for the group stage was held on 1 September 2023, 14:30 [[Central European Summer Time|CEST]], in [[Monaco]]. The 32 teams were drawn into eight groups of four. For the draw, the teams were seeded into four pots, each of eight teams, based on their [[UEFA coefficient#Men's club coefficient|club coefficients]].<ref name="club coefficients">{{cite web |url=https://www.uefa.com/nationalassociations/uefarankings/club/#/yr/2023 |title=Club coefficients 2022/23 |website=[[UEFA]] |date=30 June 2024 |publisher=Union of European Football Associations}}</ref> Teams from the same association could not be drawn into the same group.
+
+All teams besides [[AZ Alkmaar|AZ]], [[FC Ballkani|Ballkani]], [[FK Bodø/Glimt|Bodø/Glimt]], [[ACF Fiorentina|Fiorentina]], [[KAA Gent|Gent]], [[Helsingin Jalkapalloklubi|HJK]], [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]], [[PAOK FC|PAOK]], [[ŠK Slovan Bratislava|Slovan Bratislava]] and [[FC Zorya Luhansk|Zorya Luhansk]] made their debut appearances in the group stage. [[Breiðablik (men's football)|Breiðablik]], [[FK Čukarički|Čukarički]], [[Klaksvíkar Ítróttarfelag|KÍ]], [[NK Olimpija Ljubljana|Olimpija Ljubljana]] and [[HŠK Zrinjski Mostar|Zrinjski Mostar]] all made their debut appearances in a UEFA competition group stage. Breiðablik, KÍ and Zrinjski Mostar were the first teams from Iceland, the Faroe Islands and Bosnia and Herzegovina, respectively, to play in a UEFA competition group stage. Breiðablik also became the first ever team to qualify for the group stages of a UEFA club competition after starting in a preliminary round.
+
+A total of 28 national associations were represented in the group stage.
+{{clear}}
+
+===Group A===
+{{2023–24 UEFA Europa Conference League group tables|Group A|show_matches=yes|only_pld_pts=no_hide_class_rules}}
+
+===Group B===
+{{2023–24 UEFA Europa Conference League group tables|Group B|show_matches=yes|only_pld_pts=no_hide_class_rules}}
+
+===Group C===
+{{2023–24 UEFA Europa Conference League group tables|Group C|show_matches=yes|only_pld_pts=no_hide_class_rules}}
+
+===Group D===
+{{2023–24 UEFA Europa Conference League group tables|Group D|show_matches=yes|only_pld_pts=no_hide_class_rules}}
+
+===Group E===
+{{2023–24 UEFA Europa Conference League group tables|Group E|show_matches=yes|only_pld_pts=no_hide_class_rules}}
+
+===Group F===
+{{2023–24 UEFA Europa Conference League group tables|Group F|show_matches=yes|only_pld_pts=no_hide_class_rules}}
+
+===Group G===
+{{2023–24 UEFA Europa Conference League group tables|Group G|show_matches=yes|only_pld_pts=no_hide_class_rules}}
+
+===Group H===
+{{2023–24 UEFA Europa Conference League group tables|Group H|show_matches=yes|only_pld_pts=no_hide_class_rules}}
+
+==Knockout phase==
+{{main|2023–24 UEFA Europa Conference League knockout phase}}
+
+In the [[Single-elimination tournament|knockout phase]], teams played against each other over [[Two-legged tie|two legs]] on a home-and-away basis, except for the one-match final.{{#lst:2023–24 UEFA Europa Conference League knockout phase|Format}}
+
+===Bracket===
+{{#lst:2023–24 UEFA Europa Conference League knockout phase|Bracket}}
+
+===Knockout round play-offs===
+{{#lst:2023–24 UEFA Europa Conference League knockout phase|KRP}}
+
+===Round of 16===
+{{#lst:2023–24 UEFA Europa Conference League knockout phase|R16}}
+
+===Quarter-finals===
+[[File:2023–24 UEFA Europa Conference League Quarter-Final game Fenerbahçe - Olympiacos FC penalty shootout.jpg|thumb|[[Fenerbahçe S.K. (football)|Fenerbahçe]] v [[Olympiacos F.C.|Olympiacos]] penalty shoot-out.]]
+{{#lst:2023–24 UEFA Europa Conference League knockout phase|QF}}
+
+===Semi-finals===
+{{#lst:2023–24 UEFA Europa Conference League knockout phase|SF}}
+
+===Final===
+{{#lst:2023–24 UEFA Europa Conference League knockout phase|F}}
+
+==Statistics==
+Statistics exclude qualifying rounds and play-off round.
+
+===Top goalscorers===
+[[File:阿尤布·艾尔·卡比.png|upright|thumb|100px|[[Olympiacos F.C.|Olympiacos]] forward [[Ayoub El Kaabi]] finished the tournament as the top scorer with 11 goals, and was named the inaugural [[UEFA Europa League 2#Awards|Europa Conference League Player of the Season]].]]
+
+{| class="wikitable" style="text-align:center"
+|-
+!Rank<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/statistics/players/?sortBy=goals |title=UEFA Europa Conference League – Top Scorers |website=[[UEFA]] |publisher=Union of European Football Associations|access-date=29 May 2024}}</ref>!! Player!! Team!! Goals!! Minutes played
+|-
+|1
+|align=left|{{flagicon|MAR}} [[Ayoub El Kaabi]]
+|align=left|{{fbaicon|GRE}} [[Olympiacos F.C.|Olympiacos]]
+|11
+|845
+|-
+|2
+|align=left|{{flagicon|ISR}} [[Eran Zahavi]]
+|align=left|{{fbaicon|ISR}} [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]]
+|8
+|726
+|-
+|3
+|align=left|{{flagicon|CRO}} [[Bruno Petković]]
+|align=left|{{fbaicon|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]]
+|7
+|608
+|-
+|4
+|align=left|{{flagicon|BEL}} [[Hans Vanaken]]
+|align=left|{{fbaicon|BEL}} [[Club Brugge KV|Club Brugge]]
+|6
+|990
+|-
+|rowspan="7"|5
+|align=left|{{flagicon|NOR}} [[Fredrik Gulbrandsen]]
+|align=left|{{fbaicon|NOR}} [[Molde FK|Molde]]
+|rowspan="7"|5
+|349
+|-
+|align=left|{{flagicon|SWE}} [[Benjamin Nygren]]
+|align=left|{{fbaicon|DEN}} [[FC Nordsjælland|Nordsjælland]]
+|368
+|-
+|align=left|{{flagicon|NGA}} [[Gift Orban]]
+|align=left|{{fbaicon|BEL}} [[KAA Gent|Gent]]
+|389
+|-
+|align=left|{{flagicon|TUR}} [[Yusuf Yazıcı]]
+|align=left|{{fbaicon|FRA}} [[Lille OSC|Lille]]
+|663
+|-
+|align=left|{{flagicon|ISR}} [[Dor Peretz]]
+|align=left|{{fbaicon|ISR}} [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]]
+|750
+|-
+|align=left|{{flagicon|ENG}} [[Ollie Watkins]]
+|align=left|{{fbaicon|ENG}} [[Aston Villa F.C.|Aston Villa]]
+|755
+|-
+|align=left|{{flagicon|BRA}} [[Igor Thiago]]
+|align=left|{{fbaicon|BEL}} [[Club Brugge KV|Club Brugge]]
+|758
+|}
+
+===Team of the Season===
+The UEFA technical study group selected the following players as the team of the tournament.<ref>{{Cite news |date=1 June 2024 |title=2023/24 Europa Conference League Team of the Season |url=https://www.uefa.com/uefaconferenceleague/news/028e-1b06e9b72b53-4ef8f0fc6b7b-1000--2023-24-europa-conference-league-team-of-the-season/ |access-date=1 June 2024 |website=[[UEFA]] |publisher=Union of European Football Associations |language=en}}</ref>
+
+{| class="wikitable" style="text-align:center"
+|-
+!{{Tooltip|Pos.|Position}}
+!Player
+!Team
+|-
+|{{Tooltip|GK|Goalkeeper}}
+|align=left|{{flagicon|ITA}} [[Pietro Terracciano]]
+|align=left|{{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+|-
+|rowspan=4|{{Tooltip|DF|Defender}}
+|align=left|{{flagicon|BRA}} [[Dodô (footballer, born 1998)|Dodô]]
+|align=left|{{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+|-
+|align=left|{{flagicon|CZE}} [[Robin Hranáč]]
+|align=left|{{fbaicon|CZE}} [[FC Viktoria Plzeň|Viktoria Plzeň]]
+|-
+|align=left|{{flagicon|ANG}} [[David Carmo]]
+|align=left|{{fbaicon|GRE}} [[Olympiacos F.C.|Olympiacos]]
+|-
+|align=left|{{flagicon|ITA}} [[Cristiano Biraghi]]
+|align=left|{{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+|-
+|rowspan=3|{{Tooltip|MF|Midfielder}}
+|align=left|{{flagicon|BEL}} [[Hans Vanaken]]
+|align=left|{{fbaicon|BEL}} [[Club Brugge KV|Club Brugge]]
+|-
+|align=left|{{flagicon|GRE}} [[Kostas Fortounis]]
+|align=left|{{fbaicon|GRE}} [[Olympiacos F.C.|Olympiacos]]
+|-
+|align=left|{{flagicon|SCO}} [[John McGinn]]
+|align=left|{{fbaicon|ENG}} [[Aston Villa F.C.|Aston Villa]]
+|-
+|rowspan=3|{{Tooltip|FW|Forward}}
+|align=left|{{flagicon|JAM}} [[Leon Bailey]]
+|align=left|{{fbaicon|ENG}} [[Aston Villa F.C.|Aston Villa]]
+|-
+|align=left|{{flagicon|MAR}} [[Ayoub El Kaabi]]
+|align=left|{{fbaicon|GRE}} [[Olympiacos F.C.|Olympiacos]]
+|-
+|align=left|{{flagicon|POR}} [[Daniel Podence]]
+|align=left|{{fbaicon|GRE}} [[Olympiacos F.C.|Olympiacos]]
+|}
+
+===Player of the Season===
+* {{flagicon|MAR}} [[Ayoub El Kaabi]] ({{fbaicon|GRE}} [[Olympiacos F.C.|Olympiacos]])<ref name="UECL player">{{Cite news |date=1 June 2024 |title=Olympiacos's Ayoub El Kaabi named 2023/24 Europa Conference League Player of the Season |url=https://www.uefa.com/uefaconferenceleague/news/028e-1b06e98c8994-4f8bfaedaf87-1000--olympiacos-s-ayoub-el-kaabi-named-2023-24-europa-conferen/ |access-date=1 June 2024 |website=[[UEFA]] |publisher=Union of European Football Associations |language=en}}</ref>
+
+===Young Player of the Season===
+* {{flagicon|BRA}} [[Igor Thiago]] ({{fbaicon|BEL}} [[Club Brugge KV|Club Brugge]])<ref name="UECL Young Player">{{Cite news |date=1 June 2024 |title=Club Brugge's Thiago named 2023/24 Europa Conference League Young Player of the Season |url=https://www.uefa.com/uefaconferenceleague/news/028e-1b06e96b380b-a5b9bfb658ff-1000--club-brugge-s-thiago-named-2023-24-europa-conference-lea/ |access-date=1 June 2024 |website=[[UEFA]] |publisher=Union of European Football Associations |language=en}}</ref>
+
+==See also==
+* [[2023–24 UEFA Champions League]]
+* [[2023–24 UEFA Europa League]]
+* [[2024 UEFA Super Cup]]
+* [[2023–24 UEFA Women's Champions League]]
+* [[2023–24 UEFA Youth League]]
+
+==References==
+{{Reflist}}
+
+==External links==
+{{commons category}}
+* {{Official website|https://www.uefa.com/uefaeuropaconferenceleague/}}
+
+{{UEFA Europa Conference League}}
+{{2023–24 in European football (UEFA)}}
+{{2023–24 European club competitions}}
+
+{{DEFAULTSORT:UEFA Europa Conference League}}
+[[Category:2023–24 UEFA Europa Conference League| ]]
+[[Category:UEFA Conference League seasons|2023–24]]
+[[Category:2023–24 in European men's continental football|3]]
+[[Category:Sports events affected by the Russian invasion of Ukraine]]

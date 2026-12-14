@@ -1,0 +1,913 @@
+{{Short description|Union of European Football Associations matches}}
+The '''[[2023–24 UEFA Europa League]] qualifying phase and play-off round''' began on 8 August and ended on 31 August 2023.<ref name="schedule">{{cite web |url=https://www.uefa.com/uefaeuropaleague/news/027a-1641dbb4e215-91bce93221b1-1000/ |title=2023/24 UEFA Europa League: Matches, final, key dates |publisher=[[UEFA]] |date=12 October 2022 |access-date=18 April 2023}}</ref>
+
+A total of 27 teams competed in the qualifying system which included the qualifying phase and the play-off round. The 10 winners of the play-off round advanced to the [[2023–24 UEFA Europa League group stage|group stage]], to join the 12 teams that entered in the group stage, the six losers of the [[2023–24 UEFA Champions League qualifying phase and play-off round#Play-off round|Champions League play-off round]] (four from [[2023–24 UEFA Champions League qualifying phase and play-off round#Champions Path|Champions Path]] and two from [[2023–24 UEFA Champions League qualifying phase and play-off round#League Path|League Path]]) and the four League Path losers of the [[2023–24 UEFA Champions League qualifying phase and play-off round#Third qualifying round|Champions League third qualifying round]].<ref name="regulations">{{cite web |url=https://documents.uefa.com/r/Regulations-of-the-UEFA-Europa-League-2023/24-Online |title=Regulations of the UEFA Europa League, 2023/24 Season |website=[[UEFA]] |publisher=Union of European Football Associations|year=2023 |access-date=4 March 2023}}</ref>
+
+Times are [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]]), as listed by UEFA (local times, if different, are in parentheses).
+
+==Teams==
+In the third qualifying round (which was the first round of the qualification for the Europa League), the teams were divided into two paths:
+*'''Champions Path (10 teams)''': 10 teams which entered this round (10 losers of the [[2023–24 UEFA Champions League qualifying phase and play-off round#Second qualifying round|Champions League Champions Path second qualifying round]]).
+*'''Main Path (4 teams)''': 4 teams which entered this round (including 2 losers of the [[2023–24 UEFA Champions League qualifying phase and play-off round#Second qualifying round|Champions League League Path second qualifying round]]).
+
+The winners of the third qualifying round were combined into a single path for the play-off round:
+*'''Play-off round (20 teams)''': 13 teams which entered this round (including 6 losers of the [[2023–24 UEFA Champions League qualifying phase and play-off round#Third qualifying round|Champions League Champions Path third qualifying round]]) and 7 winners of the third qualifying round.
+
+All teams eliminated from the qualifying phase and play-off round entered the [[2023–24 UEFA Europa Conference League|Europa Conference League]]:
+*The 5 losers of the Champions Path third qualifying round entered the [[2023–24 UEFA Europa Conference League qualifying phase and play-off round#Play-off round|Champions Path play-off round]].
+*The 2 losers of the Main Path third qualifying round entered the [[2023–24 UEFA Europa Conference League qualifying phase and play-off round#Play-off round|Main Path play-off round]].
+*The 10 losers of the play-off round entered the [[2023–24 UEFA Europa Conference League group stage|group stage]].
+
+Below were the participating teams (with their 2023 [[UEFA coefficient#Men's Club coefficient|UEFA club coefficients]], not to be used as seeding for qualifying phase and play-off round, however),<ref name="club coefficients">{{cite web |url=https://www.uefa.com/nationalassociations/uefarankings/club/#/yr/2023 |title=Club coefficients |website=[[UEFA]] |publisher=Union of European Football Associations |date=18 April 2023 |access-date=18 April 2023}}</ref> grouped by their starting rounds.
+
+{| class="wikitable"
+|-
+!Key to colours
+|-bgcolor=#BBF3BB
+|Winners of play-off round advanced to '''[[2023–24 UEFA Europa League group stage|group stage]]'''
+|-bgcolor=#BBF3FF
+|Losers of play-off round entered '''[[2023–24 UEFA Europa Conference League group stage|Europa Conference League group stage]]'''
+|-bgcolor=#FFBBFF
+|Losers of third qualifying round entered '''[[2023–24 UEFA Europa Conference League qualifying phase and play-off round#Play-off round|Europa Conference League play-off round]]'''
+|}
+{|
+|-valign=top
+|
+{| class="wikitable"
+|+[[#Play-off round|Play-off round]]
+|-
+!width=200|Team
+!width=50|{{Tooltip|Coeff.|UEFA Club Coefficient}}<ref name="club coefficients"/>
+|-bgcolor=#BBF3BB
+|{{fbaicon|NED}} [[AFC Ajax|Ajax]]
+|align=right|89.000
+|-bgcolor=#BBF3FF
+|{{fbaicon|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]]  {{Cref2|CH Q3}}
+|align=right|55.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|AUT}} [[LASK]]
+|align=right|36.000
+|-bgcolor=#BBF3FF
+|{{fbaicon|SVK}} [[ŠK Slovan Bratislava|Slovan Bratislava]] {{Cref2|CH Q3}}
+|align=right|24.500
+|-bgcolor=#BBF3BB
+|{{fbaicon|BEL}} [[Royale Union Saint-Gilloise|Union Saint-Gilloise]]
+|align=right|19.000
+|-bgcolor=#BBF3FF
+|{{fbaicon|UKR}} [[FC Zorya Luhansk|Zorya Luhansk]]
+|align=right|16.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|CZE}} [[AC Sparta Prague|Sparta Prague]] {{Cref2|CH Q3}}
+|align=right|14.000
+|-bgcolor=#BBF3FF
+|{{fbaicon|SVN}} [[NK Olimpija Ljubljana|Olimpija Ljubljana]] {{Cref2|CH Q3}}
+|align=right|9.000
+|-bgcolor=#BBF3FF
+|{{fbaicon|FRO}} [[Klaksvíkar Ítróttarfelag|KÍ]] {{Cref2|CH Q3}}
+|align=right|8.000
+|-bgcolor=#BBF3FF
+|{{fbaicon|SCO}} [[Aberdeen F.C.|Aberdeen]]
+|align=right|8.000
+|-bgcolor=#BBF3FF
+|{{fbaicon|SRB}} [[FK Čukarički|Čukarički]]
+|align=right|6.475
+|-bgcolor=#BBF3FF
+|{{fbaicon|SUI}} [[FC Lugano|Lugano]]
+|align=right|6.335
+|-bgcolor=#BBF3BB
+|{{fbaicon|CYP}} [[Aris Limassol FC|Aris Limassol]] {{Cref2|CH Q3}}
+|align=right|4.895
+|}
+|
+{| class="wikitable"
+|+[[#Third qualifying round|Third qualifying round]] (Champions Path)
+|-
+!width=200|Team
+!width=50|{{Tooltip|Coeff.|UEFA Club Coefficient}}<ref name="club coefficients"/>
+|-bgcolor=#BBF3BB
+|{{fbaicon|AZE}} [[Qarabağ FK|Qarabağ]] {{Cref2|CH Q2}}
+|align=right|25.000
+|-bgcolor=#BBF3FF
+|{{nowrap|{{fbaicon|BUL}} [[PFC Ludogorets Razgrad|Ludogorets Razgrad]] {{Cref2|CH Q2}}}}
+|align=right|21.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|MDA}} [[FC Sheriff Tiraspol|Sheriff Tiraspol]] {{Cref2|CH Q2}}
+|align=right|19.500
+|-bgcolor=#FFBBFF
+|{{fbaicon|BLR}} [[FC BATE Borisov|BATE Borisov]] {{Cref2|CH Q2}}
+|align=right|15.000
+|-bgcolor=#FFBBFF
+|{{fbaicon|KAZ}} [[FC Astana|Astana]] {{Cref2|CH Q2}}
+|align=right|14.000
+|-bgcolor=#FFBBFF
+|{{fbaicon|LTU}} [[FK Žalgiris|Žalgiris]] {{Cref2|CH Q2}}
+|align=right|11.000
+|-bgcolor=#FFBBFF
+|{{fbaicon|FIN}} [[Helsingin Jalkapalloklubi|HJK]] {{Cref2|CH Q2}}
+|align=right|11.000
+|-bgcolor=#BBF3FF
+|{{fbaicon|BIH}} [[HŠK Zrinjski Mostar|Zrinjski Mostar]] {{Cref2|CH Q2}}
+|align=right|8.500
+|-bgcolor=#FFBBFF
+|{{fbaicon|ISL}} [[Breiðablik (men's football)|Breiðablik]] {{Cref2|CH Q2}}
+|align=right|6.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|SWE}} [[BK Häcken]] {{Cref2|CH Q2}}
+|align=right|4.750
+|}
+|
+{| class="wikitable"
+|+[[#Third qualifying round|Third qualifying round]] (Main Path)
+|-
+!width=200|Team
+!width=50|{{Tooltip|Coeff.|UEFA Club Coefficient}}<ref name="club coefficients"/>
+|-bgcolor=#BBF3BB
+|{{fbaicon|CZE}} [[SK Slavia Prague|Slavia Prague]]
+|align=right|52.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|GRE}} [[Olympiacos F.C.|Olympiacos]]
+|align=right|39.000
+|-bgcolor=#FFBBFF
+|{{fbaicon|BEL}} [[KRC Genk|Genk]] {{Cref2|LP Q2}}
+|align=right|18.000
+|-bgcolor=#FFBBFF
+|{{fbaicon|UKR}} [[SC Dnipro-1|Dnipro-1]] {{Cref2|LP Q2}}
+|align=right|8.000
+|}
+|}
+
+;Notes
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|CH Q3|n=0|<sup>CH Q3</sup> Losers of Champions League third qualifying round (Champions Path).}}
+{{Cnote2|CH Q2|n=0|<sup>CH Q2</sup> Losers of Champions League second qualifying round (Champions Path).}}
+{{Cnote2|LP Q2|n=0|<sup>LP Q2</sup> Losers of Champions League second qualifying round (League Path).}}
+{{Cnote2 End}}
+
+==Format==
+Each tie was played over [[Two-legged tie|two legs]], with each team playing one leg at home. The team that scored more goals on aggregate over the two legs advanced to the next round. If the aggregate score was level at the end of normal time of the second leg, [[Overtime (sports)#Association football|extra time]] was played, and if the same number of goals was scored by both teams during extra time, the tie was decided by a [[Penalty shoot-out (association football)|penalty shoot-out]].<ref>{{cite news|url=https://www.uefa.com/news-media/news/026a-1298aeb73a7a-5b64cb68d920-1000--abolition-of-the-away-goals-rule-in-all-uefa-club-competitions/|title=Abolition of the away goals rule in all UEFA club competitions|publisher=[[UEFA]]|date=24 June 2021}}</ref>
+
+==Schedule==
+The schedule of the competition was as follows.<ref name="schedule"/><ref>{{cite web |url=https://www.uefa.com/news-media/news/027c-16dee2d0b98f-a5040858c501-1000/ |title=2023 European football calendar: Match and draw dates for all UEFA competitions |publisher=[[UEFA]] |date=20 December 2022 |access-date=1 January 2023}}</ref> Matches were scheduled for Thursdays, though exceptionally could take place on Tuesdays or Wednesdays due to scheduling conflicts.
+
+{| class="wikitable" style="text-align:center"
+|+Schedule for the qualifying phase of the 2023–24 UEFA Europa League
+|-
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|Third qualifying round
+|24 July 2023
+|10 August 2023
+|17 August 2023
+|-
+|Play-off round
+|7 August 2023
+|24 August 2023
+|31 August 2023
+|}
+
+==Third qualifying round==
+<section begin=3QR />
+The draw for the third qualifying round was held on 24 July 2023. <section end=3QR />
+
+===Seeding===
+A total of 14 teams played in the qualifying round. They were divided into two paths:
+*'''Champions Path''' (10 teams): 10 losers of the 2023–24 UEFA Champions League second qualifying round (Champions Path), whose identity was not known at the time of draw. There was no seeding.
+*'''Main Path''' (4 teams): The teams were seeded as follows:
+**''Seeded:'' 2 teams which entered in this round.
+**''Unseeded:'' 2 losers of the 2023–24 UEFA Champions League second qualifying round (League Path), whose identity was not known at the time of draw.
+Teams from the same association could not be drawn against each other. The first team drawn in each tie was the home team of the first leg.
+
+Since Olympiacos could not be drawn against Panathinaikos, they were drawn against the loser of the Servette/Genk match, and Slavia Prague were drawn against the loser of the Dnipro-1/Panathinaikos match.
+
+{| class="wikitable" style="font-size:80%"
+|+Champions Path
+|-
+!width=50%|Group 1
+!width=50%|Group 2
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|LTU}} [[FK Žalgiris|Žalgiris]]{{Cref2|†|group=PO}}
+*{{fbaicon|AZE}} [[Qarabağ FK|Qarabağ]]{{Cref2|†|group=PO}}
+*{{fbaicon|SWE}} [[BK Häcken]]{{Cref2|†|group=PO}}
+*{{fbaicon|FIN}} [[Helsingin Jalkapalloklubi|HJK]]{{Cref2|†|group=PO}}
+*{{fbaicon|ISL}} [[Breiðablik (men's football)|Breiðablik]]{{Cref2|†|group=PO}}
+*{{fbaicon|BIH}} [[HŠK Zrinjski Mostar|Zrinjski Mostar]]{{Cref2|†|group=PO}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|BUL}} [[PFC Ludogorets Razgrad|Ludogorets Razgrad]]{{Cref2|†|group=PO}}
+*{{fbaicon|BLR}} [[FC BATE Borisov|BATE Borisov]]{{Cref2|†|group=PO}}
+*{{fbaicon|MDA}} [[FC Sheriff Tiraspol|Sheriff Tiraspol]]{{Cref2|†|group=PO}}
+*{{fbaicon|KAZ}} [[FC Astana|Astana]]{{Cref2|†|group=PO}}
+}}
+|}
+{| class="wikitable" style="font-size:80%"
+|+Main Path
+|-
+!width=50%|Seeded
+!width=50%|Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|CZE}} [[SK Slavia Prague|Slavia Prague]]
+*{{fbaicon|GRE}} [[Olympiacos F.C.|Olympiacos]]
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|BEL}} [[KRC Genk|Genk]]{{Cref2|†|group=PO}}
+*{{fbaicon|UKR}} [[SC Dnipro-1|Dnipro-1]]{{Cref2|†|group=PO}}
+}}
+|}
+;Notes
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|†|n=0|group=PO|<sup>†</sup> Losers of the UEFA Champions League second qualifying round, whose identity was not known at the time of draw.}}
+{{Cnote2 End}}
+
+===Summary===
+<section begin=3QR />
+The first legs were played on 8 and 10 August, and the second legs were played on 17 August 2023.
+
+The winners of the ties advanced to the play-off round. The losers were transferred to the [[2023–24 UEFA Europa Conference League qualifying phase and play-off round#Play-off round|Europa Conference League play-off round]] of their respective path.
+
+{{#invoke:Sports series|main|generate_links=y
+|heading1=Champions Path
+|[[FK Žalgiris|Žalgiris]]|LTU|1–8|[[BK Häcken]]|SWE|1–3|0–5
+|[[Qarabağ FK|Qarabağ]]|AZE|4–2|[[Helsingin Jalkapalloklubi|HJK]]|FIN|2–1|2–1
+|[[HŠK Zrinjski Mostar|Zrinjski Mostar]]|BIH|6–3|[[Breiðablik (men's football)|Breiðablik]]|ISL|6–2|0–1
+|[[FC Sheriff Tiraspol|Sheriff Tiraspol]]|MDA|7–3|[[FC BATE Borisov|BATE Borisov]]|BLR|5–1|2–2
+|[[FC Astana|Astana]]|KAZ|3–6|[[PFC Ludogorets Razgrad|Ludogorets Razgrad]]|BUL|2–1|1–5
+|heading6=Main Path
+|[[Olympiacos F.C.|Olympiacos]]|GRE|2–1|[[KRC Genk|Genk]]|BEL|1–0|1–1
+|[[SK Slavia Prague|Slavia Prague]]|CZE|4–1|[[SC Dnipro-1|Dnipro-1]]|UKR|3–0|1–1
+}}<section end=3QR />
+
+===Champions Path matches===
+{{Football box
+|date       = {{Start date|2023|8|10|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FK Žalgiris|Žalgiris]] {{fbaicon|LTU}}
+|score      = 1–3
+|team2      = {{fbaicon|SWE}} [[BK Häcken]]
+|goals1     =
+*[[Nassim Hnid|Hnid]] {{goal|85}}
+|goals2     =
+*[[Srđan Hrstić|Hrstić]] {{goal|38||48}}
+*[[Mikkel Rygaard|Rygaard]] {{goal|70}}
+|stadium    = [[LFF Stadium]], [[Vilnius]]
+|attendance = 4,789<ref>{{UEFA match attendance|2038918|Žalgiris vs. BK Häcken|date=10 August 2023|access-date=10 August 2023}}</ref>
+|referee    = [[Mykola Balakin]] ([[Ukrainian Association of Football|Ukraine]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2038918/ |title=Žalgiris-Häcken |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=10 August 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2023|8|17|df=y}}
+|time       = 19:00
+|team1      = BK Häcken {{fbaicon|SWE}}
+|score      = 5–0
+|team2      = {{fbaicon|LTU}} Žalgiris
+|goals1     =
+*[[Srđan Hrstić|Hrstić]] {{goal|27}}
+*[[Samuel Gustafson|Gustafson]] {{goal|56}}
+*[[Ibrahim Sadiq|Sadiq]] {{goal|63||73|pen.}}
+*[[Momodou Sonko|Sonko]] {{goal|90+2}}
+|goals2     =
+|stadium    = [[Bravida Arena]], [[Gothenburg]]
+|attendance = 3,926<ref>{{UEFA match attendance|2038925|BK Häcken vs. Žalgiris|date=17 August 2023|access-date=17 August 2023}}</ref>
+|referee    = [[António Nobre (referee)|António Nobre]] ([[Portuguese Football Federation|Portugal]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2038925/ |title=Häcken-Žalgiris |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=3 August 2023}}</ref>
+}}
+''BK Häcken won 8–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|8|10|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+04:00|UTC+4]])}}
+|team1      = [[Qarabağ FK|Qarabağ]] {{fbaicon|AZE}}
+|score      = 2–1
+|team2      = {{fbaicon|FIN}} [[Helsingin Jalkapalloklubi|HJK]]
+|goals1     =
+*[[Leandro Andrade (footballer)|L. Andrade]] {{goal|55}}
+*[[Juninho (footballer, born 1996)|Juninho]] {{goal|85}}
+|goals2     =
+*[[Anthony Olusanya|Olusanya]] {{goal|77}}
+|stadium    = [[Tofiq Bahramov Republican Stadium]], [[Baku]]
+|attendance = 24,984<ref>{{UEFA match attendance|2038919|Qarabağ vs. HJK|date=10 August 2023|access-date=10 August 2023}}</ref>
+|referee    = [[Roi Reinshreiber]] ([[Israel Football Association|Israel]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2038919/ |title=Qarabağ-HJK |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=10 August 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2023|8|17|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = HJK {{fbaicon|FIN}}
+|score      = 1–2
+|team2      = {{fbaicon|AZE}} Qarabağ
+|goals1     =
+*[[Santeri Hostikka|Hostikka]] {{goal|10}}
+|goals2     =
+*[[Toral Bayramov|Bayramov]] {{goal|45+3|pen.}}
+*[[Yassine Benzia|Benzia]] {{goal|56}}
+|stadium    = [[Bolt Arena]], [[Helsinki]]
+|attendance = 7,612<ref>{{UEFA match attendance|2038926|HJK vs. Qarabağ|date=17 August 2023|access-date=17 August 2023}}</ref>
+|referee    = [[Willy Delajod]] ([[French Football Federation|France]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2038926/ |title=HJK-Qarabağ |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=3 August 2023}}</ref>
+}}
+''Qarabağ won 4–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|8|10|df=y}}
+|time       = 21:00
+|team1      = [[HŠK Zrinjski Mostar|Zrinjski Mostar]] {{fbaicon|BIH}}
+|score      = 6–2
+|team2      = {{fbaicon|ISL}} [[Breiðablik (men's football)|Breiðablik]]
+|goals1     =
+*[[Tomislav Kiš|Kiš]] {{goal|2||30}}
+*[[Matija Malekinušić|Malekinušić]] {{goal|22||40}}
+*[[Nemanja Bilbija|Bilbija]] {{goal|33}}
+*[[Antonio Ivančić|Ivančić]] {{goal|55}}
+|goals2     =
+*[[Anton Logi Lúðvíksson|Lúðvíksson]] {{goal|64}}
+*[[Gísli Eyjólfsson|Eyjólfsson]] {{goal|74}}
+|stadium    = [[Stadion pod Bijelim Brijegom]], [[Mostar]]
+|attendance = 6,200<ref>{{UEFA match attendance|2038920|Zrinjski Mostar vs. Breiðablik|date=10 August 2023|access-date=10 August 2023}}</ref>
+|referee    = [[Nick Walsh (referee)|Nick Walsh]] ([[Scottish Football Association|Scotland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2038920/ |title=Zrinjski-Breidablik |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=3 August 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2023|8|17|df=y}}
+|time       = 19:30 {{small|(17:30 [[UTC+00:00|UTC+0]])}}
+|team1      = Breiðablik {{fbaicon|ISL}}
+|score      = 1–0
+|team2      = {{fbaicon|BIH}} Zrinjski Mostar
+|goals1     =
+*[[Slobodan Jakovljević|Jakovljević]] {{goal|56|o.g.}}
+|goals2     =
+|stadium    = [[Kópavogsvöllur]], [[Kópavogur]]
+|attendance = 673<ref>{{UEFA match attendance|2038927|Breiðablik vs. Zrinjski Mostar|date=17 August 2023|access-date=17 August 2023}}</ref>
+|referee    = [[Anastasios Papapetrou]] ([[Hellenic Football Federation|Greece]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2038927/ |title=Breidablik-Zrinjski |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=3 August 2023}}</ref>
+}}
+''Zrinjski Mostar won 6–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|8|10|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FC Sheriff Tiraspol|Sheriff Tiraspol]] {{fbaicon|MDA}}
+|score      = 5–1
+|team2      = {{fbaicon|BLR}} [[FC BATE Borisov|BATE Borisov]]
+|goals1     =
+*[[David Ankeye|Ankeye]] {{goal|12||47}}
+*[[Cedric Badolo|Badolo]] {{goal|32}}
+*[[Momo Yansané|Yansané]] {{goal|90+3||90+8}}
+|goals2     =
+*[[Sidi Bane|Bane]] {{goal|50}}
+|stadium    = [[Sheriff Arena]], [[Tiraspol]]
+|attendance = 5,400<ref>{{UEFA match attendance|2038921|Sheriff Tiraspol vs. BATE Borisov|date=10 August 2023|access-date=10 August 2023}}</ref>
+|referee    = [[Mohammed Al-Hakim]] ([[Swedish Football Association|Sweden]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2038921/ |title=Sheriff-BATE |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=10 August 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2023|8|17|df=y}}
+|time       = 20:00
+|team1      = BATE Borisov {{fbaicon|BLR}}
+|score      = 2–2
+|team2      = {{fbaicon|MDA}} Sheriff Tiraspol
+|goals1     =
+*[[Artem Kontsevoy (footballer, born 1999)|Kontsevoy]] {{goal|25}}
+*[[Denis Laptev|Laptev]] {{goal|90+4}}
+|goals2     =
+*[[Ricardinho (footballer, born September 1989)|Ricardinho]] {{goal|40|pen.}}
+*[[Henrique Luvannor|Luvannor]] {{goal|45+2|pen.}}
+|stadium    = [[Mezőkövesdi Városi Stadion]], [[Mezőkövesd]], Hungary{{refn|group=note|name=Belarus|Due to the country's involvement in the [[Russian invasion of Ukraine]], Belarusian teams were required to play their home matches at neutral venues and [[Behind closed doors (sport)|behind closed doors]] until further notice.<ref>{{cite news |url=https://www.uefa.com/news-media/news/0273-1493944bb9c8-f5773a44dabd-1000/ |title=Belarus teams to play on neutral ground in UEFA competitions |work=[[UEFA]] |publisher=Union of European Football Associations |date=3 March 2022 |access-date=3 March 2022}}</ref>}}
+|attendance = 0<ref>{{UEFA match attendance|2038928|BATE Borisov vs. Sheriff Tiraspol|date=17 August 2023|access-date=17 August 2023}}</ref>{{refn|group=note|name=Belarus}}
+|referee    = [[Tamás Bognár]] ([[Hungarian Football Federation|Hungary]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2038928/ |title=BATE-Sheriff |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=3 August 2023}}</ref>
+}}
+''Sheriff Tiraspol won 7–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|8|8|df=y}}
+|time       = 16:00 {{small|(20:00 [[UTC+06:00|UTC+6]])}}
+|team1      = [[FC Astana|Astana]] {{fbaicon|KAZ}}
+|score      = 2–1
+|team2      = {{fbaicon|BUL}} [[PFC Ludogorets Razgrad|Ludogorets Razgrad]]
+|goals1     =
+*[[Žarko Tomašević|Tomašević]] {{goal|40}}
+*[[Aleksandr Marochkin|Marochkin]] {{goal|53}}
+|goals2     =
+*[[Noah Sonko Sundberg|Sonko Sundberg]] {{goal|34}}
+|stadium    = [[Astana Arena]], [[Astana]]
+|attendance = 23,967<ref>{{UEFA match attendance|2038922|Astana vs. Ludogorets Razgrad|date=8 August 2023|access-date=8 August 2023}}</ref>
+|referee    = [[Horațiu Feșnic]] ([[Romanian Football Federation|Romania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2038922/ |title=Astana-Ludogorets |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=8 August 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2023|8|17|df=y}}
+|time       = 20:00 {{small|(21:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Ludogorets Razgrad {{fbaicon|BUL}}
+|score      = 5–1
+|team2      = {{fbaicon|KAZ}} Astana
+|goals1     =
+*[[Bernard Tekpetey|Tekpetey]] {{goal|25||50}}
+*[[Jakub Piotrowski|Piotrowski]] {{goal|47||58}}
+*[[Kiril Despodov|Despodov]] {{goal|67}}
+|goals2     =
+*[[Dembo Darboe|Darboe]] {{goal|29}}
+|stadium    = [[Huvepharma Arena]], [[Razgrad]]
+|attendance = 5,469<ref>{{UEFA match attendance|2038929|Ludogorets Razgrad vs. Astana|date=17 August 2023|access-date=17 August 2023}}</ref>
+|referee    = [[Anthony Taylor (referee)|Anthony Taylor]] ([[The Football Association|England]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2038929/ |title=Ludogorets-Astana |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=3 August 2023}}</ref>
+}}
+''Ludogorets Razgrad won 6–3 on aggregate.''
+
+===Main Path matches===
+{{Football box
+|date       = {{Start date|2023|8|10|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Olympiacos F.C.|Olympiacos]] {{fbaicon|GRE}}
+|score      = 1–0
+|team2      = {{fbaicon|BEL}} [[KRC Genk|Genk]]
+|goals1     =
+*[[Kostas Fortounis|Fortounis]] {{goal|1}}
+|goals2     =
+|stadium    = [[Karaiskakis Stadium]], [[Piraeus]]
+|attendance = 24,123<ref>{{UEFA match attendance|2038923|Olympiacos vs. Genk|date=10 August 2023|access-date=10 August 2023}}</ref>
+|referee    = [[Glenn Nyberg]] ([[Swedish Football Association|Sweden]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2038923/ |title=Olympiacos-Genk |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=3 August 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2023|8|17|df=y}}
+|time       = 20:00
+|team1      = Genk {{fbaicon|BEL}}
+|score      = 1–1
+|team2      = {{fbaicon|GRE}} Olympiacos
+|goals1     =
+*[[Joseph Paintsil|Paintsil]] {{goal|30|pen.}}
+|goals2     =
+*[[Sotiris Alexandropoulos|Alexandropoulos]] {{goal|90+6}}
+|stadium    = [[Cegeka Arena]], [[Genk]]
+|attendance = 11,998<ref>{{UEFA match attendance|2038930|Genk vs. Olympiacos|date=17 August 2023|access-date=17 August 2023}}</ref>
+|referee    = [[Tobias Stieler]] ([[German Football Association|Germany]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2038930/ |title=Genk-Olympiacos |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=3 August 2023}}</ref>
+}}
+''Olympiacos won 2–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|8|10|df=y}}
+|time       = 19:00
+|team1      = [[SK Slavia Prague|Slavia Prague]] {{fbaicon|CZE}}
+|score      = 3–0
+|team2      = {{fbaicon|UKR}} [[SC Dnipro-1|Dnipro-1]]
+|goals1     =
+*[[Ivan Schranz|Schranz]] {{goal|5||37}}
+*[[Conrad Wallem|Wallem]] {{goal|81}}
+|goals2     =
+|stadium    = [[Fortuna Arena]], [[Prague]]
+|attendance = 19,102<ref>{{UEFA match attendance|2038924|Slavia Prague vs. Dnipro-1|date=10 August 2023|access-date=10 August 2023}}</ref>
+|referee    = [[Lawrence Visser]] ([[Royal Belgian Football Association|Belgium]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2038924/ |title=Slavia Praha-SC Dnipro-1 |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=10 August 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2023|8|17|df=y}}
+|time       = 20:00
+|team1      = Dnipro-1 {{fbaicon|UKR}}
+|score      = 1–1
+|team2      = {{fbaicon|CZE}} Slavia Prague
+|goals1     =
+*[[Valentyn Rubchynskyi|Rubchynskyi]] {{goal|45+1}}
+|goals2     =
+*[[Václav Jurečka|Jurečka]] {{goal|52}}
+|stadium    = [[Košická futbalová aréna]], [[Košice]], Slovakia{{refn|group=note|name=Ukraine|Due to the [[2022 Russian invasion of Ukraine|Russian invasion of Ukraine]], Ukrainian teams were required to play their home matches at neutral venues until further notice.<ref>{{cite news |url=https://www.uefa.com/news-media/news/0272-148740475a92-1b97baa3e9d7-1000/ |title=Decisions from today's extraordinary UEFA Executive Committee meeting |work=[[UEFA]] |publisher=Union of European Football Associations |date=25 February 2022 |access-date=25 February 2022}}</ref>}}
+|attendance = 5,855<ref>{{UEFA match attendance|2038931|Dnipro-1 vs. Slavia Prague|date=17 August 2023|access-date=17 August 2023}}</ref>
+|referee    = [[Jesús Gil Manzano]] ([[Royal Spanish Football Federation|Spain]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2038931/ |title=SC Dnipro-1-Slavia Praha |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=3 August 2023}}</ref>
+}}
+''Slavia Prague won 4–1 on aggregate.''
+
+==Play-off round==
+<section begin=PO />
+The draw for the play-off round was held on 7 August 2023.<section end=PO />
+
+===Seeding===
+A total of 20 teams played in the play-off round. The teams were seeded into four "priority groups":
+*''Priority 1:'' The 6 teams from the higher ranking association which entered in this round
+*''Priority 2:'' 6 losers of the 2023–24 UEFA Champions League third qualifying round (Champions Path), whose identity was not known at the time of the draw
+*''Priority 3:'' 5 winners of the third qualifying round (Champions Path), whose identity was not known at the time of the draw
+*''Priority 4:'' The remaining team which entered in this round and 2 winners of the third qualifying round (Main Path), whose identity was not known at the time of the draw
+The procedure of the draw was as follows:
+# Three teams from Pot 1 (Priority 1) were paired with the three teams in Pot 4 (Priority 4).
+# The three remaining Pot 1 (Priority 1) teams would then be paired with teams from Pot 3 (Priority 3).
+# The two remaining Pot 3 (Priority 3) teams work would then be paired with teams from Pot 2 (Priority 2).
+# The four remaining Pot 2 (Priority 2) balls were then drawn one after another to complete the ninth and tenth pairings (open draw).
+Association protection was not applied. The first team drawn in each tie was the home team of the first leg.
+
+{| class="wikitable" style="font-size:80%"
+!Priority 1
+!Priority 2
+!Priority 3
+!Priority 4
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|NED}} [[AFC Ajax|Ajax]]
+*{{fbaicon|AUT}} [[LASK]]
+*{{fbaicon|SCO}} [[Aberdeen F.C.|Aberdeen]]
+*{{fbaicon|SRB}} [[FK Čukarički|Čukarički]]
+*{{fbaicon|UKR}} [[FC Zorya Luhansk|Zorya Luhansk]]
+*{{fbaicon|BEL}} [[Royale Union Saint-Gilloise|Union Saint-Gilloise]]
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|CYP}} [[Aris Limassol FC|Aris Limassol]]{{Cref2|††|group=PO}}
+*{{fbaicon|SVK}} [[ŠK Slovan Bratislava|Slovan Bratislava]]{{Cref2|††|group=PO}}
+*{{fbaicon|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]]{{Cref2|††|group=PO}}
+*{{fbaicon|SVN}} [[NK Olimpija Ljubljana|Olimpija Ljubljana]]{{Cref2|††|group=PO}}
+*{{fbaicon|CZE}} [[AC Sparta Prague|Sparta Prague]]{{Cref2|††|group=PO}}
+*{{fbaicon|FRO}} [[Klaksvíkar Ítróttarfelag|KÍ]]{{Cref2|††|group=PO}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|SWE}} [[BK Häcken]]{{Cref2|†|group=PO}}
+*{{fbaicon|AZE}} [[Qarabağ FK|Qarabağ]]{{Cref2|†|group=PO}}
+*{{fbaicon|BIH}} [[HŠK Zrinjski Mostar|Zrinjski Mostar]]{{Cref2|†|group=PO}}
+*{{fbaicon|MDA}} [[FC Sheriff Tiraspol|Sheriff Tiraspol]]{{Cref2|†|group=PO}}
+*{{fbaicon|BUL}} [[PFC Ludogorets Razgrad|Ludogorets Razgrad]]{{Cref2|†|group=PO}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|SUI}} [[FC Lugano|Lugano]]
+*{{fbaicon|GRE}} [[Olympiacos F.C.|Olympiacos]]{{Cref2|†|group=PO}}
+*{{fbaicon|CZE}} [[SK Slavia Prague|Slavia Prague]]{{Cref2|†|group=PO}}
+}}
+|}
+;Notes
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|†|n=0|group=PO|<sup>†</sup> Winners of the third qualifying round, whose identity was not known at the time of draw.}}
+{{Cnote2|††|n=0|group=PO|<sup>††</sup> Losers of the UEFA Champions League third qualifying round, whose identity was not known at the time of draw.}}
+{{Cnote2 End}}
+
+===Summary===
+<section begin=PO />
+The first legs were played on 24 August and the second legs were played on 31 August 2023.
+
+The winners of the ties advanced to the [[2023–24 UEFA Europa League group stage|group stage]]. The losers were transferred to the [[2023–24 UEFA Europa Conference League group stage|Europa Conference League group stage]].
+
+{{#invoke:Sports series|main|generate_links=y
+|[[SK Slavia Prague|Slavia Prague]]|CZE|3–2|[[FC Zorya Luhansk|Zorya Luhansk]]|UKR|2–0|1–2
+|[[Olympiacos F.C.|Olympiacos]]|GRE|6–1|[[FK Čukarički|Čukarički]]|SRB|3–1|3–0
+|[[Royale Union Saint-Gilloise|Union Saint-Gilloise]]|BEL|3–0|[[FC Lugano|Lugano]]|SUI|2–0|1–0
+|[[PFC Ludogorets Razgrad|Ludogorets Razgrad]]|BUL|2–4|[[AFC Ajax|Ajax]]|NED|1–4|1–0
+|[[BK Häcken]]|SWE|5–3|[[Aberdeen F.C.|Aberdeen]]|SCO|2–2|3–1
+|[[LASK]]|AUT|3–2|[[HŠK Zrinjski Mostar|Zrinjski Mostar]]|BIH|2–1|1–1
+|[[Klaksvíkar Ítróttarfelag|KÍ]]|FRO|2–3|[[FC Sheriff Tiraspol|Sheriff Tiraspol]]|MDA|1–1|1–2
+|[[NK Olimpija Ljubljana|Olimpija Ljubljana]]|SVN|1–3|[[Qarabağ FK|Qarabağ]]|AZE|0–2|1–1
+|[[ŠK Slovan Bratislava|Slovan Bratislava]]|SVK|4–7|[[Aris Limassol FC|Aris Limassol]]|CYP|2–1|2–6
+|[[GNK Dinamo Zagreb|Dinamo Zagreb]]|CRO|4–5|[[AC Sparta Prague|Sparta Prague]]|CZE|3–1|1–4
+}}<section end=PO />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2023|8|24|df=y}}
+|time       = 19:00
+|team1      = [[SK Slavia Prague|Slavia Prague]] {{fbaicon|CZE}}
+|score      = 2–0
+|team2      = {{fbaicon|UKR}} [[FC Zorya Luhansk|Zorya Luhansk]]
+|goals1     =
+*[[Muhamed Tijani|Tijani]] {{goal|81}}
+*[[Lukáš Masopust|Masopust]] {{goal|90+4}}
+|goals2     =
+|stadium    = [[Fortuna Arena]], [[Prague]]
+|attendance = 18,522<ref>{{UEFA match attendance|2039023|Slavia Prague vs. Zorya Luhansk|date=24 August 2023|access-date=24 August 2023}}</ref>
+|referee    = [[Kristo Tohver]] ([[Estonian Football Association|Estonia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2039023/ |title=Slavia Praha-Zorya Luhansk |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=18 August 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2023|8|31|df=y}}
+|time       = 19:00
+|team1      = Zorya Luhansk {{fbaicon|UKR}}
+|score      = 2–1
+|team2      = {{fbaicon|CZE}} Slavia Prague
+|goals1     =
+*[[Danyil Alefirenko|Alefirenko]] {{goal|32}}
+*[[Denys Antyukh|Antyukh]] {{goal|41}}
+|goals2     =
+*[[Matěj Jurásek|Jurásek]] {{goal|83}}
+|stadium    = [[Arena Lublin]], [[Lublin]], Poland{{refn|group=note|name=Ukraine}}
+|attendance = 964<ref>{{UEFA match attendance|2039033|Zorya Luhansk vs. Slavia Prague|date=31 August 2023|access-date=31 August 2023}}</ref>
+|referee    = [[Jérôme Brisard]] ([[French Football Federation|France]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2039033/ |title=Zorya Luhansk-Slavia Praha |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=18 August 2023}}</ref>
+}}
+''Slavia Prague won 3–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|8|24|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Olympiacos F.C.|Olympiacos]] {{fbaicon|GRE}}
+|score      = 3–1
+|team2      = {{fbaicon|SRB}} [[FK Čukarički|Čukarički]]
+|goals1     =
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|3||40}}
+*[[Kostas Fortounis|Fortounis]] {{goal|16}}
+|goals2     =
+*[[Igor Miladinović (footballer, born 2003)|Miladinović]] {{goal|90+3}}
+|stadium    = [[Karaiskakis Stadium]], [[Piraeus]]
+|attendance = 24,332<ref>{{UEFA match attendance|2039024|Olympiacos vs. Čukarički|date=24 August 2023|access-date=24 August 2023}}</ref>
+|referee    = [[Donatas Rumšas]] ([[Lithuanian Football Federation|Lithuania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2039024/ |title=Olympiacos-Čukarički|website=[[UEFA]] |publisher=Union of European Football Associations |access-date=21 August 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2023|8|31|df=y}}
+|time       = 20:00
+|team1      = Čukarički {{fbaicon|SRB}}
+|score      = 0–3
+|team2      = {{fbaicon|GRE}} Olympiacos
+|goals1     =
+|goals2     =
+*[[Georgios Masouras|Masouras]] {{goal|34}}
+*[[Pep Biel|Biel]] {{goal|45+1}}
+*[[Panagiotis Retsos|Retsos]] {{goal|53}}
+|stadium    = [[Dubočica Stadium]], [[Leskovac]]{{refn|group=note|name=Čukarički|Čukarički played their home match at the Dubočica Stadium in Leskovac, instead of their regular stadium, [[Čukarički Stadium]], in [[Belgrade]], which did not meet UEFA requirements.}}
+|attendance = 6,812<ref>{{UEFA match attendance|2039034|Čukarički vs. Olympiacos|date=31 August 2023|access-date=31 August 2023}}</ref>
+|referee    = [[Danny Makkelie]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2039034/ |title=Čukarički-Olympiacos |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=18 August 2023}}</ref>
+}}
+''Olympiacos won 6–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|8|24|df=y}}
+|time       = 20:30
+|team1      = [[Royale Union Saint-Gilloise|Union Saint-Gilloise]] {{fbaicon|BEL}}
+|score      = 2–0
+|team2      = {{fbaicon|SUI}} [[FC Lugano|Lugano]]
+|goals1     =
+*[[Dennis Eckert|Eckert]] {{goal|8}}
+*[[Casper Terho|Terho]] {{goal|71}}
+|goals2     =
+|stadium    = [[Constant Vanden Stock Stadium]], [[Brussels]]{{refn|group=note|name=Union Saint-Gilloise|Union Saint-Gilloise played their home match at Constant Vanden Stock Stadium, Brussels, instead of their regular stadium, [[Joseph Marien Stadium]], Brussels, which did not meet UEFA requirements.<ref name="USG-Lugano">{{cite web |title=Europe, here we go again! We meet FC Lugano for the first time ever! 🚨 As another club plays in the Stade de Genève, we could play the first leg in Brussels. More information on ticket prices and kick-off times will be announced soon. #UELDRAW |url=https://twitter.com/unionstgilloise/status/1688521256633561088 |via=Twitter|publisher=Royale Union Saint-Gilloise |access-date=9 August 2023 |date=7 August 2023}}</ref>}}
+|attendance = 7,238<ref>{{UEFA match attendance|2039025|Union Saint-Gilloise vs. Lugano|date=24 August 2023|access-date=24 August 2023}}</ref>
+|referee    = [[Enea Jorgji]] ([[Albanian Football Association|Albania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2039025/ |title=Union SG-Lugano |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2023|8|31|df=y}}
+|time       = 20:30
+|team1      = Lugano {{fbaicon|SUI}}
+|score      = 0–1
+|team2      = {{fbaicon|BEL}} Union Saint-Gilloise
+|goals1     =
+|goals2     =
+*[[Dennis Eckert|Eckert]] {{goal|7}}
+|stadium    = [[Stade de Genève]], [[Geneva]]{{refn|group=note|name=Lugano|Lugano played their home match at the Stade de Genève in Geneva, instead of their regular stadium, the [[Cornaredo Stadium]] in [[Lugano]], which did not meet UEFA requirements.<ref name="USG-Lugano"/>}}
+|attendance = 1,171<ref>{{UEFA match attendance|2039035|Lugano vs. Union Saint-Gilloise|date=31 August 2023|access-date=31 August 2023}}</ref>
+|referee    = [[Harm Osmers]] ([[German Football Association|Germany]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2039035/ |title=Lugano-Union SG |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2023}}</ref>
+}}
+''Union Saint-Gilloise won 3–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|8|24|df=y}}
+|time       = 20:00 {{small|(21:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[PFC Ludogorets Razgrad|Ludogorets Razgrad]] {{fbaicon|BUL}}
+|score      = 1–4
+|team2      = {{fbaicon|NED}} [[AFC Ajax|Ajax]]
+|goals1     =
+*[[Olivier Verdon|Verdon]] {{goal|70|pen.}}
+|goals2     =
+*[[Mohammed Kudus|Kudus]] {{goal|16||18||50}}
+*[[Brian Brobbey|Brobbey]] {{goal|40}}
+|stadium    = [[Huvepharma Arena]], [[Razgrad]]
+|attendance = 9,880<ref>{{UEFA match attendance|2039026|Ludogorets Razgrad vs. Ajax|date=24 August 2023|access-date=24 August 2023}}</ref>
+|referee    = [[Marco Di Bello]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2039026/ |title=Ludogorets-Ajax |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=18 August 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2023|8|31|df=y}}
+|time       = 20:00
+|team1      = Ajax {{fbaicon|NED}}
+|score      = 0–1
+|team2      = {{fbaicon|BUL}} Ludogorets Razgrad
+|goals1     =
+|goals2     =
+*[[Matías Tissera|Tissera]] {{goal|62}}
+|stadium    = [[Johan Cruyff Arena]], [[Amsterdam]]
+|attendance = 50,900<ref>{{UEFA match attendance|2039036|Ajax vs. Ludogorets Razgrad|date=31 August 2023|access-date=31 August 2023}}</ref>
+|referee    = [[Ivan Kružliak]] ([[Slovak Football Association|Slovakia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2039036/ |title=Ajax-Ludogorets |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=18 August 2023}}</ref>
+}}
+''Ajax won 4–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|8|24|df=y}}
+|time       = 19:00
+|team1      = [[BK Häcken]] {{fbaicon|SWE}}
+|score      = 2–2
+|team2      = {{fbaicon|SCO}} [[Aberdeen F.C.|Aberdeen]]
+|goals1     =
+*[[Amor Layouni|Layouni]] {{goal|36}}
+*[[Ibrahim Sadiq|Sadiq]] {{goal|69|pen.}}
+|goals2     =
+*[[Bojan Miovski|Miovski]] {{goal|75}}
+*[[Nicky Devlin|Devlin]] {{goal|79}}
+|stadium    = [[Bravida Arena]], [[Gothenburg]]
+|attendance = 4,424<ref>{{UEFA match attendance|2039027|BK Häcken vs. Aberdeen|date=24 August 2023|access-date=24 August 2023}}</ref>
+|referee    = [[Filip Glova]] ([[Slovak Football Association|Slovakia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2039027/ |title=Häcken-Aberdeen |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=18 August 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2023|8|31|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = Aberdeen {{fbaicon|SCO}}
+|score      = 1–3
+|team2      = {{fbaicon|SWE}} BK Häcken
+|goals1     =
+*[[Bojan Miovski|Miovski]] {{goal|56|pen.}}
+|goals2     =
+*[[Ibrahim Sadiq|Sadiq]] {{goal|14||41}}
+*[[Amor Layouni|Layouni]] {{goal|81|pen.}}
+|stadium    = [[Pittodrie Stadium]], [[Aberdeen]]
+|attendance = 19,237<ref>{{UEFA match attendance|2039037|Aberdeen vs. BK Häcken|date=31 August 2023|access-date=31 August 2023}}</ref>
+|referee    = [[Daniel Siebert (referee)|Daniel Siebert]] ([[German Football Association|Germany]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2039037/ |title=Aberdeen-Häcken |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=18 August 2023}}</ref>
+}}
+''BK Häcken won 5–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|8|24|df=y}}
+|time       = 21:00
+|team1      = [[LASK]] {{fbaicon|AUT}}
+|score      = 2–1
+|team2      = {{fbaicon|BIH}} [[HŠK Zrinjski Mostar|Zrinjski Mostar]]
+|goals1     =
+*[[Robert Žulj|Žulj]] {{goal|4||12}}
+|goals2     =
+*[[Nemanja Bilbija|Bilbija]] {{goal|71}}
+|stadium    = [[Raiffeisen Arena (Linz)|Raiffeisen Arena]], [[Linz]]
+|attendance = 8,300<ref>{{UEFA match attendance|2039028|LASK vs. Zrinjski Mostar|date=24 August 2023|access-date=24 August 2023}}</ref>
+|referee    = [[Orel Grinfeld]] ([[Israel Football Association|Israel]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2039028/ |title=LASK-Zrinjski |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=18 August 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2023|8|31|df=y}}
+|time       = 21:00
+|team1      = Zrinjski Mostar {{fbaicon|BIH}}
+|score      = 1–1
+|team2      = {{fbaicon|AUT}} LASK
+|goals1     =
+*[[Nemanja Bilbija|Bilbija]] {{goal|38|pen.}}
+|goals2     =
+*[[Branko Jovičić|Jovičić]] {{goal|52}}
+|stadium    = [[Stadion pod Bijelim Brijegom]], [[Mostar]]
+|attendance = 6,520<ref>{{UEFA match attendance|2039038|Zrinjski Mostar vs. LASK|date=31 August 2023|access-date=31 August 2023}}</ref>
+|referee    = [[Tiago Martins (referee)|Tiago Martins]] ([[Portuguese Football Federation|Portugal]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2039038/ |title=Zrinjski-LASK |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=18 August 2023}}</ref>
+}}
+''LASK won 3–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|8|24|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Klaksvíkar Ítróttarfelag|KÍ]] {{fbaicon|FRO}}
+|score      = 1–1
+|team2      = {{fbaicon|MDA}} [[FC Sheriff Tiraspol|Sheriff Tiraspol]]
+|goals1     =
+*[[Patrick da Silva (Danish footballer)|Da Silva]] {{goal|52}}
+|goals2     =
+*[[Jerome Ngom Mbekeli|Ngom Mbekeli]] {{goal|73}}
+|stadium    = [[Tórsvøllur]], [[Tórshavn]]{{refn|group=note|name=KÍ|KÍ played their home match at the Tórsvøllur in Tórshavn, instead of their regular stadium, [[Við Djúpumýrar]], in [[Klaksvík]], which did not meet UEFA requirements.}}
+|attendance = 3,413<ref>{{UEFA match attendance|2039029|KÍ vs. Sheriff Tiraspol|date=24 August 2023|access-date=24 August 2023}}</ref>
+|referee    = [[Rade Obrenovič]] ([[Football Association of Slovenia|Slovenia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2039029/ |title=KÍ Klaksvík-Sheriff |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=18 August 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2023|8|31|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Sheriff Tiraspol {{fbaicon|MDA}}
+|score      = 2–1
+|team2      = {{fbaicon|FRO}} KÍ
+|goals1     =
+*[[Henrique Luvannor|Luvannor]] {{goal|16|pen.}}
+*[[Armel Zohouri|Zohouri]] {{goal|74}}
+|goals2     =
+*[[Luc Kassi|Kassi]] {{goal|34}}
+|stadium    = [[Sheriff Arena]], [[Tiraspol]]
+|attendance = 5,493<ref>{{UEFA match attendance|2039039|Sheriff Tiraspol vs. KÍ|date=31 August 2023|access-date=31 August 2023}}</ref>
+|referee    = [[Halil Umut Meler]] ([[Turkish Football Federation|Turkey]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2039039/ |title=Sheriff-KÍ Klaksvík |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=18 August 2023}}</ref>
+}}
+''Sheriff Tiraspol won 3–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|8|24|df=y}}
+|time       = 20:00
+|team1      = [[NK Olimpija Ljubljana|Olimpija Ljubljana]] {{fbaicon|SVN}}
+|score      = 0–2
+|team2      = {{fbaicon|AZE}} [[Qarabağ FK|Qarabağ]]
+|goals1     =
+|goals2     =
+*[[Kevin Medina (Colombian footballer)|Medina]] {{goal|32}}
+*[[Leandro Andrade (footballer)|Andrade]] {{goal|44}}
+|stadium    = [[Stožice Stadium]], [[Ljubljana]]
+|attendance = 6,123<ref>{{UEFA match attendance|2039030|Olimpija Ljubljana vs. Qarabağ|date=24 August 2023|access-date=24 August 2023}}</ref>
+|referee    = [[Georgi Kabakov]] ([[Bulgarian Football Union|Bulgaria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2039030/ |title=Olimpija Ljubljana-Qarabağ |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=18 August 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2023|8|31|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+04:00|UTC+4]])}}
+|team1      = Qarabağ {{fbaicon|AZE}}
+|score      = 1–1
+|team2      = {{fbaicon|SVN}} Olimpija Ljubljana
+|goals1     =
+*[[Toral Bayramov|Bayramov]] {{goal|24|pen.}}
+|goals2     =
+*[[Diogo Pinto (footballer, born 1999)|Pinto]] {{goal|36}}
+|stadium    = [[Tofiq Bahramov Republican Stadium]], [[Baku]]
+|attendance = 27,354<ref>{{UEFA match attendance|2039040|Qarabağ vs. Olimpija Ljubljana|date=31 August 2023|access-date=31 August 2023}}</ref>
+|referee    = [[Alejandro Hernández Hernández]] ([[Royal Spanish Football Federation|Spain]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2039040/ |title=Qarabağ-Olimpija Ljubljana |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=18 August 2023}}</ref>
+}}
+''Qarabağ won 3–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|8|24|df=y}}
+|time       = 20:30
+|team1      = [[ŠK Slovan Bratislava|Slovan Bratislava]] {{fbaicon|SVK}}
+|score      = 2–1
+|team2      = {{fbaicon|CYP}} [[Aris Limassol FC|Aris Limassol]]
+|goals1     =
+*[[Marko Tolić|Tolić]] {{goal|34}}
+*[[David Strelec|Strelec]] {{goal|57}}
+|goals2     =
+*[[Mihlali Mayambela|Mayambela]] {{goal|73}}
+|stadium    = [[Tehelné pole]], [[Bratislava]]
+|attendance = 17,564<ref>{{UEFA match attendance|2039031|Slovan Bratislava vs. Aris Limassol|date=24 August 2023|access-date=24 August 2023}}</ref>
+|referee    = [[Willie Collum]] ([[Scottish Football Association|Scotland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2039031/ |title=Slovan Bratislava-Aris Limassol |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2023|8|31|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Aris Limassol {{fbaicon|CYP}}
+|score      = 6–2
+|team2      = {{fbaicon|SVK}} Slovan Bratislava
+|goals1     =
+*[[Yannick Gomis|Gomis]] {{goal|21||45+7||51}}
+*[[Július Szöke|Szöke]] {{goal|24}}
+*[[Mihlali Mayambela|Mayambela]] {{goal|67}}
+*[[Morgan Brown (footballer, born 1999)|Brown]] {{goal|72}}
+|goals2     =
+*[[David Strelec|Strelec]] {{goal|37}}
+*[[Tigran Barseghyan|Barseghyan]] {{goal|89}}
+|stadium    = [[Alphamega Stadium]], [[Limassol]]
+|attendance = 2,872<ref>{{UEFA match attendance|2039041|Aris Limassol vs. Slovan Bratislava|date=31 August 2023|access-date=31 August 2023}}</ref>
+|referee    = [[Erik Lambrechts]] ([[Royal Belgian Football Association|Belgium]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2039041/ |title=Aris Limassol-Slovan Bratislava |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2023}}</ref>
+}}
+''Aris Limassol won 7–4 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|8|24|df=y}}
+|time       = 20:00
+|team1      = [[GNK Dinamo Zagreb|Dinamo Zagreb]] {{fbaicon|CRO}}
+|score      = 3–1
+|team2      = {{fbaicon|CZE}} [[AC Sparta Prague|Sparta Prague]]
+|goals1     =
+*[[Dario Špikić|Špikić]] {{goal|44}}
+*[[Dino Perić|Perić]] {{goal|59}}
+*[[Luka Ivanušec|Ivanušec]] {{goal|61}}
+|goals2     =
+*[[Ladislav Krejčí (footballer, born 1999)|Krejčí]] {{goal|39|pen.}}
+|stadium    = [[Stadion Maksimir]], [[Zagreb]]
+|attendance = 12,170<ref>{{UEFA match attendance|2039032|Dinamo Zagreb vs. Sparta Prague|date=24 August 2023|access-date=24 August 2023}}</ref>
+|referee    = [[Marco Guida]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2039032/ |title=Dinamo Zagreb-Sparta Praha |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=20 August 2023}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2023|8|31|df=y}}
+|time       = 19:00
+|team1      = Sparta Prague {{fbaicon|CZE}}
+|score      = 4–1
+|team2      = {{fbaicon|CRO}} Dinamo Zagreb
+|goals1     =
+*[[Lukáš Haraslín|Haraslín]] {{goal|2}}
+*[[Asger Sørensen|Sørensen]] {{goal|24}}
+*[[Filip Panák|Panák]] {{goal|67}}
+*[[Victor Olatunji|Olatunji]] {{goal|87}}
+|goals2     =
+*[[Martin Baturina|Baturina]] {{goal|71}}
+|stadium    = [[Stadion Letná]], [[Prague]]
+|attendance = 17,953<ref>{{UEFA match attendance|2039042|Sparta Prague vs. Dinamo Zagreb|date=31 August 2023|access-date=31 August 2023}}</ref>
+|referee    = [[Tobias Stieler]] ([[German Football Association|Germany]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2039042/ |title=Sparta Praha-Dinamo Zagreb |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=20 August 2023}}</ref>
+}}
+''Sparta Prague won 5–4 on aggregate.''
+
+==Notes==
+{{Reflist|group=note}}
+
+==References==
+{{reflist}}
+
+==External links==
+*{{Official website|https://www.uefa.com/uefaeuropaleague/}}
+
+{{UEFA Europa League phases}}
+{{2023–24 in European football (UEFA)}}
+
+{{DEFAULTSORT:Uefa Europa League qualifying phase and play-off round 2023-24}}
+[[Category:2023–24 UEFA Europa League|*1]]
+[[Category:August 2023 sports events in Europe]]
+[[Category:UEFA Europa League qualifying rounds|2023-24]]

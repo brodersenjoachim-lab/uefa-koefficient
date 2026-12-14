@@ -1,0 +1,934 @@
+{{Short description|55th season of the UEFA club football tournament}}
+{{Use dmy dates|date=August 2025}}
+{{EngvarB|date=July 2024}}
+{{Infobox international football competition
+|name          = UEFA Europa League
+|year          = 2025–26
+|image         = Vodafone Park.jpg
+|image_size    = 275px
+|caption       = [[Beşiktaş Stadium]] in [[Istanbul]] hosted the final
+|dates         = {{nowrap|''Qualifying:''<br />10 July – 28 August 2025<br />''Competition proper:''<br />24 September 2025 – 20 May 2026}}
+|num_teams     = ''Competition proper:'' 25''+11''<br />''Total:'' 45''+32''
+|associations  = 41
+|champions_other={{flagicon|ENG}} [[Aston Villa F.C.|Aston Villa]]
+|count         = 1
+|runner_up_other ={{flagicon|GER}} [[SC Freiburg]]
+|matches       = 189
+|goals         = 512
+|attendance    = {{#invoke:Football attendance summation|main|groups=leaguephase}}
+|top_scorer    = [[Igor Jesus (footballer, born 2001)|Igor Jesus]] ([[Nottingham Forest F.C.|Nottingham Forest]])<br />[[Petar Stanić]] ([[PFC Ludogorets Razgrad|Ludogorets Razgrad]])<br />7 goals each
+|best_player   = [[Morgan Rogers]] (Aston Villa)<ref name="UEL player"/>
+|best_young_player = [[Johan Manzambi]] (SC Freiburg)<ref name="UEL Young Player"/>
+|prev_season   = [[2024–25 UEFA Europa League|2024–25]]
+|next_season   = [[2026–27 UEFA Europa League|2026–27]]
+}}
+
+The '''2025–26 UEFA Europa League''' was the 55th season of Europe's secondary club [[Association football|football]] tournament organised by [[UEFA]], and the 17th season since it was renamed from the UEFA Cup to the [[UEFA Europa League]]. This was the second season played under a new format, which replaced the 32-team group stage with a 36-team league phase.
+
+The [[2026 UEFA Europa League final|final]] was played on 20 May 2026 at [[Beşiktaş Stadium]] in [[Istanbul]], Turkey, with [[Aston Villa F.C.|Aston Villa]] being crowned champions for the first time after defeating [[SC Freiburg]] 3–0 in the final.<ref>{{cite news |url=https://www.uefa.com/news-media/news/028d-1af2f49f754f-b64e255ef0ae-1000/ |title=Budapest to host UEFA Champions League Final 2026 |publisher=Union of European Football Associations |date=22 May 2024 |access-date=22 May 2024}}</ref>
+
+As the reigning champions, [[Tottenham Hotspur F.C.|Tottenham Hotspur]] automatically qualified for the [[2025–26 UEFA Champions League#League phase|Champions League league phase]], and were unable to defend their title as the new format did not allow clubs to transfer from the [[UEFA Champions League|Champions League]] into the Europa League from the league phase onwards.
+
+==Association team allocation==
+A total of 77 teams from 41 of the 55 [[UEFA]] member associations participated in the 2025–26 UEFA Europa League. Among them, 32 associations had teams directly qualifying for the Europa League, while for the other 23 associations that did not have any teams directly qualifying, 9 of them had teams playing after being transferred from the Champions League. The association ranking based on the [[UEFA coefficient#Men's association coefficient|UEFA association coefficients]] was used to determine the number of participating teams for each association:<ref name="regulations">{{cite web|url=https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2024/25-Online |title=Regulations of the UEFA Champions League, 2024/25 Season|publisher=[[UEFA]]|location=[[Nyon]]|year=2024 |access-date=1 August 2024}}</ref>
+*The title holders of the [[UEFA Conference League]] were given an entry in the Europa League (if they did not qualify for the Champions League or Europa League via league position).
+*Associations 1–12 each had two teams.
+*Associations 13–33 (except [[Russian Football Union|Russia]]{{Cref2|Note RUS}}) each had one team.
+*32 teams eliminated from the [[2025–26 UEFA Champions League qualifying phase and play-off round]] were transferred to the Europa League.
+
+===Association ranking===
+For the 2025–26 UEFA Europa League, the associations were allocated places according to their 2024 [[UEFA coefficient#Men's association coefficient|UEFA association coefficients]], which took into account their performance in European competitions from 2019–20 to 2023–24.<ref name="country coefficients">{{cite web |url=https://www.uefa.com/nationalassociations/uefarankings/country/#/yr/2024 |title=Association coefficients 2023/24 |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=1 June 2024}}</ref>
+
+Apart from the allocation based on the association coefficients, associations could have additional teams participating in the Europa League, as noted below:
+*{{small|(UCL)}} – Additional teams transferred from the UEFA Champions League
+*{{small|(CON)}} – Additional teams transferred from the UEFA Conference League
+
+<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
+<!-- DO NOT CHANGE RANKINGS! THEY ARE FINAL AND CORRECT!! -->
+<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
+{|
+|+'''Association ranking for 2025–26 UEFA Europa League'''
+|-valign=top style="font-size:90%"
+|
+{| class="wikitable"
+|-
+!Rank
+!Association
+!Coeff.
+!Teams
+!Notes
+|-
+!1
+|{{fba|ENG}}
+|align=right|104.303
+|align=center rowspan=12|2
+|{{Cref2|Note ENG}}
+|-
+!2
+|{{fba|ITA}}
+|align=right|90.284
+|
+|-
+!3
+|{{fba|ESP}}    
+|align=right|89.489
+|
+|-
+!4
+|{{fba|GER}}
+|align=right|86.624
+|
+|-
+!5
+|{{fba|FRA}}
+|align=right|66.831
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!6
+|{{fba|NED}}
+|align=right|61.300
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!7
+|{{fba|POR}}
+|align=right|56.316
+|
+|-
+!8
+|{{fba|BEL}}
+|align=right|48.800
+|
+|-
+!9
+|{{fba|TUR}}
+|align=right|38.600
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!10
+|{{fba|CZE}}
+|align=right|36.050
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!11
+|{{fba|SCO}}
+|align=right|36.050
+|{{small|+2 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!12
+|{{fba|SUI}}
+|align=right|32.975
+|{{small|+2 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!13
+|{{fba|AUT}}
+|align=right|32.600
+|align=center rowspan=7|1
+|{{small|+2 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!14
+|{{fba|NOR}}
+|align=right|31.625
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!15
+|{{fba|GRE}}
+|align=right|31.525
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!16
+|{{fba|DEN}}
+|align=right|31.450
+|
+|-
+!17
+|{{fba|ISR}}
+|align=right|31.125
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!18
+|{{fba|UKR}}
+|align=right|28.000
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!19
+|{{fba|SRB}}
+|align=right|27.775
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|}
+|
+{| class="wikitable"
+|-
+!Rank
+!Association
+!Coeff.
+!Teams
+!Notes
+|-
+!20
+|{{fba|CRO}}
+|align=right|25.525
+|align=center rowspan=2|1
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!21
+|{{fba|POL}}
+|align=right|25.375
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!22
+|{{fba|RUS}}
+|align=right|22.965
+|align=center rowspan=1|0
+|{{Cref2|Note RUS}}
+|-
+!23
+|{{fba|CYP}}
+|align=right|22.100
+|align=center rowspan=11|1
+|
+|-
+!24
+|{{fba|HUN}}
+|align=right|21.875
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!25
+|{{fba|SWE}}
+|align=right|21.500
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!26
+|{{fba|ROU}}
+|align=right|21.375
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!27
+|{{fba|BUL}}
+|align=right|20.375
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!28
+|{{fba|AZE}}
+|align=right|20.125
+|
+|-
+!29
+|{{fba|SVK}}
+|align=right|19.625
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!30
+|{{fba|SVN}}
+|align=right|13.250
+|
+|-
+!31
+|{{fba|MDA}}
+|align=right|13.125
+|
+|-
+!32
+|{{fba|KOS}}
+|align=right|11.541
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!33
+|{{fba|KAZ}}
+|align=right|11.500
+|
+|-
+!34
+|{{fba|FIN}}
+|align=right|11.125
+|align=center rowspan=4|0
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}<br>{{small|+1 ([[2025–26 UEFA Conference League|CON]])}}
+|-
+!35
+|{{fba|IRL}}
+|align=right|10.875
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!36
+|{{fba|ARM}}
+|align=right|10.625
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!37
+|{{fba|LVA}}
+|align=right|10.625
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|}
+|
+{| class="wikitable"
+|-
+!Rank
+!Association
+!Coeff.
+!Teams
+!Notes
+|-
+!38
+|{{fba|FRO}}
+|align=right|10.375
+|align=center rowspan=18|0
+|
+|-
+!39
+|{{fba|BIH}}
+|align=right|10.000
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!40
+|{{fba|LIE}}
+|align=right|10.000
+|
+|-
+!41
+|{{fba|ISL}}
+|align=right|9.583
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!42
+|{{fba|NIR}}
+|align=right|9.208
+|
+|-
+!43
+|{{fba|LUX}}
+|align=right|8.625
+|
+|-
+!44
+|{{fba|LTU}}
+|align=right|8.500
+|
+|-
+!45
+|{{fba|MLT}}
+|align=right|8.250
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!46
+|{{fba|GEO}}
+|align=right|7.625
+|
+|-
+!47
+|{{fba|ALB}}
+|align=right|7.375
+|
+|-
+!48
+|{{fba|EST}}
+|align=right|7.207
+|
+|-
+!49
+|{{fba|BLR}}
+|align=right|6.625
+|
+|-
+!50
+|{{fba|MKD}}
+|align=right|6.000
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!51
+|{{fba|AND}}
+|align=right|5.998
+|
+|-
+!52
+|{{fba|WAL}}
+|align=right|5.791
+|
+|-
+!53
+|{{fba|MNE}}
+|align=right|5.708
+|
+|-
+!54
+|{{fba|GIB}}
+|align=right|4.957
+|{{small|+1 ([[2025–26 UEFA Champions League|UCL]])}}
+|-
+!55
+|{{fba|SMR}}
+|align=right|1.832
+|
+|}
+|}
+
+===Distribution===
+{| class="wikitable"
+|-
+!colspan=2|
+!Teams entering in this round
+!Teams advancing from the previous round
+!Teams transferred from Champions League
+|-
+!colspan=2|First qualifying round<br/> (16 teams)
+|
+* 16 domestic cup winners from associations 17–34 (except Russia{{Cref2|Note RUS}} and Croatia)
+|
+|
+|-
+!colspan=2|Second qualifying round<br/> (16 teams)
+|
+* 1 domestic cup winner from association 16
+* 6 domestic league third-placed teams from associations 7–12
+* 1 domestic league fourth-placed team from association 6
+|
+* 8 winners from the first qualifying round
+|
+|-
+!rowspan=2|Third qualifying round<br/> (26 teams)
+!Champions Path<br/> (12 teams)
+|
+|
+|
+* 12 losers from Champions League second qualifying round (Champions Path)
+|-
+!League Path<br/> (14 teams)
+|
+* 3 domestic cup winners from associations 13–15
+|
+* 8 winners from second qualifying round
+|
+* 3 losers from Champions League second qualifying round (League Path)
+|-
+!colspan=2|Play-off round<br/>(24 teams)
+|
+* 5 domestic cup winners from associations 8–12
+|
+* 13 winners from third qualifying round
+|
+* 6 losers from Champions League third qualifying round (Champions Path)
+|-
+!colspan=2|League phase<br/> (36 teams)
+|
+* 7 domestic cup winners from associations 1–7
+* 5 domestic league fifth-placed teams from associations 1–5
+* 1 cup winner from association 20 as the team with the highest club coefficient, originally from the first qualifying round
+|
+* 12 winners from play-off round
+|
+* 5 losers from Champions League play-off round (Champions Path)
+* 4 losers from Champions League third qualifying round (League Path)
+* 2 losers from Champions League play-off round (League Path)
+|-
+!colspan=2|Knockout phase play-offs<br />(16 teams)
+|
+|
+* 16 teams ranked 9–24 from the league phase
+|
+|-
+!colspan=2|Round of 16<br />(16 teams)
+|
+|
+* 8 teams ranked 1–8 from the league phase
+* 8 winners from the knockout phase play-offs
+|
+|}
+
+The information here reflects the ongoing suspension of Russia in European football, and so the following changes to the default access list were made:
+
+*The cup winners of association 16 (Denmark) entered the second qualifying round instead of the first qualifying round.
+
+As the [[2024–25 UEFA Conference League|Conference League title holders]] ([[Chelsea F.C.|Chelsea]]) qualified for the Champions League league phase via their domestic league's standard berth allocation, the following changes to the default access list were made:
+
+*[[GNK Dinamo Zagreb|Dinamo Zagreb]], as the club with the highest club coefficient that would otherwise have entered the qualifying phase or play-off round, entered the league phase instead of the first qualifying round.
+*The cup winners of association 34 (Finland) entered the first qualifying round, instead of the Conference League second qualifying round.
+
+===Teams===
+The labels in the parentheses show how each team qualified for the place of its starting round:
+*CON: Conference League title holders
+*CW: Cup winners
+*3rd, 4th, 5th, etc.: League position of the previous season
+*RL: Winners of the regular league phase
+*CL: Transferred from the Champions League
+**CH/LP PO: Losers from the play-off round (Champions/League Path)
+**CH/LP Q3: Losers from the third qualifying round (Champions/League Path)
+**CH/LP Q2: Losers from the second qualifying round (Champions/League Path)
+
+The third qualifying round was divided into Champions Path ('''CH''') and Main Path ('''MP''').
+<!--''CC: 2024 [[UEFA coefficient#Men's club coefficient|UEFA club coefficients]].''<ref name="club coefficients">{{cite web |url=https://www.uefa.com/nationalassociations/uefarankings/club/#/yr/2024 |title=Club coefficients 2023/24|website=[[UEFA]] |publisher=Union of European Football Associations }}</ref>-->
+
+{| class="wikitable"
+|+Qualified teams for 2025–26 UEFA Europa League
+|-
+!colspan=2|Entry round
+!colspan=4|Teams
+|-
+!colspan=2 rowspan=6|[[#League phase|League phase]]
+|style="min-width:10em"|{{fbaicon|ENG}} [[Aston Villa F.C.|Aston Villa]] {{small|([[2024–25 Premier League|6th]])}}
+|style="min-width:10em"|{{fbaicon|ENG}} [[Nottingham Forest F.C.|Nottingham Forest]] {{small|([[2024–25 Premier League|7th]])}}{{Cref2|Note ENG}}
+|style="min-width:10em"|{{fbaicon|ITA}} [[Bologna FC 1909|Bologna]] {{small|([[2024–25 Coppa Italia|CW]])}}
+|{{fbaicon|ITA}} [[AS Roma|Roma]] {{small|([[2024–25 Serie A|5th]])}}
+|-
+|{{fbaicon|ESP}} [[Real Betis]] {{small|([[2024–25 La Liga|6th]])}}
+|{{fbaicon|ESP}} [[RC Celta de Vigo|Celta Vigo]] {{small|([[2024–25 La Liga|7th]])}}
+|{{fbaicon|GER}} [[VfB Stuttgart]] {{small|([[2024–25 DFB-Pokal|CW]])}}
+|{{fbaicon|GER}} [[SC Freiburg]] {{small|([[2024–25 Bundesliga|5th]])}}
+|-
+|{{fbaicon|FRA}} [[Lille OSC|Lille]] {{small|([[2024–25 Ligue 1|5th]])}}
+|{{fbaicon|FRA}} [[Olympique Lyonnais|Lyon]] {{small|([[2024–25 Ligue 1|6th]])}}
+|{{fbaicon|NED}} [[Go Ahead Eagles]] {{small|([[2024–25 KNVB Cup|CW]])}}
+|{{fbaicon|POR}} [[FC Porto|Porto]] {{small|([[2024–25 Primeira Liga|3rd]])}}
+|-
+|{{fbaicon|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]] {{small|([[2024–25 Croatian Football League|2nd]])}}
+|{{fbaicon|SCO}} [[Celtic F.C.|Celtic]] {{small|([[2025–26 UEFA Champions League#Play-off round|CL CH PO]])}}
+|{{fbaicon|SUI}} [[FC Basel|Basel]] {{small|([[2025–26 UEFA Champions League#Play-off round|CL CH PO]])}}
+|{{fbaicon|AUT}} [[SK Sturm Graz|Sturm Graz]] {{small|([[2025–26 UEFA Champions League#Play-off round|CL CH PO]])}}
+|-
+|{{fbaicon|SRB}} [[Red Star Belgrade]] {{small|([[2025–26 UEFA Champions League#Play-off round|CL CH PO]])}}
+|{{fbaicon|HUN}} [[Ferencvárosi TC|Ferencváros]] {{small|([[2025–26 UEFA Champions League#Play-off round|CL CH PO]])}}
+|{{fbaicon|TUR}} [[Fenerbahçe S.K.|Fenerbahçe]] {{small|([[2025–26 UEFA Champions League#Play-off round|CL LP PO]])}}
+|{{fbaicon|SCO}} [[Rangers F.C.|Rangers]] {{small|([[2025–26 UEFA Champions League#Play-off round|CL LP PO]])}}
+|-
+|{{fbaicon|FRA}} [[OGC Nice|Nice]] {{small|([[2025–26 UEFA Champions League#Third qualifying round|CL LP Q3]])}}
+|{{fbaicon|NED}} [[Feyenoord]] {{small|([[2025–26 UEFA Champions League#Third qualifying round|CL LP Q3]])}}
+|{{fbaicon|CZE}} [[FC Viktoria Plzeň|Viktoria Plzeň]] {{small|([[2025–26 UEFA Champions League#Third qualifying round|CL LP Q3]])}}
+|{{fbaicon|AUT}} [[FC Red Bull Salzburg|Red Bull Salzburg]] {{small|([[2025–26 UEFA Champions League#Third qualifying round|CL LP Q3]])}}
+|-
+!colspan=6|
+|-
+!colspan=2 rowspan=3|[[#Play-off round|Play-off round]]
+|{{fbaicon|BEL}} [[KRC Genk|Genk]] {{small| ([[2024–25_Belgian_Pro_League#Champions' play-offs|3rd]])}}
+|{{fbaicon|TUR}} [[Samsunspor]] {{small|([[2024–25 Süper Lig|3rd]])}}
+|{{fbaicon|CZE}} [[SK Sigma Olomouc|Sigma Olomouc]] {{small|([[2024–25 Czech Cup|CW]])}}
+|{{fbaicon|SCO}} [[Aberdeen F.C.|Aberdeen]] {{small|([[2024–25 Scottish Cup|CW]])}}
+|-
+|{{fbaicon|SUI}} [[BSC Young Boys|Young Boys]] {{small|([[2024–25 Swiss Super League|3rd]])}}
+|{{fbaicon|UKR}} [[FC Dynamo Kyiv|Dynamo Kyiv]] {{small|([[2025–26 UEFA Champions League#Third qualifying round|CL CH Q3]])}}
+|{{fbaicon|POL}} [[Lech Poznań]] {{small|([[2025–26 UEFA Champions League#Third qualifying round|CL CH Q3]])}}
+|{{fbaicon|SWE}} [[Malmö FF]] {{small|([[2025–26 UEFA Champions League#Third qualifying round|CL CH Q3]])}}
+|-
+|{{fbaicon|BUL}} [[PFC Ludogorets Razgrad|Ludogorets Razgrad]] {{small|([[2025–26 UEFA Champions League#Third qualifying round|CL CH Q3]])}}
+|{{fbaicon|SVK}} [[ŠK Slovan Bratislava|Slovan Bratislava]] {{small|([[2025–26 UEFA Champions League#Third qualifying round|CL CH Q3]])}}
+|{{fbaicon|MKD}} [[KF Shkëndija|Shkëndija]] {{small|([[2025–26 UEFA Champions League#Third qualifying round|CL CH Q3]])}}
+|
+|-
+!colspan=8|
+|-
+!rowspan=5|[[#Third qualifying round|Third qualifying round]]
+!rowspan=3|{{Abbr|CH|Champions Path}}
+|{{fbaicon|ISR}} [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]] {{small|([[2025–26 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|{{fbaicon|CRO}} [[HNK Rijeka|Rijeka]] {{small|([[2025–26 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|{{fbaicon|ROU}} [[FCSB]] {{small|([[2025–26 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|{{fbaicon|KOS}} [[FC Drita|Drita]] {{small|([[2025–26 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|-
+|{{fbaicon|FIN}} [[Kuopion Palloseura|KuPS]] {{small|([[2025–26 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|{{fbaicon|IRL}} [[Shelbourne F.C.|Shelbourne]] {{small|([[2025–26 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|{{fbaicon|ARM}} [[FC Noah|Noah]] {{small|([[2025–26 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|{{fbaicon|LVA}} [[FK RFS|RFS]] {{small|([[2025–26 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|-
+|{{fbaicon|BIH}} [[HŠK Zrinjski Mostar|Zrinjski Mostar]] {{small|([[2025–26 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|{{fbaicon|ISL}} [[Breiðablik (men's football)|Breiðablik]] {{small|([[2025–26 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|{{fbaicon|MLT}} [[Hamrun Spartans F.C.|Hamrun Spartans]] {{small|([[2025–26 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|{{fbaicon|GIB}} [[Lincoln Red Imps F.C.|Lincoln Red Imps]] {{small|([[2025–26 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|-
+!rowspan=2|{{Abbr|MP|Main Path}}
+|{{fbaicon|AUT}} [[Wolfsberger AC]] {{small|([[2024–25 Austrian Cup|CW]])}}
+|{{fbaicon|NOR}} [[Fredrikstad FK|Fredrikstad]] {{small|([[2024 Norwegian Football Cup|CW]])}}
+|{{fbaicon|GRE}} [[PAOK FC|PAOK]] {{small|([[2024–25 Super League Greece|3rd]])}}
+|{{fbaicon|SUI}} [[Servette FC|Servette]] {{small|([[2025–26 UEFA Champions League#Second qualifying round|CL LP Q2]])}}
+|-
+|{{fbaicon|NOR}} [[SK Brann|Brann]] {{small|([[2025–26 UEFA Champions League#Second qualifying round|CL LP Q2]])}}
+|{{fbaicon|GRE}} [[Panathinaikos F.C.|Panathinaikos]] {{small|([[2025–26 UEFA Champions League#Second qualifying round|CL LP Q2]])}}
+|colspan=2|
+|-
+!colspan=6|
+|-
+!colspan=2 rowspan=2|[[#Second qualifying round|Second qualifying round]]
+|{{fbaicon|NED}} [[FC Utrecht|Utrecht]] {{small|([[2024–25 Eredivisie|4th]])}}
+|{{fbaicon|POR}} [[S.C. Braga|Braga]] {{small|([[2024–25 Primeira Liga|4th]])}}
+|{{fbaicon|BEL}} [[R.S.C. Anderlecht|Anderlecht]] {{small|([[2024–25 Belgian Pro League#Champions' play-offs|4th]])}}
+|{{fbaicon|TUR}} [[Beşiktaş J.K.|Beşiktaş]] {{small|([[2024–25 Süper Lig|4th]])}}
+|-
+|{{fbaicon|CZE}} [[FC Baník Ostrava|Baník Ostrava]] {{small|([[2024–25 Czech First League|3rd]])}}
+|{{fbaicon|SCO}} [[Hibernian F.C.|Hibernian]] {{small|([[2024–25 Scottish Premiership|3rd]])}}
+|{{fbaicon|SUI}} [[FC Lugano|Lugano]] {{small|([[2024–25 Swiss Super League|4th]])}}
+|{{fbaicon|DEN}} [[FC Midtjylland|Midtjylland]] {{small|([[2024–25 Danish Superliga|2nd]])}}
+|-
+!colspan=6|
+|-
+!colspan=2 rowspan=4|[[#First qualifying round|First qualifying round]]
+|{{fbaicon|ISR}} [[Hapoel Be'er Sheva F.C.|Hapoel Be'er Sheva]] {{small|([[2024–25 Israel State Cup|CW]])}}
+|{{fbaicon|UKR}} [[FC Shakhtar Donetsk|Shakhtar Donetsk]] {{small|([[2024–25 Ukrainian Cup|CW]])}}
+|{{fbaicon|SRB}} [[FK Partizan|Partizan]] {{small|([[2024–25 Serbian SuperLiga|2nd]])}}
+|{{fbaicon|POL}} [[Legia Warsaw]] {{small|([[2024–25 Polish Cup|CW]])}}
+|-
+|{{fbaicon|CYP}} [[AEK Larnaca FC|AEK Larnaca]] {{small|([[2024–25 Cypriot Cup|CW]])}}
+|{{fbaicon|HUN}} [[Paksi FC|Paks]] {{small|([[2024–25 Magyar Kupa|CW]])}}
+|{{fbaicon|SWE}} [[BK Häcken]] {{small|([[2024–25 Svenska Cupen|CW]])}}
+|{{fbaicon|ROU}} [[CFR Cluj]] {{small|([[2024–25 Cupa României|CW]])}}
+|-
+|{{fbaicon|BUL}} [[PFC Levski Sofia|Levski Sofia]] {{small|([[2024–25 First Professional Football League (Bulgaria)|2nd]])}}
+|{{fbaicon|AZE}} [[Sabah FC (Azerbaijan)|Sabah]] {{small|([[2024–25 Azerbaijan Cup|CW]])}}
+|{{fbaicon|SVK}} [[FC Spartak Trnava|Spartak Trnava]] {{small|([[2024–25 Slovak Cup|CW]])}}
+|{{fbaicon|SVN}} [[NK Celje|Celje]] {{small|([[2024–25 Slovenian Football Cup|CW]])}}
+|-
+|{{fbaicon|MDA}} [[FC Sheriff Tiraspol|Sheriff Tiraspol]] {{small|([[2024–25 Moldovan Cup|CW]])}}
+|{{fbaicon|KOS}} [[FC Prishtina|Prishtina]] {{small|([[2024–25 Kosovar Cup|CW]])}}
+|{{fbaicon|KAZ}} [[FC Aktobe|Aktobe]] {{small|([[2024 Kazakhstan Cup|CW]])}}
+|{{fbaicon|FIN}} [[Ilves (football)|Ilves]] {{small|([[2024 Veikkausliiga|2nd]])}}
+|}
+
+'''Notes'''
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|Note ENG|'''England (ENG):''' Initially, [[Crystal Palace F.C.|Crystal Palace]] qualified for the Europa League as the winners of the [[2024–25 FA Cup]]. However, UEFA ruled<ref>{{cite web |title=The CFCB First Chamber renders decision on Crystal Palace and Olympique Lyonnais |url=https://www.uefa.com/news-media/news/029b-1e361573fefc-94aa466245fc-1000--the-cfcb-first-chamber-renders-decision-on-crystal-palace-an/ |website=[[UEFA]] |access-date=11 July 2025}}</ref> that Crystal Palace and [[Olympique Lyonnais|Lyon]] were both part of a group owned by the same company prior to 1 March, and as such could not compete in the same competition under UEFA rules so their place in the Europa League was awarded to [[Nottingham Forest F.C.|Nottingham Forest]] under a swap of European rights. Palace's appeal was rejected by the Court of Arbitration for Sport on 11 August, resulting in Forest's Europa League place being confirmed.<ref>{{cite web |url=https://www.bbc.com/sport/football/articles/c1kzzpp04kgo |title=Palace lose appeal against demotion from Europa League |publisher=BBC Sport |date=11 August 2025 }}</ref> Forest had previously gained entry to the Conference League based on their [[2024–25 Premier League]] position, in lieu of [[2024–25 EFL Cup]] winners [[Newcastle United F.C.|Newcastle United]], who qualified for the [[2025–26 UEFA Champions League|Champions League]] via league position.<ref>{{cite news |title=Why are Forest set to take Palace's place in Europa League? |url=https://www.bbc.com/sport/football/articles/c4g859lxyngo |access-date=12 July 2025 |work=[[BBC Sport]] |agency=[[BBC]] |publisher=[[BBC News]] |date=11 July 2025}}</ref>}}
+{{Cnote2|Note RUS|'''Russia (RUS):''' On 28 February 2022, Russian football clubs and national teams were suspended from FIFA and UEFA competitions due to the [[Russian invasion of Ukraine]].<ref>{{cite news |url=https://www.bbc.com/sport/athletics/60560567 |title=Ukraine crisis: Fifa and Uefa suspend all Russian clubs and national teams |website=BBC Sport |publisher=British Broadcasting Corporation |date=28 February 2022 |access-date=28 February 2022}}</ref> The tables reflect Russia's ongoing suspension from UEFA competitions.<ref name="rus-susp-22/23">{{cite press release|url=https://www.uefa.com/news-media/news/0275-150c9887cacb-882c686f407f-1000/ |title=UEFA decisions for upcoming competitions relating to the ongoing suspension of Russian national teams and clubs |publisher=[[UEFA]]|location=[[Nyon]]|date=2 May 2022 |access-date=2 May 2022}}</ref>}}
+{{Cnote2 end}}
+
+==Schedule==
+The schedule of the competition was as follows.<ref name=circular>{{cite magazine |url=https://editorial.uefa.com/resources/0283-1874e7570089-f2d5555be979-1000/20230707_circular_2023_36_en.zip |title=UEFA club competitions cycle 2024–27 ("Post 2024") |number=36/2023 |magazine=UEFA Circular Letter |publisher=[[UEFA|Union of European Football Associations]] |date=7 July 2023 |access-date=10 July 2023}}</ref> Matches were scheduled for Thursdays, apart from the final, which took place on a Wednesday, though exceptionally could take place on Tuesdays or Wednesdays due to scheduling conflicts. One exclusive week was held where both Wednesday and Thursdays were matchdays, on 24 and 25 September.<ref>{{cite news |date=11 December 2025 |title=2025/26 Europa League: Teams, dates, draws, format, final |url=https://www.uefa.com/uefaeuropaleague/news/0296-1d21e9c10031-f10e483164b3-1000--2025-26-europa-league-teams-dates-draws-format-final/ |access-date=16 December 2025 |publisher=UEFA}}</ref>
+
+{| class="wikitable" style="text-align:center"
+|+Schedule for 2025–26 UEFA Europa League
+|-
+!Phase
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|rowspan="3"|Qualifying
+|First qualifying round
+|17 June 2025
+|10 July 2025
+|17 July 2025
+|-
+|Second qualifying round
+|18 June 2025
+|24 July 2025
+|31 July 2025
+|-
+|Third qualifying round
+|21 July 2025
+|7 August 2025
+|14 August 2025
+|-
+|Play-offs
+|Play-off round
+|4 August 2025
+|21 August 2025
+|28 August 2025
+|-
+|rowspan="8"|League phase
+|Matchday 1
+|rowspan="8"|29 August 2025
+|colspan="2"|24–25 September 2025
+|-
+|Matchday 2
+|colspan="2"|2 October 2025
+|-
+|Matchday 3
+|colspan="2"|23 October 2025
+|-
+|Matchday 4
+|colspan="2"|6 November 2025
+|-
+|Matchday 5
+|colspan="2"|27 November 2025
+|-
+|Matchday 6
+|colspan="2"|11 December 2025
+|-
+|Matchday 7
+|colspan="2"|22 January 2026
+|-
+|Matchday 8
+|colspan="2"|29 January 2026
+|-
+|rowspan="5"|Knockout phase
+|Knockout round play-offs
+|rowspan="1"|30 January 2026
+|19 February 2026
+|26 February 2026
+|-
+|Round of 16
+|27 February 2026
+|12 March 2026
+|19 March 2026
+|-
+|Quarter-finals
+|rowspan="3" {{N/a}}
+|9 April 2026
+|16 April 2026
+|-
+|Semi-finals
+|30 April 2026
+|7 May 2026
+|-
+|Final
+|colspan="2"|20 May 2026 at [[Beşiktaş Stadium]], [[Istanbul]]
+|}
+
+==Qualifying rounds==
+{{main|1=2025–26 UEFA Europa League qualifying|l1=2025–26 UEFA Europa League qualifying rounds}}
+
+===First qualifying round===
+{{#lst:2025–26 UEFA Europa League qualifying|Q1}}
+
+===Second qualifying round===
+{{#lst:2025–26 UEFA Europa League qualifying|Q2}}
+
+===Third qualifying round===
+{{#lst:2025–26 UEFA Europa League qualifying|Q3}}
+
+==Play-off round==
+{{main|1=2025–26 UEFA Europa League qualifying#Play-off round|l1=2025–26 UEFA Europa League play-off round}}
+{{#lst:2025–26 UEFA Europa League qualifying|PO}}
+
+== League phase ==
+{{main|2025–26 UEFA Europa League league phase}}
+
+<!-- NETHERLANDS MAP -->
+{{Location map+ |Netherlands |width=205 |float=left|caption=Location of [[Benelux]] teams in the 2025–26 UEFA Europa League league phase
+|places=
+<!--Netherlands-->
+{{Location map~|Netherlands|lat=52.25558|long=6.16173|label_size=80|label=[[Go Ahead Eagles]]|position=top}}
+{{Location map~|Netherlands|lat=51.893868|long=4.523181|label_size=80|label=[[Feyenoord]]|position=bottom}}
+{{Location map~|Netherlands|lat=52.090833|long=5.121667|label_size=80|label=[[FC Utrecht|Utrecht]]|position=top}}
+}}
+<!--MAIN MAP-->
+{{Location map+ |Europe |width=650 |float=right|caption=Location of teams in the 2025–26 UEFA Europa League league phase
+|places=
+<!--Austria-->
+{{Location map~|Europe|lat=47.81626|long=12.99823|label_size=80|label=[[FC Red Bull Salzburg|&nbsp;&nbsp;&nbsp;&nbsp;Salzburg]]|position=top}}
+{{Location map~|Europe|lat=47.046111|long=15.454444|label_size=80|label=[[SK Sturm Graz|Sturm]]|position=right}}
+<!--Belgium-->
+{{Location map~|Europe|lat=50.966667|long=5.5|label_size=80|label=[[KRC Genk|Genk]]|position=bottom}} 
+<!--Bulgaria-->
+{{Location map~|Europe|lat=43.533333|long=26.516667|label_size=80|label=[[PFC Ludogorets Razgrad|Ludogorets]]|position=right}}
+<!--Czech Republic-->
+{{Location map~|Europe|lat=49.75|long=13.385556|label_size=80|label=[[FC Viktoria Plzeň|Plzeň]]|position=right}}
+<!--Croatia-->
+{{Location map~|Europe|lat=45.818858|long=16.018078|label_size=80|label=[[GNK Dinamo Zagreb|Dinamo]]|position=left}}
+<!--England-->
+{{Location map~|Europe|lat=52.4862|long=-1.8904|label_size=80|label=[[Aston Villa F.C.|Aston Villa]]|position=left}}
+{{location map~|Europe|lat=52.9399|long=-1.1329|label_size=80|label=[[Nottingham Forest F.C.|{{nowrap|Nottingham Forest}}]]|position=right}}
+<!--Denmark-->
+{{Location map~|Europe|lat=56.116868|long=8.951669|label_size=80|label=[[FC Midtjylland|Midtjylland]]|position=left}}
+<!--France-->
+{{Location map~|Europe|lat=50.621137|long=3.157519|label_size=80|label=[[Lille OSC|Lille]]|position=left}}
+{{Location map~|Europe|lat=45.7578137|long=4.8320114|label_size=80|label=[[Olympique Lyonnais|Lyon]]|position=left}}
+{{Location map~|Europe|lat=43.705139|long=7.192583|label_size=80|label=[[OGC Nice|Nice]]|position=left}}
+<!--Germany-->
+{{Location map~|Europe|lat=47.89889|long=7.89306|label_size=80|label=[[SC Freiburg|Freiburg]]|position=left}}
+{{Location map~|Europe|lat=48.778611|long=9.179444|label_size=80|label=[[VfB Stuttgart|Stuttgart]]|position=top}}
+<!--Greece-->
+{{Location map~|Europe|lat=37.987169|long=23.754194|label_size=80|label=[[Panathinaikos F.C.|Panathinaikos]]|position=left}}
+{{Location map~|Europe|lat=40.6141|long=22.9718|label_size=80|label=[[PAOK FC|PAOK]]|position=top}}
+<!--Hungary-->
+{{Location map~|Europe|lat=47.4979|long=19.0402|label_size=80|label=[[Ferencvárosi TC|Ferencváros]]|position=right}}
+<!--Israel-->
+{{Location map~|Europe|lat=32.109333|long=34.855499|label_size=80|label=[[Maccabi Tel Aviv F.C.|M. Tel Aviv]]|position=left}}
+<!--Italy-->
+{{Location map~|Europe|lat=44.4924|long=11.30999|label_size=80|label=[[Bologna FC 1909|Bologna]]|position=bottom}}
+{{Location map~|Europe|lat=41.93389|long=12.45479|label_size=80|label=[[AS Roma|Roma]]|position=right}}
+<!--Norway-->
+{{Location map~|Europe|lat=60.366389|long=5.356944|label_size=80|label=[[SK Brann|Brann]]|position=right}}
+<!--Portugal-->
+{{Location map~|Europe|lat=41.5619546|long=-8.4304938|label_size=80|label=[[S.C. Braga|Braga]]|position=right}}
+{{Location map~|Europe|lat=41.162142|long=-8.621953|label_size=80|label=[[FC Porto|Porto]]|position=bottom}}
+<!--Romania-->
+{{Location map~|Europe|lat=44.412806|long=26.040444|label_size=80|label=[[FCSB]]|position=top}}
+<!--Serbia-->
+{{Location map~|Europe|lat=44.770556|long=20.456667|label_size=80|label={{nowrap|[[Red Star Belgrade|Red Star]]}}|position=bottom}}
+<!--Scotland-->
+{{location map~|Europe|lat=55.84971|long=-4.20559|label_size=80|label='''Glasgow'''<!--Celtic, Rangers-->|mark=Black pog.svg|position=left}}
+<!--Spain-->
+{{Location map~|Europe|lat=37.35644|long=-5.98177|label_size=80|label=[[Real Betis|Betis]]|position=right}}
+{{Location map~|Europe|lat=42.211842|long=-8.739711|label_size=80|label={{nowrap|[[RC Celta de Vigo|Celta]]}}|position=top}}
+<!--Sweden-->
+{{Location map~|Europe|lat=55.583611|long=12.987778|label_size=80|label=[[Malmö FF|Malmö]]|position=right}}
+<!--Switzerland-->
+{{location map~|Europe|lat=47.554722 |long=7.590556 |label_size=80|label=[[FC Basel|Basel]]|position=right}}
+{{Location map~|Europe|lat=46.95|long=7.45|label_size=80|label=[[BSC Young Boys|Young Boys]]|position=left}}
+<!--Turkiye-->
+{{Location map~|Europe|lat=40.9915716|long=29.0270173|label_size=80|label=[[Fenerbahçe S.K. (football)|Fenerbahçe]]|position=right}}
+<!-- Scotland -->
+{{Location map~ |Europe |mark=TransparentPlaceholder.png |marksize=1 |lat=60 |long=-20 |label_size=80 |label=
+{{nowrap|'''Glasgow teams'''<br />[[File:Red pog.svg|8px]] [[Celtic F.C.|Celtic]]<br />[[File:Red pog.svg|8px]] [[Rangers F.C.|Rangers]]}}
+|position=right}}
+}}
+
+{{Clear left}}
+
+The league phase draw for the 2025–26 UEFA Europa League took place on 29 August 2025. The 36 teams were divided into four pots of nine teams each, based on their [[UEFA coefficient#Men's club coefficient|UEFA club coefficient]].
+
+The draw ceremony was held along with the league phase draw for the [[2025–26 UEFA Conference League]], as a change from the previous season. When the 36 teams were manually drawn one at a time, the draw was entirely computer generated with all 36 teams' opponents and home/away locations drawn at once, but revealed pot by pot.<ref>{{cite news |last=UEFA.com |title=UEFA club competition league phase draws to take place in Monaco on 28 and 29 August |url=https://www.uefa.com/uefaconferenceleague/news/029c-1e83efbf2042-ce3c225dc1bd-1000--uefa-club-competition-league-phase-draws-to-take-place-in-m/ |access-date=19 August 2025 |publisher=UEFA}}</ref> Each team faced two opponents from each of the four pots, one at home and one away. Teams could not face opponents from their own association, and could only be drawn against a maximum of two sides from the same association.<ref>{{cite news|url=https://www.uefa.com/news-media/news/028f-1b7f80216368-4c26e95cc15b-1000/|title=UEFA Club Competitions 2024/25 onwards: new league phase draw procedures explained|publisher=UEFA|date=31 July 2024|access-date=31 July 2024}}</ref><ref name="DrawDoc">{{cite news |url=https://documents.uefa.com/r/Regulations-of-the-UEFA-Europa-League-2024/25/Article-16-Draw-system-league-phase-Online |title=UEFA Documents – Article 16 Draw system – league phase |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=1 August 2024 }}</ref>
+
+[[Aston Villa F.C.|Aston Villa]], [[Bologna FC 1909|Bologna]], [[SK Brann|Brann]], [[Go Ahead Eagles]] and [[Nottingham Forest F.C.|Nottingham Forest]] made their debut appearances since the introduction of the group stage (although Aston Villa and Brann had previously appeared in the [[UEFA Cup]] group stage). Go Ahead Eagles and Nottingham Forest made their debut appearances in a major UEFA competition group or league phase.
+
+A total of 23 national associations were represented in the league phase.
+
+{{Clear}}
+
+===Table===
+{{:2025–26 UEFA Europa League league phase|transcludesection=Table}}
+
+===Results===
+{{:2025–26 UEFA Europa League league phase|transcludesection=Results summary}}
+
+==Knockout phase==
+{{main|2025–26 UEFA Europa League knockout phase}}
+
+In the [[Single-elimination tournament|knockout phase]], teams played against each other over [[Two-legged tie|two legs]] on a home-and-away basis, except for the one-match final. The bracket structure for the knockout phase was partially fixed in advance using [[Seeding (sports)|seeding]], with teams' positions in the bracket determined by the final standings in the league phase.{{#lst:2025–26 UEFA Europa League knockout phase|Format}}
+
+===Bracket===
+{{#lst:2025–26 UEFA Europa League knockout phase|Bracket}}
+
+===Knockout phase play-offs===
+{{#lst:2025–26 UEFA Europa League knockout phase|KPP}}
+
+===Round of 16===
+{{#lst:2025–26 UEFA Europa League knockout phase|R16}}
+
+===Quarter-finals===
+{{#lst:2025–26 UEFA Europa League knockout phase|QF}}
+
+===Semi-finals===
+{{#lst:2025–26 UEFA Europa League knockout phase|SF}}
+
+===Final===
+{{#lst:2025–26 UEFA Europa League knockout phase|F}}
+
+==Statistics==
+Statistics exclude qualifying rounds and play-off round.
+
+===Top goalscorers===
+{|class="wikitable" style="text-align:center;white-space:nowrap"
+|-
+!Rank<ref>{{cite web|url=https://www.uefa.com/uefaeuropaleague/statistics/players/?sortBy=goals|title=UEFA Europa League – Top Scorers|website=UEFA.com|publisher=Union of European Football Associations|access-date=20 May 2026}}</ref>!!Player!!Team!!Goals!!Minutes played
+|-
+|rowspan="2"|1
+|align=left|{{flagicon|BRA}} [[Igor Jesus (footballer, born 2001)|Igor Jesus]]
+|align=left|{{fbaicon|ENG}} [[Nottingham Forest F.C.|Nottingham Forest]]
+|rowspan="2"|7
+|797
+|-
+|align=left|{{flagicon|SRB}} [[Petar Stanić]]
+|align=left|{{fbaicon|BUL}} [[PFC Ludogorets Razgrad|Ludogorets Razgrad]]
+|858
+|-
+|rowspan="2"|3
+|align=left|{{flagicon|TUR}} [[Kerem Aktürkoğlu]]
+|align=left|{{fbaicon|TUR}} [[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|rowspan="2"|6
+|699
+|-
+|align=left|{{flagicon|BRA}} [[Antony (footballer, born 2000)|Antony]]
+|align=left|{{fbaicon|ESP}} [[Real Betis]]
+|788
+|-
+|rowspan="7"|5
+|align=left|{{flagicon|CRO}} [[Dion Drena Beljo]]
+|align=left|{{fbaicon|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]]
+|rowspan="7"|5
+|492
+|-
+|align=left|{{flagicon|SWE}} [[Williot Swedberg]]
+|align=left|{{fbaicon|ESP}} [[RC Celta de Vigo|Celta Vigo]]
+|585
+|-
+|align=left|{{flagicon|Morocco}} [[Bilal El Khannouss]]
+|align=left|{{fbaicon|GER}} [[VfB Stuttgart]]
+|644
+|-
+|align=left|{{flagicon|SCO}} [[John McGinn]]
+|align=left|{{fbaicon|ENG}} [[Aston Villa F.C.|Aston Villa]]
+|716
+|-
+|align=left|{{flagicon|ITA}} [[Federico Bernardeschi]]
+|align=left|{{fbaicon|ITA}} [[Bologna FC 1909|Bologna]]
+|772
+|-
+|align=left|{{flagicon|ENG}} [[Ollie Watkins]]
+|align=left|{{fbaicon|ENG}} [[Aston Villa F.C.|Aston Villa]]
+|913
+|-
+|align=left|{{flagicon|ITA}} [[Vincenzo Grifo]]
+|align=left|{{fbaicon|GER}} [[SC Freiburg]]
+|980
+|}
+
+===Team of the Season===
+The UEFA technical study group selected the following players as the team of the tournament.<ref>{{cite news|url=https://www.uefa.com/uefaeuropaleague/news/02a5-20ada499872d-7d4e9045ee3a-1000--2025-26-uefa-europa-league-team-of-the-season/ |title=2025/26 UEFA Europa League Team of the Season |website=[[UEFA]] |publisher=Union of European Football Associations |date=21 May 2026 |access-date=22 May 2026}}</ref>
+
+{| class="wikitable" style="text-align:center"
+|-
+!{{Tooltip|Pos.|Position}}
+!Player
+!Team
+|-
+|{{Tooltip|GK|Goalkeeper}}
+|align=left|{{flagicon|ARG}} [[Emiliano Martínez]]
+|align=left|{{fbaicon|ENG}} [[Aston Villa F.C.|Aston Villa]]
+|-
+|rowspan=4|{{Tooltip|DF|Defender}}
+|align=left|{{flagicon|ESP}} [[Víctor Gómez (footballer)|Víctor Gómez]]
+|align=left|{{fbaicon|POR}} [[S.C. Braga|Braga]]
+|-
+|align=left|{{flagicon|GER}} [[Matthias Ginter]]
+|align=left|{{fbaicon|GER}} [[SC Freiburg]]
+|-
+|align=left|{{flagicon|BRA}} [[Morato (footballer, born 2001)|Morato]]
+|align=left|{{fbaicon|ENG}} [[Nottingham Forest F.C.|Nottingham Forest]]
+|-
+|align=left|{{flagicon|ESP}} [[Óscar Mingueza]]
+|align=left|{{fbaicon|ESP}} [[RC Celta de Vigo|Celta Vigo]]
+|-
+|rowspan=3|{{Tooltip|MF|Midfielder}}
+|align=left|{{flagicon|GER}} [[Maximilian Eggestein]]
+|align=left|{{fbaicon|GER}} [[SC Freiburg]]
+|-
+|align=left|{{flagicon|SCO}} [[John McGinn]]
+|align=left|{{fbaicon|ENG}} [[Aston Villa F.C.|Aston Villa]]
+|-
+|align=left|{{flagicon|ENG}} [[Morgan Rogers]]
+|align=left|{{fbaicon|ENG}} [[Aston Villa F.C.|Aston Villa]]
+|-
+|rowspan=3|{{Tooltip|FW|Forward}}
+|align=left|{{flagicon|BRA}} [[Antony (footballer, born 2000)|Antony]]
+|align=left|{{fbaicon|ESP}} [[Real Betis]]
+|-
+|align=left|{{flagicon|BRA}} [[Igor Jesus (footballer, born 2001)|Igor Jesus]]
+|align=left|{{fbaicon|ENG}} [[Nottingham Forest F.C.|Nottingham Forest]]
+|-
+|align=left|{{flagicon|ARG}} [[Emiliano Buendía]]
+|align=left|{{fbaicon|ENG}} [[Aston Villa F.C.|Aston Villa]]
+|}
+
+===Player of the Season===
+* {{flagicon|ENG}} [[Morgan Rogers]] ({{fbaicon|ENG}} [[Aston Villa F.C.|Aston Villa]])<ref name="UEL player">{{cite news|date=21 May 2026|title= Morgan Rogers named 2025/26 UEFA Europa League Player of the Season|url=https://www.uefa.com/uefaeuropaleague/news/02a5-20ada4582a19-a671041d6e0e-1000--morgan-rogers-named-2025-26-uefa-europa-league-player-of-/|access-date=22 May 2026|website=[[UEFA]]|publisher=Union of European Football Associations}}</ref>
+
+===Young Player of the Season===
+* {{flagicon|SUI}} [[Johan Manzambi]] ({{fbaicon|GER}} [[SC Freiburg]])<ref name="UEL Young Player">{{cite news|date=21 May 2026|title=Johan Manzambi named 2025/26 UEFA Europa League Revelation of the Season|url=https://www.uefa.com/uefaeuropaleague/news/02a5-20ada4766290-fa2dd9da0b35-1000--johan-manzambi-named-2025-26-uefa-europa-league-revelatio/|access-date=22 May 2026|website=[[UEFA]]|publisher=Union of European Football Associations}}</ref>
+
+==See also==
+*[[2025–26 UEFA Champions League]]
+*[[2025–26 UEFA Conference League]]
+*[[2026 UEFA Super Cup]]
+*[[2025–26 UEFA Women's Champions League]]
+*[[2025–26 UEFA Women's Europa Cup]]
+*[[2025–26 UEFA Youth League]]
+
+==References==
+{{reflist}}
+
+==External links==
+{{commons category}}
+*{{Official website|https://www.uefa.com/uefaeuropaleague/}}
+
+{{UEFA Europa League seasons}}
+{{2025–26 in European football (UEFA)}}
+{{2025–26 European club competitions}}
+
+{{DEFAULTSORT:UEFA Europa League}}
+[[Category:2025–26 UEFA Europa League| ]]
+[[Category:UEFA Europa League seasons|2025–26]]
+[[Category:2025–26 in European men's continental football|2]]

@@ -1,0 +1,1202 @@
+{{Short description|Europe premier club football tournament}}
+{{Use dmy dates|date=December 2024}}
+The '''2024–25 UEFA Champions League knockout phase''' began on 11 February with the knockout phase play-offs and ended on 31 May 2025 with the [[2025 UEFA Champions League final|final]] at the [[Allianz Arena]] in [[Munich]], Germany, to decide the champions of the [[2024–25 UEFA Champions League]].<ref name="schedule">{{cite news |url=https://www.uefa.com/uefachampionsleague/news/0290-1bae124dbd1a-4a9fc08cd25c-1000/ |title=2024/25 Champions League: Teams, format, dates, draws, final |website=[[UEFA]] |publisher=Union of European Football Associations |date=9 December 2024 |access-date=10 December 2024}}</ref> A total of 24 teams competed in the knockout phase, with 16 entering in the play-offs and 8 receiving a [[Bye (sports)|bye]] to the round of 16.<ref name="regulations">{{cite web |url=https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2024/25-Online |title=Regulations of the UEFA Champions League |publisher=[[UEFA]] |location=[[Nyon]] |date=3 December 2024 |access-date=10 December 2024 |url-status=live |archive-url=https://web.archive.org/web/20241210214638/https://documents.uefa.com/api/khub/maps/0wI_a8EkcYx57ZFHbGY~dQ/attachments/dOe9D5W0wzFYElvK3rGi4w-0wI_a8EkcYx57ZFHbGY~dQ/content |archive-date=10 December 2024}}</ref>
+
+Times are [[Central European Time|CET]]/[[Central European Summer Time|CEST]],{{refn|group=note|[[Central European Time|CET]] ([[UTC+01:00|UTC+1]]) for dates up to 29 March 2025 (knockout phase play-offs and round of 16), and [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]]) for dates thereafter (quarter-finals, semi-finals and final).}} as listed by UEFA (local times, if different, are in parentheses).
+
+==Qualified teams==
+The knockout phase involved the top 24 teams that qualified from the [[2024–25 UEFA Champions League league phase|league phase]]. The top 8 teams received a [[Bye (sports)|bye]] to the round of 16, while teams finishing in positions 9 to 24 entered the knockout phase play-offs.
+<div style="display: inline-table; vertical-align: top;">
+{| class="wikitable" style="white-space:nowrap; background-color:#BBF3BB"
+|+ Entering the round of 16 (seeded)
+|-
+! {{Abbr|Pos|Position}}
+! style="width:210px" | Team
+|-
+! 1
+| {{fbaicon|ENG}} [[Liverpool F.C.|Liverpool]]
+|-
+! 2
+| {{fbaicon|ESP}} [[FC Barcelona|Barcelona]]
+|-
+! 3
+| {{fbaicon|ENG}} [[Arsenal F.C.|Arsenal]]
+|-
+! 4
+| {{fbaicon|ITA}} [[Inter Milan]]
+|-
+! 5
+| {{fbaicon|ESP}} [[Atlético Madrid]]
+|-
+! 6
+| {{fbaicon|GER}} [[Bayer 04 Leverkusen|Bayer Leverkusen]]
+|-
+! 7
+| {{fbaicon|FRA}} [[Lille OSC|Lille]]
+|-
+! 8
+| {{fbaicon|ENG}} [[Aston Villa F.C.|Aston Villa]]
+|}
+</div>
+<div style="display: inline-table; vertical-align: top;">
+{| class="wikitable" style="white-space:nowrap; background-color:#BBF3FF"
+|+ Entering the play-offs (seeded)
+|-
+! {{Abbr|Pos|Position}}
+! style="width:210px" | Team
+|-
+! 9
+| {{fbaicon|ITA}} [[Atalanta BC|Atalanta]]
+|-
+! 10
+| {{fbaicon|GER}} [[Borussia Dortmund]]
+|-
+! 11
+| {{fbaicon|ESP}} [[Real Madrid CF|Real Madrid]]
+|-
+! 12
+| {{fbaicon|GER}} [[FC Bayern Munich|Bayern Munich]]
+|-
+! 13
+| {{fbaicon|ITA}} [[AC Milan|Milan]]
+|-
+! 14
+| {{fbaicon|NED}} [[PSV Eindhoven]]
+|-
+! 15
+| {{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+|-
+! 16
+| {{fbaicon|POR}} [[S.L. Benfica|Benfica]]
+|}
+</div>
+<div style="display: inline-table; vertical-align: top;">
+{| class="wikitable" style="white-space:nowrap; background-color:#CCF9FF"
+|+ Entering the play-offs (unseeded)
+|-
+! {{Abbr|Pos|Position}}
+! style="width:210px" | Team
+|-
+! 17
+| {{fbaicon|FRA}} [[AS Monaco FC|Monaco]]
+|-
+! 18
+| {{fbaicon|FRA}} [[Stade Brestois 29|Brest]]
+|-
+! 19
+| {{fbaicon|NED}} [[Feyenoord]]
+|-
+! 20
+| {{fbaicon|ITA}} [[Juventus FC|Juventus]]
+|-
+! 21
+| {{fbaicon|SCO}} [[Celtic F.C.|Celtic]]
+|-
+! 22
+| {{fbaicon|ENG}} [[Manchester City F.C.|Manchester City]]
+|-
+! 23
+| {{fbaicon|POR}} [[Sporting CP]]
+|-
+! 24
+| {{fbaicon|BEL}} [[Club Brugge KV|Club Brugge]]
+|}
+</div>
+
+==Format==
+Each tie in the [[Single-elimination tournament|knockout phase]], apart from the final, was played over [[Two-legged tie|two legs]], with each team playing one leg at home. The team that scored more goals on aggregate over the two legs advanced to the next round. If the aggregate score was level, then 30 minutes of [[Overtime (sports)#Association football|extra time]] were played (the [[away goals rule]] was not applied). If the score was still level at the end of extra time, the winners were decided by a [[Penalty shoot-out (association football)|penalty shoot-out]]. In the final, which was played as a single match, if the score was level at the end of normal time, extra time would be played, followed by a penalty shoot-out if the score was still level.<ref name="regulations"/>
+
+===Draw procedure===
+<section begin=Format />
+In the knockout phase, there was no country protection, with teams from the same association able to face each other in any round. Teams could also face opponents they played during the league phase.
+
+The mechanism of the draws for each round was as follows:<ref name="regulations"/>
+*In the draw for the knockout phase play-offs, the eight teams finishing the league phase in positions 9–16 were seeded, and the eight teams finishing the league phase in positions 17–24 were unseeded. The draw was split into four sections based on the predetermined bracket, with the seeded teams in each section drawn against one of their two possible unseeded opponents. The seeded teams hosted the second leg.
+*In the draw for the round of 16, the eight teams finishing the league phase in positions 1–8 were seeded, and the eight winners of the knockout phase play-offs were unseeded. Again, the draw was split into four sections based on the predetermined bracket, with the seeded teams in each section drawn against one of their two possible unseeded opponents. The seeded teams hosted the second leg.
+*In the quarter-finals and semi-finals, the exact match pairings were predetermined based on the tournament bracket. A draw was conducted only to determine which team plays the first leg at home. The winner of semi-final 1 was designated as the "home" team for the final (for administrative purposes as it was played at a neutral venue).<section end=Format />
+
+In the knockout phase, teams from the same or nearby cities were not scheduled to play at home on the same day or on consecutive days, due to logistics and crowd control.<ref name="regulations"/>{{rp|at=Art. 24.02}} To avoid such scheduling conflict, several adjustments were made: For the knockout phase play-offs and the round of 16, if the two teams were drawn to play at home for the same leg, the home match of the team that had the lower league phase ranking was moved from either Tuesday or Wednesday from a regularly scheduled time to an earlier time slot, to a different day, and/or at an alternative venue without clashing any other competition. For the quarter-finals and semi-finals, the order of legs of the tie involving the team with the lowest priority was reversed from the original draw.<ref>{{cite news |title=Champions League quarter-final and semi-final draws: all you need to know |url=https://www.uefa.com/uefachampionsleague/news/024f-0e9985178426-c4531ff4ec26-1000--champions-league-quarter-final-and-semi-final-draws-all-y/ |work=UEFA |date=13 March 2019 |access-date=16 March 2019}}</ref><ref>{{cite web |title=Principles set by the UEFA Club Competitions Committee for the 2024/25 season – Stadium and City Clashes |url=https://editorial.uefa.com/resources/0294-1c89aa627783-dd4ede8ac398-1000/club_competitions_committee_-_principles_for_stadium_city_clashes_2024-25_updated_for_ko_phase.pdf |work=UEFA}}</ref>
+
+===Predetermined pairings===
+The bracket structure for the knockout phase was partially fixed in advance using [[Seeding (sports)|seeding]], with a symmetrical pattern on both sides.<ref name="regulations"/> Teams' positions in the bracket were determined by their final standings in the league phase, ensuring that higher-ranked teams face lower-ranked opponents in earlier rounds. As a result, certain sets of teams, such as the top two from the league phase, could not meet until the final.
+
+The structure of each side of the bracket can be summarised as follows, with the exact pairings of the play-offs and round of 16 determined by a draw:{{refn|group=note|The draws determined the exact play-off and round of 16 pairings for each side of the bracket, which mirrored each other. For example, if the team in 9th was drawn against 23rd in the play-offs, the team in 10th would be drawn against 24th on the other side of the bracket.}}
+*Knockout phase play-offs
+**Pairing I: 9/10 vs 23/24
+**Pairing II: 11/12 vs 21/22
+**Pairing III: 13/14 vs 19/20
+**Pairing IV: 15/16 vs 17/18
+*Round of 16
+**Pairing A: 1/2 vs Winners IV
+**Pairing B: 3/4 vs Winners III
+**Pairing C: 5/6 vs Winners II
+**Pairing D: 7/8 vs Winners I
+*Quarter-finals
+**Pairing 1: Winners A vs Winners D
+**Pairing 2: Winners B vs Winners C
+*Semi-finals: Winners 1 vs Winners 2
+
+==Schedule==
+The schedule was as follows (all draws were held at the UEFA headquarters in [[Nyon]], Switzerland).<ref name="schedule"/>
+
+{| class="wikitable" style="text-align:center"
+|-
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|Knockout phase play-offs
+|31 January 2025, 12:00 [[Central European Time|CET]]
+|11–12 February 2025
+|18–19 February 2025
+|-
+|Round of 16
+|rowspan="3"|21 February 2025, 12:00 [[Central European Time|CET]]
+|4–5 March 2025
+|11–12 March 2025
+|-
+|Quarter-finals
+|8–9 April 2025
+|15–16 April 2025
+|-
+|Semi-finals
+|29–30 April 2025
+|6–7 May 2025
+|-
+|Final
+|{{N/a}}
+|colspan="2"|31 May 2025 at [[Allianz Arena]], [[Munich]]
+|}
+
+==Bracket==
+<section begin=Bracket />{{24TeamBracket-Info
+<!--Bracket settings-->
+|paramstyle=numbered
+|above=y
+|seeds=y
+|legs=2
+|RD5-legs=1
+|agg-width=40
+|score-width=20
+|aggregate=y
+|nowrap=y
+<!--Headings-->
+|RD1=[[#Knockout phase play-offs|Knockout phase play-offs]]
+|RD2=[[#Round of 16|Round of 16]]
+|RD3=[[#Quarter-finals|Quarter-finals]]
+|RD4=[[#Semi-finals|Semi-finals]]
+|RD5=[[#Final|Final]]
+<!--Knockout phase play-offs-->
+||20|{{fbaicon|ITA}} [[Juventus FC|Juventus]]|2|1|'''3'''|14|{{fbaicon|NED}} '''[[PSV Eindhoven]]''' {{aet}}|1|3|'''4'''
+||22|{{fbaicon|ENG}} [[Manchester City F.C.|Manchester City]]|2|1|'''3'''|11|{{fbaicon|ESP}} '''[[Real Madrid CF|Real Madrid]]'''|3|3|'''6'''
+||18|{{fbaicon|FRA}} [[Stade Brestois 29|Brest]]|0|0|'''0'''|15|{{fbaicon|FRA}} '''[[Paris Saint-Germain FC|Paris Saint-Germain]]'''|3|7|'''10'''
+||24|{{fbaicon|BEL}} '''[[Club Brugge KV|Club Brugge]]'''|2|3|'''5'''|9|{{fbaicon|ITA}} [[Atalanta BC|Atalanta]]|1|1|'''2'''
+||17|{{fbaicon|FRA}} [[AS Monaco FC|Monaco]]|0|3|'''3'''|16|{{fbaicon|POR}} '''[[S.L. Benfica|Benfica]]'''|1|3|'''4'''
+||23|{{fbaicon|POR}} [[Sporting CP]]|0|0|'''0'''|10|{{fbaicon|GER}} '''[[Borussia Dortmund]]'''|3|0|'''3'''
+||21|{{fbaicon|SCO}} [[Celtic F.C.|Celtic]]|1|1|'''2'''|12|{{fbaicon|GER}} '''[[FC Bayern Munich|Bayern Munich]]'''|2|1|'''3'''
+||19|{{fbaicon|NED}} '''[[Feyenoord]]'''|1|1|'''2'''|13|{{fbaicon|ITA}} [[AC Milan|Milan]]|0|1|'''1'''
+<!--Round of 16-->
+||14|{{fbaicon|NED}} [[PSV Eindhoven]]|1|2|'''3'''|3|{{fbaicon|ENG}} '''[[Arsenal F.C.|Arsenal]]'''|7|2|'''9'''
+||11|{{fbaicon|ESP}} '''[[Real Madrid CF|Real Madrid]]''' {{pso}}|2|0|'''2 (4)'''|5|{{fbaicon|ESP}} [[Atlético Madrid]]|1|1|'''2 (2)'''
+||15|{{fbaicon|FRA}} '''[[Paris Saint-Germain FC|Paris Saint-Germain]]''' {{pso}}|0|1|'''1 (4)'''|1|{{fbaicon|ENG}} [[Liverpool F.C.|Liverpool]]|1|0|'''1 (1)'''
+||24|{{fbaicon|BEL}} [[Club Brugge KV|Club Brugge]]|1|0|'''1'''|8|{{fbaicon|ENG}} '''[[Aston Villa F.C.|Aston Villa]]'''|3|3|'''6'''
+||16|{{fbaicon|POR}} [[S.L. Benfica|Benfica]]|0|1|'''1'''|2|{{fbaicon|ESP}} '''[[FC Barcelona|Barcelona]]'''|1|3|'''4'''
+||10|{{fbaicon|GER}} '''[[Borussia Dortmund]]'''|1|2|'''3'''|7|{{fbaicon|FRA}} [[Lille OSC|Lille]]|1|1|'''2'''
+||12|{{fbaicon|GER}} '''[[FC Bayern Munich|Bayern Munich]]'''|3|2|'''5'''|6|{{fbaicon|GER}} [[Bayer 04 Leverkusen|Bayer Leverkusen]]|0|0|'''0'''
+||19|{{fbaicon|NED}} [[Feyenoord]]|0|1|'''1'''|4|{{fbaicon|ITA}} '''[[Inter Milan]]'''|2|2|'''4'''
+<!--Quarter-finals-->
+||3 |{{fbaicon|ENG}} '''[[Arsenal F.C.|Arsenal]]'''|3|2|'''5'''|11|{{fbaicon|ESP}} [[Real Madrid CF|Real Madrid]]|0|1|'''1'''
+||15|{{fbaicon|FRA}} '''[[Paris Saint-Germain FC|Paris Saint-Germain]]'''|3|2|'''5'''|8|{{fbaicon|ENG}} [[Aston Villa F.C.|Aston Villa]]|1|3|'''4'''
+||2 |{{fbaicon|ESP}} '''[[FC Barcelona|Barcelona]]'''|4|1|'''5'''|10|{{fbaicon|GER}} [[Borussia Dortmund]]|0|3|'''3'''
+||12|{{fbaicon|GER}} [[FC Bayern Munich|Bayern Munich]]|1|2|'''3'''|4|{{fbaicon|ITA}} '''[[Inter Milan]]'''|2|2|'''4'''
+<!--Semi-finals-->
+||3 |{{fbaicon|ENG}} [[Arsenal F.C.|Arsenal]]|0|1|'''1'''|15|{{fbaicon|FRA}} '''[[Paris Saint-Germain FC|Paris Saint-Germain]]'''|1|2|'''3'''
+||2 |{{fbaicon|ESP}} [[FC Barcelona|Barcelona]]|3|3|'''6'''|4|{{fbaicon|ITA}} '''[[Inter Milan]]''' {{aet}}|3|4|'''7'''
+<!--Final-->
+|31 May – [[Allianz Arena|Munich]]|15|{{fbaicon|FRA}} '''[[Paris Saint-Germain FC|Paris Saint-Germain]]'''|'''5'''|4|{{fbaicon|ITA}} [[Inter Milan]]|'''0'''
+}}<section end=Bracket />
+
+==Knockout phase play-offs==
+<section begin=KPP />
+The draw for the knockout phase play-offs was held on 31 January 2025, 12:00 [[Central European Time|CET]].<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/draws/2025/2001884/ |title=UEFA Champions League knockout phase play-off draw |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=22 January 2025}}</ref><ref>{{cite web |url=https://editorial.uefa.com/resources/0295-1cf25b978872-9bd2ce5dc738-1000/uefa_-_champions_league_-_2024-25_-_kopo_-_draw_result_with_calendar.pdf |title=2024/25 UEFA Champions League knockout phase play-off draw results |publisher=Union of European Football Associations |date=31 January 2025 |access-date=31 January 2025}}</ref><section end=KPP />
+
+===Seeding===
+The draw was split into four seeded and four unseeded pots, based on the predetermined pairings for the knockout phase. Teams were allocated based on their final position in the [[2024–25 UEFA Champions League league phase|league phase]]. Teams in positions 9 to 16 were seeded (playing the second legs at home), while teams in positions 17 to 24 were unseeded. The draw began with the unseeded teams, allocating them all to a tie. Once completed, all the seeded teams were drawn into a tie as their opponents.<ref>{{cite web |url=https://editorial.uefa.com/resources/0295-1cf18c35e4db-dccf6b106611-1000/ucl_ko_po_draw_procedure.pdf |title=Draw procedure: Knockout phase play-offs |website=[[UEFA]] |publisher=Union of European Football Associations |date=31 January 2025 |access-date=31 January 2025}}</ref>
+
+{| class="wikitable" style="font-size:85%; white-space:nowrap;"
+|-
+! colspan="2" | 9/10 vs 23/24
+! colspan="2" | 11/12 vs 21/22
+|-
+! style="width:25%" | Seeded
+! style="width:25%" | Unseeded
+! style="width:25%" | Seeded
+! style="width:25%" | Unseeded
+|-
+| {{plainlist|
+*{{fbaicon|ITA}} [[Atalanta BC|Atalanta]]
+*{{fbaicon|GER}} [[Borussia Dortmund]]
+}}
+| {{plainlist|
+*{{fbaicon|POR}} [[Sporting CP]]
+*{{fbaicon|BEL}} [[Club Brugge KV|Club Brugge]]
+}}
+| {{plainlist|
+*{{fbaicon|ESP}} [[Real Madrid CF|Real Madrid]]
+*{{fbaicon|GER}} [[FC Bayern Munich|Bayern Munich]]
+}}
+| {{plainlist|
+*{{fbaicon|SCO}} [[Celtic F.C.|Celtic]]
+*{{fbaicon|ENG}} [[Manchester City F.C.|Manchester City]]
+}}
+|}
+{| class="wikitable" style="font-size:85%; white-space:nowrap;"
+! colspan="2" | 13/14 vs 19/20
+! colspan="2" | 15/16 vs 17/18
+|-
+! style="width:25%" | Seeded
+! style="width:25%" | Unseeded
+! style="width:25%" | Seeded
+! style="width:25%" | Unseeded
+|-
+| {{plainlist|
+*{{fbaicon|ITA}} [[AC Milan|Milan]]
+*{{fbaicon|NED}} [[PSV Eindhoven]]
+}}
+| {{plainlist|
+*{{fbaicon|NED}} [[Feyenoord]]
+*{{fbaicon|ITA}} [[Juventus FC|Juventus]]
+}}
+| {{plainlist|
+*{{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+*{{fbaicon|POR}} [[S.L. Benfica|Benfica]]
+}}
+| {{plainlist|
+*{{fbaicon|FRA}} [[AS Monaco FC|Monaco]]
+*{{fbaicon|FRA}} [[Stade Brestois 29|Brest]]
+}}
+|}
+
+===Summary===
+<section begin=KPP />
+The first legs were played on 11 and 12 February, and the second legs were played on 18 and 19 February 2025.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[Stade Brestois 29|Brest]]|FRA|0–10|[[Paris Saint-Germain FC|Paris Saint-Germain]]|FRA|0–3|0–7
+|[[Club Brugge KV|Club Brugge]]|BEL|5–2|[[Atalanta BC|Atalanta]]|ITA|2–1|3–1
+|[[Manchester City F.C.|Manchester City]]|ENG|3–6|[[Real Madrid CF|Real Madrid]]|ESP|2–3|1–3
+|[[Juventus FC|Juventus]]|ITA|3–4|[[PSV Eindhoven]]|NED|2–1|1–3 (aet)
+|[[AS Monaco FC|Monaco]]|FRA|3–4|[[S.L. Benfica|Benfica]]|POR|0–1|3–3
+|[[Sporting CP]]|POR|0–3|[[Borussia Dortmund]]|GER|0–3|0–0
+|[[Celtic F.C.|Celtic]]|SCO|2–3|[[FC Bayern Munich|Bayern Munich]]|GER|1–2|1–1
+|[[Feyenoord]]|NED|2–1|[[AC Milan|Milan]]|ITA|1–0|1–1
+}}<section end=KPP />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2025|2|11|df=y}}
+|time       = 18:45
+|team1      = [[Stade Brestois 29|Brest]] {{fbaicon|FRA}}
+|score      = 0–3
+|team2      = {{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+|goals1     =
+|goals2     =
+*[[Vitinha (footballer, born February 2000)|Vitinha]] {{goal|21|pen.}}
+*[[Ousmane Dembélé|Dembélé]] {{goal|45||66}}
+|stadium    = [[Stade de Roudourou]], [[Guingamp]]{{refn|group=note|name=Brest|Brest played their home match at Stade de Roudourou, Guingamp, instead of their regular stadium, [[Stade Francis-Le Blé]], [[Brest, France|Brest]], which did not meet UEFA requirements.<ref>{{cite web |url=https://www.sb29.bzh/27-08-24-communique.php |title=Communiqué officiel: La Ligue des Champions au stade de Roudourou|trans-title=Official statement: Champions League at the Stade de Roudourou |language=fr |publisher=Stade Brestois 29 |date=27 August 2024|access-date=31 August 2024|archive-date=31 August 2024|archive-url=https://web.archive.org/web/20240831223846/https://www.sb29.bzh/27-08-24-communique.php|url-status=live}}</ref>}}
+|attendance = 15,831<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044472_FR.pdf |title=Full Time Summary Knockout phase play-offs 1st Leg – Brest v Paris Saint-Germain |work=[[UEFA]] |publisher=Union of European Football Associations |date=11 February 2025 |access-date=11 February 2025}}</ref>
+|referee    = [[Irfan Peljto]] ([[Football Federation of Bosnia and Herzegovina|Bosnia and Herzegovina]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044472/
+}}
+{{Football box
+|date       = {{Start date|2025|2|19|df=y}}
+|time       = 21:00
+|team1      = Paris Saint-Germain {{fbaicon|FRA}}
+|score      = 7–0
+|team2      = {{fbaicon|FRA}} Brest
+|goals1     =
+*[[Bradley Barcola|Barcola]] {{goal|20}}
+*[[Khvicha Kvaratskhelia|Kvaratskhelia]] {{goal|39}}
+*[[Vitinha (footballer, born February 2000)|Vitinha]] {{goal|59}}
+*[[Désiré Doué|Doué]] {{goal|64}}
+*[[Nuno Mendes (footballer, born 2002)|Mendes]] {{goal|69}}
+*[[Gonçalo Ramos|Ramos]] {{goal|76}}
+*[[Senny Mayulu|Mayulu]] {{goal|86}}
+|goals2     =
+|stadium    = [[Parc des Princes]], [[Paris]]
+|attendance = 47,211<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044480_FR.pdf |title=Full Time Summary Knockout phase play-offs 2nd Leg – Paris Saint-Germain v Brest |work=[[UEFA]] |publisher=Union of European Football Associations |date=19 February 2025 |access-date=19 February 2025}}</ref>
+|referee    = [[Michael Oliver (referee)|Michael Oliver]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044480/
+}}
+''Paris Saint-Germain won 10–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|2|12|df=y}}
+|time       = 18:45
+|team1      = [[Club Brugge KV|Club Brugge]] {{fbaicon|BEL}}
+|score      = 2–1
+|team2      = {{fbaicon|ITA}} [[Atalanta BC|Atalanta]]
+|goals1     =
+*[[Ferran Jutglà|Jutglà]] {{goal|15}}
+*[[Gustaf Nilsson (footballer, born 1997)|Nilsson]] {{goal|90+4|pen.}}
+|goals2     =
+*[[Mario Pašalić|Pašalić]] {{goal|41}}
+|stadium    = [[Jan Breydel Stadium]], [[Bruges]]
+|attendance = 24,242<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044473_FR.pdf |title=Full Time Summary Knockout phase play-offs 1st Leg – Club Brugge v Atalanta |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 February 2025 |access-date=12 February 2025}}</ref>
+|referee    = [[Halil Umut Meler]] ([[Turkish Football Federation|Turkey]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044473/
+}}
+{{Football box
+|date       = {{Start date|2025|2|18|df=y}}
+|time       = 21:00
+|team1      = Atalanta {{fbaicon|ITA}}
+|score      = 1–3
+|team2      = {{fbaicon|BEL}} Club Brugge
+|goals1     =
+*[[Ademola Lookman|Lookman]] {{goal|46}}
+|goals2     =
+*[[Chemsdine Talbi|Talbi]] {{goal|3||27}}
+*[[Ferran Jutglà|Jutglà]] {{goal|45+3}}
+|stadium    = [[Stadio Atleti Azzurri d'Italia]], [[Bergamo]]
+|attendance = 21,727<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044481_FR.pdf |title=Full Time Summary Knockout phase play-offs 2nd Leg – Atalanta v Club Brugge |work=[[UEFA]] |publisher=Union of European Football Associations |date=18 February 2025 |access-date=18 February 2025}}</ref>
+|referee    = [[Felix Zwayer]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044481/
+}}
+''Club Brugge won 5–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|2|11|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Manchester City F.C.|Manchester City]] {{fbaicon|ENG}}
+|score      = 2–3
+|team2      = {{fbaicon|ESP}} [[Real Madrid CF|Real Madrid]]
+|goals1     =
+*[[Erling Haaland|Haaland]] {{goal|19||80|pen.}}
+|goals2     =
+*[[Kylian Mbappé|Mbappé]] {{goal|60}}
+*[[Brahim Díaz|Brahim]] {{goal|86}}
+*[[Jude Bellingham|Bellingham]] {{goal|90+2}}
+|stadium    = [[City of Manchester Stadium]], [[Manchester]]
+|attendance = 52,081<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044474_FR.pdf |title=Full Time Summary Knockout phase play-offs 1st Leg – Manchester City v Real Madrid |work=[[UEFA]] |publisher=Union of European Football Associations |date=11 February 2025 |access-date=11 February 2025}}</ref>
+|referee    = [[Clément Turpin]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044474/
+}}
+{{Football box
+|date       = {{Start date|2025|2|19|df=y}}
+|time       = 21:00
+|team1      = Real Madrid {{fbaicon|ESP}}
+|score      = 3–1
+|team2      = {{fbaicon|ENG}} Manchester City
+|goals1     =
+*[[Kylian Mbappé|Mbappé]] {{goal|4||33||61}}
+|goals2     =
+*[[Nico González (footballer, born 2002)|González]] {{goal|90+2}}
+|stadium    = [[Santiago Bernabéu Stadium|Santiago Bernabéu]], [[Madrid]]
+|attendance = 77,023<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044482_FR.pdf |title=Full Time Summary Knockout phase play-offs 2nd Leg – Real Madrid v Manchester City |work=[[UEFA]] |publisher=Union of European Football Associations |date=19 February 2025 |access-date=19 February 2025}}</ref>
+|referee    = [[István Kovács (referee)|István Kovács]] ([[Romanian Football Federation|Romania]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044482/
+}}
+''Real Madrid won 6–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|2|11|df=y}}
+|time       = 21:00
+|team1      = [[Juventus FC|Juventus]] {{fbaicon|ITA}}
+|score      = 2–1
+|team2      = {{fbaicon|NED}} [[PSV Eindhoven]]
+|goals1     =
+*[[Weston McKennie|McKennie]] {{goal|34}}
+*[[Samuel Mbangula|Mbangula]] {{goal|82}}
+|goals2     =
+*[[Ivan Perišić|Perišić]] {{goal|56}}
+|stadium    = [[Juventus Stadium]], [[Turin]]
+|attendance = 39,886<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044475_FR.pdf |title=Full Time Summary Knockout phase play-offs 1st Leg – Juventus v PSV Eindhoven |work=[[UEFA]] |publisher=Union of European Football Associations |date=11 February 2025 |access-date=11 February 2025}}</ref>
+|referee    = [[Daniel Siebert (referee)|Daniel Siebert]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044475/
+}}
+{{Football box
+|date       = {{Start date|2025|2|19|df=y}}
+|time       = 21:00
+|team1      = PSV Eindhoven {{fbaicon|NED}}
+|score      = 3–1
+|aet        = yes
+|team2      = {{fbaicon|ITA}} Juventus
+|goals1     =
+*[[Ivan Perišić|Perišić]] {{goal|53}}
+*[[Ismael Saibari|Saibari]] {{goal|74}}
+*[[Ryan Flamingo|Flamingo]] {{goal|98}}
+|goals2     =
+*[[Timothy Weah|Weah]] {{goal|63}}
+|stadium    = [[Philips Stadion]], [[Eindhoven]]
+|attendance = 35,000<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044483_FR.pdf |title=Full Time Summary Knockout phase play-offs 2nd Leg – PSV Eindhoven v Juventus |work=[[UEFA]] |publisher=Union of European Football Associations |date=19 February 2025 |access-date=19 February 2025}}</ref>
+|referee    = [[Slavko Vinčić]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044483/
+}}
+''PSV Eindhoven won 4–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|2|12|df=y}}
+|time       = 21:00
+|team1      = [[AS Monaco FC|Monaco]] {{fbaicon|FRA}}
+|score      = 0–1
+|team2      = {{fbaicon|POR}} [[S.L. Benfica|Benfica]]
+|goals1     =
+|goals2     =
+*[[Vangelis Pavlidis|Pavlidis]] {{goal|48}}
+|stadium    = [[Stade Louis II]], [[Monaco]]
+|attendance = 12,159<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044479_FR.pdf |title=Full Time Summary Knockout phase play-offs 1st Leg – Monaco v Benfica |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 February 2025 |access-date=12 February 2025}}</ref>
+|referee    = [[Maurizio Mariani]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044479/
+}}
+{{Football box
+|date       = {{Start date|2025|2|18|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = Benfica {{fbaicon|POR}}
+|score      = 3–3
+|team2      = {{fbaicon|FRA}} Monaco
+|goals1     =
+*[[Kerem Aktürkoğlu|Aktürkoğlu]] {{goal|22}}
+*[[Vangelis Pavlidis|Pavlidis]] {{goal|76|pen.}}
+*[[Orkun Kökçü|Kökçü]] {{goal|84}}
+|goals2     =
+*[[Takumi Minamino|Minamino]] {{goal|32}}
+*[[Eliesse Ben Seghir|Ben Seghir]] {{goal|51}}
+*[[George Ilenikhena|Ilenikhena]] {{goal|81}}
+|stadium    = [[Estádio da Luz]], [[Lisbon]]
+|attendance = 60,776<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044487_FR.pdf |title=Full Time Summary Knockout phase play-offs 2nd Leg – Benfica v Monaco |work=[[UEFA]] |publisher=Union of European Football Associations |date=18 February 2025 |access-date=18 February 2025}}</ref>
+|referee    = [[Glenn Nyberg]] ([[Swedish Football Association|Sweden]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044487/
+}}
+''Benfica won 4–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|2|11|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Sporting CP]] {{fbaicon|POR}}
+|score      = 0–3
+|team2      = {{fbaicon|GER}} [[Borussia Dortmund]]
+|goals1     =
+|goals2     =
+*[[Serhou Guirassy|Guirassy]] {{goal|60}}
+*[[Pascal Groß|Groß]] {{goal|68}}
+*[[Karim Adeyemi|Adeyemi]] {{goal|82}}
+|stadium    = [[Estádio José Alvalade]], [[Lisbon]]
+|attendance = 41,543<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044478_FR.pdf |title=Full Time Summary Knockout phase play-offs 1st Leg – Sporting CP v Borussia Dortmund |work=[[UEFA]] |publisher=Union of European Football Associations |date=11 February 2025 |access-date=11 February 2025}}</ref>
+|referee    = [[Espen Eskås]] ([[Norwegian Football Federation|Norway]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044478/
+}}
+{{Football box
+|date       = {{Start date|2025|2|19|df=y}}
+|time       = 18:45
+|team1      = Borussia Dortmund {{fbaicon|GER}}
+|score      = 0–0
+|team2      = {{fbaicon|POR}} Sporting CP
+|goals1     =
+|goals2     =
+|stadium    = [[Westfalenstadion]], [[Dortmund]]
+|attendance = 80,300<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044486_FR.pdf |title=Full Time Summary Knockout phase play-offs 2nd Leg – Borussia Dortmund v Sporting CP |work=[[UEFA]] |publisher=Union of European Football Associations |date=19 February 2025 |access-date=19 February 2025}}</ref>
+|referee    = [[Davide Massa]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044486/
+}}
+''Borussia Dortmund won 3–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|2|12|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Celtic F.C.|Celtic]] {{fbaicon|SCO}}
+|score      = 1–2
+|team2      = {{fbaicon|GER}} [[FC Bayern Munich|Bayern Munich]]
+|goals1     =
+*[[Daizen Maeda|Maeda]] {{goal|79}}
+|goals2     =
+*[[Michael Olise|Olise]] {{goal|45}}
+*[[Harry Kane|Kane]] {{goal|49}}
+|stadium    = [[Celtic Park]], [[Glasgow]]
+|attendance = 57,406<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044477_FR.pdf |title=Full Time Summary Knockout phase play-offs 1st Leg – Celtic v Bayern Munich |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 February 2025 |access-date=12 February 2025}}</ref>
+|referee    = [[Jesús Gil Manzano]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044477/
+}}
+{{Football box
+|date       = {{Start date|2025|2|18|df=y}}
+|time       = 21:00
+|team1      = Bayern Munich {{fbaicon|GER}}
+|score      = 1–1
+|team2      = {{fbaicon|SCO}} Celtic
+|goals1     =
+*[[Alphonso Davies|Davies]] {{goal|90+4}}
+|goals2     =
+*[[Nicolas Kühn|Kühn]] {{goal|63}}
+|stadium    = [[Allianz Arena]], [[Munich]]
+|attendance = 75,000<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044485_FR.pdf |title=Full Time Summary Knockout phase play-offs 2nd Leg – Bayern Munich v Celtic |work=[[UEFA]] |publisher=Union of European Football Associations |date=18 February 2025 |access-date=18 February 2025}}</ref>
+|referee    = [[Benoît Bastien]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044485/
+}}
+''Bayern Munich won 3–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|2|12|df=y}}
+|time       = 21:00
+|team1      = [[Feyenoord]] {{fbaicon|NED}}
+|score      = 1–0
+|team2      = {{fbaicon|ITA}} [[AC Milan|Milan]]
+|goals1     =
+*[[Igor Paixão|Paixão]] {{goal|3}}
+|goals2     =
+|stadium    = [[De Kuip]], [[Rotterdam]]
+|attendance = 45,000<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044476_FR.pdf |title=Full Time Summary Knockout phase play-offs 1st Leg – Feyenoord v Milan |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 February 2025 |access-date=12 February 2025}}</ref>
+|referee    = [[José María Sánchez Martínez]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044476/
+}}
+{{Football box
+|date       = {{Start date|2025|2|18|df=y}}
+|time       = 18:45
+|team1      = Milan {{fbaicon|ITA}}
+|score      = 1–1
+|team2      = {{fbaicon|NED}} Feyenoord
+|goals1     =
+*[[Santiago Giménez|Giménez]] {{goal|1}}
+|goals2     =
+*[[Julián Carranza|Carranza]] {{goal|73}}
+|stadium    = [[San Siro]], [[Milan]]
+|attendance = 54,749<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044484_FR.pdf |title=Full Time Summary Knockout phase play-offs 2nd Leg – Milan v Feyenoord |work=[[UEFA]] |publisher=Union of European Football Associations |date=18 February 2025 |access-date=18 February 2025}}</ref>
+|referee    = [[Szymon Marciniak]] ([[Polish Football Association|Poland]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044484/
+}}
+''Feyenoord won 2–1 on aggregate.''
+
+==Round of 16==
+<section begin=R16 />
+The draw for the round of 16 was held on 21 February 2025, 12:00 [[Central European Time|CET]].<ref name="draw">{{cite web |url=https://www.uefa.com/uefachampionsleague/draws/2025/2001885/ |title=UEFA Champions League round of 16, quarter-final and semi-final draw: Where is it, when is it, who is involved? |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=13 February 2025}}</ref><section end=R16 />
+
+===Seeding===
+As the bracket was fixed, the draw contained only four seeded pots, based on the predetermined pairings for the knockout phase, with the top-eight teams allocated based on their final position in the [[2024–25 UEFA Champions League league phase|league phase]]. Teams in positions 1 to 8 were seeded (playing the second legs at home), while the bracket positions of the winners of the knockout phase play-offs (unseeded) were predetermined. The top-eight teams were drawn into the bracket against one of their two possible opponents.<ref>{{cite web |url=https://editorial.uefa.com/resources/0296-1d1bcbfba790-2c1dfdb98426-1000/ucl.pdf |title=Draw procedure: Round of 16 / Quarter-finals / Semi-finals |website=[[UEFA]] |publisher=Union of European Football Associations |date=21 February 2025 |access-date=21 February 2025}}</ref>
+
+{| class="wikitable" style="font-size:85%; white-space:nowrap;"
+|-
+! colspan="2" | 1/2 vs 15/16/17/18
+! colspan="2" | 3/4 vs 13/14/19/20
+|-
+! style="width:25%" | Seeded
+! style="width:25%" | Predetermined
+! style="width:25%" | Seeded
+! style="width:25%" | Predetermined
+|-
+| {{plainlist|
+*{{fbaicon|ENG}} [[Liverpool F.C.|Liverpool]]
+*{{fbaicon|ESP}} [[FC Barcelona|Barcelona]]
+}}
+| {{plainlist|
+*{{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+*{{fbaicon|POR}} [[S.L. Benfica|Benfica]]
+}}
+| {{plainlist|
+*{{fbaicon|ENG}} [[Arsenal F.C.|Arsenal]]
+*{{fbaicon|ITA}} [[Inter Milan]]
+}}
+| {{plainlist|
+*{{fbaicon|NED}} [[PSV Eindhoven]]
+*{{fbaicon|NED}} [[Feyenoord]]
+}}
+|}
+{| class="wikitable" style="font-size:85%; white-space:nowrap;"
+! colspan="2" | 5/6 vs 11/12/21/22
+! colspan="2" | 7/8 vs 9/10/23/24
+|-
+! style="width:25%" | Seeded
+! style="width:25%" | Predetermined
+! style="width:25%" | Seeded
+! style="width:25%" | Predetermined
+|-
+| {{plainlist|
+*{{fbaicon|ESP}} [[Atlético Madrid]]
+*{{fbaicon|GER}} [[Bayer 04 Leverkusen|Bayer Leverkusen]]
+}}
+| {{plainlist|
+*{{fbaicon|ESP}} [[Real Madrid CF|Real Madrid]]
+*{{fbaicon|GER}} [[FC Bayern Munich|Bayern Munich]]
+}}
+| {{plainlist|
+*{{fbaicon|FRA}} [[Lille OSC|Lille]]
+*{{fbaicon|ENG}} [[Aston Villa F.C.|Aston Villa]]
+}}
+| {{plainlist|
+*{{fbaicon|BEL}} [[Club Brugge KV|Club Brugge]]
+*{{fbaicon|GER}} [[Borussia Dortmund]]
+}}
+|}
+
+===Summary===
+<section begin=R16 />
+The first legs were played on 4 and 5 March, and the second legs were played on 11 and 12 March 2025.
+
+In the [[Atlético Madrid]] v [[Real Madrid CF|Real Madrid]] second leg, [[Julián Alvarez]]'s penalty shoot-out goal was controversially ruled a miss by [[video assistant referee|VAR]] due to an accidental double touch as he slipped while kicking.<ref>{{cite news |title=Julian Alvarez: The double-kick penalty controversy in shootout between Atletico Madrid & Real |url=https://www.bbc.com/sport/football/articles/cgm14y04g04o |access-date=3 October 2025 |work=BBC Sport |date=12 March 2025}}</ref> [[Penalty kick (association football)#AccidentalDoubleTouch|IFAB clarified]] in June 2025 that in such cases the kick should be retaken.<ref>{{cite press release |title=Clarification concerning double touches |url=https://theifab.com/news/clarification-of-the-guidelines-to-distinguish-between-deliberate-play-and-deflec/ |publisher=IFAB |access-date=3 October 2025 |date=2 June 2025}}</ref>
+
+{{#invoke:Sports series|main|generate_links=y
+|[[Paris Saint-Germain FC|Paris Saint-Germain]]|FRA|1–1 (4–1 p)|[[Liverpool F.C.|Liverpool]]|ENG|0–1|1–0 (aet)
+|[[Club Brugge KV|Club Brugge]]|BEL|1–6|[[Aston Villa F.C.|Aston Villa]]|ENG|1–3|0–3
+|[[Real Madrid CF|Real Madrid]]|ESP|2–2 (4–2 p)|[[Atlético Madrid]]|ESP|2–1|0–1 (aet)
+|[[PSV Eindhoven]]|NED|3–9|[[Arsenal F.C.|Arsenal]]|ENG|1–7|2–2
+|[[S.L. Benfica|Benfica]]|POR|1–4|[[FC Barcelona|Barcelona]]|ESP|0–1|1–3
+|[[Borussia Dortmund]]|GER|3–2|[[Lille OSC|Lille]]|FRA|1–1|2–1
+|[[FC Bayern Munich|Bayern Munich]]|GER|5–0|[[Bayer 04 Leverkusen|Bayer Leverkusen]]|GER|3–0|2–0
+|[[Feyenoord]]|NED|1–4|[[Inter Milan]]|ITA|0–2|1–2
+}}<section end=R16 />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2025|3|5|df=y}}
+|time       = 21:00
+|team1      = [[Paris Saint-Germain FC|Paris Saint-Germain]] {{fbaicon|FRA}}
+|score      = 0–1
+|team2      = {{fbaicon|ENG}} [[Liverpool F.C.|Liverpool]]
+|goals1     =
+|goals2     =
+*[[Harvey Elliott|Elliott]] {{goal|87}}
+|stadium    = [[Parc des Princes]], [[Paris]]
+|attendance = 47,511<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044816_FR.pdf |title=Full Time Summary Round of 16 1st Leg – Paris Saint-Germain v Liverpool |work=[[UEFA]] |publisher=Union of European Football Associations |date=5 March 2025|access-date=5 March 2025}}</ref>
+|referee    = [[Davide Massa]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044816/
+}}
+{{Football box
+|date       = {{Start date|2025|3|11|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = Liverpool {{fbaicon|ENG}}
+|score      = 0–1
+|aet        = yes
+|team2      = {{fbaicon|FRA}} Paris Saint-Germain
+|goals1     =
+|goals2     =
+*[[Ousmane Dembélé|Dembélé]] {{goal|12}}
+|stadium    = [[Anfield]], [[Liverpool]]
+|attendance = 59,765<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044776_FR.pdf |title=Full Time Summary Round of 16 2nd Leg – Liverpool v Paris Saint-Germain |work=[[UEFA]] |publisher=Union of European Football Associations |date=11 March 2025 |access-date=11 March 2025}}</ref>
+|referee    = [[István Kovács (referee)|István Kovács]] ([[Romanian Football Federation|Romania]])
+|penalties1 =
+*[[Mohamed Salah|Salah]] {{pengoal}}
+*[[Darwin Núñez|Núñez]] {{penmiss}}
+*[[Curtis Jones (footballer, born 2001)|Jones]] {{penmiss}}
+|penaltyscore = 1–4
+|penalties2 =
+*{{pengoal}} [[Vitinha (footballer, born February 2000)|Vitinha]]
+*{{pengoal}} [[Gonçalo Ramos|Ramos]]
+*{{pengoal}} [[Ousmane Dembélé|Dembélé]]
+*{{pengoal}} [[Désiré Doué|Doué]]
+|report     = https://www.uefa.com/uefachampionsleague/match/2044776/
+}}
+''1–1 on aggregate; Paris Saint-Germain won 4–1 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2025|3|4|df=y}}
+|time       = 18:45
+|team1      = [[Club Brugge KV|Club Brugge]] {{fbaicon|BEL}}
+|score      = 1–3
+|team2      = {{fbaicon|ENG}} [[Aston Villa F.C.|Aston Villa]]
+|goals1     =
+*[[Maxim De Cuyper|De Cuyper]] {{goal|12}}
+|goals2     =
+*[[Leon Bailey|Bailey]] {{goal|3}}
+*[[Brandon Mechele|Mechele]] {{goal|82|o.g.}}
+*[[Marco Asensio|Asensio]] {{goal|88|pen.}}
+|stadium    = [[Jan Breydel Stadium]], [[Bruges]]
+|attendance = 26,890<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044817_FR.pdf |title=Full Time Summary Round of 16 1st Leg – Club Brugge v Aston Villa |work=[[UEFA]] |publisher=Union of European Football Associations |date=4 March 2025|access-date=4 March 2025}}</ref>
+|referee    = [[João Pinheiro (referee)|João Pinheiro]] ([[Portuguese Football Federation|Portugal]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044817/
+}}
+{{Football box
+|date       = {{Start date|2025|3|12|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = Aston Villa {{fbaicon|ENG}}
+|score      = 3–0
+|team2      = {{fbaicon|BEL}} Club Brugge
+|goals1     =
+*[[Marco Asensio|Asensio]] {{goal|50||61}}
+*[[Ian Maatsen|Maatsen]] {{goal|57}}
+|goals2     =
+|stadium    = [[Villa Park]], [[Birmingham]]
+|attendance = 42,461<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044777_FR.pdf |title=Full Time Summary Round of 16 2nd Leg – Aston Villa v Club Brugge |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 March 2025 |access-date=12 March 2025}}</ref>
+|referee    = [[Daniel Siebert (referee)|Daniel Siebert]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044777/
+}}
+''Aston Villa won 6–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|3|4|df=y}}
+|time       = 21:00
+|team1      = [[Real Madrid CF|Real Madrid]] {{fbaicon|ESP}}
+|score      = 2–1
+|team2      = {{fbaicon|ESP}} [[Atlético Madrid]]
+|goals1     =
+*[[Rodrygo]] {{goal|4}}
+*[[Brahim Díaz|Brahim]] {{goal|55}}
+|goals2     =
+*[[Julián Alvarez|Alvarez]] {{goal|32}}
+|stadium    = [[Santiago Bernabéu Stadium|Santiago Bernabéu]], [[Madrid]]
+|attendance = 77,261<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044818_FR.pdf |title=Full Time Summary Round of 16 1st Leg – Real Madrid v Atlético Madrid |work=[[UEFA]] |publisher=Union of European Football Associations |date=4 March 2025 |access-date=4 March 2025}}</ref>
+|referee    = [[Clément Turpin]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044818/
+}}
+{{Football box
+|date       = {{Start date|2025|3|12|df=y}}
+|time       = 21:00
+|team1      = Atlético Madrid {{fbaicon|ESP}}
+|score      = 1–0
+|aet        = yes
+|team2      = {{fbaicon|ESP}} Real Madrid
+|goals1     =
+*[[Conor Gallagher|Gallagher]] {{goal|1}}
+|goals2     =
+|stadium    = [[Metropolitano Stadium]], [[Madrid]]
+|attendance = 69,304<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044778_FR.pdf |title=Full Time Summary Round of 16 2nd Leg – Atlético Madrid v Real Madrid |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 March 2025 |access-date=12 March 2025}}</ref>
+|referee    = [[Szymon Marciniak]] ([[Polish Football Association|Poland]])
+|penalties1 =
+*[[Alexander Sørloth|Sørloth]] {{pengoal}}
+*[[Julián Alvarez|Alvarez]] {{penmiss}}
+*[[Ángel Correa|Correa]] {{pengoal}}
+*[[Marcos Llorente|Llorente]] {{penmiss}}
+|penaltyscore = 2–4
+|penalties2 =
+*{{pengoal}} [[Kylian Mbappé|Mbappé]]
+*{{pengoal}} [[Jude Bellingham|Bellingham]]
+*{{pengoal}} [[Federico Valverde|Valverde]]
+*{{penmiss}} [[Lucas Vázquez|Vázquez]]
+*{{pengoal}} [[Antonio Rüdiger|Rüdiger]]
+|report     = https://www.uefa.com/uefachampionsleague/match/2044778/
+}}
+''2–2 on aggregate; Real Madrid won 4–2 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2025|3|4|df=y}}
+|time       = 21:00
+|team1      = [[PSV Eindhoven]] {{fbaicon|NED}}
+|score      = 1–7
+|team2      = {{fbaicon|ENG}} [[Arsenal F.C.|Arsenal]]
+|goals1     =
+*[[Noa Lang|Lang]] {{goal|43|pen.}}
+|goals2     =
+*[[Jurriën Timber|Timber]] {{goal|18}}
+*[[Ethan Nwaneri|Nwaneri]] {{goal|21}}
+*[[Mikel Merino|Merino]] {{goal|31}}
+*[[Martin Ødegaard|Ødegaard]] {{goal|47||73}}
+*[[Leandro Trossard|Trossard]] {{goal|48}}
+*[[Riccardo Calafiori|Calafiori]] {{goal|85}}
+|stadium    = [[Philips Stadion]], [[Eindhoven]]
+|attendance = 34,400<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044819_FR.pdf |title=Full Time Summary Round of 16 1st Leg – PSV Eindhoven v Arsenal |work=[[UEFA]] |publisher=Union of European Football Associations |date=4 March 2025 |access-date=4 March 2025}}</ref>
+|referee    = [[Jesús Gil Manzano]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044819/
+}}
+{{Football box
+|date       = {{Start date|2025|3|12|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = Arsenal {{fbaicon|ENG}}
+|score      = 2–2
+|team2      = {{fbaicon|NED}} PSV Eindhoven
+|goals1     =
+*[[Oleksandr Zinchenko (footballer)|Zinchenko]] {{goal|6}}
+*[[Declan Rice|Rice]] {{goal|37}}
+|goals2     =
+*[[Ivan Perišić|Perišić]] {{goal|18}}
+*[[Couhaib Driouech|Driouech]] {{goal|70}}
+|stadium    = [[Emirates Stadium]], [[London]]
+|attendance = 59,410<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044779_FR.pdf |title=Full Time Summary Round of 16 2nd Leg – Arsenal v PSV Eindhoven |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 March 2025 |access-date=12 March 2025}}</ref>
+|referee    = [[Rade Obrenovič]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044779/
+}}
+''Arsenal won 9–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|3|5|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[S.L. Benfica|Benfica]] {{fbaicon|POR}}
+|score      = 0–1
+|team2      = {{fbaicon|ESP}} [[FC Barcelona|Barcelona]]
+|goals1     =
+|goals2     =
+*[[Raphinha]] {{goal|61}}
+|stadium    = [[Estádio da Luz]], [[Lisbon]]
+|attendance = 62,437<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044823_FR.pdf |title=Full Time Summary Round of 16 1st Leg – Benfica v Barcelona |work=[[UEFA]] |publisher=Union of European Football Associations |date=5 March 2025 |access-date=5 March 2025}}</ref>
+|referee    = [[Felix Zwayer]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044823/
+}}
+{{Football box
+|date       = {{Start date|2025|3|11|df=y}}
+|time       = 18:45
+|team1      = Barcelona {{fbaicon|ESP}}
+|score      = 3–1
+|team2      = {{fbaicon|POR}} Benfica
+|goals1     =
+*[[Raphinha]] {{goal|11||42}}
+*[[Lamine Yamal|Yamal]] {{goal|27}}
+|goals2     =
+*[[Nicolás Otamendi|Otamendi]] {{goal|13}}
+|stadium    = [[Estadi Olímpic Lluís Companys]], [[Barcelona]]{{refn|group=note|name=Barcelona|Barcelona played their home matches at Estadi Olímpic Lluís Companys, Barcelona, instead of their regular stadium, [[Camp Nou]], Barcelona, which was being renovated.<ref>{{cite web |url=https://foundation.fcbarcelona.com/en/news/4200495/fc-barcelona-extend-estadi-olimpic-2425-pass-until-23-april |title=FC Barcelona extend Estadi Olímpic 24/25 pass until 23 April |publisher=FC Barcelona |date=17 January 2025 |access-date=11 March 2025}}</ref>}}
+|attendance = 47,111<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044783_FR.pdf |title=Full Time Summary Round of 16 2nd Leg – Barcelona v Benfica |work=[[UEFA]] |publisher=Union of European Football Associations |date=11 March 2025 |access-date=11 March 2025}}</ref>
+|referee    = [[François Letexier]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044783/
+}}
+''Barcelona won 4–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|3|4|df=y}}
+|time       = 21:00
+|team1      = [[Borussia Dortmund]] {{fbaicon|GER}}
+|score      = 1–1
+|team2      = {{fbaicon|FRA}} [[Lille OSC|Lille]]
+|goals1     =
+*[[Karim Adeyemi|Adeyemi]] {{goal|22}}
+|goals2     =
+*[[Hákon Arnar Haraldsson|Haraldsson]] {{goal|68}}
+|stadium    = [[Westfalenstadion]], [[Dortmund]]
+|attendance = 81,365<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044822_FR.pdf |title=Full Time Summary Round of 16 1st Leg – Borussia Dortmund v Lille |work=[[UEFA]] |publisher=Union of European Football Associations |date=4 March 2025 |access-date=4 March 2025}}</ref>
+|referee    = [[José María Sánchez Martínez]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044822/
+}}
+{{Football box
+|date       = {{Start date|2025|3|12|df=y}}
+|time       = 18:45
+|team1      = Lille {{fbaicon|FRA}}
+|score      = 1–2
+|team2      = {{fbaicon|GER}} Borussia Dortmund
+|goals1     =
+*[[Jonathan David|David]] {{goal|5}}
+|goals2     =
+*[[Emre Can|Can]] {{goal|54|pen.}}
+*[[Maximilian Beier|Beier]] {{goal|65}}
+|stadium    = [[Stade Pierre-Mauroy]], [[Villeneuve-d'Ascq]]
+|attendance = 48,042<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044782_FR.pdf |title=Full Time Summary Round of 16 2nd Leg – Lille v Borussia Dortmund |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 March 2025 |access-date=12 March 2025}}</ref>
+|referee    = [[Sandro Schärer]] ([[Swiss Football Association|Switzerland]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044782/
+}}
+''Borussia Dortmund won 3–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|3|5|df=y}}
+|time       = 21:00
+|team1      = [[FC Bayern Munich|Bayern Munich]] {{fbaicon|GER}}
+|score      = 3–0
+|team2      = {{fbaicon|GER}} [[Bayer 04 Leverkusen|Bayer Leverkusen]]
+|goals1     =
+*[[Harry Kane|Kane]] {{goal|9||75|pen.}}
+*[[Jamal Musiala|Musiala]] {{goal|54}}
+|goals2     =
+|stadium    = [[Allianz Arena]], [[Munich]]
+|attendance = 75,000<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044821_FR.pdf |title=Full Time Summary Round of 16 1st Leg – Bayern Munich v Bayer Leverkusen |work=[[UEFA]] |publisher=Union of European Football Associations |date=5 March 2025 |access-date=5 March 2025}}</ref>
+|referee    = [[Michael Oliver (referee)|Michael Oliver]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044821/
+}}
+{{Football box
+|date       = {{Start date|2025|3|11|df=y}}
+|time       = 21:00
+|team1      = Bayer Leverkusen {{fbaicon|GER}}
+|score      = 0–2
+|team2      = {{fbaicon|GER}} Bayern Munich
+|goals1     =
+|goals2     =
+*[[Harry Kane|Kane]] {{goal|52}}
+*[[Alphonso Davies|Davies]] {{goal|71}}
+|stadium    = [[BayArena]], [[Leverkusen]]
+|attendance = 30,210<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044781_FR.pdf |title=Full Time Summary Round of 16 2nd Leg – Bayer Leverkusen v Bayern Munich |work=[[UEFA]] |publisher=Union of European Football Associations |date=11 March 2025 |access-date=11 March 2025}}</ref>
+|referee    = [[Slavko Vinčić]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044781/
+}}
+''Bayern Munich won 5–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|3|5|df=y}}
+|time       = 18:45
+|team1      = [[Feyenoord]] {{fbaicon|NED}}
+|score      = 0–2
+|team2      = {{fbaicon|ITA}} [[Inter Milan]]
+|goals1     =
+|goals2     =
+*[[Marcus Thuram|Thuram]] {{goal|38}}
+*[[Lautaro Martínez|L. Martínez]] {{goal|50}}
+|stadium    = [[De Kuip]], [[Rotterdam]]
+|attendance = 43,789<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044820_FR.pdf |title=Full Time Summary Round of 16 1st Leg – Feyenoord v Inter Milan |work=[[UEFA]] |publisher=Union of European Football Associations |date=5 March 2025 |access-date=5 March 2025}}</ref>
+|referee    = [[Espen Eskås]] ([[Norwegian Football Federation|Norway]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044820/
+}}
+{{Football box
+|date       = {{Start date|2025|3|11|df=y}}
+|time       = 21:00
+|team1      = Inter Milan {{fbaicon|ITA}}
+|score      = 2–1
+|team2      = {{fbaicon|NED}} Feyenoord
+|goals1     =
+*[[Marcus Thuram|Thuram]] {{goal|8}}
+*[[Hakan Çalhanoğlu|Çalhanoğlu]] {{goal|51|pen.}}
+|goals2     =
+*[[Jakub Moder|Moder]] {{goal|42|pen.}}
+|stadium    = [[San Siro]], [[Milan]]
+|attendance = 55,536<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044780_FR.pdf |title=Full Time Summary Round of 16 2nd Leg – Inter Milan v Feyenoord |work=[[UEFA]] |publisher=Union of European Football Associations |date=11 March 2025 |access-date=11 March 2025}}</ref>
+|referee    = [[Ivan Kružliak]] ([[Slovak Football Association|Slovakia]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044780/
+}}
+''Inter Milan won 4–1 on aggregate.''
+
+==Quarter-finals==
+<section begin=QF />
+The draw for the order of the quarter-final legs was held on 21 February 2025, 12:00 [[Central European Time|CET]], after the round of 16 draw.<ref name="draw"/><section end=QF />
+
+===Summary===
+<section begin=QF />
+The first legs were played on 8 and 9 April, and the second legs were played on 15 and 16 April 2025.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[Paris Saint-Germain FC|Paris Saint-Germain]]|FRA|5–4|[[Aston Villa F.C.|Aston Villa]]|ENG|3–1|2–3
+|[[Arsenal F.C.|Arsenal]]|ENG|5–1|[[Real Madrid CF|Real Madrid]]|ESP|3–0|2–1
+|[[FC Barcelona|Barcelona]]|ESP|5–3|[[Borussia Dortmund]]|GER|4–0|1–3
+|[[FC Bayern Munich|Bayern Munich]]|GER|3–4|[[Inter Milan]]|ITA|1–2|2–2
+}}<section end=QF />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2025|4|9|df=y}}
+|time       = 21:00
+|team1      = [[Paris Saint-Germain FC|Paris Saint-Germain]] {{fbaicon|FRA}}
+|score      = 3–1
+|team2      = {{fbaicon|ENG}} [[Aston Villa F.C.|Aston Villa]]
+|goals1     =
+*[[Désiré Doué|Doué]] {{goal|39}}
+*[[Khvicha Kvaratskhelia|Kvaratskhelia]] {{goal|49}}
+*[[Nuno Mendes (footballer, born 2002)|Mendes]] {{goal|90+2}}
+|goals2     =
+*[[Morgan Rogers|Rogers]] {{goal|35}}
+|stadium    = [[Parc des Princes]], [[Paris]]
+|attendance = 47,511<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044848_FR.pdf |title=Full Time Summary Quarter-finals 1st Leg – Paris Saint-Germain v Aston Villa |work=[[UEFA]] |publisher=Union of European Football Associations |date=9 April 2025|access-date=9 April 2025}}</ref>
+|referee    = [[Maurizio Mariani]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044848/
+}}
+{{Football box
+|date       = {{Start date|2025|4|15|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = Aston Villa {{fbaicon|ENG}}
+|score      = 3–2
+|team2      = {{fbaicon|FRA}} Paris Saint-Germain
+|goals1     =
+*[[Youri Tielemans|Tielemans]] {{goal|34}}
+*[[John McGinn|McGinn]] {{goal|55}}
+*[[Ezri Konsa|Konsa]] {{goal|57}}
+|goals2     =
+*[[Achraf Hakimi|Hakimi]] {{goal|11}}
+*[[Nuno Mendes (footballer, born 2002)|Mendes]] {{goal|27}}
+|stadium    = [[Villa Park]], [[Birmingham]]
+|attendance = 42,535<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044854_FR.pdf |title=Full Time Summary Quarter-finals 2nd Leg – Aston Villa v Paris Saint-Germain |work=[[UEFA]] |publisher=Union of European Football Associations |date=15 April 2025|access-date=15 April 2025}}</ref>
+|referee    = [[José María Sánchez Martínez]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044854/
+}}
+''Paris Saint-Germain won 5–4 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|4|8|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Arsenal F.C.|Arsenal]] {{fbaicon|ENG}}
+|score      = 3–0
+|team2      = {{fbaicon|ESP}} [[Real Madrid CF|Real Madrid]]
+|goals1     =
+*[[Declan Rice|Rice]] {{goal|58||70}}
+*[[Mikel Merino|Merino]] {{goal|75}}
+|goals2     =
+|stadium    = [[Emirates Stadium]], [[London]]
+|attendance = 60,110<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044849_FR.pdf |title=Full Time Summary Quarter-finals 1st Leg – Arsenal v Real Madrid |work=[[UEFA]] |publisher=Union of European Football Associations |date=8 April 2025|access-date=8 April 2025}}</ref>
+|referee    = [[Irfan Peljto]] ([[Football Federation of Bosnia and Herzegovina|Bosnia and Herzegovina]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044849/
+}}
+{{Football box
+|date       = {{Start date|2025|4|16|df=y}}
+|time       = 21:00
+|team1      = Real Madrid {{fbaicon|ESP}}
+|score      = 1–2
+|team2      = {{fbaicon|ENG}} Arsenal
+|goals1     =
+*[[Vinícius Júnior|Vinícius]] {{goal|67}}
+|goals2     =
+*[[Bukayo Saka|Saka]] {{goal|65}}
+*[[Gabriel Martinelli|Martinelli]] {{goal|90+3}}
+|stadium    = [[Santiago Bernabéu Stadium|Santiago Bernabéu]], [[Madrid]]
+|attendance = 77,073<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044855_FR.pdf |title=Full Time Summary Quarter-finals 2nd Leg – Real Madrid v Arsenal |work=[[UEFA]] |publisher=Union of European Football Associations |date=16 April 2025|access-date=16 April 2025}}</ref>
+|referee    = [[François Letexier]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044855/
+}}
+''Arsenal won 5–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|4|9|df=y}}
+|time       = 21:00
+|team1      = [[FC Barcelona|Barcelona]] {{fbaicon|ESP}}
+|score      = 4–0
+|team2      = {{fbaicon|GER}} [[Borussia Dortmund]]
+|goals1     =
+*[[Raphinha]] {{goal|25}}
+*[[Robert Lewandowski|Lewandowski]] {{goal|48||66}}
+*[[Lamine Yamal|Yamal]] {{goal|77}}
+|goals2     =
+|stadium    = [[Estadi Olímpic Lluís Companys]], [[Barcelona]]{{refn|group=note|name=Barcelona}}
+|attendance = 49,760<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044851_FR.pdf |title=Full Time Summary Quarter-finals 1st Leg – Barcelona v Borussia Dortmund |work=[[UEFA]] |publisher=Union of European Football Associations |date=9 April 2025|access-date=9 April 2025}}</ref>
+|referee    = [[Espen Eskås]] ([[Norwegian Football Federation|Norway]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044851/
+}}
+{{Football box
+|date       = {{Start date|2025|4|15|df=y}}
+|time       = 21:00
+|team1      = Borussia Dortmund {{fbaicon|GER}}
+|score      = 3–1
+|team2      = {{fbaicon|ESP}} Barcelona
+|goals1     =
+*[[Serhou Guirassy|Guirassy]] {{goal|11|pen.|49||76}}
+|goals2     =
+*[[Ramy Bensebaini|Bensebaini]] {{goal|54|o.g.}}
+|stadium    = [[Westfalenstadion]], [[Dortmund]]
+|attendance = 81,365<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044853_FR.pdf |title=Full Time Summary Quarter-finals 2nd Leg – Borussia Dortmund v Barcelona |work=[[UEFA]] |publisher=Union of European Football Associations |date=15 April 2025|access-date=15 April 2025}}</ref>
+|referee    = [[Maurizio Mariani]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044853/
+}}
+''Barcelona won 5–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|4|8|df=y}}
+|time       = 21:00
+|team1      = [[FC Bayern Munich|Bayern Munich]] {{fbaicon|GER}}
+|score      = 1–2
+|team2      = {{fbaicon|ITA}} [[Inter Milan]]
+|goals1     =
+*[[Thomas Müller|Müller]] {{goal|85}}
+|goals2     =
+*[[Lautaro Martínez|L. Martínez]] {{goal|38}}
+*[[Davide Frattesi|Frattesi]] {{goal|88}}
+|stadium    = [[Allianz Arena]], [[Munich]]
+|attendance = 75,000<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044852_FR.pdf |title=Full Time Summary Quarter-finals 1st Leg – Bayern Munich v Inter Milan |work=[[UEFA]] |publisher=Union of European Football Associations |date=8 April 2025|access-date=8 April 2025}}</ref>
+|referee    = [[Sandro Schärer]] ([[Swiss Football Association|Switzerland]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044852/
+}}
+{{Football box
+|date       = {{Start date|2025|4|16|df=y}}
+|time       = 21:00
+|team1      = Inter Milan {{fbaicon|ITA}}
+|score      = 2–2
+|team2      = {{fbaicon|GER}} Bayern Munich
+|goals1     =
+*[[Lautaro Martínez|L. Martínez]] {{goal|58}}
+*[[Benjamin Pavard|Pavard]] {{goal|61}}
+|goals2     =
+*[[Harry Kane|Kane]] {{goal|52}}
+*[[Eric Dier|Dier]] {{goal|76}}
+|stadium    = [[San Siro]], [[Milan]]
+|attendance = 75,625<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044850_FR.pdf |title=Full Time Summary Quarter-finals 2nd Leg – Inter Milan v Bayern Munich |work=[[UEFA]] |publisher=Union of European Football Associations |date=16 April 2025|access-date=16 April 2025}}</ref>
+|referee    = [[Slavko Vinčić]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044850/
+}}
+''Inter Milan won 4–3 on aggregate.''
+
+==Semi-finals==
+<section begin=SF />
+The draw for the order of the semi-final legs was held on 21 February 2025, 12:00 [[Central European Time|CET]], after the round of 16 and quarter-final draws.<ref name="draw"/><section end=SF />
+
+===Summary===
+<section begin=SF />
+The first legs were played on 29 and 30 April, and the second legs were played on 6 and 7 May 2025.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[Arsenal F.C.|Arsenal]]|ENG|1–3|[[Paris Saint-Germain FC|Paris Saint-Germain]]|FRA|0–1|1–2
+|[[FC Barcelona|Barcelona]]|ESP|6–7|[[Inter Milan]]|ITA|3–3|3–4 (aet)
+}}<section end=SF />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2025|4|29|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Arsenal F.C.|Arsenal]] {{fbaicon|ENG}}
+|score      = 0–1
+|team2      = {{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+|goals1     =
+|goals2     =
+*[[Ousmane Dembélé|Dembélé]] {{goal|4}}
+|stadium    = [[Emirates Stadium]], [[London]]
+|attendance = 59,664<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044857_FR.pdf |title=Full Time Summary Semi-finals 1st Leg – Arsenal v Paris Saint-Germain |work=[[UEFA]] |publisher=Union of European Football Associations |date=29 April 2025|access-date=29 April 2025}}</ref>
+|referee    = [[Slavko Vinčić]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044857/
+}}
+{{Football box
+|date       = {{Start date|2025|5|7|df=y}}
+|time       = 21:00
+|team1      = Paris Saint-Germain {{fbaicon|FRA}}
+|score      = 2–1
+|team2      = {{fbaicon|ENG}} Arsenal
+|goals1     =
+*[[Fabián Ruiz|Fabián]] {{goal|27}}
+*[[Achraf Hakimi|Hakimi]] {{goal|72}}
+|goals2     =
+*[[Bukayo Saka|Saka]] {{goal|76}}
+|stadium    = [[Parc des Princes]], [[Paris]]
+|attendance = 47,511<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044858_FR.pdf |title=Full Time Summary Semi-finals 2nd Leg – Paris Saint-Germain v Arsenal |work=[[UEFA]] |publisher=Union of European Football Associations |date=7 May 2025|access-date=7 May 2025}}</ref>
+|referee    = [[Felix Zwayer]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044858/
+}}
+''Paris Saint-Germain won 3–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|4|30|df=y}}
+|time       = 21:00
+|team1      = [[FC Barcelona|Barcelona]] {{fbaicon|ESP}}
+|score      = 3–3
+|team2      = {{fbaicon|ITA}} [[Inter Milan]]
+|goals1     =
+*[[Lamine Yamal|Yamal]] {{goal|24}}
+*[[Ferran Torres|Torres]] {{goal|38}}
+*[[Yann Sommer|Sommer]] {{goal|65|o.g.}}
+|goals2     =
+*[[Marcus Thuram|Thuram]] {{goal|1}}
+*[[Denzel Dumfries|Dumfries]] {{goal|21||64}}
+|stadium    = [[Estadi Olímpic Lluís Companys]], [[Barcelona]]{{refn|group=note|name=Barcelona}}
+|attendance = 50,314<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044856_FR.pdf |title=Full Time Summary Semi-finals 1st Leg – Barcelona v Inter Milan |work=[[UEFA]] |publisher=Union of European Football Associations |date=30 April 2025|access-date=30 April 2025}}</ref>
+|referee    = [[Clément Turpin]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044856/
+}}
+{{Football box
+|date       = {{Start date|2025|5|6|df=y}}
+|time       = 21:00
+|team1      = Inter Milan {{fbaicon|ITA}}
+|score      = 4–3
+|aet        = yes
+|team2      = {{fbaicon|ESP}} Barcelona
+|goals1     =
+*[[Lautaro Martínez|L. Martínez]] {{goal|21}}
+*[[Hakan Çalhanoğlu|Çalhanoğlu]] {{goal|45+1|pen.}}
+*[[Francesco Acerbi|Acerbi]] {{goal|90+3}}
+*[[Davide Frattesi|Frattesi]] {{goal|99}}
+|goals2     =
+*[[Eric García (footballer, born 2001)|García]] {{goal|54}}
+*[[Dani Olmo|Olmo]] {{goal|60}}
+*[[Raphinha]] {{goal|87}}
+|stadium    = [[San Siro]], [[Milan]]
+|attendance = 75,504<ref>{{cite web |url=https://www.uefa.com/newsfiles/UCL/2025/2044859_FR.pdf |title=Full Time Summary Semi-finals 2nd Leg – Inter Milan v Barcelona |work=[[UEFA]] |publisher=Union of European Football Associations |date=6 May 2025|access-date=6 May 2025}}</ref>
+|referee    = [[Szymon Marciniak]] ([[Polish Football Association|Poland]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2044859/
+}}
+''Inter Milan won 7–6 on aggregate.''
+
+==Final==
+<section begin=F />
+{{main|2025 UEFA Champions League final}}
+
+The final was played on 31 May 2025 at the [[Allianz Arena]] in [[Munich]]. The winner of semi-final 1 was designated as the "home" team for administrative purposes.
+{{:2025 UEFA Champions League final}}<section end=F />
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{reflist}}
+
+==External links==
+*{{Official website|https://www.uefa.com/uefachampionsleague/}}
+
+{{UEFA Champions League phases}}
+{{2024–25 in European football (UEFA)}}
+
+{{DEFAULTSORT:Uefa Champions League Knockout Phase 2024-25}}
+[[Category:2024–25 UEFA Champions League|*3]]
+[[Category:February 2025 sports events in Europe]]
+[[Category:March 2025 sports events in Europe]]
+[[Category:April 2025 sports events in Europe]]
+[[Category:May 2025 sports events in Europe]]
+[[Category:UEFA Champions League knockout phases|2024-25]]

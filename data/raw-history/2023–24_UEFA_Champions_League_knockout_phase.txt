@@ -1,0 +1,699 @@
+{{Short description|Europe premier club football tournament}}
+{{Use dmy dates|date=October 2023}}
+The '''2023–24 UEFA Champions League knockout phase''' began on 13 February with the round of 16 and ended on 1 June 2024 with the [[2024 UEFA Champions League final|final]] at [[Wembley Stadium]] in [[London]], England, to decide the champions of the [[2023–24 UEFA Champions League]].<ref name="schedule">{{cite web |url=https://www.uefa.com/uefachampionsleague/news/027a-1641dbcb4419-56bd0f3d6fd8-1000/ |title=2023/24 UEFA Champions League: Matches, final, key dates |publisher=[[UEFA]] |date=1 November 2022 |access-date=8 November 2023}}</ref> A total of 16 teams competed in the knockout phase.<ref name="regulations">{{cite web|url=https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2023/24-Online |title=Regulations of the UEFA Champions League, 2023/24 Season |publisher=[[UEFA]] |location=[[Nyon]] |year=2024 |access-date=8 November 2023}}</ref>
+
+Times are [[Central European Time|CET]]/[[Central European Summer Time|CEST]],{{refn|group=note|[[Central European Time|CET]] ([[UTC+01:00|UTC+1]]) for dates up to 13 March 2024 (round of 16), and [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]]) for dates thereafter (quarter-finals, semi-finals and final).}} as listed by UEFA (local times, if different, are in parentheses).
+
+==Qualified teams==
+The knockout phase involved the 16 teams which qualified as winners and runners-up of each of the eight groups in the [[2023–24 UEFA Champions League group stage|group stage]].
+<section begin=Qualified teams />
+{| class="wikitable" style="white-space:nowrap"
+|-
+!Group
+!width=210|Winners<br />(seeded in round of 16 draw)
+!width=210|Runners-up<br />(unseeded in round of 16 draw)
+|-
+![[2023–24 UEFA Champions League group stage#Group A|A]]
+|bgcolor=#BBF3BB|{{fbaicon|GER}} [[FC Bayern Munich|Bayern Munich]]
+|bgcolor=#BBF3FF|{{fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]]
+|-
+![[2023–24 UEFA Champions League group stage#Group B|B]]
+|bgcolor=#BBF3BB|{{fbaicon|ENG}} [[Arsenal F.C.|Arsenal]]
+|bgcolor=#BBF3FF|{{fbaicon|NED}} [[PSV Eindhoven]]
+|-
+![[2023–24 UEFA Champions League group stage#Group C|C]]
+|bgcolor=#BBF3BB|{{fbaicon|ESP}} [[Real Madrid CF|Real Madrid]]
+|bgcolor=#BBF3FF|{{fbaicon|ITA}} [[SSC Napoli|Napoli]]
+|-
+![[2023–24 UEFA Champions League group stage#Group D|D]]
+|bgcolor=#BBF3BB|{{fbaicon|ESP}} [[Real Sociedad]]
+|bgcolor=#BBF3FF|{{fbaicon|ITA}} [[Inter Milan]]
+|-
+![[2023–24 UEFA Champions League group stage#Group E|E]]
+|bgcolor=#BBF3BB|{{fbaicon|ESP}} [[Atlético Madrid]]
+|bgcolor=#BBF3FF|{{fbaicon|ITA}} [[SS Lazio|Lazio]]
+|-
+![[2023–24 UEFA Champions League group stage#Group F|F]]
+|bgcolor=#BBF3BB|{{fbaicon|GER}} [[Borussia Dortmund]]
+|bgcolor=#BBF3FF|{{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+|-
+![[2023–24 UEFA Champions League group stage#Group G|G]]
+|bgcolor=#BBF3BB|{{fbaicon|ENG}} [[Manchester City F.C.|Manchester City]]
+|bgcolor=#BBF3FF|{{fbaicon|GER}} [[RB Leipzig]]
+|-
+![[2023–24 UEFA Champions League group stage#Group H|H]]
+|bgcolor=#BBF3BB|{{fbaicon|ESP}} [[FC Barcelona|Barcelona]]
+|bgcolor=#BBF3FF|{{fbaicon|POR}} [[FC Porto|Porto]]
+|}<section end=Qualified teams />
+
+==Format==
+Each tie in the [[Single-elimination tournament|knockout phase]], apart from the final, was played over [[Two-legged tie|two legs]], with each team playing one leg at home. The team that scored more goals on aggregate over the two legs advanced to the next round. If the aggregate score was level, then 30 minutes of [[Overtime (sports)#Association football|extra time]] were played (the [[away goals rule]] was not applied). If the score was still level at the end of extra time, the winners were decided by a [[Penalty shoot-out (association football)|penalty shoot-out]]. In the final, which was played as a single match, if the score was level at the end of normal time, extra time was played, followed by a penalty shoot-out if the score was still level.<ref name="regulations"/>
+<section begin=Format />
+The mechanism of the draws for each round was as follows:
+*In the draw for the round of 16, the eight group winners were seeded, and the eight group runners-up were unseeded. The seeded teams were drawn against the unseeded teams, with the seeded teams hosting the second leg. Teams from the same group or the same association could not be drawn against each other.
+*In the draws for the quarter-finals and semi-finals, there were no seedings, and teams from the same group or the same association could be drawn against each other. As the draws for the quarter-finals and semi-finals were held together before the quarter-finals were played, the identity of the quarter-final winners was not known at the time of the semi-final draw. A draw was also held to determine which semi-final winner was designated as the "home" team for the final (for administrative purposes as it was played at a neutral venue).<section end=Format />
+
+For the quarter-finals and semi-finals, teams from the same city, were not scheduled to play at home on the same day or consecutive days, due to logistics and crowd control.<ref>{{cite web |title=Why Manchester United's UEFA Champions League home leg vs Barcelona has been reversed |url=https://www.manchestereveningnews.co.uk/sport/football/manchester-united-champions-league-draw-15972728 |work=Manchester Evening News |date=15 March 2019 |access-date=15 March 2019}}</ref><ref>{{cite web |date=15 March 2023 |title=Italian Media Detail Scenario If Inter Milan & AC Milan Both Drawn To Play Champions League Quarterfinal Leg At San Siro In Same Week |url=https://www.yardbarker.com/soccer/articles/italian_media_detail_scenario_if_inter_milan_ac_milan_both_drawn_to_play_champions_league_quarterfinal_leg_at_san_siro_in_same_week/s1_17130_38584772 |access-date=17 March 2023 |website=Yardbarker}}</ref> To avoid such scheduling conflict, if the two teams were drawn to play at home for the same leg, the order of legs of the tie involving the team which was not titleholders of Champions League or Europa League (or lower-tier, if both were continental titleholders), or the team with the lower domestic ranking in the qualifying season (if neither team were continental title holder) was reversed from the original draw.<ref>{{cite news |title=Champions League quarter-final and semi-final draws: all you need to know |url=https://www.uefa.com/uefachampionsleague/news/024f-0e9985178426-c4531ff4ec26-1000--champions-league-quarter-final-and-semi-final-draws-all-y/ |website=[[UEFA]] |publisher=Union of European Football Associations  |date=13 March 2019 |access-date=16 March 2019}}</ref><ref name="QF SF draw"/>
+
+==Schedule==
+The schedule was as follows (all draws were held at the UEFA headquarters in [[Nyon]], Switzerland).<ref name="schedule"/>
+
+{| class="wikitable" style="text-align:center"
+|-
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|Round of 16
+|18 December 2023, 12:00
+|13–14 & 20–21 February 2024
+|5–6 & 12–13 March 2024
+|-
+|Quarter-finals
+|rowspan="3"|15 March 2024, 12:00
+|9–10 April 2024
+|16–17 April 2024
+|-
+|Semi-finals
+|30 April – 1 May 2024
+|7–8 May 2024
+|-
+|Final
+|colspan="2"|1 June 2024 at [[Wembley Stadium]], [[London]]
+|}
+
+==Bracket==
+<section begin=Bracket />{{16TeamBracket-Info
+<!--Bracket settings-->
+|paramstyle=numbered
+|legs=2
+|RD4-legs=1
+|agg-width=40
+|score-width=20
+|aggregate=y
+|nowrap=y
+<!--Headings-->
+|RD1=[[#Round of 16|Round of 16]]
+|RD2=[[#Quarter-finals|Quarter-finals]]
+|RD3=[[#Semi-finals|Semi-finals]]
+|RD4=[[#Final|Final]]
+<!--Round of 16-->
+||{{fbaicon|ITA}} [[Inter Milan]]|1|1|'''2 (2)'''|{{fbaicon|ESP}} '''[[Atlético Madrid]]''' {{pso}}|0|2|'''2 (3)'''
+||{{fbaicon|NED}} [[PSV Eindhoven]]|1|0|'''1'''|{{fbaicon|GER}} '''[[Borussia Dortmund]]'''|1|2|'''3'''
+||{{fbaicon|FRA}} '''[[Paris Saint-Germain FC|Paris Saint-Germain]]'''|2|2|'''4'''|{{fbaicon|ESP}} [[Real Sociedad]]|0|1|'''1'''
+||{{fbaicon|ITA}} [[SSC Napoli|Napoli]]|1|1|'''2'''|{{fbaicon|ESP}} '''[[FC Barcelona|Barcelona]]'''|1|3|'''4'''
+||{{fbaicon|POR}} [[FC Porto|Porto]]|1|0|'''1 (2)'''|{{fbaicon|ENG}} '''[[Arsenal F.C.|Arsenal]]''' {{pso}}|0|1|'''1 (4)'''
+||{{fbaicon|ITA}} [[SS Lazio|Lazio]]|1|0|'''1'''|{{fbaicon|GER}} '''[[FC Bayern Munich|Bayern Munich]]'''|0|3|'''3'''
+||{{fbaicon|GER}} [[RB Leipzig]]|0|1|'''1'''|{{fbaicon|ESP}} '''[[Real Madrid CF|Real Madrid]]'''|1|1|'''2'''
+||{{fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]]|1|1|'''2'''|{{fbaicon|ENG}} '''[[Manchester City F.C.|Manchester City]]'''|3|3|'''6'''
+<!--Quarter-finals-->
+||{{fbaicon|ESP}} [[Atlético Madrid]]|2|2|'''4'''|{{fbaicon|GER}} '''[[Borussia Dortmund]]'''|1|4|'''5'''
+||{{fbaicon|FRA}} '''[[Paris Saint-Germain FC|Paris Saint-Germain]]'''|2|4|'''6'''|{{fbaicon|ESP}} [[FC Barcelona|Barcelona]]|3|1|'''4'''
+||{{fbaicon|ENG}} [[Arsenal F.C.|Arsenal]]|2|0|'''2'''|{{fbaicon|GER}} '''[[FC Bayern Munich|Bayern Munich]]'''|2|1|'''3'''
+||{{fbaicon|ESP}} '''[[Real Madrid CF|Real Madrid]]''' {{pso}}|3|1|'''4 (4)'''|{{fbaicon|ENG}} [[Manchester City F.C.|Manchester City]]|3|1|'''4 (3)'''
+<!--Semi-finals-->
+||{{fbaicon|GER}} '''[[Borussia Dortmund]]'''|1|1|'''2'''|{{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]|0|0|'''0'''
+||{{fbaicon|GER}} [[FC Bayern Munich|Bayern Munich]]|2|1|'''3'''|{{fbaicon|ESP}} '''[[Real Madrid CF|Real Madrid]]'''|2|2|'''4'''
+<!--Final-->
+|1 June – [[Wembley Stadium|London]]|{{fbaicon|GER}} [[Borussia Dortmund]]|'''0'''|{{fbaicon|ESP}} '''[[Real Madrid CF|Real Madrid]]'''|'''2'''
+}}<section end=Bracket />
+
+==Round of 16==
+<section begin=R16 />
+The draw for the round of 16 was held on 18 December 2023, 12:00 [[Central European Time|CET]].<ref name="R16 draw">{{cite news |date=18 December 2023 |title=Champions League round of 16 draw: Napoli vs Barcelona, Inter vs Atlético de Madrid, Lepzig<!--sic--> vs Real Madrid |url=https://www.uefa.com/uefachampionsleague/news/0288-19b91c975152-b2d5c7146274-1000--champions-league-round-of-16-draw-napoli-vs-barcelona-inte/ |access-date=18 March 2024 |website=[[UEFA]] |publisher=Union of European Football Associations}}</ref><section end=R16 />
+
+===Summary===
+<section begin=R16 />
+The first legs were played on 13, 14, 20 and 21 February, and the second legs were played on 5, 6, 12 and 13 March 2024.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[FC Porto|Porto]]|POR|1–1 (2–4 p)|[[Arsenal F.C.|Arsenal]]|ENG|1–0|0–1 (aet)
+|[[SSC Napoli|Napoli]]|ITA|2–4|[[FC Barcelona|Barcelona]]|ESP|1–1|1–3
+|[[Paris Saint-Germain FC|Paris Saint-Germain]]|FRA|4–1|[[Real Sociedad]]|ESP|2–0|2–1
+|[[Inter Milan]]|ITA|2–2 (2–3 p)|[[Atlético Madrid]]|ESP|1–0|1–2 (aet)
+|[[PSV Eindhoven]]|NED|1–3|[[Borussia Dortmund]]|GER|1–1|0–2
+|[[SS Lazio|Lazio]]|ITA|1–3|[[FC Bayern Munich|Bayern Munich]]|GER|1–0|0–3
+|[[F.C. Copenhagen|Copenhagen]]|DEN|2–6|[[Manchester City F.C.|Manchester City]]|ENG|1–3|1–3
+|[[RB Leipzig]]|GER|1–2|[[Real Madrid CF|Real Madrid]]|ESP|0–1|1–1
+}}<section end=R16 />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2024|2|21|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[FC Porto|Porto]] {{fbaicon|POR}}
+|score      = 1–0
+|team2      = {{fbaicon|ENG}} [[Arsenal F.C.|Arsenal]]
+|goals1     =
+*[[Galeno]] {{goal|90+4}}
+|goals2     =
+|stadium    = [[Estádio do Dragão]], [[Porto]]
+|attendance = 49,111<ref>{{UEFA match attendance|2039920|Porto vs. Arsenal|date=21 February 2024|access-date=21 February 2024}}</ref>
+|referee    = [[Serdar Gözübüyük]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039920/
+}}
+{{Football box
+|date       = {{Start date|2024|3|12|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = Arsenal {{fbaicon|ENG}}
+|score      = 1–0
+|aet        = yes
+|team2      = {{fbaicon|POR}} Porto
+|goals1     =
+*[[Leandro Trossard|Trossard]] {{goal|41}}
+|goals2     =
+|stadium    = [[Emirates Stadium]], [[London]]
+|attendance = 60,257<ref>{{UEFA match attendance|2039926|Arsenal vs. Porto|date=12 March 2024|access-date=12 March 2024}}</ref>
+|referee    = [[Clément Turpin]] ([[French Football Federation|France]])
+|penalties1 =
+*[[Martin Ødegaard|Ødegaard]] {{pengoal}}
+*[[Kai Havertz|Havertz]] {{pengoal}}
+*[[Bukayo Saka|Saka]] {{pengoal}}
+*[[Declan Rice|Rice]] {{pengoal}}
+|penaltyscore = 4–2
+|penalties2 =
+*{{pengoal}} [[Pepê (footballer, born 1997)|Pepê]]
+*{{penmiss}} [[Wendell (footballer, born 1993)|Wendell]]
+*{{pengoal}} [[Marko Grujić|Grujić]]
+*{{penmiss}} [[Galeno]]
+|report     = https://www.uefa.com/uefachampionsleague/match/2039926/
+}}
+''1–1 on aggregate; Arsenal won 4–2 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2024|2|21|df=y}}
+|time       = 21:00
+|team1      = [[SSC Napoli|Napoli]] {{fbaicon|ITA}}
+|score      = 1–1
+|team2      = {{fbaicon|ESP}} [[FC Barcelona|Barcelona]]
+|goals1     =
+*[[Victor Osimhen|Osimhen]] {{goal|75}}
+|goals2     =
+*[[Robert Lewandowski|Lewandowski]] {{goal|60}}
+|stadium    = [[Stadio Diego Armando Maradona]], [[Naples]]
+|attendance = 49,529<ref>{{UEFA match attendance|2039921|Napoli vs. Barcelona|date=21 February 2024|access-date=21 February 2024}}</ref>
+|referee    = [[Felix Zwayer]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039921/
+}}
+{{Football box
+|date       = {{Start date|2024|3|12|df=y}}
+|time       = 21:00
+|team1      = Barcelona {{fbaicon|ESP}}
+|score      = 3–1
+|team2      = {{fbaicon|ITA}} Napoli
+|goals1     =
+*[[Fermín López|López]] {{goal|15}}
+*[[João Cancelo|Cancelo]] {{goal|17}}
+*[[Robert Lewandowski|Lewandowski]] {{goal|83}}
+|goals2     =
+*[[Amir Rrahmani|Rrahmani]] {{goal|30}}
+|stadium    = [[Estadi Olímpic Lluís Companys]], [[Barcelona]]{{refn|group=note|name=Barcelona|Barcelona played their home matches at the Estadi Olímpic Lluís Companys, in Barcelona, instead of their regular stadium, [[Camp Nou]], in Barcelona, which was being renovated.<ref>{{cite news |title=Agreement on the transformation of Espai Barça and work on new Camp Nou to begin in June |url=https://www.fcbarcelona.com/en/club/news/2594099/agreement-on-the-transformation-of-espai-barca-and-work-on-new-camp-nou-to-begin-in-june |publisher=FC Barcelona |date=28 April 2022 |access-date=28 April 2022}}</ref>}}
+|attendance = 50,301<ref>{{UEFA match attendance|2039927|Barcelona vs. Napoli|date=12 March 2024|access-date=12 March 2024}}</ref>
+|referee    = [[Danny Makkelie]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039927/
+}}
+''Barcelona won 4–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|2|14|df=y}}
+|time       = 21:00
+|team1      = [[Paris Saint-Germain FC|Paris Saint-Germain]] {{fbaicon|FRA}}
+|score      = 2–0
+|team2      = {{fbaicon|ESP}} [[Real Sociedad]]
+|goals1     =
+*[[Kylian Mbappé|K. Mbappé]] {{goal|58}}
+*[[Bradley Barcola|Barcola]] {{goal|70}}
+|goals2     =
+|stadium    = [[Parc des Princes]], [[Paris]]
+|attendance = 46,435<ref>{{UEFA match attendance|2039917|Paris Saint-Germain vs. Real Sociedad|date=14 February 2024|access-date=14 February 2024}}</ref>
+|referee    = [[Marco Guida]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039917/
+}}
+{{Football box
+|date       = {{Start date|2024|3|5|df=y}}
+|time       = 21:00
+|team1      = Real Sociedad {{fbaicon|ESP}}
+|score      = 1–2
+|team2      = {{fbaicon|FRA}} Paris Saint-Germain
+|goals1     =
+*[[Mikel Merino|Merino]] {{goal|89}}
+|goals2     =
+*[[Kylian Mbappé|Mbappé]] {{goal|15||56}}
+|stadium    = [[Anoeta Stadium|Anoeta]], [[San Sebastián]]
+|attendance = 39,336<ref>{{UEFA match attendance|2039923|Real Sociedad vs. Paris Saint-Germain|date=5 March 2024|access-date=5 March 2024}}</ref>
+|referee    = [[Michael Oliver (referee)|Michael Oliver]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039923/
+}}
+''Paris Saint-Germain won 4–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|2|20|df=y}}
+|time       = 21:00
+|team1      = [[Inter Milan]] {{fbaicon|ITA}}
+|score      = 1–0
+|team2      = {{fbaicon|ESP}} [[Atlético Madrid]]
+|goals1     =
+*[[Marko Arnautović|Arnautović]] {{goal|79}}
+|goals2     =
+|stadium    = [[San Siro]], [[Milan]]
+|attendance = 73,709<ref>{{UEFA match attendance|2039918|Inter Milan vs. Atlético Madrid|date=20 February 2024|access-date=20 February 2024}}</ref>
+|referee    = [[István Kovács (referee)|István Kovács]] ([[Romanian Football Federation|Romania]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039918/
+}}
+{{Football box
+|date       = {{Start date|2024|3|13|df=y}}
+|time       = 21:00
+|team1      = Atlético Madrid {{fbaicon|ESP}}
+|score      = 2–1
+|aet        = yes
+|team2      = {{fbaicon|ITA}} Inter Milan
+|goals1     =
+*[[Antoine Griezmann|Griezmann]] {{goal|35}}
+*[[Memphis Depay|Depay]] {{goal|87}}
+|goals2     =
+*[[Federico Dimarco|Dimarco]] {{goal|33}}
+|stadium    = [[Metropolitano Stadium]], [[Madrid]]
+|attendance = 69,196<ref>{{UEFA match attendance|2039928|Atlético Madrid vs. Inter Milan|date=13 March 2024|access-date=13 March 2024}}</ref>
+|referee    = [[Szymon Marciniak]] ([[Polish Football Association|Poland]])
+|penalties1 =
+*[[Memphis Depay|Depay]] {{pengoal}}
+*[[Saúl (footballer, born 1994)|Saúl]] {{penmiss}}
+*[[Rodrigo Riquelme (footballer, born 2000)|Riquelme]] {{pengoal}}
+*[[Ángel Correa|Correa]] {{pengoal}}
+|penaltyscore = 3–2
+|penalties2 =
+*{{pengoal}} [[Hakan Çalhanoğlu|Çalhanoğlu]]
+*{{penmiss}} [[Alexis Sánchez|Sánchez]]
+*{{penmiss}} [[Davy Klaassen|Klaassen]]
+*{{pengoal}} [[Francesco Acerbi|Acerbi]]
+*{{penmiss}} [[Lautaro Martínez|Martínez]]
+|report     = https://www.uefa.com/uefachampionsleague/match/2039928/
+}}
+''2–2 on aggregate; Atlético Madrid won 3–2 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2024|2|20|df=y}}
+|time       = 21:00
+|team1      = [[PSV Eindhoven]] {{fbaicon|NED}}
+|score      = 1–1
+|team2      = {{fbaicon|GER}} [[Borussia Dortmund]]
+|goals1     =
+*[[Luuk de Jong|De Jong]] {{goal|56|pen.}}
+|goals2     =
+*[[Donyell Malen|Malen]] {{goal|24}}
+|stadium    = [[Philips Stadion]], [[Eindhoven]]
+|attendance = 34,950<ref>{{UEFA match attendance|2039919|PSV Eindhoven vs. Borussia Dortmund|date=20 February 2024|access-date=20 February 2024}}</ref>
+|referee    = [[Srđan Jovanović (referee)|Srđan Jovanović]] ([[Football Association of Serbia|Serbia]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039919/
+}}
+{{Football box
+|date       = {{Start date|2024|3|13|df=y}}
+|time       = 21:00
+|team1      = Borussia Dortmund {{fbaicon|GER}}
+|score      = 2–0
+|team2      = {{fbaicon|NED}} PSV Eindhoven
+|goals1     =
+*[[Jadon Sancho|Sancho]] {{goal|3}}
+*[[Marco Reus|Reus]] {{goal|90+5}}
+|goals2     =
+|stadium    = [[Westfalenstadion]], [[Dortmund]]
+|attendance = 81,365<ref>{{UEFA match attendance|2039929|Borussia Dortmund vs. PSV Eindhoven|date=13 March 2024|access-date=13 March 2024}}</ref>
+|referee    = [[Daniele Orsato]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039929/
+}}
+''Borussia Dortmund won 3–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|2|14|df=y}}
+|time       = 21:00
+|team1      = [[SS Lazio|Lazio]] {{fbaicon|ITA}}
+|score      = 1–0
+|team2      = {{fbaicon|GER}} [[FC Bayern Munich|Bayern Munich]]
+|goals1     =
+*[[Ciro Immobile|Immobile]] {{goal|69|pen.}}
+|goals2     =
+|stadium    = [[Stadio Olimpico]], [[Rome]]
+|attendance = 57,470<ref>{{UEFA match attendance|2039916|Lazio vs. Bayern Munich|date=14 February 2024|access-date=14 February 2024}}</ref>
+|referee    = [[François Letexier]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039916/
+}}
+{{Football box
+|date       = {{Start date|2024|3|5|df=y}}
+|time       = 21:00
+|team1      = Bayern Munich {{fbaicon|GER}}
+|score      = 3–0
+|team2      = {{fbaicon|ITA}} Lazio
+|goals1     =
+*[[Harry Kane|Kane]] {{goal|38||66}}
+*[[Thomas Müller|Müller]] {{goal|45+2}}
+|goals2     =
+|stadium    = [[Allianz Arena]], [[Munich]]
+|attendance = 75,000<ref>{{UEFA match attendance|2039922|Bayern Munich vs. Lazio|date=5 March 2024|access-date=5 March 2024}}</ref>
+|referee    = [[Slavko Vinčić]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039922/
+}}
+''Bayern Munich won 3–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|2|13|df=y}}
+|time       = 21:00
+|team1      = [[F.C. Copenhagen|Copenhagen]] {{fbaicon|DEN}}
+|score      = 1–3
+|team2      = {{fbaicon|ENG}} [[Manchester City F.C.|Manchester City]]
+|goals1     =
+*[[Magnus Mattsson|Mattsson]] {{goal|34}}
+|goals2     =
+*[[Kevin De Bruyne|De Bruyne]] {{goal|10}}
+*[[Bernardo Silva|Silva]] {{goal|45+1}}
+*[[Phil Foden|Foden]] {{goal|90+2}}
+|stadium    = [[Parken Stadium]], [[Copenhagen]]
+|attendance = 35,853<ref>{{UEFA match attendance|2039915|Copenhagen vs. Manchester City|date=13 February 2024|access-date=13 February 2024}}</ref>
+|referee    = [[José María Sánchez Martínez]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039915/
+}}
+{{Football box
+|date       = {{Start date|2024|3|6|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = Manchester City {{fbaicon|ENG}}
+|score      = 3–1
+|team2      = {{fbaicon|DEN}} Copenhagen
+|goals1     =
+*[[Manuel Akanji|Akanji]] {{goal|5}}
+*[[Julián Alvarez|Alvarez]] {{goal|9}}
+*[[Erling Haaland|Haaland]] {{goal|45+3}}
+|goals2     =
+*[[Mohamed Elyounoussi|Elyounoussi]] {{goal|29}}
+|stadium    = [[City of Manchester Stadium]], [[Manchester]]
+|attendance = 51,531<ref>{{UEFA match attendance|2039925|Manchester City vs. Copenhagen|date=6 March 2024|access-date=6 March 2024}}</ref>
+|referee    = [[Espen Eskås]] ([[Football Association of Norway|Norway]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039925/
+}}
+''Manchester City won 6–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|2|13|df=y}}
+|time       = 21:00
+|team1      = [[RB Leipzig]] {{fbaicon|GER}}
+|score      = 0–1
+|team2      = {{fbaicon|ESP}} [[Real Madrid CF|Real Madrid]]
+|goals1     =
+|goals2     =
+*[[Brahim Díaz|Brahim]] {{goal|48}}
+|stadium    = [[Red Bull Arena (Leipzig)|Red Bull Arena]], [[Leipzig]]
+|attendance = 45,028<ref>{{UEFA match attendance|2039914|RB Leipzig vs. Real Madrid|date=13 February 2024|access-date=13 February 2024}}</ref>
+|referee    = [[Irfan Peljto]] ([[Football Association of Bosnia and Herzegovina|Bosnia and Herzegovina]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039914/
+}}
+{{Football box
+|date       = {{Start date|2024|3|6|df=y}}
+|time       = 21:00
+|team1      = Real Madrid {{fbaicon|ESP}}
+|score      = 1–1
+|team2      = {{fbaicon|GER}} RB Leipzig
+|goals1     =
+*[[Vinícius Júnior|Vinícius]] {{goal|65}}
+|goals2     =
+*[[Willi Orbán|Orbán]] {{goal|68}}
+|stadium    = [[Santiago Bernabéu Stadium|Santiago Bernabéu]], [[Madrid]]
+|attendance = 76,126<ref>{{UEFA match attendance|2039924|Real Madrid vs. RB Leipzig|date=6 March 2024|access-date=6 March 2024}}</ref>
+|referee    = [[Davide Massa]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039924/
+}}
+''Real Madrid won 2–1 on aggregate.''
+
+==Quarter-finals==
+<section begin=QF />
+The draw for the quarter-finals was held on 15 March 2024, 12:00 [[Central European Time|CET]].<ref name="QF SF draw">{{cite news |date=15 March 2024 |title=Champions League quarter-final draw: Real Madrid vs Man City, Paris vs Barcelona |url=https://www.uefa.com/uefachampionsleague/news/028b-1a6a23265d8b-103c8d8e89c6-1000--champions-league-quarter-final-draw-real-madrid-vs-man-cit/ |access-date=15 March 2024 |website=[[UEFA]]}}</ref><section end=QF />
+
+===Summary===
+<section begin=QF />
+The first legs were played on 9 and 10 April, and the second legs were played on 16 and 17 April 2024.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[Arsenal F.C.|Arsenal]]|ENG|2–3|[[FC Bayern Munich|Bayern Munich]]|GER|2–2|0–1
+|[[Atlético Madrid]]|ESP|4–5|[[Borussia Dortmund]]|GER|2–1|2–4
+|[[Real Madrid CF|Real Madrid]]|ESP|4–4 (4–3 p)|[[Manchester City F.C.|Manchester City]]|ENG|3–3|1–1 (aet)
+|[[Paris Saint-Germain FC|Paris Saint-Germain]]|FRA|6–4|[[FC Barcelona|Barcelona]]|ESP|2–3|4–1
+}}<section end=QF />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2024|4|9|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Arsenal F.C.|Arsenal]] {{fbaicon|ENG}}
+|score      = 2–2
+|team2      = {{fbaicon|GER}} [[FC Bayern Munich|Bayern Munich]]
+|goals1     =
+*[[Bukayo Saka|Saka]] {{goal|12}}
+*[[Leandro Trossard|Trossard]] {{goal|76}}
+|goals2     =
+*[[Serge Gnabry|Gnabry]] {{goal|18}}
+*[[Harry Kane|Kane]] {{goal|32|pen.}}
+|stadium    = [[Emirates Stadium]], [[London]]
+|attendance = 60,221<ref>{{UEFA match attendance|2040492|Arsenal vs. Bayern Munich|date=9 April 2024|access-date=9 April 2024}}</ref>
+|referee    = [[Glenn Nyberg]] ([[Swedish Football Association|Sweden]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2040492/
+}}
+{{Football box
+|date       = {{Start date|2024|4|17|df=y}}
+|time       = 21:00
+|team1      = Bayern Munich {{fbaicon|GER}}
+|score      = 1–0
+|team2      = {{fbaicon|ENG}} Arsenal
+|goals1     =
+*[[Joshua Kimmich|Kimmich]] {{goal|63}}
+|goals2     =
+|stadium    = [[Allianz Arena]], [[Munich]]
+|attendance = 75,000<ref>{{UEFA match attendance|2040498|Bayern Munich vs. Arsenal|date=17 April 2024|access-date=17 April 2024}}</ref>
+|referee    = [[Danny Makkelie]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2040498/
+}}
+''Bayern Munich won 3–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|4|10|df=y}}
+|time       = 21:00
+|team1      = [[Atlético Madrid]] {{fbaicon|ESP}}
+|score      = 2–1
+|team2      = {{fbaicon|GER}} [[Borussia Dortmund]]
+|goals1     =
+*[[Rodrigo De Paul|De Paul]] {{goal|4}}
+*[[Samuel Lino|Lino]] {{goal|32}}
+|goals2     =
+*[[Sébastien Haller|Haller]] {{goal|81}}
+|stadium    = [[Metropolitano Stadium]], [[Madrid]]
+|attendance = 68,641<ref>{{UEFA match attendance|2040493|Atlético Madrid vs. Borussia Dortmund|date=10 April 2024|access-date=10 April 2024}}</ref>
+|referee    = [[Marco Guida]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2040493/
+}}
+{{Football box
+|date       = {{Start date|2024|4|16|df=y}}
+|time       = 21:00
+|team1      = Borussia Dortmund {{fbaicon|GER}}
+|score      = 4–2
+|team2      = {{fbaicon|ESP}} Atlético Madrid
+|goals1     =
+*[[Julian Brandt|Brandt]] {{goal|34}}
+*[[Ian Maatsen|Maatsen]] {{goal|39}}
+*[[Niclas Füllkrug|Füllkrug]] {{goal|71}}
+*[[Marcel Sabitzer|Sabitzer]] {{goal|74}}
+|goals2     =
+*[[Mats Hummels|Hummels]] {{goal|49|o.g.}}
+*[[Ángel Correa|Correa]] {{goal|64}}
+|stadium    = [[Westfalenstadion]], [[Dortmund]]
+|attendance = 81,365<ref>{{UEFA match attendance|2040499|Borussia Dortmund vs. Atlético Madrid|date=16 April 2024|access-date=16 April 2024}}</ref>
+|referee    = [[Slavko Vinčić]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2040499/
+}}
+''Borussia Dortmund won 5–4 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|4|9|df=y}}
+|time       = 21:00
+|team1      = [[Real Madrid CF|Real Madrid]] {{fbaicon|ESP}}
+|score      = 3–3
+|team2      = {{fbaicon|ENG}} [[Manchester City F.C.|Manchester City]]
+|goals1     =
+*[[Rúben Dias|Dias]] {{goal|12|o.g.}}
+*[[Rodrygo]] {{goal|14}}
+*[[Federico Valverde|Valverde]] {{goal|79}}
+|goals2     =
+*[[Bernardo Silva|Silva]] {{goal|2}}
+*[[Phil Foden|Foden]] {{goal|66}}
+*[[Joško Gvardiol|Gvardiol]] {{goal|71}}
+|stadium    = [[Santiago Bernabéu Stadium|Santiago Bernabéu]], [[Madrid]]
+|attendance = 76,680<ref>{{UEFA match attendance|2040494|Real Madrid vs. Manchester City|date=9 April 2024|access-date=9 April 2024}}</ref>
+|referee    = [[François Letexier]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2040494/
+}}
+{{Football box
+|date       = {{Start date|2024|4|17|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = Manchester City {{fbaicon|ENG}}
+|score      = 1–1
+|aet        = yes
+|team2      = {{fbaicon|ESP}} Real Madrid
+|goals1     =
+*[[Kevin De Bruyne|De Bruyne]] {{goal|76}}
+|goals2     =
+*[[Rodrygo]] {{goal|12}}
+|stadium    = [[City of Manchester Stadium]], [[Manchester]]
+|attendance = 52,306<ref>{{UEFA match attendance|2040496|Manchester City vs. Real Madrid|date=17 April 2024|access-date=17 April 2024}}</ref>
+|referee    = [[Daniele Orsato]] ([[Italian Football Federation|Italy]])
+|penalties1 =
+*[[Julián Alvarez|Alvarez]] {{pengoal}}
+*[[Bernardo Silva|Silva]] {{penmiss}}
+*[[Mateo Kovačić|Kovačić]] {{penmiss}}
+*[[Phil Foden|Foden]] {{pengoal}}
+*[[Ederson (footballer, born 1993)|Ederson]] {{pengoal}}
+|penaltyscore = 3–4
+|penalties2 =
+*{{penmiss}} [[Luka Modrić|Modrić]]
+*{{pengoal}} [[Jude Bellingham|Bellingham]]
+*{{pengoal}} [[Lucas Vázquez|Vázquez]]
+*{{pengoal}} [[Nacho (footballer, born 1990)|Nacho]]
+*{{pengoal}} [[Antonio Rüdiger|Rüdiger]]
+|report     = https://www.uefa.com/uefachampionsleague/match/2040496/
+}}
+''4–4 on aggregate; Real Madrid won 4–3 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2024|4|10|df=y}}
+|time       = 21:00
+|team1      = [[Paris Saint-Germain FC|Paris Saint-Germain]] {{fbaicon|FRA}}
+|score      = 2–3
+|team2      = {{fbaicon|ESP}} [[FC Barcelona|Barcelona]]
+|goals1     =
+*[[Ousmane Dembélé|Dembélé]] {{goal|48}}
+*[[Vitinha (footballer, born February 2000)|Vitinha]] {{goal|51}}
+|goals2     =
+*[[Raphinha]] {{goal|37||62}}
+*[[Andreas Christensen|Christensen]] {{goal|77}}
+|stadium    = [[Parc des Princes]], [[Paris]]
+|attendance = 47,470<ref>{{UEFA match attendance|2040495|Paris Saint-Germain vs. Barcelona|date=10 April 2024|access-date=10 April 2024}}</ref>
+|referee    = [[Anthony Taylor (referee)|Anthony Taylor]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2040495/
+}}
+{{Football box
+|date       = {{Start date|2024|4|16|df=y}}
+|time       = 21:00
+|team1      = Barcelona {{fbaicon|ESP}}
+|score      = 1–4
+|team2      = {{fbaicon|FRA}} Paris Saint-Germain
+|goals1     =
+*[[Raphinha]] {{goal|12}}
+|goals2     =
+*[[Ousmane Dembélé|Dembélé]] {{goal|40}}
+*[[Vitinha (footballer, born February 2000)|Vitinha]] {{goal|54}}
+*[[Kylian Mbappé|Mbappé]] {{goal|61|pen.|89}}
+|stadium    = [[Estadi Olímpic Lluís Companys]], [[Barcelona]]{{refn|group=note|name=Barcelona}}
+|attendance = 50,309<ref>{{UEFA match attendance|2040497|Barcelona vs. Paris Saint-Germain|date=16 April 2024|access-date=16 April 2024}}</ref>
+|referee    = [[István Kovács (referee)|István Kovács]] ([[Romanian Football Federation|Romania]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2040497/
+}}
+''Paris Saint-Germain won 6–4 on aggregate.''
+
+==Semi-finals==
+<section begin=SF />
+The draw for the semi-finals was held on 15 March 2024, 12:00 [[Central European Time|CET]], after the quarter-final draw.<ref name="QF SF draw"/><section end=SF />
+
+===Summary===
+<section begin=SF />
+The first legs were played on 30 April and 1 May, and the second legs were played on 7 and 8 May 2024.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[Borussia Dortmund]]|GER|2–0|[[Paris Saint-Germain FC|Paris Saint-Germain]]|FRA|1–0|1–0
+|[[FC Bayern Munich|Bayern Munich]]|GER|3–4|[[Real Madrid CF|Real Madrid]]|ESP|2–2|1–2
+}}<section end=SF />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2024|5|1|df=y}}
+|time       = 21:00
+|team1      = [[Borussia Dortmund]] {{fbaicon|GER}}
+|score      = 1–0
+|team2      = {{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+|goals1     =
+*[[Niclas Füllkrug|Füllkrug]] {{goal|36}}
+|goals2     =
+|stadium    = [[Westfalenstadion]], [[Dortmund]]
+|attendance = 81,365<ref>{{UEFA match attendance|2040501|Borussia Dortmund vs. Paris Saint-Germain|date=1 May 2024|access-date=1 May 2024}}</ref>
+|referee    = [[Anthony Taylor (referee)|Anthony Taylor]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2040501/
+}}
+{{Football box
+|date       = {{Start date|2024|5|7|df=y}}
+|time       = 21:00
+|team1      = Paris Saint-Germain {{fbaicon|FRA}}
+|score      = 0–1
+|team2      = {{fbaicon|GER}} Borussia Dortmund
+|goals1     =
+|goals2     =
+*[[Mats Hummels|Hummels]] {{goal|50}}
+|stadium    = [[Parc des Princes]], [[Paris]]
+|attendance = 46,435<ref>{{UEFA match attendance|2040502|Paris Saint-Germain vs. Borussia Dortmund|date=7 May 2024|access-date=7 May 2024}}</ref>
+|referee    = [[Daniele Orsato]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2040502/
+}}
+''Borussia Dortmund won 2–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|4|30|df=y}}
+|time       = 21:00
+|team1      = [[FC Bayern Munich|Bayern Munich]] {{fbaicon|GER}}
+|score      = 2–2
+|team2      = {{fbaicon|ESP}} [[Real Madrid CF|Real Madrid]]
+|goals1     =
+*[[Leroy Sané|Sané]] {{goal|53}}
+*[[Harry Kane|Kane]] {{goal|57|pen.}}
+|goals2     =
+*[[Vinícius Júnior|Vinícius]] {{goal|24||83|pen.}}
+|stadium    = [[Allianz Arena]], [[Munich]]
+|attendance = 75,000<ref>{{UEFA match attendance|2040500|Bayern Munich vs. Real Madrid|date=30 April 2024|access-date=30 April 2024}}</ref>
+|referee    = [[Clément Turpin]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2040500/
+}}
+{{Football box
+|date       = {{Start date|2024|5|8|df=y}}
+|time       = 21:00
+|team1      = Real Madrid {{fbaicon|ESP}}
+|score      = 2–1
+|team2      = {{fbaicon|GER}} Bayern Munich
+|goals1     =
+*[[Joselu]] {{goal|88||90+1}}
+|goals2     =
+*[[Alphonso Davies|Davies]] {{goal|68}}
+|stadium    = [[Santiago Bernabéu Stadium|Santiago Bernabéu]], [[Madrid]]
+|attendance = 76,579<ref>{{UEFA match attendance|2040503|Real Madrid vs. Bayern Munich|date=8 May 2024|access-date=8 May 2024}}</ref>
+|referee    = [[Szymon Marciniak]] ([[Polish Football Association|Poland]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2040503/
+}}
+''Real Madrid won 4–3 on aggregate.''
+
+==Final==
+<section begin=F />
+{{main|2024 UEFA Champions League final}}
+
+The final was played on 1 June 2024 at [[Wembley Stadium]] in [[London]]. A draw was held on 15 March 2024, after the quarter-final and semi-final draws, to determine the "home" team for administrative purposes.<ref name="QF SF draw"/>
+{{:2024 UEFA Champions League Final}}<section end=F />
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{reflist}}
+
+==External links==
+*{{Official website|https://www.uefa.com/uefachampionsleague/}}
+
+{{UEFA Champions League phases}}
+{{2023–24 in European football (UEFA)}}
+
+{{DEFAULTSORT:Uefa Champions League Knockout Phase 2023-24}}
+[[Category:2023–24 UEFA Champions League|*3]]
+[[Category:UEFA Champions League knockout phases|2023-24]]
+[[Category:February 2024 sports events in Europe]]
+[[Category:March 2024 sports events in Europe]]
+[[Category:April 2024 sports events in Europe]]
+[[Category:May 2024 sports events in Europe]]

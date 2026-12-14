@@ -1,0 +1,1040 @@
+{{Short description|Phase of the 52nd UEFA Europa League}}
+{{Use dmy dates|date=December 2026}}
+The '''2022–23 UEFA Europa League knockout phase''' began on 16 February with the knockout round play-offs and ended on 31 May 2023 with the [[2023 UEFA Europa League final|final]] at the [[Puskás Aréna]] in [[Budapest]], Hungary, to decide the champions of the [[2022–23 UEFA Europa League]].<ref name="schedule">{{cite news |url=https://www.uefa.com/uefaeuropaleague/news/0271-142f45064923-bb3ec4d78f88-1000--2022-23-uefa-europa-league-matches-draws-final/ |title=2022/23 UEFA Europa League: Matches, draws, final |website=[[UEFA]] |publisher=Union of European Football Associations |date=26 October 2022 |access-date=26 October 2022}}</ref> A total of 24 teams competed in the knockout phase.<ref name="regulations">{{cite web |url=https://documents.uefa.com/r/Regulations-of-the-UEFA-Europa-League-2022/23-Online |title=Regulations of the UEFA Europa League, 2022/23 Season |website=[[UEFA]] |publisher=Union of European Football Associations |location=[[Nyon]] |year=2022 |access-date=26 October 2022}}</ref>
+
+Times are [[Central European Time|CET]]/[[Central European Summer Time|CEST]],{{refn|group=note|[[Central European Time|CET]] ([[UTC+01:00|UTC+1]]) for dates up to 25 March 2023 (round of 16), and [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]]) for dates thereafter (quarter-finals, semi-finals and final).}} as listed by UEFA (local times, if different, are in parentheses).
+
+==Qualified teams==
+The knockout phase involved 24 teams: the 16 teams which qualified as winners and runners-up of each of the eight groups in the [[2022–23 UEFA Europa League group stage|group stage]], and the eight third-placed teams from the [[2022–23 UEFA Champions League group stage|Champions League group stage]].
+
+===Europa League group stage winners and runners-up===
+<section begin=Qualified teams (Europa) />
+{| class="wikitable" style="white-space:nowrap"
+|-
+!Group
+!width=210|Winners<br />(advance to round of 16<br />and seeded in draw)
+!width=210|Runners-up<br />(advance to {{Abbr|KO|knockout round}} play-offs<br />and seeded in draw)
+|-
+![[2022–23 UEFA Europa League group stage#Group A|A]]
+|bgcolor=#BBF3BB|{{fbaicon|ENG}} [[Arsenal F.C.|Arsenal]]
+|bgcolor=#BBF3FF|{{fbaicon|NED}} [[PSV Eindhoven]]
+|-
+![[2022–23 UEFA Europa League group stage#Group B|B]]
+|bgcolor=#BBF3BB|{{fbaicon|TUR}} [[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|bgcolor=#BBF3FF|{{fbaicon|FRA}} [[Stade Rennais FC|Rennes]]
+|-
+![[2022–23 UEFA Europa League group stage#Group C|C]]
+|bgcolor=#BBF3BB|{{fbaicon|ESP}} [[Real Betis]]
+|bgcolor=#BBF3FF|{{fbaicon|ITA}} [[AS Roma|Roma]]
+|-
+![[2022–23 UEFA Europa League group stage#Group D|D]]
+|bgcolor=#BBF3BB|{{fbaicon|BEL}} [[Royale Union Saint-Gilloise|Union Saint-Gilloise]]
+|bgcolor=#BBF3FF|{{fbaicon|GER}} [[1. FC Union Berlin|Union Berlin]]
+|-
+![[2022–23 UEFA Europa League group stage#Group E|E]]
+|bgcolor=#BBF3BB|{{fbaicon|ESP}} [[Real Sociedad]]
+|bgcolor=#BBF3FF|{{fbaicon|ENG}} [[Manchester United F.C.|Manchester United]]
+|-
+![[2022–23 UEFA Europa League group stage#Group F|F]]
+|bgcolor=#BBF3BB|{{fbaicon|NED}} [[Feyenoord]]
+|bgcolor=#BBF3FF|{{fbaicon|DEN}} [[FC Midtjylland|Midtjylland]]
+|-
+![[2022–23 UEFA Europa League group stage#Group G|G]]
+|bgcolor=#BBF3BB|{{fbaicon|GER}} [[SC Freiburg]]
+|bgcolor=#BBF3FF|{{fbaicon|FRA}} [[FC Nantes|Nantes]]
+|-
+![[2022–23 UEFA Europa League group stage#Group H|H]]
+|bgcolor=#BBF3BB|{{fbaicon|HUN}} [[Ferencvárosi TC|Ferencváros]]
+|bgcolor=#BBF3FF|{{fbaicon|FRA}} [[AS Monaco FC|Monaco]]
+|}<section end=Qualified teams (Europa) />
+
+===Champions League group stage third-placed teams===
+<section begin=Qualified teams (champions) />
+{| class="wikitable"
+|-
+!Group
+!width=210|Third-placed teams<br />(advance to {{Abbr|KO|knockout round}} play-offs<br />and unseeded in draw)
+|-
+![[2022–23 UEFA Champions League group stage#Group A|A]]
+|bgcolor=#BBF3FF|{{fbaicon|NED}} [[AFC Ajax|Ajax]]
+|-
+![[2022–23 UEFA Champions League group stage#Group B|B]]
+|bgcolor=#BBF3FF|{{fbaicon|GER}} [[Bayer 04 Leverkusen|Bayer Leverkusen]]
+|-
+![[2022–23 UEFA Champions League group stage#Group C|C]]
+|bgcolor=#BBF3FF|{{fbaicon|ESP}} [[FC Barcelona|Barcelona]]
+|-
+![[2022–23 UEFA Champions League group stage#Group D|D]]
+|bgcolor=#BBF3FF|{{fbaicon|POR}} [[Sporting CP]]
+|-
+![[2022–23 UEFA Champions League group stage#Group E|E]]
+|bgcolor=#BBF3FF|{{fbaicon|AUT}} [[FC Red Bull Salzburg|Red Bull Salzburg]]
+|-
+![[2022–23 UEFA Champions League group stage#Group F|F]]
+|bgcolor=#BBF3FF|{{fbaicon|UKR}} [[FC Shakhtar Donetsk|Shakhtar Donetsk]]
+|-
+![[2022–23 UEFA Champions League group stage#Group G|G]]
+|bgcolor=#BBF3FF|{{fbaicon|ESP}} [[Sevilla FC|Sevilla]]
+|-
+![[2022–23 UEFA Champions League group stage#Group H|H]]
+|bgcolor=#BBF3FF|{{fbaicon|ITA}} [[Juventus FC|Juventus]]
+|}<section end=Qualified teams (champions) />
+
+==Format==
+Each tie in the [[Single-elimination tournament|knockout phase]], apart from the final, was played over [[Two-legged tie|two legs]], with each team playing one leg at home. The team that scored more goals on aggregate over the two legs advanced to the next round. If the aggregate score was level, then 30 minutes of [[Overtime (sports)#Association football|extra time]] were played (the [[away goals rule]] was not applied). If the score was still level at the end of extra time, the winners were decided by a [[Penalty shoot-out (association football)|penalty shoot-out]]. In the final, which was played as a single match, if the score was level at the end of normal time, extra time was played, followed by a penalty shoot-out if the score was still level.<ref name="regulations"/>
+<section begin=Format />
+The mechanism of the draws for each round was as follows:
+*In the draw for the knockout round play-offs, the eight group runners-up were seeded, and the eight Champions League group third-placed teams were unseeded. The seeded teams were drawn against the unseeded teams, with the seeded teams hosting the second leg. Teams from the same association could not be drawn against each other.
+*In the draw for the round of 16, the eight group winners were seeded, and the eight winners of the knockout round play-offs were unseeded. Again, the seeded teams were drawn against the unseeded teams, with the seeded teams hosting the second leg. Teams from the same association could not be drawn against each other.
+*In the draws for the quarter-finals onwards, there were no seedings, and teams from the same association could be drawn against each other. As the draws for the quarter-finals and semi-finals were held together before the quarter-finals were played, the identity of the quarter-final winners was not known at the time of the semi-final draw. A draw was also held to determine which semi-final winner would be designated as the "home" team for the final (for administrative purposes as it was played at a neutral venue).<section end=Format />
+
+In the knockout phase, teams from the same or nearby cities (Roma and Lazio, Fenerbahçe and İstanbul Başakşehir, and Anderlecht and Union Saint-Gilloise, who share the [[Constant Vanden Stock Stadium|same stadium]]), the second team listed played in the [[2022–23 UEFA Europa Conference League|Europa Conference League]] were not scheduled to play at home on the same day, due to logistics and crowd control. To avoid such scheduling conflicts, UEFA had to make adjustments. For the knockout round playoffs and a round of 16, since both teams were in the same pot and must play at home in a given leg, the home match of the team that was not the domestic cup or Europa Conference League winner, or lower domestic ranking (if neither is the domestic cup or Europa Conference League winner; i.e. Lazio and Anderlecht for this season), was moved from Thursday to Wednesday.<ref>{{Cite web |date=28 June 2023 |title=Principles set by the UEFA Club Competitions Committee for the 2022/23 season - City and stadium clashes |url=https://editorial.uefa.com/resources/027f-178bd3fd8351-9d0a126b96f7-1000/principles_city_and_stadium_clashes_2022-23.pdf |access-date=14 January 2025 |website=[[UEFA]]}}</ref><ref>{{Cite web |last=UEFA.com |title=UEFA Europa Conference League round of 16 draw |url=https://www.uefa.com/uefaconferenceleague/draws/2023/2001692/ |access-date=19 March 2024 |website=[[UEFA]] |language=en}}</ref> For the quarter-finals and semi-finals, if the two teams were drawn to play at home for the same leg, the order of legs of the tie involving the team with the lowest priority was reversed from the original draw.<ref>{{Cite web |last=UEFA.com |date=17 March 2023 |title=UEFA Europa Conference League quarter-final, semi-final and final draws: All you need to know |url=https://www.uefa.com/uefaconferenceleague/news/027c-16c1073365b8-dde25cf799a2-1000--uefa-europa-conference-league-quarter-final-semi-final-a/ |access-date=19 March 2024 |website=[[UEFA]] |language=en}}</ref>
+
+==Schedule==
+The schedule was as follows (all draws were held at the UEFA headquarters in [[Nyon]], Switzerland).<ref name="schedule"/>
+
+{| class="wikitable" style="text-align:center"
+|-
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|Knockout round play-offs
+|7 November 2022, 13:00
+|16 February 2023
+|23 February 2023
+|-
+|Round of 16
+|24 February 2023, 12:00
+|9 March 2023
+|16 March 2023
+|-
+|Quarter-finals
+|rowspan="3"|17 March 2023, 13:00
+|13 April 2023
+|20 April 2023
+|-
+|Semi-finals
+|11 May 2023
+|18 May 2023
+|-
+|Final
+|colspan="2"|31 May 2023 at [[Puskás Aréna]], [[Budapest]]
+|}
+
+==Bracket==
+<section begin=Bracket />{{24TeamBracket-Info
+<!--Bracket settings-->
+|paramstyle=numbered
+|above=y
+|legs=2
+|RD5-legs=1
+|agg-width=40
+|score-width=20
+|aggregate=y
+|nowrap=y
+<!--Headings-->
+|RD1=[[#Knockout round play-offs|Knockout round play-offs]]
+|RD2=[[#Round of 16|Round of 16]]
+|RD3=[[#Quarter-finals|Quarter-finals]]
+|RD4=[[#Semi-finals|Semi-finals]]
+|RD5=[[#Final|Final]]
+<!--Knockout round play-offs-->
+||{{fbaicon|ITA}} '''[[Juventus FC|Juventus]]'''|1|3|'''4'''|{{fbaicon|FRA}} [[FC Nantes|Nantes]]|1|0|'''1'''
+||{{fbaicon|POR}} '''[[Sporting CP]]'''|1|4|'''5'''|{{fbaicon|DEN}} [[FC Midtjylland|Midtjylland]]|1|0|'''1'''
+||{{fbaicon|ESP}} [[FC Barcelona|Barcelona]]|2|1|'''3'''|{{fbaicon|ENG}} '''[[Manchester United F.C.|Manchester United]]'''|2|2|'''4'''
+||{{fbaicon|ESP}} '''[[Sevilla FC|Sevilla]]'''|3|0|'''3'''|{{fbaicon|NED}} [[PSV Eindhoven]]|0|2|'''2'''
+||{{fbaicon|UKR}} '''[[FC Shakhtar Donetsk|Shakhtar Donetsk]]''' {{pso}}|2|1|'''3 (5)'''|{{fbaicon|FRA}} [[Stade Rennais FC|Rennes]]|1|2|'''3 (4)'''
+||{{fbaicon|AUT}} [[FC Red Bull Salzburg|Red Bull Salzburg]]|1|0|'''1'''|{{fbaicon|ITA}} '''[[AS Roma|Roma]]'''|0|2|'''2'''
+||{{fbaicon|GER}} '''[[Bayer 04 Leverkusen|Bayer Leverkusen]]''' {{pso}}|2|3|'''5 (5)'''|{{fbaicon|FRA}} [[AS Monaco FC|Monaco]]|3|2|'''5 (3)'''
+||{{fbaicon|NED}} [[AFC Ajax|Ajax]]|0|1|'''1'''|{{fbaicon|GER}} '''[[1. FC Union Berlin|Union Berlin]]'''|0|3|'''3'''
+<!--Round of 16-->
+||{{fbaicon|ITA}} '''[[Juventus FC|Juventus]]'''|1|2|'''3'''|{{fbaicon|GER}} [[SC Freiburg]]|0|0|'''0'''
+||{{fbaicon|POR}} '''[[Sporting CP]]''' {{pso}}|2|1|'''3 (5)'''|{{fbaicon|ENG}} [[Arsenal F.C.|Arsenal]]|2|1|'''3 (3)'''
+||{{fbaicon|ENG}} '''[[Manchester United F.C.|Manchester United]]'''|4|1|'''5'''|{{fbaicon|ESP}} [[Real Betis]]|1|0|'''1'''
+||{{fbaicon|ESP}} '''[[Sevilla FC|Sevilla]]'''|2|0|'''2'''|{{fbaicon|TUR}} [[Fenerbahçe S.K. (football)|Fenerbahçe]]|0|1|'''1'''
+||{{fbaicon|UKR}} [[FC Shakhtar Donetsk|Shakhtar Donetsk]]|1|1|'''2'''|{{fbaicon|NED}} '''[[Feyenoord]]'''|1|7|'''8'''
+||{{fbaicon|ITA}} '''[[AS Roma|Roma]]'''|2|0|'''2'''|{{fbaicon|ESP}} [[Real Sociedad]]|0|0|'''0'''
+||{{fbaicon|GER}} '''[[Bayer 04 Leverkusen|Bayer Leverkusen]]'''|2|2|'''4'''|{{fbaicon|HUN}} [[Ferencvárosi TC|Ferencváros]]|0|0|'''0'''
+||{{fbaicon|GER}} [[1. FC Union Berlin|Union Berlin]]|3|0|'''3'''|{{fbaicon|BEL}} '''[[Royale Union Saint-Gilloise|Union Saint-Gilloise]]'''|3|3|'''6'''
+<!--Quarter-finals-->
+||{{fbaicon|ITA}} '''[[Juventus FC|Juventus]]'''|1|1|'''2'''|{{fbaicon|POR}} [[Sporting CP]]|0|1|'''1'''
+||{{fbaicon|ENG}} [[Manchester United F.C.|Manchester United]]|2|0|'''2'''|{{fbaicon|ESP}} '''[[Sevilla FC|Sevilla]]'''|2|3|'''5'''
+||{{fbaicon|NED}} [[Feyenoord]]|1|1|'''2'''|{{fbaicon|ITA}} '''[[AS Roma|Roma]]''' {{aet}}|0|4|'''4'''
+||{{fbaicon|GER}} '''[[Bayer 04 Leverkusen|Bayer Leverkusen]]'''|1|4|'''5'''|{{fbaicon|BEL}} [[Royale Union Saint-Gilloise|Union Saint-Gilloise]]|1|1|'''2'''
+<!--Semi-finals-->
+||{{fbaicon|ITA}} [[Juventus FC|Juventus]]|1|1|'''2'''|{{fbaicon|ESP}} '''[[Sevilla FC|Sevilla]]''' {{aet}}|1|2|'''3'''
+||{{fbaicon|ITA}} '''[[AS Roma|Roma]]'''|1|0|'''1'''|{{fbaicon|GER}} [[Bayer 04 Leverkusen|Bayer Leverkusen]]|0|0|'''0'''
+<!--Final-->
+|31 May – [[Puskás Aréna|Budapest]]|{{fbaicon|ESP}} '''[[Sevilla FC|Sevilla]]''' {{pso}}|'''1 (4)'''|{{fbaicon|ITA}} [[AS Roma|Roma]]|'''1 (1)'''
+}}<section end=Bracket />
+
+==Knockout round play-offs==
+<section begin=KRP />
+The draw for the knockout round play-offs was held on 7 November 2022, 13:00 [[Central European Time|CET]].<ref name="KRP_draw">{{cite web |url=https://www.uefa.com/uefaeuropaleague/draws/2023/2001681/ |title=UEFA Europa League knockout round play-off draw |publisher=[[UEFA]]}}</ref><section end=KRP />
+
+===Summary===
+<section begin=KRP />
+The first legs were played on 16 February, and the second legs were played on 23 February 2023.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[FC Barcelona|Barcelona]]|ESP|3–4|[[Manchester United F.C.|Manchester United]]|ENG|2–2|1–2
+|[[Juventus FC|Juventus]]|ITA|4–1|[[FC Nantes|Nantes]]|FRA|1–1|3–0
+|[[Sporting CP]]|POR|5–1|[[FC Midtjylland|Midtjylland]]|DEN|1–1|4–0
+|[[FC Shakhtar Donetsk|Shakhtar Donetsk]]|UKR|3–3 (5–4 p)|[[Stade Rennais FC|Rennes]]|FRA|2–1|1–2 (aet)
+|[[AFC Ajax|Ajax]]|NED|1–3|[[1. FC Union Berlin|Union Berlin]]|GER|0–0|1–3
+|[[Bayer 04 Leverkusen|Bayer Leverkusen]]|GER|5–5 (5–3 p)|[[AS Monaco FC|Monaco]]|FRA|2–3|3–2 (aet)
+|[[Sevilla FC|Sevilla]]|ESP|3–2|[[PSV Eindhoven]]|NED|3–0|0–2
+|[[FC Red Bull Salzburg|Red Bull Salzburg]]|AUT|1–2|[[AS Roma|Roma]]|ITA|1–0|0–2
+}}<section end=KRP />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2023|2|16|df=y}}
+|time       = 18:45
+|team1      = [[FC Barcelona|Barcelona]] {{fbaicon|ESP}}
+|score      = 2–2
+|team2      = {{fbaicon|ENG}} [[Manchester United F.C.|Manchester United]]
+|goals1     =
+*[[Marcos Alonso (footballer, born 1990)|Alonso]] {{goal|50}}
+*[[Raphinha]] {{goal|76}}
+|goals2     =
+*[[Marcus Rashford|Rashford]] {{goal|52}}
+*[[Jules Koundé|Koundé]] {{goal|59|o.g.}}
+|stadium    = [[Camp Nou]], [[Barcelona]]
+|attendance = 90,225<ref>{{UEFA match attendance|2036598|Barcelona vs. Manchester United|date=16 February 2023|access-date=16 February 2023}}</ref>
+|referee    = [[Maurizio Mariani]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2036598/
+}}
+{{Football box
+|date       = {{Start date|2023|2|23|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = Manchester United {{fbaicon|ENG}}
+|score      = 2–1
+|team2      = {{fbaicon|ESP}} Barcelona
+|goals1     =
+*[[Fred (footballer, born 1993)|Fred]] {{goal|47}}
+*[[Antony (footballer, born 2000)|Antony]] {{goal|73}}
+|goals2     =
+*[[Robert Lewandowski|Lewandowski]] {{goal|18|pen.}}
+|stadium    = [[Old Trafford]], [[Manchester]]
+|attendance = 73,021<ref>{{UEFA match attendance|2036610|Manchester United vs. Barcelona|date=23 February 2023|access-date=23 February 2023}}</ref>
+|referee    = [[Clément Turpin]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2036610/
+}}
+''Manchester United won 4–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|2|16|df=y}}
+|time       = 21:00
+|team1      = [[Juventus FC|Juventus]] {{fbaicon|ITA}}
+|score      = 1–1
+|team2      = {{fbaicon|FRA}} [[FC Nantes|Nantes]]
+|goals1     =
+*[[Dušan Vlahović|Vlahović]] {{goal|13}}
+|goals2     =
+*[[Ludovic Blas|Blas]] {{goal|60}}
+|stadium    = [[Juventus Stadium]], [[Turin]]
+|attendance = 41,019<ref>{{UEFA match attendance|2036602|Juventus vs. Nantes|date=16 February 2023|access-date=16 February 2023}}</ref>
+|referee    = [[João Pinheiro (referee)|João Pinheiro]] ([[Portuguese Football Federation|Portugal]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2036602/
+}}
+{{Football box
+|date       = {{Start date|2023|2|23|df=y}}
+|time       = 18:45
+|team1      = Nantes {{fbaicon|FRA}}
+|score      = 0–3
+|team2      = {{fbaicon|ITA}} Juventus
+|goals1     =
+|goals2     =
+*[[Ángel Di María|Di María]] {{goal|5||20|pen.|78}}
+|stadium    = [[Stade de la Beaujoire]], [[Nantes]]
+|attendance = 34,420<ref>{{cite web|url=https://www.fcnantes.com/articles/article2809.php?num=42260|title=La feuille de match (0–3)|date=23 February 2023|access-date=23 February 2023|language=fr|website=FC Nantes.com}}</ref>
+|referee    = [[José María Sánchez Martínez]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2036606/
+}}
+''Juventus won 4–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|2|16|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Sporting CP]] {{fbaicon|POR}}
+|score      = 1–1
+|team2      = {{fbaicon|DEN}} [[FC Midtjylland|Midtjylland]]
+|goals1     =
+*[[Sebastián Coates|Coates]] {{goal|90+4}}
+|goals2     =
+*[[Emam Ashour|Ashour]] {{goal|77}}
+|stadium    = [[Estádio José Alvalade]], [[Lisbon]]
+|attendance = 23,279<ref>{{UEFA match attendance|2036603|Sporting CP vs. Midtjylland|date=16 February 2023|access-date=16 February 2023}}</ref>
+|referee    = [[François Letexier]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2036603/
+}}
+{{Football box
+|date       = {{Start date|2023|2|23|df=y}}
+|time       = 18:45
+|team1      = Midtjylland {{fbaicon|DEN}}
+|score      = 0–4
+|team2      = {{fbaicon|POR}} Sporting CP
+|goals1     =
+|goals2     =
+*[[Sebastián Coates|Coates]] {{goal|21}}
+*[[Pedro Gonçalves|Gonçalves]] {{goal|50||77}}
+*[[Stefan Gartenmann|Gartenmann]] {{goal|85|o.g.}}
+|stadium    = [[MCH Arena]], [[Herning]]
+|attendance = 9,576<ref>{{UEFA match attendance|2036607|Midtjylland vs. Sporting CP|date=23 February 2023|access-date=23 February 2023}}</ref>
+|referee    = [[Ivan Kružliak]] ([[Slovak Football Association|Slovakia]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2036607/
+}}
+''Sporting CP won 5–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|2|16|df=y}}
+|time       = 18:45
+|team1      = [[FC Shakhtar Donetsk|Shakhtar Donetsk]] {{fbaicon|UKR}}
+|score      = 2–1
+|team2      = {{fbaicon|FRA}} [[Stade Rennais FC|Rennes]]
+|goals1     =
+*[[Dmytro Kryskiv|Kryskiv]] {{goal|11}}
+*[[Artem Bondarenko|Bondarenko]] {{goal|45|pen.}}
+|goals2     =
+*[[Karl Toko Ekambi|Toko Ekambi]] {{goal|59}}
+|stadium    = [[Stadion Wojska Polskiego]], [[Warsaw]], Poland{{refn|group=note|name=Shakhtar Donetsk|Due to the [[2022 Russian invasion of Ukraine|Russian invasion of Ukraine]], Ukrainian teams were required to play their home matches at neutral venues until further notice.<ref>{{cite news |url=https://www.uefa.com/news-media/news/0272-148740475a92-1b97baa3e9d7-1000/ |title=Decisions from today's extraordinary UEFA Executive Committee meeting |work=[[UEFA]] |publisher=Union of European Football Associations |date=25 February 2022 |access-date=25 February 2022}}</ref> Therefore, Shakhtar Donetsk played at Stadion Wojska Polskiego, Warsaw, Poland, instead of their regular stadium, [[Donbas Arena]] in [[Donetsk]].<ref>{{cite news |url=https://shakhtar.com/en/news/2022/july/15_news/15_stadium/ |title=Champions League in Warsaw: Shakhtar to host the opponents in Poland |website=Shakhtar.com |publisher=FC Shakhtar Donetsk |date=15 July 2022 |access-date=27 August 2022}}</ref>}}
+|attendance = 13,415<ref>{{UEFA match attendance|2036599|Shakhtar Donetsk vs. Rennes|date=16 February 2023|access-date=16 February 2023}}</ref>
+|referee    = [[Irfan Peljto]] ([[Football Association of Bosnia and Herzegovina|Bosnia and Herzegovina]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2036599/
+}}
+{{Football box
+|date       = {{Start date|2023|2|23|df=y}}
+|time       = 21:00
+|team1      = Rennes {{fbaicon|FRA}}
+|score      = 2–1
+|aet        = yes
+|team2      = {{fbaicon|UKR}} Shakhtar Donetsk
+|goals1     =
+*[[Karl Toko Ekambi|Toko Ekambi]] {{goal|52}}
+*[[Ibrahim Salah (footballer, born 2001)|Salah]] {{goal|106}}
+|goals2     =
+*[[Jeanuël Belocian|Belocian]] {{goal|119|o.g.}}
+|stadium    = [[Roazhon Park]], [[Rennes]]
+|attendance = 27,781<ref>{{UEFA match attendance|2036611|Rennes vs. Shakhtar Donetsk|date=23 February 2023|access-date=23 February 2023}}</ref>
+|referee    = [[Tobias Stieler]] ([[German Football Association|Germany]])
+|penalties1 =
+*[[Désiré Doué|D. Doué]] {{pengoal}}
+*[[Jérémy Doku|Doku]] {{penmiss}}
+*[[Birger Meling|Meling]] {{penmiss}}
+*[[Amine Gouiri|Gouiri]] {{pengoal}}
+*[[Flavien Tait|Tait]] {{pengoal}}
+*[[Warmed Omari|Omari]] {{pengoal}}
+*[[Lesley Ugochukwu|Ugochukwu]] {{penmiss}}
+|penaltyscore = 4–5
+|penalties2 =
+*{{pengoal}} [[Yehor Nazaryna|Nazaryna]]
+*{{pengoal}} [[Heorhiy Sudakov|Sudakov]]
+*{{pengoal}} [[Artem Bondarenko|Bondarenko]]
+*{{penmiss}} [[Valeriy Bondar|Bondar]]
+*{{penmiss}} [[Danylo Sikan|Sikan]]
+*{{pengoal}} [[Yukhym Konoplya|Konoplya]]
+*{{pengoal}} [[Kevin Kelsy|Kelsy]]
+|report     = https://www.uefa.com/uefaeuropaleague/match/2036611/
+}}
+''3–3 on aggregate; Shakhtar Donetsk won 5–4 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2023|2|16|df=y}}
+|time       = 18:45
+|team1      = [[AFC Ajax|Ajax]] {{fbaicon|NED}}
+|score      = 0–0
+|team2      = {{fbaicon|GER}} [[1. FC Union Berlin|Union Berlin]]
+|goals1     =
+|goals2     =
+|stadium    = [[Johan Cruyff Arena]], [[Amsterdam]]
+|attendance = 54,322<ref>{{UEFA match attendance|2036600|Ajax vs. Union Berlin|date=16 February 2023|access-date=16 February 2023}}</ref>
+|referee    = [[Halil Umut Meler]] ([[Turkish Football Federation|Turkey]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2036600/
+}}
+{{Football box
+|date       = {{Start date|2023|2|23|df=y}}
+|time       = 21:00
+|team1      = Union Berlin {{fbaicon|GER}}
+|score      = 3–1
+|team2      = {{fbaicon|NED}} Ajax
+|goals1     =
+*[[Robin Knoche|Knoche]] {{goal|20|pen.}}
+*[[Josip Juranović|Juranović]] {{goal|44}}
+*[[Danilho Doekhi|Doekhi]] {{goal|50}}
+|goals2     =
+*[[Mohammed Kudus|Kudus]] {{goal|47}}
+|stadium    = [[Stadion An der Alten Försterei]], [[Berlin]]
+|attendance = 21,800<ref>{{UEFA match attendance|2036612|Union Berlin vs. Ajax|date=23 February 2023|access-date=23 February 2023}}</ref>
+|referee    = [[Ricardo de Burgos Bengoetxea]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2036612/
+}}
+''Union Berlin won 3–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|2|16|df=y}}
+|time       = 21:00
+|team1      = [[Bayer 04 Leverkusen|Bayer Leverkusen]] {{fbaicon|GER}}
+|score      = 2–3
+|team2      = {{fbaicon|FRA}} [[AS Monaco FC|Monaco]]
+|goals1     =
+*[[Moussa Diaby|Diaby]] {{goal|48}}
+*[[Florian Wirtz|Wirtz]] {{goal|59}}
+|goals2     =
+*[[Lukas Hradecky|Hradecky]] {{goal|9|o.g.}}
+*[[Krépin Diatta|Diatta]] {{goal|74}}
+*[[Axel Disasi|Disasi]] {{goal|90+2}}
+|stadium    = [[BayArena]], [[Leverkusen]]
+|attendance = 27,864<ref>{{UEFA match attendance|2036604|Bayer Leverkusen vs. Monaco|date=16 February 2023|access-date=16 February 2023}}</ref>
+|referee    = [[Orel Grinfeld]] ([[Israel Football Association|Israel]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2036604/
+}}
+{{Football box
+|date       = {{Start date|2023|2|23|df=y}}
+|time       = 18:45
+|team1      = Monaco {{fbaicon|FRA}}
+|score      = 2–3
+|aet        = yes
+|team2      = {{fbaicon|GER}} Bayer Leverkusen
+|goals1     =
+*[[Wissam Ben Yedder|Ben Yedder]] {{goal|19|pen.}}
+*[[Breel Embolo|Embolo]] {{goal|84}}
+|goals2     =
+*[[Florian Wirtz|Wirtz]] {{goal|13}}
+*[[Exequiel Palacios|Palacios]] {{goal|21}}
+*[[Amine Adli|Adli]] {{goal|58}}
+|stadium    = [[Stade Louis II]], [[Monaco]]
+|attendance = 8,504<ref>{{UEFA match attendance|2036608|Monaco vs. Bayer Leverkusen|date=23 February 2023|access-date=23 February 2023}}</ref>
+|referee    = [[Alejandro Hernández Hernández]] ([[Royal Spanish Football Federation|Spain]])
+|penalties1 =
+*[[Axel Disasi|Disasi]] {{pengoal}}
+*[[Eliot Matazo|Matazo]] {{penmiss}}
+*[[Breel Embolo|Embolo]] {{pengoal}}
+*[[Kevin Volland|Volland]] {{pengoal}}
+|penaltyscore = 3–5
+|penalties2 =
+*{{pengoal}} [[Serdar Azmoun|Azmoun]]
+*{{pengoal}} [[Nadiem Amiri|Amiri]]
+*{{pengoal}} [[Edmond Tapsoba|Tapsoba]]
+*{{pengoal}} [[Patrik Schick|Schick]]
+*{{pengoal}} [[Moussa Diaby|Diaby]]
+|report     = https://www.uefa.com/uefaeuropaleague/match/2036608/
+}}
+''5–5 on aggregate; Bayer Leverkusen won 5–3 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2023|2|16|df=y}}
+|time       = 21:00
+|team1      = [[Sevilla FC|Sevilla]] {{fbaicon|ESP}}
+|score      = 3–0
+|team2      = {{fbaicon|NED}} [[PSV Eindhoven]]
+|goals1     =
+*[[Youssef En-Nesyri|En-Nesyri]] {{goal|45+2}}
+*[[Lucas Ocampos|Ocampos]] {{goal|50}}
+*[[Nemanja Gudelj|Gudelj]] {{goal|55}}
+|goals2     =
+|stadium    = [[Ramón Sánchez Pizjuán Stadium|Ramón Sánchez Pizjuán]], [[Seville]]
+|attendance = 29,593<ref>{{UEFA match attendance|2036605|Sevilla vs. PSV Eindhoven|date=16 February 2023|access-date=16 February 2023}}</ref>
+|referee    = [[Radu Petrescu (referee, born 1982)|Radu Petrescu]] ([[Romanian Football Federation|Romania]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2036605/
+}}
+{{Football box
+|date       = {{Start date|2023|2|23|df=y}}
+|time       = 18:45
+|team1      = PSV Eindhoven {{fbaicon|NED}}
+|score      = 2–0
+|team2      = {{fbaicon|ESP}} Sevilla
+|goals1     =
+*[[Luuk de Jong|De Jong]] {{goal|77}}
+*[[Fábio Silva (footballer, born 2002)|Silva]] {{goal|90+5}}
+|goals2     =
+|stadium    = [[Philips Stadion]], [[Eindhoven]]
+|attendance = 34,000<ref>{{UEFA match attendance|2036609|PSV Eindhoven vs. Sevilla|date=23 February 2023|access-date=23 February 2023}}</ref>
+|referee    = [[Daniele Orsato]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2036609/
+}}
+''Sevilla won 3–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|2|16|df=y}}
+|time       = 18:45
+|team1      = [[FC Red Bull Salzburg|Red Bull Salzburg]] {{fbaicon|AUT}}
+|score      = 1–0
+|team2      = {{fbaicon|ITA}} [[AS Roma|Roma]]
+|goals1     =
+*[[Nicolás Capaldo|Capaldo]] {{goal|88}}
+|goals2     =
+|stadium    = [[Red Bull Arena (Salzburg)|Red Bull Arena]], [[Salzburg]]
+|attendance = 29,520<ref>{{UEFA match attendance|2036601|Red Bull Salzburg vs. Roma|date=16 February 2023|access-date=16 February 2023}}</ref>
+|referee    = [[Dennis Higler]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2036601/
+}}
+{{Football box
+|date       = {{Start date|2023|2|23|df=y}}
+|time       = 21:00
+|team1      = Roma {{fbaicon|ITA}}
+|score      = 2–0
+|team2      = {{fbaicon|AUT}} Red Bull Salzburg
+|goals1     =
+*[[Andrea Belotti|Belotti]] {{goal|33}}
+*[[Paulo Dybala|Dybala]] {{goal|40}}
+|goals2     =
+|stadium    = [[Stadio Olimpico]], [[Rome]]
+|attendance = 62,593<ref>{{UEFA match attendance|2036613|Roma vs. Red Bull Salzburg|date=23 February 2023|access-date=23 February 2023}}</ref>
+|referee    = [[Slavko Vinčić]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2036613/
+}}
+''Roma won 2–1 on aggregate.''
+
+==Round of 16==
+<section begin=R16 />
+The draw for the round of 16 was held on 24 February 2023, 12:00 [[Central European Time|CET]].<ref name="R16_draw">{{cite web |url=https://www.uefa.com/uefaeuropaleague/draws/2023/2001682/ |title=UEFA Europa League round of 16 draw |website=[[UEFA]] |publisher=Union of European Football Associations }}</ref><section end=R16 />
+
+===Summary===
+<section begin=R16 />
+The first legs were played on 9 March, and the second legs were played on 16 March 2023.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[1. FC Union Berlin|Union Berlin]]|GER|3–6|[[Royale Union Saint-Gilloise|Union Saint-Gilloise]]|BEL|3–3|0–3
+|[[Sevilla FC|Sevilla]]|ESP|2–1|[[Fenerbahçe S.K. (football)|Fenerbahçe]]|TUR|2–0|0–1
+|[[Juventus FC|Juventus]]|ITA|3–0|[[SC Freiburg]]|GER|1–0|2–0
+|[[Bayer 04 Leverkusen|Bayer Leverkusen]]|GER|4–0|[[Ferencvárosi TC|Ferencváros]]|HUN|2–0|2–0
+|[[Sporting CP]]|POR|3–3 (5–3 p)|[[Arsenal F.C.|Arsenal]]|ENG|2–2|1–1 (aet)
+|[[Manchester United F.C.|Manchester United]]|ENG|5–1|[[Real Betis]]|ESP|4–1|1–0
+|[[AS Roma|Roma]]|ITA|2–0|[[Real Sociedad]]|ESP|2–0|0–0
+|[[FC Shakhtar Donetsk|Shakhtar Donetsk]]|UKR|2–8|[[Feyenoord]]|NED|1–1|1–7
+}}<section end=R16 />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2023|3|9|df=y}}
+|time       = 18:45
+|team1      = [[1. FC Union Berlin|Union Berlin]] {{fbaicon|GER}}
+|score      = 3–3
+|team2      = {{fbaicon|BEL}} [[Royale Union Saint-Gilloise|Union Saint-Gilloise]]
+|goals1     =
+*[[Josip Juranović|Juranović]] {{goal|42}}
+*[[Robin Knoche|Knoche]] {{goal|69}}
+*[[Sven Michel (footballer)|Michel]] {{goal|89}}
+|goals2     =
+*[[Victor Boniface|Boniface]] {{goal|28||72}}
+*[[Yorbe Vertessen|Vertessen]] {{goal|58}}
+|stadium    = [[Stadion An der Alten Försterei]], [[Berlin]]
+|attendance = 21,605<ref>{{UEFA match attendance|2037606|Union Berlin vs. Union Saint-Gilloise|date=9 March 2023|access-date=9 March 2023}}</ref>
+|referee    = [[Orel Grinfeld]] ([[Israel Football Association|Israel]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037606/
+}}
+{{Football box
+|date       = {{Start date|2023|3|16|df=y}}
+|time       = 21:00
+|team1      = Union Saint-Gilloise {{fbaicon|BEL}}
+|score      = 3–0
+|team2      = {{fbaicon|GER}} Union Berlin
+|goals1     =
+*[[Teddy Teuma|Teuma]] {{goal|18}}
+*[[Jean Thierry Lazare|Lazare]] {{goal|63}}
+*[[Loïc Lapoussin|Lapoussin]] {{goal|90+4}}
+|goals2     =
+|stadium    = [[Constant Vanden Stock Stadium]], [[Brussels]]{{refn|group=note|name=Union Saint-Gilloise|Union Saint-Gilloise played their home matches at Constant Vanden Stock Stadium, Brussels, instead of their regular stadium, [[Joseph Marien Stadium]], Brussels, which did not meet UEFA requirements.}}
+|attendance = 15,681<ref>{{UEFA match attendance|2037614|Union Saint-Gilloise vs. Union Berlin|date=16 March 2023|access-date=16 March 2023}}</ref>
+|referee    = [[José María Sánchez Martínez]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037614/
+}}
+''Union Saint-Gilloise won 6–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|3|9|df=y}}
+|time       = 21:00
+|team1      = [[Sevilla FC|Sevilla]] {{fbaicon|ESP}}
+|score      = 2–0
+|team2      = {{fbaicon|TUR}} [[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|goals1     =
+*[[Joan Jordán|Jordán]] {{goal|56}}
+*[[Erik Lamela|Lamela]] {{goal|85}}
+|goals2     =
+|stadium    = [[Ramón Sánchez Pizjuán Stadium|Ramón Sánchez Pizjuán]], [[Seville]]
+|attendance = 24,480<ref>{{UEFA match attendance|2037607|Sevilla vs. Fenerbahçe|date=9 March 2023|access-date=9 March 2023}}</ref>
+|referee    = [[François Letexier]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037607/
+}}
+{{Football box
+|date       = {{Start date|2023|3|16|df=y}}
+|time       = 18:45 {{small|(20:45 [[UTC+03:00|UTC+3]])}}
+|team1      = Fenerbahçe {{fbaicon|TUR}}
+|score      = 1–0
+|team2      = {{fbaicon|ESP}} Sevilla
+|goals1     =
+*[[Enner Valencia|Valencia]] {{goal|41|pen.}}
+|goals2     =
+|stadium    = [[Şükrü Saracoğlu Stadium]], [[Istanbul]]
+|attendance = 44,775<ref>{{UEFA match attendance|2037615|Fenerbahçe vs. Sevilla|date=16 March 2023|access-date=16 March 2023}}</ref>
+|referee    = [[Michael Oliver (referee)|Michael Oliver]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037615/
+}}
+''Sevilla won 2–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|3|9|df=y}}
+|time       = 21:00
+|team1      = [[Juventus FC|Juventus]] {{fbaicon|ITA}}
+|score      = 1–0
+|team2      = {{fbaicon|GER}} [[SC Freiburg]]
+|goals1     =
+*[[Ángel Di María|Di María]] {{goal|53}}
+|goals2     =
+|stadium    = [[Juventus Stadium]], [[Turin]]
+|attendance = 37,474<ref>{{UEFA match attendance|2037608|Juventus vs. SC Freiburg|date=9 March 2023|access-date=9 March 2023}}</ref>
+|referee    = [[Anastasios Sidiropoulos]] ([[Hellenic Football Federation|Greece]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037608/
+}}
+{{Football box
+|date       = {{Start date|2023|3|16|df=y}}
+|time       = 18:45
+|team1      = SC Freiburg {{fbaicon|GER}}
+|score      = 0–2
+|team2      = {{fbaicon|ITA}} Juventus
+|goals1     =
+|goals2     =
+*[[Dušan Vlahović|Vlahović]] {{goal|45|pen.}}
+*[[Federico Chiesa|Chiesa]] {{goal|90+5}}
+|stadium    = [[Europa-Park Stadion]], [[Freiburg im Breisgau]]
+|attendance = 33,420<ref>{{UEFA match attendance|2037616|SC Freiburg vs. Juventus|date=16 March 2023|access-date=16 March 2023}}</ref>
+|referee    = [[Serdar Gözübüyük]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037616/
+}}
+''Juventus won 3–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|3|9|df=y}}
+|time       = 18:45
+|team1      = [[Bayer 04 Leverkusen|Bayer Leverkusen]] {{fbaicon|GER}}
+|score      = 2–0
+|team2      = {{fbaicon|HUN}} [[Ferencvárosi TC|Ferencváros]]
+|goals1     =
+*[[Kerem Demirbay|Demirbay]] {{goal|10}}
+*[[Edmond Tapsoba|Tapsoba]] {{goal|86}}
+|goals2     =
+|stadium    = [[BayArena]], [[Leverkusen]]
+|attendance = 25,001<ref>{{UEFA match attendance|2037609|Bayer Leverkusen vs. Ferencváros|date=9 March 2023|access-date=9 March 2023}}</ref>
+|referee    = [[Davide Massa]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037609/
+}}
+{{Football box
+|date       = {{Start date|2023|3|16|df=y}}
+|time       = 21:00
+|team1      = Ferencváros {{fbaicon|HUN}}
+|score      = 0–2
+|team2      = {{fbaicon|GER}} Bayer Leverkusen
+|goals1     =
+|goals2     =
+*[[Moussa Diaby|Diaby]] {{goal|3}}
+*[[Amine Adli|Adli]] {{goal|81}}
+|stadium    = [[Puskás Aréna]], [[Budapest]]{{refn|group=note|Ferencváros played their home matches at Puskás Aréna, Budapest, instead of their regular stadium, [[Ferencváros Stadion]], Budapest.}}
+|attendance = 50,675<ref>{{UEFA match attendance|2037617|Ferencváros vs. Bayer Leverkusen|date=16 March 2023|access-date=16 March 2023}}</ref>
+|referee    = [[Artur Soares Dias]] ([[Portuguese Football Federation|Portugal]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037617/
+}}
+''Bayer Leverkusen won 4–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|3|9|df=y}}
+|time       = 18:45 {{small|(17:45 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Sporting CP]] {{fbaicon|POR}}
+|score      = 2–2
+|team2      = {{fbaicon|ENG}} [[Arsenal F.C.|Arsenal]]
+|goals1     =
+*[[Gonçalo Inácio|Inácio]] {{goal|34}}
+*[[Paulinho (footballer, born November 1992)|Paulinho]] {{goal|55}}
+|goals2     =
+*[[William Saliba|Saliba]] {{goal|22}}
+*[[Hidemasa Morita|Morita]] {{goal|62|o.g.}}
+|stadium    = [[Estádio José Alvalade]], [[Lisbon]]
+|attendance = 36,006<ref>{{UEFA match attendance|2037610|Sporting CP vs. Arsenal|date=9 March 2023|access-date=9 March 2023}}</ref>
+|referee    = [[Tobias Stieler]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037610/
+}}
+{{Football box
+|date       = {{Start date|2023|3|16|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = Arsenal {{fbaicon|ENG}}
+|score      = 1–1
+|aet        = yes
+|team2      = {{fbaicon|POR}} Sporting CP
+|goals1     =
+*[[Granit Xhaka|Xhaka]] {{goal|19}}
+|goals2     =
+*[[Pedro Gonçalves|Gonçalves]] {{goal|62}}
+|stadium    = [[Emirates Stadium]], [[London]]
+|attendance = 59,929<ref>{{UEFA match attendance|2037618|Arsenal vs. Sporting CP|date=16 March 2023|access-date=16 March 2023}}</ref>
+|referee    = [[Antonio Mateu Lahoz]] ([[Royal Spanish Football Federation|Spain]])
+|penalties1 =
+*[[Martin Ødegaard|Ødegaard]] {{pengoal}}
+*[[Bukayo Saka|Saka]] {{pengoal}}
+*[[Leandro Trossard|Trossard]] {{pengoal}}
+*[[Gabriel Martinelli|Martinelli]] {{penmiss}}
+|penaltyscore = 3–5
+|penalties2 =
+*{{pengoal}} [[Jerry St. Juste|St. Juste]]
+*{{pengoal}} [[Ricardo Esgaio|Esgaio]]
+*{{pengoal}} [[Gonçalo Inácio|Inácio]]
+*{{pengoal}} [[Arthur Gomes (footballer)|Arthur]]
+*{{pengoal}} [[Nuno Santos (footballer, born 1995)|Santos]]
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037618/
+}}
+''3–3 on aggregate; Sporting CP won 5–3 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2023|3|9|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Manchester United F.C.|Manchester United]] {{fbaicon|ENG}}
+|score      = 4–1
+|team2      = {{fbaicon|ESP}} [[Real Betis]]
+|goals1     =
+*[[Marcus Rashford|Rashford]] {{goal|6}}
+*[[Antony (footballer, born 2000)|Antony]] {{goal|52}}
+*[[Bruno Fernandes|Fernandes]] {{goal|58}}
+*[[Wout Weghorst|Weghorst]] {{goal|82}}
+|goals2     =
+*[[Ayoze Pérez|Pérez]] {{goal|32}}
+|stadium    = [[Old Trafford]], [[Manchester]]
+|attendance = 72,998<ref>{{UEFA match attendance|2037611|Manchester United vs. Real Betis|date=9 March 2023|access-date=9 March 2023}}</ref>
+|referee    = [[Daniel Siebert (referee)|Daniel Siebert]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037611/
+}}
+{{Football box
+|date       = {{Start date|2023|3|16|df=y}}
+|time       = 18:45
+|team1      = Real Betis {{fbaicon|ESP}}
+|score      = 0–1
+|team2      = {{fbaicon|ENG}} Manchester United
+|goals1     =
+|goals2     =
+*[[Marcus Rashford|Rashford]] {{goal|56}}
+|stadium    = [[Estadio Benito Villamarín|Benito Villamarín]], [[Seville]]
+|attendance = 54,643<ref>{{UEFA match attendance|2037619|Real Betis vs. Manchester United|date=16 March 2023|access-date=16 March 2023}}</ref>
+|referee    = [[Srđan Jovanović (referee)|Srđan Jovanović]] ([[Football Association of Serbia|Serbia]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037619/
+}}
+''Manchester United won 5–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|3|9|df=y}}
+|time       = 18:45
+|team1      = [[AS Roma|Roma]] {{fbaicon|ITA}}
+|score      = 2–0
+|team2      = {{fbaicon|ESP}} [[Real Sociedad]]
+|goals1     =
+*[[Stephan El Shaarawy|El Shaarawy]] {{goal|13}}
+*[[Marash Kumbulla|Kumbulla]] {{goal|87}}
+|goals2     =
+|stadium    = [[Stadio Olimpico]], [[Rome]]
+|attendance = 61,608<ref>{{UEFA match attendance|2037612|Roma vs. Real Sociedad|date=9 March 2023|access-date=9 March 2023}}</ref>
+|referee    = [[Sandro Schärer]] ([[Swiss Football Association|Switzerland]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037612/
+}}
+{{Football box
+|date       = {{Start date|2023|3|16|df=y}}
+|time       = 21:00
+|team1      = Real Sociedad {{fbaicon|ESP}}
+|score      = 0–0
+|team2      = {{fbaicon|ITA}} Roma
+|goals1     =
+|goals2     =
+|stadium    = [[Anoeta Stadium|Anoeta]], [[San Sebastián]]
+|attendance = 35,054<ref>{{UEFA match attendance|2037620|Real Sociedad vs. Roma|date=16 March 2023|access-date=16 March 2023}}</ref>
+|referee    = [[István Kovács (referee)|István Kovács]] ([[Romanian Football Federation|Romania]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037620/
+}}
+''Roma won 2–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|3|9|df=y}}
+|time       = 21:00
+|team1      = [[FC Shakhtar Donetsk|Shakhtar Donetsk]] {{fbaicon|UKR}}
+|score      = 1–1
+|team2      = {{fbaicon|NED}} [[Feyenoord]]
+|goals1     =
+*[[Yaroslav Rakitskyi|Rakitskyi]] {{goal|79}}
+|goals2     =
+*[[Ezequiel Bullaude|Bullaude]] {{goal|88}}
+|stadium    = [[Stadion Wojska Polskiego]], [[Warsaw]], Poland{{refn|group=note|name=Shakhtar Donetsk}}
+|attendance = 17,423<ref>{{UEFA match attendance|2037613|Shakhtar Donetsk vs. Feyenoord|date=9 March 2023|access-date=9 March 2023}}</ref>
+|referee    = [[Ivan Kružliak]] ([[Slovak Football Association|Slovakia]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037613/
+}}
+{{Football box
+|date       = {{Start date|2023|3|16|df=y}}
+|time       = 18:45
+|team1      = Feyenoord {{fbaicon|NED}}
+|score      = 7–1
+|team2      = {{fbaicon|UKR}} Shakhtar Donetsk
+|goals1     =
+*[[Santiago Giménez|Giménez]] {{goal|9}}
+*[[Orkun Kökçü|Kökçü]] {{goal|24||38|pen.}}
+*[[Oussama Idrissi|Idrissi]] {{goal|49||60}}
+*[[Alireza Jahanbakhsh|Jahanbakhsh]] {{goal|64}}
+*[[Danilo (footballer, born 1999)|Danilo]] {{goal|67}}
+|goals2     =
+*[[Kevin Kelsy|Kelsy]] {{goal|87}}
+|stadium    = [[De Kuip]], [[Rotterdam]]
+|attendance = 37,500<ref>{{UEFA match attendance|2037621|Feyenoord vs. Shakhtar Donetsk|date=16 March 2023|access-date=16 March 2023}}</ref>
+|referee    = [[Jesús Gil Manzano]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037621/
+}}
+''Feyenoord won 8–2 on aggregate.''
+
+==Quarter-finals==
+<section begin=QF />
+The draw for the quarter-finals was held on 17 March 2023, 13:00 [[Central European Time|CET]].<ref name="QF_SF_F_draw">{{cite web |url=https://www.uefa.com/uefaeuropaleague/draws/2023/2001683/ |title=UEFA Europa League quarter-final, semi-final and final draws |website=[[UEFA]] |publisher=Union of European Football Associations }}</ref><section end=QF />
+
+===Summary===
+<section begin=QF />
+The first legs were played on 13 April, and the second legs were played on 20 April 2023.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[Manchester United F.C.|Manchester United]]|ENG|2–5|[[Sevilla FC|Sevilla]]|ESP|2–2|0–3
+|[[Juventus FC|Juventus]]|ITA|2–1|[[Sporting CP]]|POR|1–0|1–1
+|[[Bayer 04 Leverkusen|Bayer Leverkusen]]|GER|5–2|[[Royale Union Saint-Gilloise|Union Saint-Gilloise]]|BEL|1–1|4–1
+|[[Feyenoord]]|NED|2–4|[[AS Roma|Roma]]|ITA|1–0|1–4 (aet)
+}}<section end="QF" />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2023|4|13|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Manchester United F.C.|Manchester United]] {{fbaicon|ENG}}
+|score      = 2–2
+|team2      = {{fbaicon|ESP}} [[Sevilla FC|Sevilla]]
+|goals1     =
+*[[Marcel Sabitzer|Sabitzer]] {{goal|14||21}}
+|goals2     =
+*[[Tyrell Malacia|Malacia]] {{goal|84|o.g.}}
+*[[Harry Maguire|Maguire]] {{goal|90+2|o.g.}}
+|stadium    = [[Old Trafford]], [[Manchester]]
+|attendance = 72,825<ref>{{UEFA match attendance|2037776|Manchester United vs. Sevilla|date=13 April 2023|access-date=13 April 2023}}</ref>
+|referee    = [[Felix Zwayer]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037776/
+}}
+{{Football box
+|date       = {{Start date|2023|4|20|df=y}}
+|time       = 21:00
+|team1      = Sevilla {{fbaicon|ESP}}
+|score      = 3–0
+|team2      = {{fbaicon|ENG}} Manchester United
+|goals1     =
+*[[Youssef En-Nesyri|En-Nesyri]] {{goal|8||81}}
+*[[Loïc Badé|Badé]] {{goal|47}}
+|goals2     =
+|stadium    = [[Ramón Sánchez Pizjuán Stadium|Ramón Sánchez Pizjuán]], [[Seville]]
+|attendance = 41,974<ref>{{UEFA match attendance|2037780|Sevilla vs. Manchester United|date=20 April 2023|access-date=20 April 2023}}</ref>
+|referee    = [[Artur Soares Dias]] ([[Portuguese Football Federation|Portugal]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037780/
+}}
+''Sevilla won 5–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|4|13|df=y}}
+|time       = 21:00
+|team1      = [[Juventus FC|Juventus]] {{fbaicon|ITA}}
+|score      = 1–0
+|team2      = {{fbaicon|POR}} [[Sporting CP]]
+|goals1     =
+*[[Federico Gatti|Gatti]] {{goal|73}}
+|goals2     =
+|stadium    = [[Juventus Stadium]], [[Turin]]
+|attendance = 38,490<ref>{{UEFA match attendance|2037777|Juventus vs. Sporting CP|date=13 April 2023|access-date=13 April 2023}}</ref>
+|referee    = [[Halil Umut Meler]] ([[Turkish Football Federation|Turkey]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037777/
+}}
+{{Football box
+|date       = {{Start date|2023|4|20|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = Sporting CP {{fbaicon|POR}}
+|score      = 1–1
+|team2      = {{fbaicon|ITA}} Juventus
+|goals1     =
+*[[Marcus Edwards|Edwards]] {{goal|20|pen.}}
+|goals2     =
+*[[Adrien Rabiot|Rabiot]] {{goal|9}}
+|stadium    = [[Estádio José Alvalade]], [[Lisbon]]
+|attendance = 45,903<ref>{{UEFA match attendance|2037781|Sporting CP vs. Juventus|date=20 April 2023|access-date=20 April 2023}}</ref>
+|referee    = [[François Letexier]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037781/
+}}
+''Juventus won 2–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|4|13|df=y}}
+|time       = 21:00
+|team1      = [[Bayer 04 Leverkusen|Bayer Leverkusen]] {{fbaicon|GER}}
+|score      = 1–1
+|team2      = {{fbaicon|BEL}} [[Royale Union Saint-Gilloise|Union Saint-Gilloise]]
+|goals1     =
+*[[Florian Wirtz|Wirtz]] {{goal|82}}
+|goals2     =
+*[[Victor Boniface|Boniface]] {{goal|51}}
+|stadium    = [[BayArena]], [[Leverkusen]]
+|attendance = 30,210<ref>{{UEFA match attendance|2037778|Bayer Leverkusen vs. Union Saint-Gilloise|date=13 April 2023|access-date=13 April 2023}}</ref>
+|referee    = [[Ivan Kružliak]] ([[Slovak Football Association|Slovakia]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037778/
+}}
+{{Football box
+|date       = {{Start date|2023|4|20|df=y}}
+|time       = 21:00
+|team1      = Union Saint-Gilloise {{fbaicon|BEL}}
+|score      = 1–4
+|team2      = {{fbaicon|GER}} Bayer Leverkusen
+|goals1     =
+*[[Casper Terho|Terho]] {{goal|64}}
+|goals2     =
+*[[Moussa Diaby|Diaby]] {{goal|2}}
+*[[Mitchel Bakker|Bakker]] {{goal|37}}
+*[[Jeremie Frimpong|Frimpong]] {{goal|60}}
+*[[Adam Hložek|Hložek]] {{goal|79}}
+|stadium    = [[Constant Vanden Stock Stadium]], [[Brussels]]{{refn|group=note|name=Union Saint-Gilloise}}
+|attendance = 17,069<ref>{{UEFA match attendance|2037782|Union Saint-Gilloise vs. Bayer Leverkusen|date=20 April 2023|access-date=20 April 2023}}</ref>
+|referee    = [[Antonio Mateu Lahoz]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037782/
+}}
+''Bayer Leverkusen won 5–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|4|13|df=y}}
+|time       = 18:45
+|team1      = [[Feyenoord]] {{fbaicon|NED}}
+|score      = 1–0
+|team2      = {{fbaicon|ITA}} [[AS Roma|Roma]]
+|goals1     =
+*[[Mats Wieffer|Wieffer]] {{goal|53}}
+|goals2     =
+|stadium    = [[De Kuip]], [[Rotterdam]]
+|attendance = 42,960<ref>{{UEFA match attendance|2037779|Feyenoord vs. Roma|date=13 April 2023|access-date=13 April 2023}}</ref>
+|referee    = [[José María Sánchez Martínez]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037779/
+}}
+{{Football box
+|date       = {{Start date|2023|4|20|df=y}}
+|time       = 21:00
+|team1      = Roma {{fbaicon|ITA}}
+|score      = 4–1
+|aet        = yes
+|team2      = {{fbaicon|NED}} Feyenoord
+|goals1     =
+*[[Leonardo Spinazzola|Spinazzola]] {{goal|60}}
+*[[Paulo Dybala|Dybala]] {{goal|89}}
+*[[Stephan El Shaarawy|El Shaarawy]] {{goal|101}}
+*[[Lorenzo Pellegrini|Pellegrini]] {{goal|109}}
+|goals2     =
+*[[Igor Paixão|Paixão]] {{goal|80}}
+|stadium    = [[Stadio Olimpico]], [[Rome]]
+|attendance = 66,742<ref>{{UEFA match attendance|2037783|Roma vs. Feyenoord|date=20 April 2023|access-date=20 April 2023}}</ref>
+|referee    = [[Anthony Taylor (referee)|Anthony Taylor]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037783/
+}}
+''Roma won 4–2 on aggregate.''
+
+==Semi-finals==
+<section begin=SF />
+The draw for the semi-finals was held on 17 March 2023, 13:00 [[Central European Time|CET]], after the quarter-final draw.<ref name="QF_SF_F_draw"/><section end=SF />
+
+===Summary===
+<section begin=SF />
+The first legs were played on 11 May, and the second legs were played on 18 May 2023.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[Juventus FC|Juventus]]|ITA|2–3|[[Sevilla FC|Sevilla]]|ESP|1–1|1–2 (aet)
+|[[AS Roma|Roma]]|ITA|1–0|[[Bayer 04 Leverkusen|Bayer Leverkusen]]|GER|1–0|0–0
+}}<section end=SF />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2023|5|11|df=y}}
+|time       = 21:00
+|team1      = [[Juventus FC|Juventus]] {{fbaicon|ITA}}
+|score      = 1–1
+|team2      = {{fbaicon|ESP}} [[Sevilla FC|Sevilla]]
+|goals1     =
+*[[Federico Gatti|Gatti]] {{goal|90+7}}
+|goals2     =
+*[[Youssef En-Nesyri|En-Nesyri]] {{goal|26}}
+|stadium    = [[Juventus Stadium]], [[Turin]]
+|attendance = 34,816<ref>{{UEFA match attendance|2037793|Juventus vs. Sevilla|date=11 May 2023|access-date=11 May 2023}}</ref>
+|referee    = [[Daniel Siebert (referee)|Daniel Siebert]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037793/
+}}
+{{Football box
+|date       = {{Start date|2023|5|18|df=y}}
+|time       = 21:00
+|team1      = Sevilla {{fbaicon|ESP}}
+|score      = 2–1
+|aet        = yes
+|team2      = {{fbaicon|ITA}} Juventus
+|goals1     =
+*[[Suso (footballer)|Suso]] {{goal|71}}
+*[[Erik Lamela|Lamela]] {{goal|95}}
+|goals2     =
+*[[Dušan Vlahović|Vlahović]] {{goal|65}}
+|stadium    = [[Ramón Sánchez Pizjuán Stadium|Ramón Sánchez Pizjuán]], [[Seville]]
+|attendance = 42,186<ref>{{UEFA match attendance|2037795|Sevilla vs. Juventus|date=18 May 2023|access-date=18 May 2023}}</ref>
+|referee    = [[Danny Makkelie]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037795/
+}}
+''Sevilla won 3–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2023|5|11|df=y}}
+|time       = 21:00
+|team1      = [[AS Roma|Roma]] {{fbaicon|ITA}}
+|score      = 1–0
+|team2      = {{fbaicon|GER}} [[Bayer 04 Leverkusen|Bayer Leverkusen]]
+|goals1     =
+*[[Edoardo Bove|Bove]] {{goal|63}}
+|goals2     =
+|stadium    = [[Stadio Olimpico]], [[Rome]]
+|attendance = 63,123<ref>{{UEFA match attendance|2037794|Roma vs. Bayer Leverkusen|date=11 May 2023|access-date=11 May 2023}}</ref>
+|referee    = [[Michael Oliver (referee)|Michael Oliver]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037794/
+}}
+{{Football box
+|date       = {{Start date|2023|5|18|df=y}}
+|time       = 21:00
+|team1      = Bayer Leverkusen {{fbaicon|GER}}
+|score      = 0–0
+|team2      = {{fbaicon|ITA}} Roma
+|goals1     =
+|goals2     =
+|stadium    = [[BayArena]], [[Leverkusen]]
+|attendance = 30,210<ref>{{UEFA match attendance|2037796|Bayer Leverkusen vs. Roma|date=18 May 2023|access-date=18 May 2023}}</ref>
+|referee    = [[Slavko Vinčić]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2037796/
+}}
+''Roma won 1–0 on aggregate.''
+
+==Final==
+<section begin=F />
+{{main|2023 UEFA Europa League final}}
+
+The final was played on 31 May 2023 at the [[Puskás Aréna]] in [[Budapest]]. A draw was held on 17 March 2023, after the quarter-final and semi-final draws, to determine the "home" team for administrative purposes.<ref name="QF_SF_F_draw"/>
+{{:2023 UEFA Europa League final}}<section end=F />
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{reflist}}
+
+==External links==
+*{{Official website|https://www.uefa.com/uefaeuropaleague/}}
+
+{{UEFA Europa League phases}}
+{{2022–23 in European football (UEFA)}}
+
+{{DEFAULTSORT:Uefa Europa League Knockout Phase 2022-23}}
+[[Category:2022–23 UEFA Europa League|*3]]
+[[Category:February 2023 sports events in Europe]]
+[[Category:March 2023 sports events in Europe]]
+[[Category:April 2023 sports events in Europe]]
+[[Category:May 2023 sports events in Europe]]
+[[Category:UEFA Europa League knockout phases|2022-23]]

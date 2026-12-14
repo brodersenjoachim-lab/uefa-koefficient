@@ -1,0 +1,963 @@
+{{Short description|European football tournament}}
+{{Use dmy dates|date=April 2024}}
+{{EngvarB|date=July 2023}}
+{{Infobox international football competition
+|name           = UEFA Champions League
+|year           = 2024–25
+|image          = Allianz Arena 2008-02-09.jpg
+|image_size     = 290px
+|caption        = [[Allianz Arena]] in [[Munich]] hosted the final
+|dates          = {{nowrap|''Qualifying:''<br />9 July – 28 August 2024<br />''Competition proper:''<br />17 September 2024 – 31 May 2025}}
+|num_teams      = ''Competition proper:'' 36<br />''Total:'' 81
+|associations   = 53
+|champions_other = {{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+|count          = 1
+|runner_up_other = {{fbaicon|ITA}} [[Inter Milan]]
+|matches        = 189
+|goals          = 618
+|attendance     = {{#invoke:Football attendance summation|main|groups=leaguephase}}
+|top_scorer     = {{nowrap|[[Serhou Guirassy]] ([[Borussia Dortmund]])}}<br />[[Raphinha]] ([[FC Barcelona|Barcelona]])<br />13 goals each
+|best_player    = {{nowrap|[[Ousmane Dembélé]] (Paris Saint-Germain)<ref name="UCL player"/>}}
+|best_young_player = [[Désiré Doué]] (Paris Saint-Germain)<ref name="UCL Young Player"/> 
+|prev_season    = [[2023–24 UEFA Champions League|2023–24]]
+|next_season    = [[2025–26 UEFA Champions League|2025–26]]
+}}
+The '''2024–25 UEFA Champions League''' was the 70th season of Europe's premier club [[Association football|football]] tournament organised by [[UEFA]], and the 33rd season since it was rebranded from the [[European Champion Clubs' Cup]] to the [[UEFA Champions League]].<ref>{{cite news |title=UEFA approves final format and access list for its club competitions as of the 2024/25 season |website=UEFA.com |publisher=Union of European Football Associations|date=10 May 2022 |url=https://www.uefa.com/news-media/news/0275-151c779310c3-b92bbf0d24f9-1000--uefa-approves-final-format-and-access-list-for-its-club-competi/ |access-date=8 March 2023 |archive-date=10 May 2022 |archive-url=https://web.archive.org/web/20220510135629/https://www.uefa.com/insideuefa/mediaservices/mediareleases/news/0275-151c779310c3-b92bbf0d24f9-1000--uefa-approves-final-format-and-access-list-for-its-club-competi/ |url-status=live }}</ref> This was the first season under a new format, which had 36 participating teams that played eight games each against different opponents in a league phase, all the teams being ranked in a joint group.<ref name="UEFA New Format">{{cite news |date=13 March 2024 |title=New format for Champions League post-2024: Everything you need to know |url=https://www.uefa.com/uefachampionsleague/news/0268-12157d69ce2d-9f011c70f6fa-1000--new-format-for-champions-league-post-2024-everything-you-ne/ |access-date=15 March 2024 |website=UEFA.com |publisher=Union of European Football Associations|archive-date=23 May 2024 |archive-url=https://web.archive.org/web/20240523195218/https://www.uefa.com/uefachampionsleague/news/0268-12157d69ce2d-9f011c70f6fa-1000--new-format-for-champions-league-post-2024-everything-you-ne/ |url-status=live }}</ref><ref>{{cite web |title=The New Champions League Format Explained |url=https://www.soccersat.com/news/The-New-Champions-League-Format-Explained |access-date=26 March 2024 |website=SoccerSat |archive-date=23 May 2024 |archive-url=https://web.archive.org/web/20240523143949/https://soccersat.com/news/The-New-Champions-League-Format-Explained |url-status=live }}</ref> This increased the total number of matches played in the competition from 125 to 189 (excluding qualifying rounds).
+
+[[Luis Enrique]]'s [[Paris Saint-Germain FC|Paris Saint-Germain]] defeated [[Simone Inzaghi]]'s [[Inter Milan]] 5–0 in the [[2025 UEFA Champions League final|final]], which was held at the [[Allianz Arena]] in [[Munich]], Germany, to win their first Champions League title in a record margin of victory.<ref>{{cite web |url=https://www.uefa.com/uefachampionsleague/news/0299-1de417608530-15b01ff7b150-1000/ |title=Paris win Champions League: Doué double helps secure record-breaking final win against Inter |website=UEFA.com |publisher=Union of European Football Associations |date=31 May 2025 |access-date=31 May 2025}}</ref> As winners of the Champions League, Paris Saint-Germain automatically qualified for the [[2025–26 UEFA Champions League]] league phase, the [[2025 FIFA Intercontinental Cup final]], the [[2029 FIFA Club World Cup]] group stage, and earned the right to play against [[Tottenham Hotspur]], the winners of the [[2024–25 UEFA Europa League]], in the [[2025 UEFA Super Cup]]. Paris Saint-Germain became the second French side to win after [[Olympique de Marseille|Olympique Marseille]] in the [[1992–93 UEFA Champions League|1992–93]] [[1993 UEFA Champions League final|edition]] and the first team since [[FC Porto|Porto]] in the [[2003–04 UEFA Champions League|2003–04 edition]] that didn't come from England, Germany, Italy or Spain.
+
+[[Real Madrid CF|Real Madrid]] were the defending champions, having won a [[European Cup and UEFA Champions League records and statistics#General performances|record-extending 15th title]] in the previous season, but were eliminated by [[Arsenal F.C.|Arsenal]] in the [[2024–25 UEFA Champions League knockout phase#Quarter-finals|quarter-finals]].
+
+==Association team allocation==
+A total of 81 teams from 53 of the 55 [[UEFA]] member associations participated in the 2024–25 UEFA Champions League (the exceptions being [[Liechtenstein Football Association|Liechtenstein]], which did not organise a domestic league, and [[Russian Football Union|Russia]], which was suspended). The association ranking based on the [[UEFA coefficient#Men's association coefficient|UEFA association coefficients]] was used to determine the number of participating teams for each association:<ref name="regulations">{{cite web|url=https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2024/25-Online|title=Regulations of the UEFA Champions League, 2024/25 Season|publisher=UEFA.com|location=[[Nyon]]|year=2024|access-date=1 April 2024|archive-date=30 March 2024|archive-url=https://web.archive.org/web/20240330150958/https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2024/25-Online|url-status=live}}</ref>
+*Associations 1–5 each had four teams.
+*Association 6 had three teams.
+*Associations 7–15 each had two teams.
+*Associations 16–55 (except [[Liechtenstein Football Association|Liechtenstein]]{{Cref2|Note LIE}} and [[Russian Football Union|Russia]]{{Cref2|Note RUS}}) each had one team.
+*The winners of the [[2023–24 UEFA Champions League]] and [[2023–24 UEFA Europa League]] were each given an additional entry if they did not qualify for the 2024–25 UEFA Champions League through their domestic league.
+*The two associations who obtained the most [[UEFA coefficient#Men's association coefficient|coefficient points]] in the 2023–24 season each had one European Performance Spot into the league phase. The winners of the UEFA Champions League and Europa League could not fill the European Performance Spots.
+
+===Association ranking===
+For the 2024–25 UEFA Champions League, the associations were allocated places according to their 2023 [[UEFA coefficient#Men's association coefficient|UEFA association coefficients]], which took into account their performance in European competitions from 2018–19 to 2022–23.<ref name="country coefficients">{{cite web |url=https://www.uefa.com/nationalassociations/uefarankings/country/#/yr/2023 |title=Association coefficients 2022/23 |website=UEFA.com |date=July 2018 |publisher=Union of European Football Associations |access-date=1 June 2023 |archive-date=4 December 2019 |archive-url=https://web.archive.org/web/20191204125228/https://www.uefa.com/memberassociations/uefarankings/country/#/yr/2023 |url-status=live }}</ref> The table reflects Russia's ongoing suspension from UEFA.
+
+Apart from the allocation based on the association coefficients, associations could have additional teams participating in the Champions League, as noted below:
+*{{small|(EPS)}} – European Performance Spot, the additional berths for associations who finished in the top two of the [[UEFA coefficient#Men's association coefficient|2023–24 association coefficients]]
+*{{small|(TH)}} – Additional berth for UEFA Champions League title holders
+*{{small|(EL)}} – Additional berth for UEFA Europa League title holders
+<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
+<!-- DO NOT CHANGE RANKINGS! THEY ARE FINAL AND CORRECT!! -->
+<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
+{|
+|+'''Association ranking for 2024–25 UEFA Champions League'''
+|-valign=top style="font-size:90%"
+|
+{| class="wikitable"
+|-
+!Rank
+!Association
+!Coeff.
+!Teams
+!Notes
+|-
+!1
+|{{fba|ENG}}
+|align=right|109.570
+|align=center rowspan=5|4
+|
+|-
+!2
+|{{fba|ESP}}
+|align=right|92.998
+|
+|-
+!3
+|{{fba|GER}}
+|align=right|82.481
+|{{small|+1 ([[UEFA coefficient#Men's association coefficient|EPS]])}}
+|-
+!4
+|{{fba|ITA}}
+|align=right|81.926
+|{{small|+1 ([[UEFA coefficient#Men's association coefficient|EPS]])}}
+|-
+!5
+|{{fba|FRA}}
+|align=right|61.164
+|
+|-
+!6
+|{{fba|NED}}
+|align=right|59.900
+|align=center|3
+|
+|-
+!7
+|{{fba|POR}}
+|align=right|56.216
+|align=center rowspan=9|2
+|
+|-
+!8
+|{{fba|BEL}}
+|align=right|42.200
+|
+|-
+!9
+|{{fba|SCO}}
+|align=right|36.400
+|
+|-
+!10
+|{{fba|AUT}}
+|align=right|34.000
+|
+|-
+!11
+|{{fba|SRB}}
+|align=right|32.375
+|
+|-
+!12
+|{{fba|TUR}}
+|align=right|32.100
+|
+|-
+!13
+|{{fba|SUI}}
+|align=right|31.675
+|
+|-
+!14
+|{{fba|UKR}}
+|align=right|29.500
+|
+|-
+!15
+|{{fba|CZE}}
+|align=right|29.050
+|
+|-
+!16
+|{{fba|NOR}}
+|align=right|29.000
+|align=center rowspan=2|1
+|
+|-
+!17
+|{{fba|DEN}}
+|align=right|27.825
+|
+|-
+!18
+|{{fba|RUS}}
+|align=right|26.215
+|align=center|0
+|{{Cref2|Note RUS}}
+|-
+!19
+|{{fba|CRO}}
+|align=right|25.400
+|align=center|1
+|
+|}
+|
+{| class="wikitable"
+|-
+!Rank
+!Association
+!Coeff.
+!Teams
+!Notes
+|-
+!20
+|{{fba|GRE}}
+|align=right|25.225
+|align=center rowspan=14|1
+|
+|-
+!21
+|{{fba|ISR}}
+|align=right|25.000
+|
+|-
+!22
+|{{fba|CYP}}
+|align=right|24.475
+|
+|-
+!23
+|{{fba|SWE}}
+|align=right|23.750
+|
+|-
+!24
+|{{fba|POL}}
+|align=right|20.750
+|
+|-
+!25
+|{{fba|HUN}}
+|align=right|20.625
+|
+|-
+!26
+|{{fba|ROU}}
+|align=right|20.500
+|
+|-
+!27
+|{{fba|BUL}}
+|align=right|20.000
+|
+|-
+!28
+|{{fba|SVK}}
+|align=right|19.750
+|
+|-
+!29
+|{{fba|AZE}}
+|align=right|16.625
+|
+|-
+!30
+|{{fba|KAZ}}
+|align=right|12.625
+|
+|-
+!31
+|{{fba|SVN}}
+|align=right|12.500
+|
+|-
+!32
+|{{fba|MDA}}
+|align=right|12.250
+|
+|-
+!33
+|{{fba|KOS}}
+|align=right|11.041
+|
+|-
+!34
+|{{fba|LIE}}
+|align=right|11.000
+|align=center|0
+|{{Cref2|Note LIE}}
+|-
+!35
+|{{fba|LVA}}
+|align=right|10.625
+|align=center rowspan=4|1
+|
+|-
+!36
+|{{fba|IRL}}
+|align=right|10.375
+|
+|-
+!37
+|{{fba|FIN}}
+|align=right|10.200
+|
+|-
+!38
+|{{fba|LTU}}
+|align=right|10.000
+|
+|}
+|
+{| class="wikitable"
+|-
+!Rank
+!Association
+!Coeff.
+!Teams
+!Notes
+|-
+!39
+|{{fba|ARM}}
+|align=right|9.875
+|align=center rowspan=17|1
+|
+|-
+!40
+|{{fba|BLR}}
+|align=right|9.875
+|
+|-
+!41
+|{{fba|BIH}}
+|align=right|9.750
+|
+|-
+!42
+|{{fba|LUX}}
+|align=right|9.000
+|
+|-
+!43
+|{{fba|FRO}}
+|align=right|8.750
+|
+|-
+!44
+|{{fba|NIR}}
+|align=right|8.583
+|
+|-
+!45
+|{{fba|MLT}}
+|align=right|8.250
+|
+|-
+!46
+|{{fba|GEO}}
+|align=right|8.000
+|
+|-
+!47
+|{{fba|EST}}
+|align=right|7.582
+|
+|-
+!48
+|{{fba|ISL}}
+|align=right|7.250
+|
+|-
+!49
+|{{fba|ALB}}
+|align=right|6.250
+|
+|-
+!50
+|{{fba|WAL}}
+|align=right|6.166
+|
+|-
+!51
+|{{fba|GIB}}
+|align=right|5.791
+|
+|-
+!52
+|{{fba|MKD}}
+|align=right|5.500
+|
+|-
+!53
+|{{fba|AND}}
+|align=right|5.165
+|
+|-
+!54
+|{{fba|MNE}}
+|align=right|4.750
+|
+|-
+!55
+|{{fba|SMR}}
+|align=right|1.999
+|
+|}
+|}
+
+===Distribution===
+
+{| class="wikitable"
+|-
+!colspan=2|
+!Teams entering in this round
+!Teams advancing from the previous round
+|-
+!colspan=2|First qualifying round<br /> (28 teams)
+|
+* 28 champions from associations 26–28 and 30–55 (except Liechtenstein){{Cref2|Note LIE}}
+|
+|-
+!rowspan=2|Second qualifying round<br /> (28 teams)
+!Champions Path<br /> (24 teams)
+|
+* 8 champions from associations 15–18 (except Russia){{Cref2|Note RUS}} and 20–24
+* 2 champions from associations 25 and 29 as the teams with highest club coefficients, originally from the first qualifying round
+|
+* 14 winners from the first qualifying round
+|-
+!League Path<br /> (4 teams)
+|
+* 4 runners-up from associations 11–14
+|
+|-
+!rowspan=2|Third qualifying round<br /> (20 teams)
+!Champions Path<br /> (12 teams)
+|
+|
+* 12 winners from the second qualifying round (Champions Path)
+|-
+!League Path<br /> (8 teams)
+|
+* 2 runners-up from associations 8–9
+* 1 third-placed team from association 6
+* 1 fourth-placed team from association 5
+* 2 runners-up from associations 10 and 15 as the teams with highest club coefficients, originally from the second qualifying round League Path
+|
+* 2 winners from the second qualifying round (League Path)
+|-
+!rowspan=2|Play-off round<br /> (14 teams)
+!Champions Path<br /> (10 teams)
+|
+* 3 champions from associations 11–13
+* 1 champion from association 19 as the team with highest club coefficient, originally from the second qualifying round Champions Path
+|
+* 6 winners from the third qualifying round (Champions Path)
+|-
+!League Path<br /> (4 teams)
+|
+|
+* 4 winners from the third qualifying round (League Path)
+|-
+!colspan=2|League phase<br /> (36 teams)
+|
+* 10 champions from associations 1–10
+* 6 runners-up from associations 1–6
+* 5 third-placed teams from associations 1–5
+* 4 fourth-placed teams from associations 1–4
+* 1 champion from association 14 as the team with the highest club coefficient, originally from the play-off round of the Champions Path
+* 1 runner-up from association 7 as the team with the highest club coefficient, originally from the third qualifying round of the League Path
+* 2 associations (Italy and Germany) with the highest coefficients from the previous season each received an extra berth
+|
+* 5 winners from the play-off round (Champions Path)
+* 2 winners from the play-off round (League Path)
+|-
+!colspan=2|Knockout phase play-offs<br />(16 teams)
+|
+|
+* 16 teams ranked 9–24 from the league phase
+|-
+!colspan=2|Round of 16<br />(16 teams)
+|
+|
+* 8 teams ranked 1–8 from the league phase
+* 8 winners from the knockout phase play-offs
+|}
+
+The information here reflects the suspension of Russia in European football, and so the following changes to the default access list were made:
+*The champions of associations 23 (Sweden) and 24 (Poland) will enter the second qualifying round instead of the first qualifying round (Champions Path).
+
+As the [[2023–24 UEFA Champions League|Champions League title holders]] ([[Real Madrid CF|Real Madrid]]) qualified via their domestic league's standard berth allocation, the following changes to the default access list were made:
+
+*[[FC Shakhtar Donetsk|Shakhtar Donetsk]] as the club with the highest club coefficient that would otherwise have entered the Champions Path of the qualifying phase or play-off round, will enter the league phase instead of the Champions Path play-off round.
+*[[GNK Dinamo Zagreb|Dinamo Zagreb]], as the club with the highest club coefficient that would otherwise have entered the Champions Path second qualifying round, will enter the Champions Path play-off round.
+*[[Ferencvárosi TC|Ferencváros]] and [[Qarabağ FK|Qarabağ]], as the two clubs with the highest club coefficient that would otherwise have entered the Champions Path first qualifying round, will enter the Champions Path second qualifying round.
+
+As the [[2023–24 UEFA Europa League|Europa League title holders]] ([[Atalanta BC|Atalanta]]) qualified via their domestic league's standard berth allocation, the following changes to the default access list were made:
+*[[S.L. Benfica|Benfica]], as the club with the highest club coefficient that would otherwise have entered the League Path third qualifying round, will enter the league phase instead of the League Path third qualifying round.
+*[[SK Slavia Prague|Slavia Prague]] and [[FC Red Bull Salzburg|Red Bull Salzburg]], as the two clubs with the highest club coefficient that would otherwise have entered the League Path second qualifying round, will enter the third qualifying round.
+
+===Teams===
+The labels in the parentheses show how each team qualified for the place of its starting round:
+*TH: Champions League title holders
+*EL: Europa League title holders
+*1st, 2nd, 3rd, 4th, etc.: League positions of the previous season
+*EPS: The European Performance Spots given to clubs from the two associations with the highest [[UEFA coefficient#Men's association coefficient|coefficient points]] in 2023–24
+
+The second qualifying round, third qualifying round and play-off round were divided into Champions Path ('''CH''') and League Path ('''LP''').
+
+{| class="wikitable"
+|+Qualified teams for 2024–25 UEFA Champions League
+|-
+!colspan=2|Entry round
+!colspan=4|Teams
+|-
+!colspan=2 rowspan=8|[[#League phase|League phase]]
+|style="min-width:14em"|{{fbaicon|ESP}} [[Real Madrid CF|Real Madrid]] {{small|([[2023–24 La Liga|1st]])}}<sup>[[2023–24 UEFA Champions League|TH]]</sup>
+|style="min-width:14em"|{{fbaicon|ITA}} [[Atalanta BC|Atalanta]] {{small|([[2023–24 Serie A|4th]])}}<sup>[[2023–24 UEFA Europa League|EL]]</sup>
+|style="min-width:14em"|{{fbaicon|ENG}} [[Manchester City F.C.|Manchester City]] {{small|([[2023–24 Premier League|1st]])}}
+|style="min-width:14em"|{{fbaicon|ENG}} [[Arsenal F.C.|Arsenal]] {{small|([[2023–24 Premier League|2nd]])}}
+|-
+|{{fbaicon|ENG}} [[Liverpool F.C.|Liverpool]] {{small|([[2023–24 Premier League|3rd]])}}
+|{{fbaicon|ENG}} [[Aston Villa F.C.|Aston Villa]] {{small|([[2023–24 Premier League|4th]])}}
+|{{fbaicon|ESP}} [[FC Barcelona|Barcelona]] {{small|([[2023–24 La Liga|2nd]])}}
+|{{fbaicon|ESP}} [[Girona FC|Girona]] {{small|([[2023–24 La Liga|3rd]])}}
+|-
+|{{fbaicon|ESP}} [[Atlético Madrid]] {{small|([[2023–24 La Liga|4th]])}}
+|{{fbaicon|GER}} [[Bayer 04 Leverkusen|Bayer Leverkusen]] {{small|([[2023–24 Bundesliga|1st]])}}
+|{{fbaicon|GER}} [[VfB Stuttgart]] {{small|([[2023–24 Bundesliga|2nd]])}}
+|{{fbaicon|GER}} [[FC Bayern Munich|Bayern Munich]] {{small|([[2023–24 Bundesliga|3rd]])}}
+|-
+|{{fbaicon|GER}} [[RB Leipzig]] {{small|([[2023–24 Bundesliga|4th]])}}
+|{{fbaicon|GER}} [[Borussia Dortmund]] {{small|([[2023–24 Bundesliga|5th]])}}<sup>[[UEFA coefficient#Men's association coefficient|EPS]]</sup>
+|{{fbaicon|ITA}} [[Inter Milan]] {{small|([[2023–24 Serie A|1st]])}}
+|{{fbaicon|ITA}} [[AC Milan|Milan]] {{small|([[2023–24 Serie A|2nd]])}}
+|-
+|{{fbaicon|ITA}} [[Juventus FC|Juventus]] {{small|([[2023–24 Serie A|3rd]])}}
+|{{fbaicon|ITA}} [[Bologna FC 1909|Bologna]] {{small|([[2023–24 Serie A|5th]])}}<sup>[[UEFA coefficient#Men's association coefficient|EPS]]</sup>
+|{{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]] {{small|([[2023–24 Ligue 1|1st]])}}
+|{{fbaicon|FRA}} [[AS Monaco FC|Monaco]] {{small|([[2023–24 Ligue 1|2nd]])}}
+|-
+|{{fbaicon|FRA}} [[Stade Brestois 29|Brest]] {{small|([[2023–24 Ligue 1|3rd]])}}
+|{{fbaicon|NED}} [[PSV Eindhoven]] {{small|([[2023–24 Eredivisie|1st]])}}
+|{{fbaicon|NED}} [[Feyenoord]] {{small|([[2023–24 Eredivisie|2nd]])}}
+|{{fbaicon|POR}} [[Sporting CP]] {{small|([[2023–24 Primeira Liga|1st]])}}
+|-
+|{{fbaicon|POR}} [[S.L. Benfica|Benfica]] {{small|([[2023–24 Primeira Liga|2nd]])}}
+|{{fbaicon|BEL}} [[Club Brugge KV|Club Brugge]] {{small|([[2023–24 Belgian Pro League|1st]])}}
+|{{fbaicon|SCO}} [[Celtic F.C.|Celtic]] {{small|([[2023–24 Scottish Premiership|1st]])}}
+|{{fbaicon|AUT}} [[SK Sturm Graz|Sturm Graz]] {{small|([[2023–24 Austrian Football Bundesliga|1st]])}}
+|-
+|{{fbaicon|UKR}} [[FC Shakhtar Donetsk|Shakhtar Donetsk]] {{small|([[2023–24 Ukrainian Premier League|1st]])}}
+|colspan=3|
+|-
+!colspan=6|
+|-
+![[#Play-off round|Play-off round]]
+!{{Abbr|CH|Champions Path}}
+|{{fbaicon|SRB}} [[Red Star Belgrade]] {{small|([[2023–24 Serbian SuperLiga|1st]])}}
+|{{fbaicon|TUR}} [[Galatasaray S.K. (football)|Galatasaray]] {{small|([[2023–24 Süper Lig|1st]])}}
+|{{fbaicon|SUI}} [[BSC Young Boys|Young Boys]] {{small|([[2023–24 Swiss Super League|1st]])}}
+|{{fbaicon|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]] {{small|([[2023–24 Croatian Football League|1st]])}}
+|-
+!colspan=6|
+|-
+!rowspan=2|[[#Third qualifying round|Third qualifying round]]
+!rowspan=2|{{Abbr|LP|League Path}}
+|{{fbaicon|FRA}} [[Lille OSC|Lille]] {{small|([[2023–24 Ligue 1|4th]])}}
+|{{fbaicon|NED}} [[FC Twente|Twente]] {{small|([[2023–24 Eredivisie|3rd]])}}
+|{{fbaicon|BEL}} [[Royale Union Saint-Gilloise|Union Saint-Gilloise]] {{small|([[2023–24 Belgian Pro League|2nd]])}}
+|{{fbaicon|SCO}} [[Rangers F.C.|Rangers]] {{small|([[2023–24 Scottish Premiership|2nd]])}}
+|-
+|{{fbaicon|AUT}} [[FC Red Bull Salzburg|Red Bull Salzburg]] {{small|([[2023–24 Austrian Football Bundesliga|2nd]])}}
+|{{fbaicon|CZE}} [[SK Slavia Prague|Slavia Prague]] {{small|([[2023–24 Czech First League|2nd]])}}
+|colspan=2|
+|-
+!colspan=6|
+|-
+!rowspan=4|[[#Second qualifying round|Second qualifying round]]
+!rowspan=3|{{Abbr|CH|Champions Path}}
+|{{fbaicon|CZE}} [[AC Sparta Prague|Sparta Prague]] {{small|([[2023–24 Czech First League|1st]])}}
+|{{fbaicon|NOR}} [[FK Bodø/Glimt|Bodø/Glimt]] {{small|([[2023 Eliteserien|1st]])}}
+|{{fbaicon|DEN}} [[FC Midtjylland|Midtjylland]] {{small|([[2023–24 Danish Superliga|1st]])}}
+|{{fbaicon|GRE}} [[PAOK FC|PAOK]] {{small|([[2023–24 Super League Greece|1st]])}}
+|-
+|{{fbaicon|ISR}} [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]] {{small|([[2023–24 Israeli Premier League|1st]])}}
+|{{fbaicon|CYP}} [[APOEL FC|APOEL]] {{small|([[2023–24 Cypriot First Division|1st]])}}
+|{{fbaicon|SWE}} [[Malmö FF]] {{small|([[2023 Allsvenskan|1st]])}}
+|{{fbaicon|POL}} [[Jagiellonia Białystok]] {{small|([[2023–24 Ekstraklasa|1st]])}}
+|-
+|{{fbaicon|HUN}} [[Ferencvárosi TC|Ferencváros]] {{small|([[2023–24 Nemzeti Bajnokság I|1st]])}}
+|{{fbaicon|AZE}} [[Qarabağ FK|Qarabağ]] {{small|([[2023–24 Azerbaijan Premier League|1st]])}}
+|colspan=2|
+|-
+!{{Abbr|LP|League Path}}
+|{{fbaicon|SRB}} [[FK Partizan|Partizan]] {{small|([[2023–24 Serbian SuperLiga|2nd]])}}
+|{{fbaicon|TUR}} [[Fenerbahçe S.K. (football)|Fenerbahçe]] {{small|([[2023–24 Süper Lig|2nd]])}}
+|{{fbaicon|SUI}} [[FC Lugano|Lugano]] {{small|([[2023–24 Swiss Super League|2nd]])}}
+|{{fbaicon|UKR}} [[FC Dynamo Kyiv|Dynamo Kyiv]] {{small|([[2023–24 Ukrainian Premier League|2nd]])}}
+|-
+!colspan=6|
+|-
+!rowspan=7|[[#First qualifying round|First qualifying round]]
+!rowspan=7|{{Abbr|CH|Champions Path}}
+|{{fbaicon|ROU}} [[FCSB]] {{small|([[2023–24 Liga I|1st]])}}
+|{{fbaicon|BUL}} [[PFC Ludogorets Razgrad|Ludogorets Razgrad]] {{small|([[2023–24 First Professional Football League (Bulgaria)|1st]])}}
+|{{fbaicon|SVK}} [[ŠK Slovan Bratislava|Slovan Bratislava]] {{small|([[2023–24 Slovak First Football League|1st]])}}
+|{{fbaicon|KAZ}} [[FC Ordabasy|Ordabasy]] {{small|([[2023 Kazakhstan Premier League|1st]])}}
+|-
+|{{fbaicon|SVN}} [[NK Celje|Celje]] {{small|([[2023–24 Slovenian PrvaLiga|1st]])}}
+|{{fbaicon|MDA}} [[FC Petrocub Hîncești|Petrocub Hîncești]] {{small|([[2023–24 Moldovan Super Liga|1st]])}}
+|{{fbaicon|KOS}} [[FC Ballkani|Ballkani]] {{small|([[2023–24 Football Superleague of Kosovo|1st]])}}
+|{{fbaicon|LVA}} [[FK RFS|RFS]] {{small|([[2023 Latvian Higher League|1st]])}}
+|-
+|{{fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]] {{small|([[2023 League of Ireland Premier Division|1st]])}}
+|{{fbaicon|FIN}} [[Helsingin Jalkapalloklubi|HJK]] {{small|([[2023 Veikkausliiga|1st]])}}
+|{{fbaicon|LTU}} [[FK Panevėžys|Panevėžys]] {{small|([[2023 A Lyga|1st]])}}
+|{{fbaicon|ARM}} [[FC Pyunik|Pyunik]] {{small|([[2023–24 Armenian Premier League|1st]])}}
+|-
+|{{fbaicon|BLR}} [[FC Dinamo Minsk|Dinamo Minsk]] {{small|([[2023 Belarusian Premier League|1st]])}}
+|{{fbaicon|BIH}} [[FK Borac Banja Luka|Borac Banja Luka]] {{small|([[2023–24 Premier League of Bosnia and Herzegovina|1st]])}}
+|{{fbaicon|LUX}} [[FC Differdange 03|Differdange 03]] {{small|([[2023–24 Luxembourg National Division|1st]])}}
+|{{fbaicon|FRO}} [[Klaksvíkar Ítróttarfelag|KÍ]] {{small|([[2023 Faroe Islands Premier League|1st]])}}
+|-
+|{{fbaicon|NIR}} [[Larne F.C.|Larne]] {{small|([[2023–24 NIFL Premiership|1st]])}}
+|{{fbaicon|MLT}} [[Hamrun Spartans F.C.|Hamrun Spartans]] {{small|([[2023–24 Maltese Premier League|1st]])}}
+|{{fbaicon|GEO}} [[FC Dinamo Batumi|Dinamo Batumi]] {{small|([[2023 Erovnuli Liga|1st]])}}
+|{{fbaicon|EST}} [[FC Flora|Flora]] {{small|([[2023 Meistriliiga|1st]])}}
+|-
+|{{fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]] {{small|([[2023 Besta deild karla|1st]])}}
+|{{fbaicon|ALB}} [[KF Egnatia Rrogozhinë|Egnatia]] {{small|([[2023–24 Kategoria Superiore|1st]])}}
+|{{fbaicon|WAL}} [[The New Saints F.C.|The New Saints]] {{small|([[2023–24 Cymru Premier|1st]])}}
+|{{fbaicon|GIB}} [[Lincoln Red Imps F.C.|Lincoln Red Imps]] {{small|([[2023–24 Gibraltar Football League|1st]])}}
+|-
+|{{fbaicon|MKD}} [[FC Struga|Struga]] {{small|([[2023–24 Macedonian First Football League|1st]])}}
+|{{fbaicon|AND}} [[UE Santa Coloma]] {{small|([[2023–24 Primera Divisió|1st]])}} 
+|{{fbaicon|MNE}} [[FK Dečić|Dečić]] {{small|([[2023–24 Montenegrin First League|1st]])}}
+|{{fbaicon|SMR}} [[AC Virtus|Virtus]] {{small|([[2023–24 Campionato Sammarinese di Calcio|1st]])}}
+|}
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|Note LIE|'''Liechtenstein (LIE):''' The seven teams affiliated with the [[Liechtenstein Football Association]] (LFV) all played in the [[Swiss football league system]]. The only competition organised by the LFV was the [[Liechtenstein Football Cup]] – the winners of which qualified for the [[UEFA Conference League]] for the 2024–25 season.}}
+{{Cnote2|Note RUS|'''Russia (RUS):''' On 28 February 2022, Russian football clubs and national teams were suspended from FIFA and UEFA competitions due to the [[Russian invasion of Ukraine]].<ref>{{cite news |url=https://www.bbc.com/sport/athletics/60560567/ |title=Ukraine crisis: Fifa and Uefa suspend all Russian clubs and national teams |website=BBC Sport |publisher=British Broadcasting Corporation |date=28 February 2022 |access-date=28 February 2022 |archive-date=25 April 2022 |archive-url=https://web.archive.org/web/20220425233706/https://www.bbc.co.uk/sport/athletics/60560567 |url-status=live }}</ref> The tables reflect Russia's ongoing suspension from UEFA competitions.<ref name="rus-susp-22/23">{{cite press release|url=https://www.uefa.com/news-media/news/0275-150c9887cacb-882c686f407f-1000/|title=UEFA decisions for upcoming competitions relating to the ongoing suspension of Russian national teams and clubs. However this could change depending on what happens.|publisher=UEFA.com|location=[[Nyon]]|date=2 May 2022|access-date=2 May 2022|archive-date=15 August 2022|archive-url=https://web.archive.org/web/20220815173951/https://www.uefa.com/insideuefa/mediaservices/mediareleases/news/0275-150c9887cacb-882c686f407f-1000/|url-status=live}}</ref>}}
+{{Cnote2 End}}
+
+==Schedule==
+The schedule of the competition was as follows.<ref name=circular>{{cite magazine |url=https://editorial.uefa.com/resources/0283-1874e7570089-f2d5555be979-1000/20230707_circular_2023_36_en.zip |title=UEFA club competitions cycle 2024–27 ("Post 2024") |number=36/2023 |magazine=UEFA Circular Letter |publisher=[[UEFA|Union of European Football Associations]] |date=7 July 2023 |access-date=10 July 2023 |archive-date=3 August 2023 |archive-url=https://web.archive.org/web/20230803174338/https://editorial.uefa.com/resources/0283-1874e7570089-f2d5555be979-1000/20230707_circular_2023_36_en.zip |url-status=live }}</ref> Compared to past seasons, one "exclusive week" was introduced in which Thursday was also a matchday.<ref name="UEFA New Format"/><ref>{{Cite news |last=Sheldon |first=Dan |date=16 May 2023 |title=How the new Champions League format works |url=https://www.nytimes.com/athletic/4523470/2024/04/22/champions-league-format-new-2024/ |access-date=11 December 2023 |website=The Athletic |archive-date=12 April 2024 |archive-url=https://web.archive.org/web/20240412183216/https://theathletic.com/4523470/2023/05/16/champions-league-format-new-2024/ |url-status=live }}</ref><ref>{{Cite web |date=10 July 2023 |title=More national derby games possible when revamped Champions League starts next year |url=https://apnews.com/article/uefa-champions-league-format-c4eab40e77053bfbfbc8efd6bb1ac48f |access-date=11 December 2023 |website=AP News |language=en |archive-date=16 March 2024 |archive-url=https://web.archive.org/web/20240316021914/https://apnews.com/article/uefa-champions-league-format-c4eab40e77053bfbfbc8efd6bb1ac48f |url-status=live }}</ref> All matches in other weeks were played on Tuesdays and Wednesdays apart from the final.
+
+{| class="wikitable" style="text-align:center"
+|+Schedule for 2024–25 UEFA Champions League
+|-
+!Phase
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|rowspan="3"|Qualifying
+|First qualifying round
+|18 June 2024
+|9–10 July 2024
+|16–17 July 2024
+|-
+|Second qualifying round
+|19 June 2024
+|23–24 July 2024
+|30–31 July 2024
+|-
+|Third qualifying round
+|22 July 2024
+|6–7 August 2024
+|13 August 2024
+|-
+|Play-offs
+|Play-off round
+|5 August 2024
+|20–21 August 2024
+|27–28 August 2024
+|-
+|rowspan="8"|League phase
+|Matchday 1
+|rowspan="8"|29 August 2024
+|colspan="2"|17–19 September 2024
+|-
+|Matchday 2
+|colspan="2"|1–2 October 2024
+|-
+|Matchday 3
+|colspan="2"|22–23 October 2024
+|-
+|Matchday 4
+|colspan="2"|5–6 November 2024
+|-
+|Matchday 5
+|colspan="2"|26–27 November 2024
+|-
+|Matchday 6
+|colspan="2"|10–11 December 2024
+|-
+|Matchday 7
+|colspan="2"|21–22 January 2025
+|-
+|Matchday 8
+|colspan="2"|29 January 2025
+|-
+|rowspan="5"|Knockout phase
+|Knockout phase play-offs
+|rowspan="1"|31 January 2025
+|11–12 February 2025
+|18–19 February 2025
+|-
+|Round of 16
+|rowspan="3"|21 February 2025
+|4–5 March 2025
+|11–12 March 2025
+|-
+|Quarter-finals
+|8–9 April 2025
+|15–16 April 2025
+|-
+|Semi-finals
+|29–30 April 2025
+|6–7 May 2025
+|-
+|Final
+|{{N/a}}
+|colspan="2"|31 May 2025 at [[Allianz Arena]], [[Munich]]
+|}
+
+==Qualifying rounds==
+{{main|1=2024–25 UEFA Champions League qualifying phase and play-off round|l1=2024–25 UEFA Champions League qualifying rounds}}
+
+===First qualifying round===
+{{#lst:2024–25 UEFA Champions League qualifying phase and play-off round|Q1}}
+
+===Second qualifying round===
+{{#lst:2024–25 UEFA Champions League qualifying phase and play-off round|Q2}}
+
+===Third qualifying round===
+{{#lst:2024–25 UEFA Champions League qualifying phase and play-off round|Q3}}
+
+==Play-off round==
+{{main|1=2024–25 UEFA Champions League qualifying phase and play-off round#Play-off round|l1=2024–25 UEFA Champions League play-off round}}
+{{#lst:2024–25 UEFA Champions League qualifying phase and play-off round|PO}}
+
+==League phase==
+{{main|2024–25 UEFA Champions League league phase}}
+<!-- MAIN MAP -->
+{{Location map+ |Europe |width=650 |float=right|caption=Location of teams of the '''2024–25 UEFA Champions League''' league phase
+|places=
+<!--Austria-->
+{{Location map~|Europe|lat=47.046111|long=15.454444|label_size=80|label=[[SK Sturm Graz|Sturm]]|position=right}}
+{{Location map~|Europe|lat=47.81626|long=12.99823|label_size=80|label=[[FC Red Bull Salzburg|Salzburg]]|position=bottom}}
+
+<!--Belgium-->
+{{location map~| Europe |lat=51.1136|long=3.1050|label_size=80|label=[[Club Brugge KV|C. Brugge]]|position=left}}
+<!--Netherlands-->
+{{Location map~| Europe |lat=51.893894|long=4.523253|label_size=80|label=[[Feyenoord]] |position=top}}
+{{Location map~| Europe |lat=51.4416|long=5.4697|label_size=80|label=[[PSV Eindhoven|PSV]]|position=bottom}}
+
+<!--Czechia-->
+{{Location map~|Europe|lat=50.03042|long=14.28182|label_size=80|label=[[AC Sparta Prague|Sparta]]|position=right}}
+<!--Croatia-->
+{{Location map~|Europe|lat=45.818858|long=16.018078|label_size=80|label=[[GNK Dinamo Zagreb|Dinamo]]|position=right}}
+<!--England-->
+{{Location map~|Europe|lat=53.46666|long=-2.244064|label_size=80|label=[[Manchester City F.C.|Man. City]]|position=right}}
+{{Location map~|Europe|lat=51.508672|long=-0.117268|label_size=80|label=[[Arsenal F.C.|Arsenal]]|position=left}}
+{{Location map~|Europe|lat=53.43082|long=-2.96083|label_size=80|label=[[Liverpool F.C.|Liverpool]]|position=left}}
+{{Location map~|Europe|lat=52.4862|long=-1.8904|label_size=80|label=[[Aston Villa F.C.|Aston Villa]]|position=left}}
+<!--France-->
+{{Location map~|Europe|lat=48.84139|long=2.25306|label_size=80|label=[[Paris Saint-Germain FC|PSG]]|position=left}}
+{{Location map~|Europe|lat=48.40280|long=-4.46171|label_size=80|label=[[Stade Brestois 29|Brest]]|position=left}}
+{{Location map~|Europe|lat=43.727606|long=7.415614|label_size=80|label=[[AS Monaco FC|Monaco]]|position=left}}
+{{Location map~|Europe|lat=50.621137|long=3.157519|label_size=80|label=[[Lille OSC|Lille]]|position=left}}
+<!--Germany-->
+{{Location map~|Europe|lat=51.038056|long=7.001944|label_size=80|label=[[Bayer 04 Leverkusen|Leverkusen]]|position=bottom}}
+{{Location map~|Europe|lat=48.21878|long=11.62475|label_size=80|label=[[FC Bayern Munich|Bayern]]|position=top}}
+{{Location map~|Europe|lat=51.49257|long=7.45184|label_size=80|label=[[Borussia Dortmund|Dort-<br>mund]]|position=right}}
+{{Location map~|Europe|lat=51.34587|long=12.3482|label_size=80|label=[[RB Leipzig|Leipzig]]|position=right}}
+{{Location map~|Europe|lat=48.778611|long=9.179444|label_size=80|label=[[VfB Stuttgart|Stuttgart]]|position=left}}
+<!--Italy-->
+{{Location map~|Europe|lat=45.698264|long=9.67727|label_size=80|label=[[Atalanta BC|Atalanta]]|position=right}}
+{{Location map~|Europe|lat=45.4781|long=9.124|label_size=80|label='''Milan'''<!--Milan, Inter Milan-->|mark=Black pog.svg|position=bottom}}
+{{Location map~|Europe|lat=44.4939|long=11.3428|label_size=80|label=[[Bologna FC 1909|Bologna]]|position=right}}
+{{Location map~|Europe|lat=45.109444|long=7.641111|label_size=80|label=[[Juventus FC|Juventus]]|position=left}}
+<!--Portugal-->
+{{Location map~|Europe|lat=38.7|long=-9.183333|label_size=80|label='''Lisbon'''<!--Benfica, Sporting-->|mark=Black pog.svg|position=right}}
+<!--Serbia-->
+{{Location map~|Europe|lat=44.770556|long=20.456667|label_size=80|label=[[Red Star Belgrade|Red Star]]|position=right}}
+<!--Spain-->
+{{Location map~|Europe|lat=41.38087|long=2.1228|label_size=80|label=[[FC Barcelona|Barcelona]]|position=left}}
+{{Location map~|Europe|lat=41.98445|long=2.8211|label_size=80|label=[[Girona FC|Girona]]|position=right}}
+{{Location map~|Europe|lat=40.383333|long=-3.716667|label_size=80|label='''Madrid'''<!--Real Madrid, Atlético Madrid-->|mark=Black pog.svg|position=bottom}}
+<!--Scotland-->
+{{Location map~|Europe|lat=55.84971|long=-4.20559|label_size=80|label=[[Celtic F.C.|Celtic]]|position=right}}
+<!--Slovakia-->
+{{Location map~|Europe|lat=48.1636|long=17.1369|label_size=80|label=[[ŠK Slovan Bratislava|Slovan]]|position=right}}
+<!--Switzerland-->
+{{Location map~|Europe|lat=46.95|long=7.45|label_size=80|label=[[BSC Young Boys|Young Boys]]|position=left}}
+<!--Ukraine-->
+{{Location map~|Europe|lat=48.02083|long=37.80972|label_size=80|label=[[FC Shakhtar Donetsk|Shakhtar]]|position=left}}
+
+{{Location map~ |Europe |mark=TransparentPlaceholder.png |marksize=1 |lat=65 |long=55 |label_size=80 |label=
+{{nowrap|'''Lisbon teams'''}}<br />
+{{nowrap|[[File:Red pog.svg|8px]] [[S.L. Benfica|Benfica]]<br />
+[[File:Red pog.svg|8px]] [[Sporting CP]]}}<br /><br />
+{{nowrap|'''Madrid teams'''}}<br />
+{{nowrap|[[File:Red pog.svg|8px]] [[Atlético Madrid]]<br />
+[[File:Red pog.svg|8px]] [[Real Madrid CF|Real Madrid]]}}<br /><br />
+{{nowrap|'''Milan teams'''}}<br />
+{{nowrap|[[File:Red pog.svg|8px]] [[Inter Milan]]<br />
+[[File:Red pog.svg|8px]] [[AC Milan|Milan]]}}
+|position=right}}
+}}
+
+The&nbsp;league phase draw for the 2024–25 UEFA Champions League took place at the [[Grimaldi Forum]] in [[Monaco]] on 29 August 2024, 18:00 [[Central European Summer Time|CEST]].<ref>{{cite web |title=UEFA Champions League: League phase draw |url=https://www.uefa.com/uefachampionsleague/draws/2025/2001883/ |archive-url=https://web.archive.org/web/20250302085426/https://www.uefa.com/uefachampionsleague/draws/2025/2001883/ |archive-date=March 2, 2025 |access-date=26 August 2024 |website=UEFA.com |publisher=Union of European Football Associations}}</ref><ref>{{cite web |url=https://www.grimaldiforum.com/en/events-schedule-monaco/uefa-men-s-club-competition-season-kick-off |title=UEFA: Men's Club Competition Season Kick-Off |publisher=[[Grimaldi Forum]] |access-date=27 August 2024 |url-status=live |archive-url=https://web.archive.org/web/20240827170248/https://www.grimaldiforum.com/en/events-schedule-monaco/uefa-men-s-club-competition-season-kick-off |archive-date=27 August 2024}}</ref> The 36 teams were divided into four pots of nine teams each based on their [[UEFA coefficient#Men's club coefficient|UEFA club coefficient]], except for the Champions League title holders, who were automatically placed as the top seed in pot 1.
+
+The 36 teams were manually drawn and then, the automated software digitally drew their eight different opponents at random, determining which of their matches were at home and which ones away. Each team faced two opponents from each of the four pots, one at home and one away. Teams could not face opponents from their own association, and could only be drawn against a maximum of two sides from the same association.<ref>{{cite news|url=https://www.uefa.com/news-media/news/028f-1b7f80216368-4c26e95cc15b-1000/|title=UEFA Club Competitions 2024/25 onwards: new league phase draw procedures explained|publisher=UEFA|date=31 July 2024|access-date=31 July 2024}}</ref>
+
+[[Aston Villa F.C.|Aston Villa]], [[Bologna FC 1909|Bologna]], [[Stade Brestois 29|Brest]], [[Girona FC|Girona]] and [[ŠK Slovan Bratislava|Slovan Bratislava]] made their debut appearances since the introduction of the group stage, with Brest and Girona both qualifying for European football for the first time in their history.<ref>{{cite news |title=Atalanta close in on Champions League, Bologna and Juve qualify |url=https://supersport.com/football/italy/news/70b9ddf2-73e4-4d30-9398-f63599dfb8d8/atalanta-close-in-on-champions-league-bologna-and-juve-qualify |date=12 May 2024 |access-date=12 May 2024 |publisher=SuperSport |archive-date=12 May 2024 |archive-url=https://web.archive.org/web/20240512213804/https://supersport.com/football/italy/news/70b9ddf2-73e4-4d30-9398-f63599dfb8d8/atalanta-close-in-on-champions-league-bologna-and-juve-qualify |url-status=live }}</ref><ref>{{cite news |title=Girona: Catalan side beat Barcelona to secure Champions League football for first time |url=https://www.bbc.com/sport/football/live/cp0g29dy9qyt |date=4 May 2024 |access-date=10 May 2024 |publisher=BBC Sport |archive-date=19 August 2024 |archive-url=https://web.archive.org/web/20240819040618/https://www.bbc.com/sport/football/live/cp0g29dy9qyt |url-status=live }}</ref> For the first time in their history, France had four clubs in the Champions League main stage.<ref>{{cite web |url=https://www.fff.fr/article/13074-ligue-des-champions-la-france-puissance-4.html |title=Ligue des Champions : La France puissance 4 |publisher=French Football Federation |language=fr |date=29 August 2024 }}</ref>
+
+A total of 16 national associations were represented in the league phase.
+
+{{Clear}}
+
+===Table===
+The top eight ranked teams received a bye to the round of 16. The teams ranked from 9th to 24th contested the knockout phase play-offs, with the teams ranked from 9th to 16th seeded for the draw, while those ranked 17th to 24th were not. Teams ranked from 25th to 36th were eliminated from all competitions, with no access to the [[2024–25 UEFA Europa League]].
+
+{{:2024–25 UEFA Champions League league phase|transcludesection=Table}}
+
+===Results===
+{{:2024–25 UEFA Champions League league phase|transcludesection=Results summary}}
+
+==Knockout phase==
+{{main|2024–25 UEFA Champions League knockout phase}}
+
+In the [[Single-elimination tournament|knockout phase]], teams played against each other over [[Two-legged tie|two legs]] on a home-and-away basis, except for the one-match final. The bracket structure for the knockout phase was partially fixed in advance using [[Seeding (sports)|seeding]], with teams' positions in the bracket determined by the final standings in the league phase.{{#lst:2024–25 UEFA Champions League knockout phase|Format}}
+
+===Bracket===
+{{#lst:2024–25 UEFA Champions League knockout phase|Bracket}}
+
+===Knockout phase play-offs===
+{{#lst:2024–25 UEFA Champions League knockout phase|KPP}}
+
+===Round of 16===
+{{#lst:2024–25 UEFA Champions League knockout phase|R16}}
+
+===Quarter-finals===
+{{#lst:2024–25 UEFA Champions League knockout phase|QF}}
+
+===Semi-finals===
+{{#lst:2024–25 UEFA Champions League knockout phase|SF}}
+
+===Final===
+{{#lst:2024–25 UEFA Champions League knockout phase|F}}
+
+==Statistics==
+Statistics exclude qualifying rounds and play-off round.
+
+===Top goalscorers===
+{|class="wikitable" style="text-align:center"
+|-
+!Rank<ref>{{cite web|url=https://www.uefa.com/uefachampionsleague/statistics/players/?sortBy=goals|title=UEFA Champions League – Top Scorers|website=UEFA.com|publisher=Union of European Football Associations|access-date=31 May 2025}}</ref>!!Player!!Team!!Goals!!Minutes played
+|-
+|rowspan="2"|1
+|align=left|{{flagicon|GUI}} [[Serhou Guirassy]]
+|align=left|{{fbaicon|GER}} [[Borussia Dortmund]]
+|rowspan="2"|13
+|1084
+|-
+|align=left|{{flagicon|BRA}} [[Raphinha]]
+|align=left|{{fbaicon|ESP}} [[FC Barcelona|Barcelona]]
+|1225
+|-
+|rowspan="2"|3
+|align=left|{{flagicon|POL}} [[Robert Lewandowski]]
+|align=left|{{fbaicon|ESP}} [[FC Barcelona|Barcelona]]
+|rowspan="2"|11
+|985
+|-
+|align=left|{{flagicon|ENG}} [[Harry Kane]]
+|align=left|{{fbaicon|GER}} [[FC Bayern Munich|Bayern Munich]]
+|1120
+|-
+|5
+|align=left|{{flagicon|ARG}} [[Lautaro Martínez]]
+|align=left|{{fbaicon|ITA}} [[Inter Milan]]
+|9
+|857
+|-
+|rowspan="3"|6
+|align=left|{{flagicon|NOR}} [[Erling Haaland]]
+|align=left|{{fbaicon|ENG}} [[Manchester City F.C.|Manchester City]]
+|rowspan="3"|8
+|771
+|-
+|align=left|{{flagicon|BRA}} [[Vinícius Júnior]]
+|align=left|{{fbaicon|ESP}} [[Real Madrid CF|Real Madrid]]
+|1104
+|-
+|align=left|{{flagicon|FRA}} [[Ousmane Dembélé]]
+|align=left|{{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+|1163
+|-
+|rowspan="4"|9
+|align=left|{{flagicon|CAN}} [[Jonathan David]]
+|align=left|{{fbaicon|FRA}} [[Lille OSC|Lille]]
+|rowspan="4"|7
+|746
+|-
+|align=left|{{flagicon|ARG}} [[Julián Alvarez]]
+|align=left|{{fbaicon|ESP}} [[Atlético Madrid]]
+|790
+|-
+|align=left|{{flagicon|GRE}} [[Vangelis Pavlidis]]
+|align=left|{{fbaicon|POR}} [[S.L. Benfica|Benfica]]
+|905
+|-
+|align=left|{{flagicon|FRA}} [[Kylian Mbappé]]
+|align=left|{{fbaicon|ESP}} [[Real Madrid CF|Real Madrid]]
+|1132
+|}
+
+===Team of the Season===
+{{multiple image
+ | align = right
+ | direction = horizontal
+ | total_width = 300
+ | image1 = Ousmane Dembele France v Senegal 16 June 2026-341 (cropped).jpg
+ | image2 = Desire Doue France v Senegal 16 June 2026-223 (cropped).jpg
+ | footer = Paris Saint-Germain forward [[Ousmane Dembélé]] (left) was named the Champions League Player of the Season, while his teammate forward [[Désiré Doué]] (right) was named the Young Player of the Season.
+}}
+
+The UEFA technical study group selected the following players as the team of the tournament.<ref>{{cite news|url=https://www.uefa.com/uefachampionsleague/news/029a-1de594e11846-742ee836b971-1000--2024-25-champions-league-team-of-the-season/|title=2024/25 Champions League Team of the Season|website=[[UEFA]] |publisher=Union of European Football Associations|date=1 June 2025|access-date=1 June 2025}}</ref>
+{| class="wikitable" style="text-align:center"
+|-
+!{{Tooltip|Pos.|Position}}
+!Player
+!Team
+|-
+|{{Tooltip|GK|Goalkeeper}}
+|align=left|{{flagicon|ITA}} [[Gianluigi Donnarumma]]
+|align=left| {{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+|-
+|rowspan=4|{{Tooltip|DF|Defender}}
+|align=left|{{flagicon|MAR}} [[Achraf Hakimi]]
+|align=left| {{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+|-
+|align=left|{{flagicon|BRA}} [[Marquinhos]]
+|align=left| {{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+|-
+|align=left|{{flagicon|ITA}} [[Alessandro Bastoni]]
+|align=left| {{fbaicon|ITA}} [[Inter Milan]]
+|-
+|align=left|{{flagicon|POR}} [[Nuno Mendes (footballer, born 2002)|Nuno Mendes]]
+|align=left| {{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+|-
+|rowspan=2|{{Tooltip|MF|Midfielder}}
+|align=left|{{flagicon|POR}} [[Vitinha (footballer, born February 2000)|Vitinha]]
+|align=left| {{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+|-
+|align=left|{{flagicon|ENG}} [[Declan Rice]]
+|align=left| {{fbaicon|ENG}} [[Arsenal F.C.|Arsenal]]
+|-
+|rowspan=4|{{Tooltip|FW|Forward}}
+|align=left|{{flagicon|ESP}} [[Lamine Yamal]]
+|align=left| {{fbaicon|ESP}} [[FC Barcelona|Barcelona]]
+|-
+|align=left|{{flagicon|FRA}} [[Désiré Doué]]
+|align=left| {{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+|-
+|align=left|{{flagicon|FRA}} [[Ousmane Dembélé]]
+|align=left| {{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+|-
+|align=left|{{flagicon|BRA}} [[Raphinha]]
+|align=left| {{fbaicon|ESP}} [[FC Barcelona|Barcelona]]
+|}
+
+===Player of the Season===
+* {{flagicon|FRA}} [[Ousmane Dembélé]] ({{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]])<ref name="UCL player">{{cite news|date=1 June 2025|title=Ousmane Dembélé named 2024/25 UEFA Champions League Player of the Season|url=https://www.uefa.com/uefachampionsleague/news/029a-1de593cb29ee-c04434a97ebb-1000--ousmane-dembele-named-2024-25-uefa-champions-league-playe/|access-date=1 June 2025|website=[[UEFA]]|publisher=Union of European Football Associations}}</ref>
+
+===Young Player of the Season===
+* {{flagicon|FRA}} [[Désiré Doué]] ({{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]])<ref name="UCL Young Player">{{cite news|date=1 June 2025|title=Désiré Doué named 2024/25 UEFA Champions League Young Player of the Season|url=https://www.uefa.com/uefachampionsleague/news/029a-1de593e81763-a1312db28c5a-1000--desire-doue-named-2024-25-uefa-champions-league-young-playe/|access-date=1 June 2025|website=[[UEFA]]|publisher=Union of European Football Associations}}</ref>
+
+==See also==
+*[[2024–25 UEFA Europa League]]
+*[[2024–25 UEFA Conference League]]
+*[[2025 UEFA Super Cup]]
+*[[2024–25 UEFA Women's Champions League]]
+*[[2024–25 UEFA Youth League]]
+
+==References==
+{{reflist}}
+
+==External links==
+{{commons category}}
+*[https://www.uefa.com/uefachampionsleague/history/seasons/2025/ UEFA Champions League Season 2024/25] at uefa.com
+
+{{UEFA Champions League seasons}}
+{{2024–25 in European football (UEFA)}}
+{{2024–25 European club competitions}}
+
+{{DEFAULTSORT:2024-25 UEFA Champions League}}
+[[Category:2024–25 UEFA Champions League| ]]
+[[Category:UEFA Champions League seasons]]
+[[Category:2024–25 in European men's continental football|1]]

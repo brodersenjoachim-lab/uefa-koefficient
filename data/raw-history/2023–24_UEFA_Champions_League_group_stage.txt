@@ -1,0 +1,1823 @@
+{{Short description|International football club competition in Europe}}
+{{Use dmy dates|date=August 2023}}
+The '''2023–24 UEFA Champions League group stage''' began on 19 September 2023 and ended on 13 December 2023. A total of 32 teams competed in the group stage to decide the 16 places in the [[2023–24 UEFA Champions League knockout phase|knockout phase]] of the [[2023–24 UEFA Champions League]].
+
+[[1. FC Union Berlin|Union Berlin]] and [[Royal Antwerp F.C.|Antwerp]] made their debut appearance in the group stage. This was the Belgian club's first appearance in the European Cup since their [[1957–58 European Cup#First round|first round]] exit in the [[1957–58 European Cup|1957–58]] season, and the first ever for the German side. A total of 15 national associations were represented in the group stage.
+
+This was the final season with the group stage format, which was replaced by the league stage format starting from the [[2024–25 UEFA Champions League|next season]].<ref>{{cite web |title=UEFA approves final format and access list for its club competitions as of the 2024/25 season |website=[[UEFA]] |date=10 May 2022 |url=https://www.uefa.com/news-media/news/0275-151c779310c3-b92bbf0d24f9-1000--uefa-approves-final-format-and-access-list-for-its-club-competi/|access-date=21 April 2023}}</ref>
+
+==Draw==
+The draw for the group stage was held on 31 August 2023, 18:00 [[Central European Summer Time|CEST]], in [[Monaco]]. The 32 teams were drawn into eight groups of four. For the draw, the teams were seeded into four pots, each of eight teams, based on the following principles:
+*Pot 1 contained the Europa League title holders, and the champions of the top seven associations based on their 2022–23 [[UEFA coefficient#Men's association coefficient|UEFA country coefficients]].
+*Pot 2, 3 and 4 contained the remaining teams, seeded based on their 2022–23 [[UEFA coefficient#Men's club coefficient|UEFA club coefficients]].<ref name="club coefficients"/>
+Teams from the same association could not be drawn into the same group. Prior to the draw, UEFA formed pairings of teams from the same association (one pairing for associations with two or three teams, two pairings for associations with four or five teams) based on television audiences, where one team would be drawn into Groups A–D and another team would be drawn into Groups E–H, so that the two teams would play on different days. The following pairings were announced by UEFA after the group stage teams were confirmed:<ref>{{cite web|url=https://www.uefa.com/uefachampionsleague/news/0284-18dd7960fa09-4e1923dabdbf-1000--group-stage-draw-pots-confirmed/|title=Champions League group stage draw pots confirmed|website=[[UEFA]] |publisher=Union of European Football Associations|date=31 August 2023|access-date=31 August 2023}}</ref>
+
+{{div col|colwidth=35em}}
+{{Ordered list|list_style_type=upper-alpha 
+|{{fbaicon|ENG}} [[Manchester City F.C.|Manchester City]] and [[Manchester United F.C.|Manchester United]]
+|{{fbaicon|ESP}} [[Sevilla FC|Sevilla]] and [[Atlético Madrid]]
+|{{fbaicon|ESP}} [[FC Barcelona|Barcelona]] and [[Real Madrid CF|Real Madrid]]
+|{{fbaicon|ITA}} [[SSC Napoli|Napoli]] and [[SS Lazio|Lazio]]
+|{{fbaicon|GER}} [[FC Bayern Munich|Bayern Munich]] and [[Borussia Dortmund]]
+|{{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]] and [[RC Lens|Lens]]
+|{{fbaicon|POR}} [[S.L. Benfica|Benfica]] and [[FC Porto|Porto]]
+|{{fbaicon|NED}} [[Feyenoord]] and [[PSV Eindhoven]]
+|{{fbaicon|ITA}} [[Inter Milan]] and [[AC Milan|Milan]] 
+|{{fbaicon|GER}} [[RB Leipzig]] and [[1. FC Union Berlin|Union Berlin]]
+|{{fbaicon|ENG}} [[Arsenal F.C.|Arsenal]] and [[Newcastle United F.C.|Newcastle United]]
+}}
+{{div col end}}
+
+On each matchday, one set of four groups played their matches on Tuesday, while the other set of four groups played their matches on Wednesday, with the two sets of groups alternating between each matchday. The fixtures were decided after the draw, using a computer draw not shown to public. Each team did not play more than two home matches or two away matches in a row, and played one home match and one away match on the first and last matchdays (Regulations Article 16.02).<ref>{{cite web |url=https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2023/24/Article-16-Match-system-group-stage-Online |title=Article 16 Match system – group stage ● Regulations of the UEFA Champions League, 2023/24 Season |website=[[UEFA]] |publisher=Union of European Football Associations |date=28 June 2023 |access-date=1 September 2023}}</ref>
+
+==Teams==
+Below were the participating teams (with their 2023 [[UEFA coefficient#Men's Club coefficient|UEFA club coefficients]]),<ref name="club coefficients">{{cite web |url=https://www.uefa.com/nationalassociations/uefarankings/club/#/yr/2023 |title=Club coefficients |website=[[UEFA]] |publisher=Union of European Football Associations |date=10 June 2023 |access-date=31 August 2023}}</ref> grouped by their seeding pot. They included:
+*26 teams which entered in this stage
+*6 winners of the [[2023–24 UEFA Champions League qualifying phase and play-off round#Play-off round|play-off round]] (4 from [[2023–24 UEFA Champions League qualifying phase and play-off round#Champions Path|Champions Path]], 2 from [[2023–24 UEFA Champions League qualifying phase and play-off round#League Path|League Path]])
+
+{| class="wikitable"
+|-
+!Key to colours
+|-bgcolor=#BBF3BB
+|Group winners and runners-up advanced to '''[[2023–24 UEFA Champions League knockout phase#Round of 16|round of 16]]'''
+|-bgcolor=#BBF3FF
+|Third-placed teams entered '''[[2023–24 UEFA Europa League knockout phase#Knockout round play-offs|Europa League knockout round play-offs]]'''
+|}
+
+{|
+|-valign=top
+|
+{| class="wikitable"
+|+Pot 1 (by association rank)
+!{{Tooltip|Assoc.|Association ranking}}
+!Team
+!Notes
+!{{Tooltip|Coeff.|UEFA Club Coefficient}}
+|-bgcolor=#BBF3BB
+!1
+|{{fbaicon|ENG}} [[Manchester City F.C.|Manchester City]] || {{Cref2|TH}}
+|align=right|145.000
+|-
+!—
+|{{fbaicon|ESP}} [[Sevilla FC|Sevilla]] || {{Cref2|EL}}
+|align=right|91.000
+|-bgcolor=#BBF3BB
+!2
+|{{fbaicon|ESP}} [[FC Barcelona|Barcelona]] ||
+|align=right|98.000
+|-bgcolor=#BBF3BB
+!3
+|{{fbaicon|ITA}} [[SSC Napoli|Napoli]] ||
+|align=right|81.000
+|-bgcolor=#BBF3BB
+!4
+|{{fbaicon|GER}} [[FC Bayern Munich|Bayern Munich]] ||
+|align=right|136.000
+|-bgcolor=#BBF3BB
+!5
+|{{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]] ||
+|align=right|112.000
+|-bgcolor=#BBF3FF
+!6
+|{{fbaicon|POR}} [[S.L. Benfica|Benfica]] ||
+|align=right|82.000
+|-bgcolor=#BBF3FF
+!7
+|{{fbaicon|NED}} [[Feyenoord]] ||
+|align=right|51.000
+|}
+|
+{| class="wikitable"
+|+Pot 2
+!Team
+!{{Tooltip|Coeff.|UEFA Club Coefficient}}
+|-bgcolor=#BBF3BB
+|{{fbaicon|ESP}} [[Real Madrid CF|Real Madrid]]
+|align=right|121.000
+|-
+|{{fbaicon|ENG}} [[Manchester United F.C.|Manchester United]]
+|align=right|104.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|ITA}} [[Inter Milan]]
+|align=right|96.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|GER}} [[Borussia Dortmund]]
+|align=right|86.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|ESP}} [[Atlético Madrid]]
+|align=right|85.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|GER}} [[RB Leipzig]]
+|align=right|84.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|POR}} [[FC Porto|Porto]]
+|align=right|81.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|ENG}} [[Arsenal F.C.|Arsenal]]
+|align=right|76.000
+|}
+|
+{| class="wikitable"
+|+Pot 3
+!Team
+!Notes
+!{{Tooltip|Coeff.|UEFA Club Coefficient}}
+|-bgcolor=#BBF3FF
+|{{fbaicon|UKR}} [[FC Shakhtar Donetsk|Shakhtar Donetsk]] || 
+|align=right|63.000
+|-
+|{{fbaicon|AUT}} [[FC Red Bull Salzburg|Red Bull Salzburg]] ||
+|align=right|59.000
+|-bgcolor=#BBF3FF
+|{{fbaicon|ITA}} [[AC Milan|Milan]] ||
+|align=right|50.000
+|-bgcolor=#BBF3FF
+|{{fbaicon|POR}} [[S.C. Braga|Braga]] || {{Cref2|LP}}
+|align=right|44.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|NED}} [[PSV Eindhoven]] || {{Cref2|LP}}
+|align=right|43.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|ITA}} [[SS Lazio|Lazio]] ||
+|align=right|42.000
+|-
+|{{fbaicon|SRB}} [[Red Star Belgrade]] ||
+|align=right|42.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]] || {{Cref2|CP}}
+|align=right|40.500
+|}
+|
+{| class="wikitable"
+|+Pot 4
+!Team
+!Notes
+!{{Tooltip|Coeff.|UEFA Club Coefficient}}
+|-bgcolor=#BBF3FF
+|{{fbaicon|SUI}} [[BSC Young Boys|Young Boys]] || {{Cref2|CP}}
+|align=right|34.500
+|-bgcolor=#BBF3BB
+|{{fbaicon|ESP}} [[Real Sociedad]] ||
+|align=right|33.000
+|-bgcolor=#BBF3FF
+|{{fbaicon|TUR}} [[Galatasaray S.K. (football)|Galatasaray]] || {{Cref2|CP}}
+|align=right|31.500
+|-
+|{{fbaicon|SCO}} [[Celtic F.C.|Celtic]] ||
+|align=right|31.000
+|-
+|{{fbaicon|ENG}} [[Newcastle United F.C.|Newcastle United]] ||
+|align=right|21.914
+|-
+|{{fbaicon|GER}} [[1. FC Union Berlin|Union Berlin]] ||
+|align=right|17.000
+|-
+|{{fbaicon|BEL}} [[Royal Antwerp F.C.|Antwerp]] || {{Cref2|CP}}
+|align=right|17.000
+|-bgcolor=#BBF3FF
+|{{fbaicon|FRA}} [[RC Lens|Lens]] ||
+|align=right|12.232
+|}
+|}
+
+'''Notes'''
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|TH|n=0|<sup>TH</sup> Champions League title holders, automatically placed into Pot 1 as top seed.}}
+{{Cnote2|EL|n=0|<sup>EL</sup> Europa League title holders, automatically placed into Pot 1 as second top seed.}}
+{{Cnote2|CP|n=0|<sup>CP</sup> Winners of Champions Path.}}
+{{Cnote2|LP|n=0|<sup>LP</sup> Winners of League Path.}}
+{{Cnote2 End}}
+
+==Format==
+In each group, teams played against each other home-and-away in a [[Round-robin tournament|round-robin format]]. The top two teams of each group advanced to the [[2023–24 UEFA Champions League knockout phase#Round of 16|round of 16]]. The third-placed teams were transferred to the [[2023–24 UEFA Europa League knockout phase#Knockout round play-offs|Europa League knockout round play-offs]], while the fourth-placed teams were eliminated from European competitions for the season.
+
+===Tiebreakers===
+Teams were ranked according to [[Points (association football)|points]] (3 points for a win, 1 point for a draw, 0 points for a loss). If two or more teams were tied on points, the following tiebreaking criteria were applied, in the order given, to determine the rankings (see Article 17 Equality of points – group stage, Regulations of the UEFA Champions League):<ref>{{cite web |url=https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2023/24/Article-17-Equality-of-points-group-stage-Online |title=Article 17 Equality of points – group stage ● Regulations of the UEFA Champions League, 2023/24 Season |website=[[UEFA]] |publisher=Union of European Football Associations |date=28 June 2023 |access-date=1 September 2023}}</ref>
+#Points in head-to-head matches among the tied teams;
+#[[Goal difference]] in head-to-head matches among the tied teams;
+#Goals scored in head-to-head matches among the tied teams;
+#If more than two teams were tied, and after applying all head-to-head criteria above, a subset of teams were still tied, all head-to-head criteria above were reapplied exclusively to this subset of teams;
+#Goal difference in all group matches;
+#Goals scored in all group matches;
+#Away goals scored in all group matches;
+#Wins in all group matches;
+#Away wins in all group matches;
+#Disciplinary points (direct red card = 3 points; double yellow card = 3 points; single yellow card = 1 point);
+#[[UEFA coefficient#Men's club coefficient|UEFA club coefficient]].
+
+==Groups==
+The fixtures were announced on 2 September 2023, two days after the draw. The matches were played on 19–20 September, 3–4 October, 24–25 October, 7–8 November, 28–29 November and 12–13 December 2023. The scheduled kick-off times were 18:45 (two matches on each day) and 21:00 (remaining six matches) CET or CEST.
+
+Times are [[Central European Time|CET]] or [[Central European Summer Time|CEST]],{{refn|group=note|[[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]]) for dates up to 25 October 2023 (matchdays 1–3), and [[Central European Time|CET]] ([[UTC+01:00|UTC+1]]) for dates thereafter (matchdays 4–6).}} as listed by UEFA (local times, if different, are in parentheses).
+
+===Group A===
+{{2023–24 UEFA Champions League group tables|Group A|show_matches=yes}}
+
+{{Football box
+|date       = {{Start date|2023|9|20|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Galatasaray S.K. (football)|Galatasaray]] {{fbaicon|TUR}}
+|score      = 2–2
+|team2      = {{fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]]
+|goals1     =
+*[[Sacha Boey|Boey]] {{goal|86}}
+*[[Tetê]] {{goal|88}}
+|goals2     =
+*[[Mohamed Elyounoussi|Elyounoussi]] {{goal|35}}
+*[[Diogo Gonçalves|Gonçalves]] {{goal|58}}
+|stadium    = [[Rams Park]], [[Istanbul]]
+|attendance = 46,911<ref>{{UEFA match attendance|2039179|Galatasaray vs. Copenhagen|date=20 September 2023|access-date=20 September 2023}}</ref>
+|referee    = [[Georgi Kabakov]] ([[Bulgarian Football Union|Bulgaria]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039179/
+}}
+{{Football box
+|date       = {{Start date|2023|9|20|df=y}}
+|time       = 21:00
+|team1      = [[FC Bayern Munich|Bayern Munich]] {{fbaicon|GER}}
+|score      = 4–3
+|team2      = {{fbaicon|ENG}} [[Manchester United F.C.|Manchester United]]
+|goals1     =
+*[[Leroy Sané|Sané]] {{goal|28}}
+*[[Serge Gnabry|Gnabry]] {{goal|32}}
+*[[Harry Kane|Kane]] {{goal|53|pen.}}
+*[[Mathys Tel|Tel]] {{goal|90+2}}
+|goals2     =
+*[[Rasmus Højlund|Højlund]] {{goal|49}}
+*[[Casemiro]] {{goal|88||90+5}}
+|stadium    = [[Allianz Arena]], [[Munich]]
+|attendance = 75,000<ref>{{UEFA match attendance|2039178|Bayern Munich vs. Manchester United|date=20 September 2023|access-date=20 September 2023}}</ref>
+|referee    = [[Glenn Nyberg]] ([[Swedish Football Association|Sweden]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039178/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|10|3|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Manchester United F.C.|Manchester United]] {{fbaicon|ENG}}
+|score      = 2–3
+|team2      = {{fbaicon|TUR}} [[Galatasaray S.K. (football)|Galatasaray]]
+|goals1     =
+*[[Rasmus Højlund|Højlund]] {{goal|17||67}}
+|goals2     =
+*[[Wilfried Zaha|Zaha]] {{goal|23}}
+*[[Kerem Aktürkoğlu|Aktürkoğlu]] {{goal|71}}
+*[[Mauro Icardi|Icardi]] {{goal|81}}
+|stadium    = [[Old Trafford]], [[Manchester]]
+|attendance = 73,204<ref>{{UEFA match attendance|2039100|Manchester United vs. Galatasaray|date=3 October 2023|access-date=3 October 2023}}</ref>
+|referee    = [[Ivan Kružliak]] ([[Slovak Football Association|Slovakia]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039100/
+}}
+{{Football box
+|date       = {{Start date|2023|10|3|df=y}}
+|time       = 21:00
+|team1      = [[F.C. Copenhagen|Copenhagen]] {{fbaicon|DEN}}
+|score      = 1–2
+|team2      = {{fbaicon|GER}} [[FC Bayern Munich|Bayern Munich]]
+|goals1     =
+*[[Lukas Lerager|Lerager]] {{goal|56}}
+|goals2     =
+*[[Jamal Musiala|Musiala]] {{goal|67}}
+*[[Mathys Tel|Tel]] {{goal|83}}
+|stadium    = [[Parken Stadium]], [[Copenhagen]]
+|attendance = 35,690<ref>{{UEFA match attendance|2039101|Copenhagen vs. Bayern Munich|date=3 October 2023|access-date=3 October 2023}}</ref>
+|referee    = [[Orel Grinfeld]] ([[Israel Football Association|Israel]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039101/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|10|24|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Galatasaray S.K. (football)|Galatasaray]] {{fbaicon|TUR}}
+|score      = 1–3
+|team2      = {{fbaicon|GER}} [[FC Bayern Munich|Bayern Munich]]
+|goals1     =
+*[[Mauro Icardi|Icardi]] {{goal|30|pen.}}
+|goals2     =
+*[[Kingsley Coman|Coman]] {{goal|8}}
+*[[Harry Kane|Kane]] {{goal|73}}
+*[[Jamal Musiala|Musiala]] {{goal|79}}
+|stadium    = [[Rams Park]], [[Istanbul]]
+|attendance = 51,776<ref>{{UEFA match attendance|2039114|Galatasaray vs. Bayern Munich|date=24 October 2023|access-date=24 October 2023}}</ref>
+|referee    = [[Davide Massa]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039114/
+}} 
+{{Football box
+|date       = {{Start date|2023|10|24|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Manchester United F.C.|Manchester United]] {{fbaicon|ENG}}
+|score      = 1–0
+|team2      = {{fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]]
+|goals1     =
+*[[Harry Maguire|Maguire]] {{goal|72}}
+|goals2     =
+|stadium    = [[Old Trafford]], [[Manchester]]
+|attendance = 73,249<ref>{{UEFA match attendance|2039116|Manchester United vs. Copenhagen|date=24 October 2023|access-date=24 October 2023}}</ref>
+|referee    = [[Marco Guida]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039116/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|11|8|df=y}}
+|time       = 21:00
+|team1      = [[FC Bayern Munich|Bayern Munich]] {{fbaicon|GER}}
+|score      = 2–1
+|team2      = {{fbaicon|TUR}} [[Galatasaray S.K. (football)|Galatasaray]]
+|goals1     =
+*[[Harry Kane|Kane]] {{goal|80||86}}
+|goals2     =
+*[[Cédric Bakambu|Bakambu]] {{goal|90+3}}
+|stadium    = [[Allianz Arena]], [[Munich]]
+|attendance = 75,000<ref>{{UEFA match attendance|2039140|Bayern Munich vs. Galatasaray|date=8 November 2023|access-date=8 November 2023}}</ref>
+|referee    = [[António Nobre (referee)|António Nobre]] ([[Portuguese Football Federation|Portugal]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039140/
+}}
+{{Football box
+|date       = {{Start date|2023|11|8|df=y}}
+|time       = 21:00
+|team1      = [[F.C. Copenhagen|Copenhagen]] {{fbaicon|DEN}}
+|score      = 4–3
+|team2      = {{fbaicon|ENG}} [[Manchester United F.C.|Manchester United]]
+|goals1     =
+*[[Mohamed Elyounoussi|Elyounoussi]] {{goal|45}}
+*[[Diogo Gonçalves|Gonçalves]] {{goal|45+9|pen.}}
+*[[Lukas Lerager|Lerager]] {{goal|83}}
+*[[Roony Bardghji|Bardghji]] {{goal|87}}
+|goals2     =
+*[[Rasmus Højlund|Højlund]] {{goal|3||28}}
+*[[Bruno Fernandes|Fernandes]] {{goal|69|pen.}}
+|stadium    = [[Parken Stadium]], [[Copenhagen]]
+|attendance = 36,099<ref>{{UEFA match attendance|2039141|Copenhagen vs. Manchester United|date=8 November 2023|access-date=8 November 2023}}</ref>
+|referee    = [[Donatas Rumšas]] ([[Lithuanian Football Federation|Lithuania]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039141/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|11|29|df=y}}
+|time       = 18:45 {{small|(20:45 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Galatasaray S.K. (football)|Galatasaray]] {{fbaicon|TUR}}
+|score      = 3–3
+|team2      = {{fbaicon|ENG}} [[Manchester United F.C.|Manchester United]]
+|goals1     =
+*[[Hakim Ziyech|Ziyech]] {{goal|29||62}}
+*[[Kerem Aktürkoğlu|Aktürkoğlu]] {{goal|71}}
+|goals2     =
+*[[Alejandro Garnacho|Garnacho]] {{goal|11}}
+*[[Bruno Fernandes|Fernandes]] {{goal|18}}
+*[[Scott McTominay|McTominay]] {{goal|55}}
+|stadium    = [[Rams Park]], [[Istanbul]]
+|attendance = 51,733<ref>{{UEFA match attendance|2039154|Galatasaray vs. Manchester United|date=29 November 2023|access-date=29 November 2023}}</ref>
+|referee    = [[José María Sánchez Martínez]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039154/
+}}
+{{Football box
+|date       = {{Start date|2023|11|29|df=y}}
+|time       = 21:00
+|team1      = [[FC Bayern Munich|Bayern Munich]] {{fbaicon|GER}}
+|score      = 0–0
+|team2      = {{fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]]
+|goals1     =
+|goals2     =
+|stadium    = [[Allianz Arena]], [[Munich]]
+|attendance = 75,000<ref>{{UEFA match attendance|2039156|Bayern Munich vs. Copenhagen|date=29 November 2023|access-date=29 November 2023}}</ref>
+|referee    = [[Stéphanie Frappart]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039156/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|12|12|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Manchester United F.C.|Manchester United]] {{fbaicon|ENG}}
+|score      = 0–1
+|team2      = {{fbaicon|GER}} [[FC Bayern Munich|Bayern Munich]]
+|goals1     =
+|goals2     =
+*[[Kingsley Coman|Coman]] {{goal|70}}
+|stadium    = [[Old Trafford]], [[Manchester]]
+|attendance = 73,073<ref>{{UEFA match attendance|2039164|Manchester United vs. Bayern Munich|date=12 December 2023|access-date=12 December 2023}}</ref>
+|referee    = [[Espen Eskås]] ([[Football Association of Norway|Norway]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039164/
+}}
+{{Football box
+|date       = {{Start date|2023|12|12|df=y}}
+|time       = 21:00
+|team1      = [[F.C. Copenhagen|Copenhagen]] {{fbaicon|DEN}}
+|score      = 1–0
+|team2      = {{fbaicon|TUR}} [[Galatasaray S.K. (football)|Galatasaray]]
+|goals1     =
+*[[Lukas Lerager|Lerager]] {{goal|58}}
+|goals2     =
+|stadium    = [[Parken Stadium]], [[Copenhagen]]
+|attendance = 34,726<ref>{{UEFA match attendance|2039165|Copenhagen vs. Galatasaray|date=12 December 2023|access-date=12 December 2023}}</ref>
+|referee    = [[Daniele Orsato]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039165/
+}}
+
+===Group B===
+{{2023–24 UEFA Champions League group tables|Group B|show_matches=yes}}
+
+{{Football box
+|date       = {{Start date|2023|9|20|df=y}}
+|time       = 21:00
+|team1      = [[Sevilla FC|Sevilla]] {{fbaicon|ESP}}
+|score      = 1–1
+|team2      = {{fbaicon|FRA}} [[RC Lens|Lens]]
+|goals1     =
+*[[Lucas Ocampos|Ocampos]] {{goal|9}}
+|goals2     =
+*[[Angelo Fulgini|Fulgini]] {{goal|24}}
+|stadium    = [[Ramón Sánchez Pizjuán Stadium|Ramón Sánchez Pizjuán]], [[Seville]]
+|attendance = 33,544<ref>{{UEFA match attendance|2039180|Sevilla vs. Lens|date=20 September 2023|access-date=20 September 2023}}</ref>
+|referee    = [[Tobias Stieler]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039180/
+}}
+{{Football box
+|date       = {{Start date|2023|9|20|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Arsenal F.C.|Arsenal]] {{fbaicon|ENG}}
+|score      = 4–0
+|team2      = {{fbaicon|NED}} [[PSV Eindhoven]]
+|goals1     =
+*[[Bukayo Saka|Saka]] {{goal|8}}
+*[[Leandro Trossard|Trossard]] {{goal|20}}
+*[[Gabriel Jesus]] {{goal|38}}
+*[[Martin Ødegaard|Ødegaard]] {{goal|70}}
+|goals2     =
+|stadium    = [[Emirates Stadium]], [[London]]
+|attendance = 58,860<ref>{{UEFA match attendance|2039181|Arsenal vs. PSV Eindhoven|date=20 September 2023|access-date=20 September 2023}}</ref>
+|referee    = [[Felix Zwayer]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039181/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|10|3|df=y}}
+|time       = 21:00
+|team1      = [[RC Lens|Lens]] {{fbaicon|FRA}}
+|score      = 2–1
+|team2      = {{fbaicon|ENG}} [[Arsenal F.C.|Arsenal]]
+|goals1     =
+*[[Adrien Thomasson|Thomasson]] {{goal|25}}
+*[[Elye Wahi|Wahi]] {{goal|69}}
+|goals2     =
+*[[Gabriel Jesus]] {{goal|14}}
+|stadium    = [[Stade Bollaert-Delelis]], [[Lens, Pas-de-Calais|Lens]]
+|attendance = 37,040<ref>{{UEFA match attendance|2039102|Lens vs. Arsenal|date=3 October 2023|access-date=3 October 2023}}</ref>
+|referee    = [[Marco Guida]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039102/
+}}
+{{Football box
+|date       = {{Start date|2023|10|3|df=y}}
+|time       = 21:00
+|team1      = [[PSV Eindhoven]] {{fbaicon|NED}}
+|score      = 2–2
+|team2      = {{fbaicon|ESP}} [[Sevilla FC|Sevilla]]
+|goals1     =
+*[[Luuk de Jong|De Jong]] {{goal|86|pen.}}
+*[[Jordan Teze|Teze]] {{goal|90+5}}
+|goals2     =
+*[[Nemanja Gudelj|Gudelj]] {{goal|68}}
+*[[Youssef En-Nesyri|En-Nesyri]] {{goal|87}}
+|stadium    = [[Philips Stadion]], [[Eindhoven]]
+|attendance = 34,206<ref>{{UEFA match attendance|2039103|PSV Eindhoven vs. Sevilla|date=3 October 2023|access-date=3 October 2023}}</ref>
+|referee    = [[Daniele Orsato]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039103/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|10|24|df=y}}
+|time       = 21:00
+|team1      = [[Sevilla FC|Sevilla]] {{fbaicon|ESP}}
+|score      = 1–2
+|team2      = {{fbaicon|ENG}} [[Arsenal F.C.|Arsenal]]
+|goals1     =
+*[[Nemanja Gudelj|Gudelj]] {{goal|58}}
+|goals2     =
+*[[Gabriel Martinelli|Martinelli]] {{goal|45+4}}
+*[[Gabriel Jesus]] {{goal|53}}
+|stadium    = [[Ramón Sánchez Pizjuán Stadium|Ramón Sánchez Pizjuán]], [[Seville]]
+|attendance = 39,595<ref>{{UEFA match attendance|2039117|Sevilla vs. Arsenal|date=24 October 2023|access-date=24 October 2023}}</ref>
+|referee    = [[Glenn Nyberg]] ([[Swedish Football Association|Sweden]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039117/
+}}
+{{Football box
+|date       = {{Start date|2023|10|24|df=y}}
+|time       = 21:00
+|team1      = [[RC Lens|Lens]] {{fbaicon|FRA}}
+|score      = 1–1
+|team2      = {{fbaicon|NED}} [[PSV Eindhoven]]
+|goals1     =
+*[[Elye Wahi|Wahi]] {{goal|65}}
+|goals2     =
+*[[Johan Bakayoko|Bakayoko]] {{goal|54}}
+|stadium    = [[Stade Bollaert-Delelis]], [[Lens, Pas-de-Calais|Lens]]
+|attendance = 38,133<ref>{{UEFA match attendance|2039118|Lens vs. PSV Eindhoven|date=24 October 2023|access-date=24 October 2023}}</ref>
+|referee    = [[Radu Petrescu (referee, born 1982)|Radu Petrescu]] ([[Romanian Football Federation|Romania]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039118/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|11|8|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Arsenal F.C.|Arsenal]] {{fbaicon|ENG}}
+|score      = 2–0
+|team2      = {{fbaicon|ESP}} [[Sevilla FC|Sevilla]]
+|goals1     =
+*[[Leandro Trossard|Trossard]] {{goal|29}}
+*[[Bukayo Saka|Saka]] {{goal|64}}
+|goals2     =
+|stadium    = [[Emirates Stadium]], [[London]]
+|attendance = 60,024<ref>{{UEFA match attendance|2039142|Arsenal vs. Sevilla|date=8 November 2023|access-date=8 November 2023}}</ref>
+|referee    = [[István Kovács (referee)|István Kovács]] ([[Romanian Football Federation|Romania]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039142/
+}}
+{{Football box
+|date       = {{Start date|2023|11|8|df=y}}
+|time       = 21:00
+|team1      = [[PSV Eindhoven]] {{fbaicon|NED}}
+|score      = 1–0
+|team2      = {{fbaicon|FRA}} [[RC Lens|Lens]]
+|goals1     =
+*[[Luuk de Jong|De Jong]] {{goal|12}}
+|goals2     =
+|stadium    = [[Philips Stadion]], [[Eindhoven]]
+|attendance = 34,200<ref>{{UEFA match attendance|2039143|PSV Eindhoven vs. Lens|date=8 November 2023|access-date=8 November 2023}}</ref>
+|referee    = [[Daniel Siebert (referee)|Daniel Siebert]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039143/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|11|29|df=y}}
+|time       = 18:45
+|team1      = [[Sevilla FC|Sevilla]] {{fbaicon|ESP}}
+|score      = 2–3
+|team2      = {{fbaicon|NED}} [[PSV Eindhoven]]
+|goals1     =
+*[[Sergio Ramos|Ramos]] {{goal|24}}
+*[[Youssef En-Nesyri|En-Nesyri]] {{goal|47}}
+|goals2     =
+*[[Ismael Saibari|Saibari]] {{goal|68}}
+*[[Nemanja Gudelj|Gudelj]] {{goal|81|o.g.}}
+*[[Ricardo Pepi|Pepi]] {{goal|90+2}}
+|stadium    = [[Ramón Sánchez Pizjuán Stadium|Ramón Sánchez Pizjuán]], [[Seville]]
+|attendance = 29,403<ref>{{UEFA match attendance|2039155|Sevilla vs. PSV Eindhoven|date=29 November 2023|access-date=29 November 2023}}</ref>
+|referee    = [[Davide Massa]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039155/
+}}
+{{Football box
+|date       = {{Start date|2023|11|29|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Arsenal F.C.|Arsenal]] {{fbaicon|ENG}}
+|score      = 6–0
+|team2      = {{fbaicon|FRA}} [[RC Lens|Lens]]
+|goals1     =
+*[[Kai Havertz|Havertz]] {{goal|13}}
+*[[Gabriel Jesus]] {{goal|21}}
+*[[Bukayo Saka|Saka]] {{goal|23}}
+*[[Gabriel Martinelli|Martinelli]] {{goal|27}}
+*[[Martin Ødegaard|Ødegaard]] {{goal|45+1}}
+*[[Jorginho (footballer, born December 1991)|Jorginho]] {{goal|86|pen.}}
+|goals2     =
+|stadium    = [[Emirates Stadium]], [[London]]
+|attendance = 59,987<ref>{{UEFA match attendance|2039157|Arsenal vs. Lens|date=29 November 2023|access-date=29 November 2023}}</ref>
+|referee    = [[Artur Soares Dias]] ([[Portuguese Football Federation|Portugal]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039157/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|12|12|df=y}}
+|time       = 18:45
+|team1      = [[RC Lens|Lens]] {{fbaicon|FRA}}
+|score      = 2–1
+|team2      = {{fbaicon|ESP}} [[Sevilla FC|Sevilla]]
+|goals1     =
+*[[Przemysław Frankowski|Frankowski]] {{goal|63|pen.}}
+*[[Angelo Fulgini|Fulgini]] {{goal|90+6}}
+|goals2     =
+*[[Sergio Ramos|Ramos]] {{goal|79|pen.}}
+|stadium    = [[Stade Bollaert-Delelis]], [[Lens, Pas-de-Calais|Lens]]
+|attendance = 37,456<ref>{{UEFA match attendance|2039162|Lens vs. Sevilla|date=12 December 2023|access-date=12 December 2023}}</ref>
+|referee    = [[Felix Zwayer]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039162/
+}} 
+{{Football box
+|date       = {{Start date|2023|12|12|df=y}}
+|time       = 18:45
+|team1      = [[PSV Eindhoven]] {{fbaicon|NED}}
+|score      = 1–1
+|team2      = {{fbaicon|ENG}} [[Arsenal F.C.|Arsenal]]
+|goals1     =
+*[[Yorbe Vertessen|Vertessen]] {{goal|50}}
+|goals2     =
+*[[Eddie Nketiah|Nketiah]] {{goal|42}}
+|stadium    = [[Philips Stadion]], [[Eindhoven]]
+|attendance = 35,000<ref>{{UEFA match attendance|2039163|PSV Eindhoven vs. Arsenal|date=12 December 2023|access-date=12 December 2023}}</ref>
+|referee    = [[Tobias Stieler]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039163/
+}}
+
+===Group C===
+{{2023–24 UEFA Champions League group tables|Group C|show_matches=yes}}
+
+{{Football box
+|date       = {{Start date|2023|9|20|df=y}}
+|time       = 18:45
+|team1      = [[Real Madrid CF|Real Madrid]] {{fbaicon|ESP}}
+|score      = 1–0
+|team2      = {{fbaicon|GER}} [[1. FC Union Berlin|Union Berlin]]
+|goals1     =
+*[[Jude Bellingham|Bellingham]] {{goal|90+4}}
+|goals2     =
+|stadium    = [[Santiago Bernabéu Stadium|Santiago Bernabéu]], [[Madrid]]
+|attendance = 65,207<ref>{{UEFA match attendance|2039183|Real Madrid vs. Union Berlin|date=20 September 2023|access-date=20 September 2023}}</ref>
+|referee    = [[Espen Eskås]] ([[Norwegian Football Federation|Norway]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039183/
+}}
+{{Football box
+|date       = {{Start date|2023|9|20|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[S.C. Braga|Braga]] {{fbaicon|POR}}
+|score      = 1–2
+|team2      = {{fbaicon|ITA}} [[SSC Napoli|Napoli]]
+|goals1     =
+*[[Bruma (footballer)|Bruma]] {{goal|84}}
+|goals2     =
+*[[Giovanni Di Lorenzo|Di Lorenzo]] {{goal|45+1}}
+*[[Sikou Niakaté|Niakaté]] {{goal|88|o.g.}}
+|stadium    = [[Estádio Municipal de Braga|Estádio Municipal]], [[Braga]]
+|attendance = 18,422<ref>{{UEFA match attendance|2039182|Braga vs. Napoli|date=20 September 2023|access-date=20 September 2023}}</ref>
+|referee    = [[Serdar Gözübüyük]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039182/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|10|3|df=y}}
+|time       = 18:45
+|team1      = [[1. FC Union Berlin|Union Berlin]] {{fbaicon|GER}}
+|score      = 2–3
+|team2      = {{fbaicon|POR}} [[S.C. Braga|Braga]]
+|goals1     =
+*[[Sheraldo Becker|Becker]] {{goal|30||37}}
+|goals2     =
+*[[Sikou Niakaté|Niakaté]] {{goal|41}}
+*[[Bruma (footballer)|Bruma]] {{goal|51}}
+*[[André Castro|Castro]] {{goal|90+4}}
+|stadium    = [[Olympiastadion (Berlin)|Olympiastadion]], [[Berlin]]{{refn|group=note|name=Union Berlin|Union Berlin played their home matches at the Olympiastadion, in Berlin, instead of their regular stadium, [[Stadion An der Alten Försterei]], in Berlin.<ref>{{cite news |url=https://www.fc-union-berlin.de/en/union-live/latest-news/club/Champions-League-in-Olympiastadion-516h |title=Champions League in Olympiastadion |publisher=1. FC Union Berlin |date=4 July 2023 |access-date=2 September 2023}}</ref>}}
+|attendance = 73,445<ref>{{UEFA match attendance|2039098|Union Berlin vs. Braga|date=3 October 2023|access-date=3 October 2023}}</ref>
+|referee    = [[Srđan Jovanović (referee)|Srđan Jovanović]] ([[Football Association of Serbia|Serbia]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039098/
+}}
+{{Football box
+|date       = {{Start date|2023|10|3|df=y}}
+|time       = 21:00
+|team1      = [[SSC Napoli|Napoli]] {{fbaicon|ITA}}
+|score      = 2–3
+|team2      = {{fbaicon|ESP}} [[Real Madrid CF|Real Madrid]]
+|goals1     =
+*[[Leo Skiri Østigård|Østigård]] {{goal|19}}
+*[[Piotr Zieliński|Zieliński]] {{goal|54|pen.}}
+|goals2     =
+*[[Vinícius Júnior|Vinícius]] {{goal|27}}
+*[[Jude Bellingham|Bellingham]] {{goal|34}}
+*[[Alex Meret|Meret]] {{goal|78|o.g.}}
+|stadium    = [[Stadio Diego Armando Maradona]], [[Naples]]
+|attendance = 51,649<ref>{{UEFA match attendance|2039104|Napoli vs. Real Madrid|date=3 October 2023|access-date=3 October 2023}}</ref>
+|referee    = [[Clément Turpin]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039104/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|10|24|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[S.C. Braga|Braga]] {{fbaicon|POR}}
+|score      = 1–2
+|team2      = {{fbaicon|ESP}} [[Real Madrid CF|Real Madrid]]
+|goals1     =
+*[[Álvaro Djaló|Djaló]] {{goal|63}}
+|goals2     =
+*[[Rodrygo]] {{goal|16}}
+*[[Jude Bellingham|Bellingham]] {{goal|61}}
+|stadium    = [[Estádio Municipal de Braga|Estádio Municipal]], [[Braga]]
+|attendance = 29,820<ref>{{UEFA match attendance|2039119|Braga vs. Real Madrid|date=24 October 2023|access-date=24 October 2023}}</ref>
+|referee    = [[Michael Oliver (referee)|Michael Oliver]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039119/
+}}
+{{Football box
+|date       = {{Start date|2023|10|24|df=y}}
+|time       = 21:00
+|team1      = [[1. FC Union Berlin|Union Berlin]] {{fbaicon|GER}}
+|score      = 0–1
+|team2      = {{fbaicon|ITA}} [[SSC Napoli|Napoli]]
+|goals1     =
+|goals2     =
+*[[Giacomo Raspadori|Raspadori]] {{goal|65}}
+|stadium    = [[Olympiastadion (Berlin)|Olympiastadion]], [[Berlin]]{{refn|group=note|name=Union Berlin}}
+|attendance = 72,062<ref>{{UEFA match attendance|2039120|Union Berlin vs. Napoli|date=24 October 2023|access-date=24 October 2023}}</ref>
+|referee    = [[Irfan Peljto]] ([[Football Association of Bosnia and Herzegovina|Bosnia and Herzegovina]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039120/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|11|8|df=y}}
+|time       = 18:45
+|team1      = [[SSC Napoli|Napoli]] {{fbaicon|ITA}}
+|score      = 1–1
+|team2      = {{fbaicon|GER}} [[1. FC Union Berlin|Union Berlin]]
+|goals1     =
+*[[Matteo Politano|Politano]] {{goal|39}}
+|goals2     =
+*[[David Datro Fofana|Fofana]] {{goal|52}}
+|stadium    = [[Stadio Diego Armando Maradona]], [[Naples]]
+|attendance = 42,449<ref>{{UEFA match attendance|2039138|Napoli vs. Union Berlin|date=8 November 2023|access-date=8 November 2023}}</ref>
+|referee    = [[Danny Makkelie]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039138/
+}}
+{{Football box
+|date       = {{Start date|2023|11|8|df=y}}
+|time       = 21:00
+|team1      = [[Real Madrid CF|Real Madrid]] {{fbaicon|ESP}}
+|score      = 3–0
+|team2      = {{fbaicon|POR}} [[S.C. Braga|Braga]]
+|goals1     =
+*[[Brahim Díaz|Brahim]] {{goal|27}}
+*[[Vinícius Júnior|Vinícius]] {{goal|58}}
+*[[Rodrygo]] {{goal|61}}
+|goals2     =
+|stadium    = [[Santiago Bernabéu Stadium|Santiago Bernabéu]], [[Madrid]]
+|attendance = 68,509<ref>{{UEFA match attendance|2039144|Real Madrid vs. Braga|date=8 November 2023|access-date=8 November 2023}}</ref>
+|referee    = [[Halil Umut Meler]] ([[Turkish Football Federation|Turkey]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039144/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|11|29|df=y}}
+|time       = 21:00
+|team1      = [[Real Madrid CF|Real Madrid]] {{fbaicon|ESP}}
+|score      = 4–2
+|team2      = {{fbaicon|ITA}} [[SSC Napoli|Napoli]]
+|goals1     =
+*[[Rodrygo]] {{goal|11}}
+*[[Jude Bellingham|Bellingham]] {{goal|22}}
+*[[Nico Paz|Paz]] {{goal|84}}
+*[[Joselu]] {{goal|90+4}}
+|goals2     =
+*[[Giovanni Simeone|Simeone]] {{goal|9}}
+*[[André-Frank Zambo Anguissa|Zambo Anguissa]] {{goal|47}}
+|stadium    = [[Santiago Bernabéu Stadium|Santiago Bernabéu]], [[Madrid]]
+|attendance = 73,562<ref>{{UEFA match attendance|2039158|Real Madrid vs. Napoli|date=29 November 2023|access-date=29 November 2023}}</ref>
+|referee    = [[François Letexier]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039158/
+}}
+{{Football box
+|date       = {{Start date|2023|11|29|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[S.C. Braga|Braga]] {{fbaicon|POR}}
+|score      = 1–1
+|team2      = {{fbaicon|GER}} [[1. FC Union Berlin|Union Berlin]]
+|goals1     =
+*[[Álvaro Djaló|Djaló]] {{goal|51}}
+|goals2     =
+*[[Robin Gosens|Gosens]] {{goal|42}}
+|stadium    = [[Estádio Municipal de Braga|Estádio Municipal]], [[Braga]]
+|attendance = 15,855<ref>{{UEFA match attendance|2039159|Braga vs. Union Berlin|date=29 November 2023|access-date=29 November 2023}}</ref>
+|referee    = [[Clément Turpin]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039159/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|12|12|df=y}}
+|time       = 21:00
+|team1      = [[SSC Napoli|Napoli]] {{fbaicon|ITA}}
+|score      = 2–0
+|team2      = {{fbaicon|POR}} [[S.C. Braga|Braga]]
+|goals1     =
+*[[Serdar Saatçı|Saatçı]] {{goal|9|o.g.}}
+*[[Victor Osimhen|Osimhen]] {{goal|33}}
+|goals2     =
+|stadium    = [[Stadio Diego Armando Maradona]], [[Naples]]
+|attendance = 37,841<ref>{{UEFA match attendance|2039166|Napoli vs. Braga|date=12 December 2023|access-date=12 December 2023}}</ref>
+|referee    = [[Slavko Vinčić]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039166/
+}}
+{{Football box
+|date       = {{Start date|2023|12|12|df=y}}
+|time       = 21:00
+|team1      = [[1. FC Union Berlin|Union Berlin]] {{fbaicon|GER}}
+|score      = 2–3
+|team2      = {{fbaicon|ESP}} [[Real Madrid CF|Real Madrid]]
+|goals1     =
+*[[Kevin Volland|Volland]] {{goal|45+1}}
+*[[Alex Král|Král]] {{goal|85}}
+|goals2     =
+*[[Joselu]] {{goal|61||72}}
+*[[Dani Ceballos|Ceballos]] {{goal|89}}
+|stadium    = [[Olympiastadion (Berlin)|Olympiastadion]], [[Berlin]]{{refn|group=note|name=Union Berlin}}
+|attendance = 73,420<ref>{{UEFA match attendance|2039167|Union Berlin vs. Real Madrid|date=12 December 2023|access-date=12 December 2023}}</ref>
+|referee    = [[Rade Obrenovič]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039167/
+}}
+
+===Group D===
+{{2023–24 UEFA Champions League group tables|Group D|show_matches=yes}}
+
+{{Football box
+|date       = {{Start date|2023|9|20|df=y}}
+|time       = 21:00
+|team1      = [[Real Sociedad]] {{fbaicon|ESP}}
+|score      = 1–1
+|team2      = {{fbaicon|ITA}} [[Inter Milan]]
+|goals1     =
+*[[Brais Méndez|Méndez]] {{goal|4}}
+|goals2     =
+*[[Lautaro Martínez|Martínez]] {{goal|87}}
+|stadium    = [[Anoeta Stadium|Anoeta]], [[San Sebastián]]
+|attendance = 36,591<ref>{{UEFA match attendance|2039184|Real Sociedad vs. Inter Milan|date=20 September 2023|access-date=20 September 2023}}</ref>
+|referee    = [[Michael Oliver (referee)|Michael Oliver]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039184/
+}}
+{{Football box
+|date       = {{Start date|2023|9|20|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[S.L. Benfica|Benfica]] {{fbaicon|POR}}
+|score      = 0–2
+|team2      = {{fbaicon|AUT}} [[FC Red Bull Salzburg|Red Bull Salzburg]]
+|goals1     =
+|goals2     =
+*[[Roko Šimić|Šimić]] {{goal|15|pen.}}
+*[[Oscar Gloukh|Gloukh]] {{goal|51}}
+|stadium    = [[Estádio da Luz]], [[Lisbon]]
+|attendance = 60,917<ref>{{UEFA match attendance|2039185|Benfica vs. Red Bull Salzburg|date=20 September 2023|access-date=20 September 2023}}</ref>
+|referee    = [[Halil Umut Meler]] ([[Turkish Football Federation|Turkey]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039185/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|10|3|df=y}}
+|time       = 18:45
+|team1      = [[FC Red Bull Salzburg|Red Bull Salzburg]] {{fbaicon|AUT}}
+|score      = 0–2
+|team2      = {{fbaicon|ESP}} [[Real Sociedad]]
+|goals1     =
+|goals2     =
+*[[Mikel Oyarzabal|Oyarzabal]] {{goal|7}}
+*[[Brais Méndez|Méndez]] {{goal|27}}
+|stadium    = [[Red Bull Arena (Salzburg)|Red Bull Arena]], [[Salzburg]]
+|attendance = 28,227<ref>{{UEFA match attendance|2039099|Red Bull Salzburg vs. Real Sociedad|date=3 October 2023|access-date=3 October 2023}}</ref>
+|referee    = [[Bartosz Frankowski]] ([[Polish Football Association|Poland]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039099/
+}}
+{{Football box
+|date       = {{Start date|2023|10|3|df=y}}
+|time       = 21:00
+|team1      = [[Inter Milan]] {{fbaicon|ITA}}
+|score      = 1–0
+|team2      = {{fbaicon|POR}} [[S.L. Benfica|Benfica]]
+|goals1     =
+*[[Marcus Thuram|Thuram]] {{goal|62}}
+|goals2     =
+|stadium    = [[San Siro]], [[Milan]]
+|attendance = 66,573<ref>{{UEFA match attendance|2039105|Inter Milan vs. Benfica|date=3 October 2023|access-date=3 October 2023}}</ref>
+|referee    = [[Danny Makkelie]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039105/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|10|24|df=y}}
+|time       = 18:45
+|team1      = [[Inter Milan]] {{fbaicon|ITA}}
+|score      = 2–1
+|team2      = {{fbaicon|AUT}} [[FC Red Bull Salzburg|Red Bull Salzburg]]
+|goals1     =
+*[[Alexis Sánchez|Sánchez]] {{goal|19}}
+*[[Hakan Çalhanoğlu|Çalhanoğlu]] {{goal|64|pen.}}
+|goals2     =
+*[[Oscar Gloukh|Gloukh]] {{goal|57}}
+|stadium    = [[San Siro]], [[Milan]]
+|attendance = 71,825<ref>{{UEFA match attendance|2039115|Inter Milan vs. Red Bull Salzburg|date=24 October 2023|access-date=24 October 2023}}</ref>
+|referee    = [[François Letexier]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039115/
+}}
+{{Football box
+|date       = {{Start date|2023|10|24|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[S.L. Benfica|Benfica]] {{fbaicon|POR}}
+|score      = 0–1
+|team2      = {{fbaicon|ESP}} [[Real Sociedad]]
+|goals1     =
+|goals2     =
+*[[Brais Méndez|Méndez]] {{goal|63}}
+|stadium    = [[Estádio da Luz]], [[Lisbon]]
+|attendance = 56,002<ref>{{UEFA match attendance|2039121|Benfica vs. Real Sociedad|date=24 October 2023|access-date=24 October 2023}}</ref>
+|referee    = [[Clément Turpin]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039121/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|11|8|df=y}}
+|time       = 18:45
+|team1      = [[Real Sociedad]] {{fbaicon|ESP}}
+|score      = 3–1
+|team2      = {{fbaicon|POR}} [[S.L. Benfica|Benfica]]
+|goals1     =
+*[[Mikel Merino|Merino]] {{goal|6}}
+*[[Mikel Oyarzabal|Oyarzabal]] {{goal|11}}
+*[[Ander Barrenetxea (footballer)|Barrenetxea]] {{goal|21}}
+|goals2     =
+*[[Rafa Silva|R. Silva]] {{goal|49}}
+|stadium    = [[Anoeta Stadium|Anoeta]], [[San Sebastián]]
+|attendance = 36,815<ref>{{UEFA match attendance|2039139|Real Sociedad vs. Benfica|date=8 November 2023|access-date=8 November 2023}}</ref>
+|referee    = [[Anthony Taylor (referee)|Anthony Taylor]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039139/
+}}
+{{Football box
+|date       = {{Start date|2023|11|8|df=y}}
+|time       = 21:00
+|team1      = [[FC Red Bull Salzburg|Red Bull Salzburg]] {{fbaicon|AUT}}
+|score      = 0–1
+|team2      = {{fbaicon|ITA}} [[Inter Milan]]
+|goals1     =
+|goals2     =
+*[[Lautaro Martínez|Martínez]] {{goal|85|pen.}}
+|stadium    = [[Red Bull Arena (Salzburg)|Red Bull Arena]], [[Salzburg]]
+|attendance = 30,071<ref>{{UEFA match attendance|2039145|Red Bull Salzburg vs. Inter Milan|date=8 November 2023|access-date=8 November 2023}}</ref>
+|referee    = [[Serdar Gözübüyük]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039145/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|11|29|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[S.L. Benfica|Benfica]] {{fbaicon|POR}}
+|score      = 3–3
+|team2      = {{fbaicon|ITA}} [[Inter Milan]]
+|goals1     =
+*[[João Mário (footballer, born January 1993)|João Mário]] {{goal|5||13||34}}
+|goals2     =
+*[[Marko Arnautović|Arnautović]] {{goal|51}}
+*[[Davide Frattesi|Frattesi]] {{goal|58}}
+*[[Alexis Sánchez|Sánchez]] {{goal|72|pen.}}
+|stadium    = [[Estádio da Luz]], [[Lisbon]]
+|attendance = 52,944<ref>{{UEFA match attendance|2039160|Benfica vs. Inter Milan|date=29 November 2023|access-date=29 November 2023}}</ref>
+|referee    = [[Andris Treimanis]] ([[Latvian Football Federation|Latvia]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039160/
+}}
+{{Football box
+|date       = {{Start date|2023|11|29|df=y}}
+|time       = 21:00
+|team1      = [[Real Sociedad]] {{fbaicon|ESP}}
+|score      = 0–0
+|team2      = {{fbaicon|AUT}} [[FC Red Bull Salzburg|Red Bull Salzburg]]
+|goals1     =
+|goals2     =
+|stadium    = [[Anoeta Stadium|Anoeta]], [[San Sebastián]]
+|attendance = 34,419<ref>{{UEFA match attendance|2039161|Real Sociedad vs. Red Bull Salzburg|date=29 November 2023|access-date=29 November 2023}}</ref>
+|referee    = [[Mykola Balakin]] ([[Ukrainian Association of Football|Ukraine]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039161/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|12|12|df=y}}
+|time       = 21:00
+|team1      = [[Inter Milan]] {{fbaicon|ITA}}
+|score      = 0–0
+|team2      = {{fbaicon|ESP}} [[Real Sociedad]]
+|goals1     =
+|goals2     =
+|stadium    = [[San Siro]], [[Milan]]
+|attendance = 69,010<ref>{{UEFA match attendance|2039168|Inter Milan vs. Real Sociedad|date=12 December 2023|access-date=12 December 2023}}</ref>
+|referee    = [[Sandro Schärer]] ([[Swiss Football Association|Switzerland]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039168/
+}}
+{{Football box
+|date       = {{Start date|2023|12|12|df=y}}
+|time       = 21:00
+|team1      = [[FC Red Bull Salzburg|Red Bull Salzburg]] {{fbaicon|AUT}}
+|score      = 1–3
+|team2      = {{fbaicon|POR}} [[S.L. Benfica|Benfica]]
+|goals1     =
+*[[Luka Sučić|Sučić]] {{goal|57}}
+|goals2     =
+*[[Ángel Di María|Di María]] {{goal|32}}
+*[[Rafa Silva|R. Silva]] {{goal|45+1}}
+*[[Arthur Cabral|Cabral]] {{goal|90+2}}
+|stadium    = [[Red Bull Arena (Salzburg)|Red Bull Arena]], [[Salzburg]]
+|attendance = 27,134<ref>{{UEFA match attendance|2039169|Red Bull Salzburg vs. Benfica|date=12 December 2023|access-date=12 December 2023}}</ref>
+|referee    = [[Daniel Siebert (referee)|Daniel Siebert]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039169/
+}}
+
+===Group E===
+{{2023–24 UEFA Champions League group tables|Group E|show_matches=yes}}
+
+{{Football box
+|date       = {{Start date|2023|9|19|df=y}}
+|time       = 21:00
+|team1      = [[Feyenoord]] {{fbaicon|NED}}
+|score      = 2–0
+|team2      = {{fbaicon|SCO}} [[Celtic F.C.|Celtic]]
+|goals1     =
+*[[Calvin Stengs|Stengs]] {{goal|45+2}}
+*[[Alireza Jahanbakhsh|Jahanbakhsh]] {{goal|76}}
+|goals2     =
+|stadium    = [[De Kuip]], [[Rotterdam]]
+|attendance = 44,008<ref>{{UEFA match attendance|2039186|Feyenoord vs. Celtic|date=19 September 2023|access-date=19 September 2023}}</ref>
+|referee    = [[Irfan Peljto]] ([[Football Association of Bosnia and Herzegovina|Bosnia and Herzegovina]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039186/
+}}
+{{Football box
+|date       = {{Start date|2023|9|19|df=y}}
+|time       = 21:00
+|team1      = [[SS Lazio|Lazio]] {{fbaicon|ITA}}
+|score      = 1–1
+|team2      = {{fbaicon|ESP}} [[Atlético Madrid]]
+|goals1     =
+*[[Ivan Provedel|Provedel]] {{goal|90+5}}
+|goals2     =
+*[[Pablo Barrios (footballer)|Barrios]] {{goal|29}}
+|stadium    = [[Stadio Olimpico]], [[Rome]]
+|attendance = 46,168<ref>{{UEFA match attendance|2039187|Lazio vs. Atlético Madrid|date=19 September 2023|access-date=19 September 2023}}</ref>
+|referee    = [[Slavko Vinčić]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039187/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|10|4|df=y}}
+|time       = 18:45
+|team1      = [[Atlético Madrid]] {{fbaicon|ESP}}
+|score      = 3–2
+|team2      = {{fbaicon|NED}} [[Feyenoord]]
+|goals1     =
+*[[Álvaro Morata|Morata]] {{goal|12||47}}
+*[[Antoine Griezmann|Griezmann]] {{goal|45+4}}
+|goals2     =
+*[[Mario Hermoso|Hermoso]] {{goal|7|o.g.}}
+*[[Dávid Hancko|Hancko]] {{goal|34}}
+|stadium    = [[Metropolitano Stadium]], [[Madrid]]
+|attendance = 61,742<ref>{{UEFA match attendance|2039106|Atlético Madrid vs. Feyenoord|date=4 October 2023|access-date=4 October 2023}}</ref>
+|referee    = [[François Letexier]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039106/
+}}
+{{Football box
+|date       = {{Start date|2023|10|4|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Celtic F.C.|Celtic]] {{fbaicon|SCO}}
+|score      = 1–2
+|team2      = {{fbaicon|ITA}} [[SS Lazio|Lazio]]
+|goals1     =
+*[[Kyogo Furuhashi|Furuhashi]] {{goal|12}}
+|goals2     =
+*[[Matías Vecino|Vecino]] {{goal|29}}
+*[[Pedro (footballer, born 1987)|Pedro]] {{goal|90+5}}
+|stadium    = [[Celtic Park]], [[Glasgow]]
+|attendance = 56,063<ref>{{UEFA match attendance|2039108|Celtic vs. Lazio|date=4 October 2023|access-date=4 October 2023}}</ref>
+|referee    = [[Donatas Rumšas]] ([[Lithuanian Football Federation|Lithuania]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039108/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|10|25|df=y}}
+|time       = 18:45
+|team1      = [[Feyenoord]] {{fbaicon|NED}}
+|score      = 3–1
+|team2      = {{fbaicon|ITA}} [[SS Lazio|Lazio]]
+|goals1     =
+*[[Santiago Giménez|Giménez]] {{goal|31||74}}
+*[[Ramiz Zerrouki|Zerrouki]] {{goal|45+2}}
+|goals2     =
+*[[Pedro (footballer, born 1987)|Pedro]] {{goal|83|pen.}}
+|stadium    = [[De Kuip]], [[Rotterdam]]
+|attendance = 44,031<ref>{{UEFA match attendance|2039122|Feyenoord vs. Lazio|date=25 October 2023|access-date=25 October 2023}}</ref>
+|referee    = [[Tobias Stieler]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039122/
+}}
+{{Football box
+|date       = {{Start date|2023|10|25|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Celtic F.C.|Celtic]] {{fbaicon|SCO}}
+|score      = 2–2
+|team2      = {{fbaicon|ESP}} [[Atlético Madrid]]
+|goals1     =
+*[[Kyogo Furuhashi|Furuhashi]] {{goal|4}}
+*[[Luis Palma|Palma]] {{goal|28}}
+|goals2     =
+*[[Antoine Griezmann|Griezmann]] {{goal|25}}
+*[[Álvaro Morata|Morata]] {{goal|53}}
+|stadium    = [[Celtic Park]], [[Glasgow]]
+|attendance = 55,844<ref>{{UEFA match attendance|2039124|Celtic vs. Atlético Madrid|date=25 October 2023|access-date=25 October 2023}}</ref>
+|referee    = [[Felix Zwayer]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039124/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|11|7|df=y}}
+|time       = 21:00
+|team1      = [[Atlético Madrid]] {{fbaicon|ESP}}
+|score      = 6–0
+|team2      = {{fbaicon|SCO}} [[Celtic F.C.|Celtic]]
+|goals1     =
+*[[Antoine Griezmann|Griezmann]] {{goal|6||60}}
+*[[Álvaro Morata|Morata]] {{goal|45+2||76}}
+*[[Samuel Lino|Lino]] {{goal|66}}
+*[[Saúl (footballer, born 1994)|Saúl]] {{goal|84}}
+|goals2     =
+|stadium    = [[Metropolitano Stadium]], [[Madrid]]
+|attendance = 60,863<ref>{{UEFA match attendance|2039132|Atlético Madrid vs. Celtic|date=7 November 2023|access-date=7 November 2023}}</ref>
+|referee    = [[Ivan Kružliak]] ([[Slovak Football Association|Slovakia]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039132/
+}}
+{{Football box
+|date       = {{Start date|2023|11|7|df=y}}
+|time       = 21:00
+|team1      = [[SS Lazio|Lazio]] {{fbaicon|ITA}}
+|score      = 1–0
+|team2      = {{fbaicon|NED}} [[Feyenoord]]
+|goals1     =
+*[[Ciro Immobile|Immobile]] {{goal|45+1}}
+|goals2     =
+|stadium    = [[Stadio Olimpico]], [[Rome]]
+|attendance = 36,612<ref>{{UEFA match attendance|2039133|Lazio vs. Feyenoord|date=7 November 2023|access-date=7 November 2023}}</ref>
+|referee    = [[Szymon Marciniak]] ([[Polish Football Association|Poland]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039133/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|11|28|df=y}}
+|time       = 18:45
+|team1      = [[SS Lazio|Lazio]] {{fbaicon|ITA}}
+|score      = 2–0
+|team2      = {{fbaicon|SCO}} [[Celtic F.C.|Celtic]]
+|goals1     =
+*[[Ciro Immobile|Immobile]] {{goal|82||85}}
+|goals2     =
+|stadium    = [[Stadio Olimpico]], [[Rome]]
+|attendance = 50,555<ref>{{UEFA match attendance|2039146|Lazio vs. Celtic|date=28 November 2023|access-date=28 November 2023}}</ref>
+|referee    = [[Halil Umut Meler]] ([[Turkish Football Federation|Turkey]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039146/
+}}
+{{Football box
+|date       = {{Start date|2023|11|28|df=y}}
+|time       = 21:00
+|team1      = [[Feyenoord]] {{fbaicon|NED}}
+|score      = 1–3
+|team2      = {{fbaicon|ESP}} [[Atlético Madrid]]
+|goals1     =
+*[[Mats Wieffer|Wieffer]] {{goal|77}}
+|goals2     =
+*[[Lutsharel Geertruida|Geertruida]] {{goal|14|o.g.}}
+*[[Mario Hermoso|Hermoso]] {{goal|57}}
+*[[Santiago Giménez|Giménez]] {{goal|81|o.g.}}
+|stadium    = [[De Kuip]], [[Rotterdam]]
+|attendance = 43,992<ref>{{UEFA match attendance|2039148|Feyenoord vs. Atlético Madrid|date=28 November 2023|access-date=28 November 2023}}</ref>
+|referee    = [[Anthony Taylor (referee)|Anthony Taylor]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039148/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|12|13|df=y}}
+|time       = 21:00
+|team1      = [[Atlético Madrid]] {{fbaicon|ESP}}
+|score      = 2–0
+|team2      = {{fbaicon|ITA}} [[SS Lazio|Lazio]]
+|goals1     =
+*[[Antoine Griezmann|Griezmann]] {{goal|6}}
+*[[Samuel Lino|Lino]] {{goal|51}}
+|goals2     =
+|stadium    = [[Metropolitano Stadium]], [[Madrid]]
+|attendance = 63,574<ref>{{UEFA match attendance|2039172|Atlético Madrid vs. Lazio|date=13 December 2023|access-date=13 December 2023}}</ref>
+|referee    = [[Serdar Gözübüyük]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039172/
+}}
+{{Football box
+|date       = {{Start date|2023|12|13|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Celtic F.C.|Celtic]] {{fbaicon|SCO}}
+|score      = 2–1
+|team2      = {{fbaicon|NED}} [[Feyenoord]]
+|goals1     =
+*[[Luis Palma|Palma]] {{goal|33|pen.}}
+*[[Gustaf Lagerbielke (footballer)|Lagerbielke]] {{goal|90+1}}
+|goals2     =
+*[[Yankuba Minteh|Minteh]] {{goal|82}}
+|stadium    = [[Celtic Park]], [[Glasgow]]
+|attendance = 56,391<ref>{{UEFA match attendance|2039173|Celtic vs. Feyenoord|date=13 December 2023|access-date=13 December 2023}}</ref>
+|referee    = [[Benoît Bastien]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039173/
+}}
+
+===Group F===
+{{2023–24 UEFA Champions League group tables|Group F|show_matches=yes}}
+
+{{Football box
+|date       = {{Start date|2023|9|19|df=y}}
+|time       = 18:45
+|team1      = [[AC Milan|Milan]] {{fbaicon|ITA}}
+|score      = 0–0
+|team2      = {{fbaicon|ENG}} [[Newcastle United F.C.|Newcastle United]]
+|goals1     =
+|goals2     =
+|stadium    = [[San Siro]], [[Milan]]
+|attendance = 65,695<ref>{{UEFA match attendance|2039189|Milan vs. Newcastle United|date=19 September 2023|access-date=19 September 2023}}</ref>
+|referee    = [[José María Sánchez Martínez]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039189/
+}}
+{{Football box
+|date       = {{Start date|2023|9|19|df=y}}
+|time       = 21:00
+|team1      = [[Paris Saint-Germain FC|Paris Saint-Germain]] {{fbaicon|FRA}}
+|score      = 2–0
+|team2      = {{fbaicon|GER}} [[Borussia Dortmund]]
+|goals1     =
+*[[Kylian Mbappé|Mbappé]] {{goal|49|pen.}}
+*[[Achraf Hakimi|Hakimi]] {{goal|58}}
+|goals2     =
+|stadium    = [[Parc des Princes]], [[Paris]]
+|attendance = 47,379<ref>{{UEFA match attendance|2039188|Paris Saint-Germain vs. Borussia Dortmund|date=19 September 2023|access-date=19 September 2023}}</ref>
+|referee    = [[Jesús Gil Manzano]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039188/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|10|4|df=y}}
+|time       = 21:00
+|team1      = [[Borussia Dortmund]] {{fbaicon|GER}}
+|score      = 0–0
+|team2      = {{fbaicon|ITA}} [[AC Milan|Milan]]
+|goals1     =
+|goals2     =
+|stadium    = [[Westfalenstadion]], [[Dortmund]]
+|attendance = 81,365<ref>{{UEFA match attendance|2039109|Borussia Dortmund vs. Milan|date=4 October 2023|access-date=4 October 2023}}</ref>
+|referee    = [[Szymon Marciniak]] ([[Polish Football Association|Poland]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039109/
+}}
+{{Football box
+|date       = {{Start date|2023|10|4|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Newcastle United F.C.|Newcastle United]] {{fbaicon|ENG}}
+|score      = 4–1
+|team2      = {{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+|goals1     =
+*[[Miguel Almirón|Almirón]] {{goal|17}}
+*[[Dan Burn|Burn]] {{goal|39}}
+*[[Sean Longstaff|Longstaff]] {{goal|50}}
+*[[Fabian Schär|Schär]] {{goal|90+1}}
+|goals2     =
+*[[Lucas Hernandez|Hernandez]] {{goal|56}}
+|stadium    = [[St James' Park]], [[Newcastle upon Tyne]]
+|attendance = 52,009<ref>{{UEFA match attendance|2039110|Newcastle United vs. Paris Saint-Germain|date=4 October 2023|access-date=4 October 2023}}</ref>
+|referee    = [[István Kovács (referee)|István Kovács]] ([[Romanian Football Federation|Romania]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039110/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|10|25|df=y}}
+|time       = 21:00
+|team1      = [[Paris Saint-Germain FC|Paris Saint-Germain]] {{fbaicon|FRA}}
+|score      = 3–0
+|team2      = {{fbaicon|ITA}} [[AC Milan|Milan]]
+|goals1     =
+*[[Kylian Mbappé|Mbappé]] {{goal|32}}
+*[[Randal Kolo Muani|Kolo Muani]] {{goal|53}}
+*[[Lee Kang-in]] {{goal|89}}
+|goals2     =
+|stadium    = [[Parc des Princes]], [[Paris]]
+|attendance = 47,356<ref>{{UEFA match attendance|2039125|Paris Saint-Germain vs. Milan|date=25 October 2023|access-date=25 October 2023}}</ref>
+|referee    = [[Slavko Vinčić]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039125/
+}}
+{{Football box
+|date       = {{Start date|2023|10|25|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Newcastle United F.C.|Newcastle United]] {{fbaicon|ENG}}
+|score      = 0–1
+|team2      = {{fbaicon|GER}} [[Borussia Dortmund]]
+|goals1     =
+|goals2     =
+*[[Felix Nmecha|Nmecha]] {{goal|45}}
+|stadium    = [[St James' Park]], [[Newcastle upon Tyne]]
+|attendance = 52,024<ref>{{UEFA match attendance|2039126|Newcastle United vs. Borussia Dortmund|date=25 October 2023|access-date=25 October 2023}}</ref>
+|referee    = [[Artur Soares Dias]] ([[Portuguese Football Federation|Portugal]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039126/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|11|7|df=y}}
+|time       = 18:45
+|team1      = [[Borussia Dortmund]] {{fbaicon|GER}}
+|score      = 2–0
+|team2      = {{fbaicon|ENG}} [[Newcastle United F.C.|Newcastle United]]
+|goals1     =
+*[[Niclas Füllkrug|Füllkrug]] {{goal|26}}
+*[[Julian Brandt|Brandt]] {{goal|79}}
+|goals2     =
+|stadium    = [[Westfalenstadion]], [[Dortmund]]
+|attendance = 81,365<ref>{{UEFA match attendance|2039130|Borussia Dortmund vs. Newcastle United|date=7 November 2023|access-date=7 November 2023}}</ref>
+|referee    = [[Alejandro Hernández Hernández]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039130/
+}}
+{{Football box
+|date       = {{Start date|2023|11|7|df=y}}
+|time       = 21:00
+|team1      = [[AC Milan|Milan]] {{fbaicon|ITA}}
+|score      = 2–1
+|team2      = {{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+|goals1     =
+*[[Rafael Leão|Leão]] {{goal|12}}
+*[[Olivier Giroud|Giroud]] {{goal|50}}
+|goals2     =
+*[[Milan Škriniar|Škriniar]] {{goal|9}}
+|stadium    = [[San Siro]], [[Milan]]
+|attendance = 75,649<ref>{{UEFA match attendance|2039134|Milan vs. Paris Saint-Germain|date=7 November 2023|access-date=7 November 2023}}</ref>
+|referee    = [[Jesús Gil Manzano]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039134/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|11|28|df=y}}
+|time       = 21:00
+|team1      = [[Paris Saint-Germain FC|Paris Saint-Germain]] {{fbaicon|FRA}}
+|score      = 1–1
+|team2      = {{fbaicon|ENG}} [[Newcastle United F.C.|Newcastle United]]
+|goals1     =
+*[[Kylian Mbappé|Mbappé]] {{goal|90+8|pen.}}
+|goals2     =
+*[[Alexander Isak|Isak]] {{goal|24}}
+|stadium    = [[Parc des Princes]], [[Paris]]
+|attendance = 46,435<ref>{{UEFA match attendance|2039149|Paris Saint-Germain vs. Newcastle United|date=28 November 2023|access-date=28 November 2023}}</ref>
+|referee    = [[Szymon Marciniak]] ([[Polish Football Association|Poland]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039149/
+}}
+{{Football box
+|date       = {{Start date|2023|11|28|df=y}}
+|time       = 21:00
+|team1      = [[AC Milan|Milan]] {{fbaicon|ITA}}
+|score      = 1–3
+|team2      = {{fbaicon|GER}} [[Borussia Dortmund]]
+|goals1     =
+*[[Samuel Chukwueze|Chukwueze]] {{goal|37}}
+|goals2     =
+*[[Marco Reus|Reus]] {{goal|10|pen.}}
+*[[Jamie Bynoe-Gittens|Bynoe-Gittens]] {{goal|59}}
+*[[Karim Adeyemi|Adeyemi]] {{goal|69}}
+|stadium    = [[San Siro]], [[Milan]]
+|attendance = 75,292<ref>{{UEFA match attendance|2039150|Milan vs. Borussia Dortmund|date=28 November 2023|access-date=28 November 2023}}</ref>
+|referee    = [[István Kovács (referee)|István Kovács]] ([[Romanian Football Federation|Romania]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039150/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|12|13|df=y}}
+|time       = 21:00
+|team1      = [[Borussia Dortmund]] {{fbaicon|GER}}
+|score      = 1–1
+|team2      = {{fbaicon|FRA}} [[Paris Saint-Germain FC|Paris Saint-Germain]]
+|goals1     =
+*[[Karim Adeyemi|Adeyemi]] {{goal|51}}
+|goals2     =
+*[[Warren Zaïre-Emery|Zaïre-Emery]] {{goal|56}}
+|stadium    = [[Westfalenstadion]], [[Dortmund]]
+|attendance = 81,365<ref>{{UEFA match attendance|2039174|Borussia Dortmund vs. Paris Saint-Germain|date=13 December 2023|access-date=13 December 2023}}</ref>
+|referee    = [[Glenn Nyberg]] ([[Swedish Football Association|Sweden]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039174/
+}}
+{{Football box
+|date       = {{Start date|2023|12|13|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Newcastle United F.C.|Newcastle United]] {{fbaicon|ENG}}
+|score      = 1–2
+|team2      = {{fbaicon|ITA}} [[AC Milan|Milan]]
+|goals1     =
+*[[Joelinton]] {{goal|33}}
+|goals2     =
+*[[Christian Pulisic|Pulisic]] {{goal|59}}
+*[[Samuel Chukwueze|Chukwueze]] {{goal|84}}
+|stadium    = [[St James' Park]], [[Newcastle upon Tyne]]
+|attendance = 52,037<ref>{{UEFA match attendance|2039175|Newcastle United vs. Milan|date=13 December 2023|access-date=13 December 2023}}</ref>
+|referee    = [[Danny Makkelie]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039175/
+}}
+
+===Group G===
+{{2023–24 UEFA Champions League group tables|Group G|show_matches=yes}}
+
+{{Football box
+|date       = {{Start date|2023|9|19|df=y}}
+|time       = 18:45
+|team1      = [[BSC Young Boys|Young Boys]] {{fbaicon|SUI}}
+|score      = 1–3
+|team2      = {{fbaicon|GER}} [[RB Leipzig]]
+|goals1     =
+*[[Meschak Elia|Elia]] {{goal|33}}
+|goals2     =
+*[[Mohamed Simakan|Simakan]] {{goal|3}}
+*[[Xaver Schlager|Schlager]] {{goal|73}}
+*[[Benjamin Šeško|Šeško]] {{goal|90+2}}
+|stadium    = [[Stadion Wankdorf]], [[Bern]]
+|attendance = 31,500<ref>{{UEFA match attendance|2039191|Young Boys vs. RB Leipzig|date=19 September 2023|access-date=19 September 2023}}</ref>
+|referee    = [[Enea Jorgji]] ([[Albanian Football Association|Albania]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039191/
+}}
+{{Football box
+|date       = {{Start date|2023|9|19|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Manchester City F.C.|Manchester City]] {{fbaicon|ENG}}
+|score      = 3–1
+|team2      = {{fbaicon|SRB}} [[Red Star Belgrade]]
+|goals1     =
+*[[Julián Alvarez|Alvarez]] {{goal|47||60}}
+*[[Rodri (footballer, born 1996)|Rodri]] {{goal|73}}
+|goals2     =
+*[[Osman Bukari|Bukari]] {{goal|45}}
+|stadium    = [[City of Manchester Stadium]], [[Manchester]]
+|attendance = 50,204<ref>{{UEFA match attendance|2039190|Manchester City vs. Red Star Belgrade|date=19 September 2023|access-date=19 September 2023}}</ref>
+|referee    = [[João Pinheiro (referee)|João Pinheiro]] ([[Portuguese Football Federation|Portugal]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039190/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|10|4|df=y}}
+|time       = 21:00
+|team1      = [[RB Leipzig]] {{fbaicon|GER}}
+|score      = 1–3
+|team2      = {{fbaicon|ENG}} [[Manchester City F.C.|Manchester City]]
+|goals1     =
+*[[Loïs Openda|Openda]] {{goal|48}}
+|goals2     =
+*[[Phil Foden|Foden]] {{goal|25}}
+*[[Julián Alvarez|Alvarez]] {{goal|84}}
+*[[Jérémy Doku|Doku]] {{goal|90+2}}
+|stadium    = [[Red Bull Arena (Leipzig)|Red Bull Arena]], [[Leipzig]]
+|attendance = 45,228<ref>{{UEFA match attendance|2039111|RB Leipzig vs. Manchester City|date=4 October 2023|access-date=4 October 2023}}</ref>
+|referee    = [[Artur Soares Dias]] ([[Portuguese Football Federation|Portugal]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039111/
+}}
+{{Football box
+|date       = {{Start date|2023|10|4|df=y}}
+|time       = 21:00
+|team1      = [[Red Star Belgrade]] {{fbaicon|SRB}}
+|score      = 2–2
+|team2      = {{fbaicon|SUI}} [[BSC Young Boys|Young Boys]]
+|goals1     =
+*[[Cherif Ndiaye|Ndiaye]] {{goal|35}}
+*[[Osman Bukari|Bukari]] {{goal|88}}
+|goals2     =
+*[[Filip Ugrinic|Ugrinic]] {{goal|48}}
+*[[Cedric Itten|Itten]] {{goal|61|pen.}}
+|stadium    = [[Red Star Stadium|Rajko Mitić Stadium]], [[Belgrade]]
+|attendance = 47,201<ref>{{UEFA match attendance|2039112|Red Star Belgrade vs. Young Boys|date=4 October 2023|access-date=4 October 2023}}</ref>
+|referee    = [[Willie Collum]] ([[Scottish Football Association|Scotland]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039112/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|10|25|df=y}}
+|time       = 21:00
+|team1      = [[RB Leipzig]] {{fbaicon|GER}}
+|score      = 3–1
+|team2      = {{fbaicon|SRB}} [[Red Star Belgrade]]
+|goals1     =
+*[[David Raum|Raum]] {{goal|12}}
+*[[Xavi Simons|Simons]] {{goal|59}}
+*[[Dani Olmo|Olmo]] {{goal|84}}
+|goals2     =
+*[[Marko Stamenić|Stamenić]] {{goal|70}}
+|stadium    = [[Red Bull Arena (Leipzig)|Red Bull Arena]], [[Leipzig]]
+|attendance = 42,209<ref>{{UEFA match attendance|2039127|RB Leipzig vs. Red Star Belgrade|date=25 October 2023|access-date=25 October 2023}}</ref>
+|referee    = [[José María Sánchez Martínez]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039127/
+}}
+{{Football box
+|date       = {{Start date|2023|10|25|df=y}}
+|time       = 21:00
+|team1      = [[BSC Young Boys|Young Boys]] {{fbaicon|SUI}}
+|score      = 1–3
+|team2      = {{fbaicon|ENG}} [[Manchester City F.C.|Manchester City]]
+|goals1     =
+*[[Meschak Elia|Elia]] {{goal|52}}
+|goals2     =
+*[[Manuel Akanji|Akanji]] {{goal|48}}
+*[[Erling Haaland|Haaland]] {{goal|67|pen.|86}}
+|stadium    = [[Stadion Wankdorf]], [[Bern]]
+|attendance = 31,500<ref>{{UEFA match attendance|2039128|Young Boys vs. Manchester City|date=25 October 2023|access-date=25 October 2023}}</ref>
+|referee    = [[Morten Krogh (referee)|Morten Krogh]] ([[Danish Football Association|Denmark]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039128/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|11|7|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Manchester City F.C.|Manchester City]] {{fbaicon|ENG}}
+|score      = 3–0
+|team2      = {{fbaicon|SUI}} [[BSC Young Boys|Young Boys]]
+|goals1     =
+*[[Erling Haaland|Haaland]] {{goal|23|pen.|51}}
+*[[Phil Foden|Foden]] {{goal|45+1}}
+|goals2     =
+|stadium    = [[City of Manchester Stadium]], [[Manchester]]
+|attendance = 51,049<ref>{{UEFA match attendance|2039135|Manchester City vs. Young Boys|date=7 November 2023|access-date=7 November 2023}}</ref>
+|referee    = [[Erik Lambrechts]] ([[Royal Belgian Football Association|Belgium]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039135/
+}}
+{{Football box
+|date       = {{Start date|2023|11|7|df=y}}
+|time       = 21:00
+|team1      = [[Red Star Belgrade]] {{fbaicon|SRB}}
+|score      = 1–2
+|team2      = {{fbaicon|GER}} [[RB Leipzig]]
+|goals1     =
+*[[Benjamin Henrichs|Henrichs]] {{goal|81|o.g.}}
+|goals2     =
+*[[Xavi Simons|Simons]] {{goal|8}}
+*[[Loïs Openda|Openda]] {{goal|77}}
+|stadium    = [[Red Star Stadium|Rajko Mitić Stadium]], [[Belgrade]]
+|attendance = 41,961<ref>{{UEFA match attendance|2039136|Red Star Belgrade vs. RB Leipzig|date=7 November 2023|access-date=7 November 2023}}</ref>
+|referee    = [[Daniele Orsato]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039136/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|11|28|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Manchester City F.C.|Manchester City]] {{fbaicon|ENG}}
+|score      = 3–2
+|team2      = {{fbaicon|GER}} [[RB Leipzig]]
+|goals1     =
+*[[Erling Haaland|Haaland]] {{goal|54}}
+*[[Phil Foden|Foden]] {{goal|70}}
+*[[Julián Alvarez|Alvarez]] {{goal|87}}
+|goals2     =
+*[[Loïs Openda|Openda]] {{goal|13||33}}
+|stadium    = [[City of Manchester Stadium]], [[Manchester]]
+|attendance = 51,402<ref>{{UEFA match attendance|2039151|Manchester City vs. RB Leipzig|date=28 November 2023|access-date=28 November 2023}}</ref>
+|referee    = [[Glenn Nyberg]] ([[Swedish Football Association|Sweden]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039151/
+}}
+{{Football box
+|date       = {{Start date|2023|11|28|df=y}}
+|time       = 21:00
+|team1      = [[BSC Young Boys|Young Boys]] {{fbaicon|SUI}}
+|score      = 2–0
+|team2      = {{fbaicon|SRB}} [[Red Star Belgrade]]
+|goals1     =
+*[[Kosta Nedeljković|Nedeljković]] {{goal|8|o.g.}}
+*[[Lewin Blum|Blum]] {{goal|29}}
+|goals2     =
+|stadium    = [[Stadion Wankdorf]], [[Bern]]
+|attendance = 31,500<ref>{{UEFA match attendance|2039152|Young Boys vs. Red Star Belgrade|date=28 November 2023|access-date=28 November 2023}}</ref>
+|referee    = [[Danny Makkelie]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039152/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|12|13|df=y}}
+|time       = 18:45
+|team1      = [[RB Leipzig]] {{fbaicon|GER}}
+|score      = 2–1
+|team2      = {{fbaicon|SUI}} [[BSC Young Boys|Young Boys]]
+|goals1     =
+*[[Benjamin Šeško|Šeško]] {{goal|51}}
+*[[Emil Forsberg|Forsberg]] {{goal|56}}
+|goals2     =
+*[[Ebrima Colley|Colley]] {{goal|53}}
+|stadium    = [[Red Bull Arena (Leipzig)|Red Bull Arena]], [[Leipzig]]
+|attendance = 43,331<ref>{{UEFA match attendance|2039170|RB Leipzig vs. Young Boys|date=13 December 2023|access-date=13 December 2023}}</ref>
+|referee    = [[Manfredas Lukjančukas]] ([[Lithuanian Football Federation|Lithuania]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039170/
+}}
+{{Football box
+|date       = {{Start date|2023|12|13|df=y}}
+|time       = 18:45
+|team1      = [[Red Star Belgrade]] {{fbaicon|SRB}}
+|score      = 2–3
+|team2      = {{fbaicon|ENG}} [[Manchester City F.C.|Manchester City]]
+|goals1     =
+*[[Hwang In-beom]] {{goal|76}}
+*[[Aleksandar Katai|Katai]] {{goal|90+1}}
+|goals2     =
+*[[Micah Hamilton|Hamilton]] {{goal|19}}
+*[[Oscar Bobb|Bobb]] {{goal|62}}
+*[[Kalvin Phillips|Phillips]] {{goal|85|pen.}}
+|stadium    = [[Red Star Stadium|Rajko Mitić Stadium]], [[Belgrade]]
+|attendance = 49,443<ref>{{UEFA match attendance|2039171|Red Star Belgrade vs. Manchester City|date=13 December 2023|access-date=13 December 2023}}</ref>
+|referee    = [[Aliyar Aghayev]] ([[Association of Football Federations of Azerbaijan|Azerbaijan]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039171/
+}}
+
+===Group H===
+{{2023–24 UEFA Champions League group tables|Group H|show_matches=yes}}
+
+{{Football box
+|date       = {{Start date|2023|9|19|df=y}}
+|time       = 21:00
+|team1      = [[FC Barcelona|Barcelona]] {{fbaicon|ESP}}
+|score      = 5–0
+|team2      = {{fbaicon|BEL}} [[Royal Antwerp F.C.|Antwerp]]
+|goals1     =
+*[[João Félix|Félix]] {{goal|11||66}}
+*[[Robert Lewandowski|Lewandowski]] {{goal|19}}
+*[[Jelle Bataille|Bataille]] {{goal|22|o.g.}}
+*[[Gavi (footballer)|Gavi]] {{goal|54}}
+|goals2     =
+|stadium    = [[Estadi Olímpic Lluís Companys]], [[Barcelona]]{{refn|group=note|name=Barcelona|Barcelona played their home matches at the Estadi Olímpic Lluís Companys, in Barcelona, instead of their regular stadium, [[Camp Nou]], in Barcelona, which was being renovated.<ref>{{cite web |title=Agreement on the transformation of Espai Barça and work on new Camp Nou to begin in June |url=https://www.fcbarcelona.com/en/club/news/2594099/agreement-on-the-transformation-of-espai-barca-and-work-on-new-camp-nou-to-begin-in-june |publisher=FC Barcelona |access-date=28 April 2022}}</ref>}}
+|attendance = 40,989<ref>{{UEFA match attendance|2039192|Barcelona vs. Antwerp|date=19 September 2023|access-date=19 September 2023}}</ref>
+|referee    = [[Radu Petrescu (referee, born 1982)|Radu Petrescu]] ([[Romanian Football Federation|Romania]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039192/
+}}
+{{Football box
+|date       = {{Start date|2023|9|19|df=y}}
+|time       = 21:00
+|team1      = [[FC Shakhtar Donetsk|Shakhtar Donetsk]] {{fbaicon|UKR}}
+|score      = 1–3
+|team2      = {{fbaicon|POR}} [[FC Porto|Porto]]
+|goals1     =
+*[[Kevin Kelsy|Kelsy]] {{goal|13}}
+|goals2     =
+*[[Galeno]] {{goal|8||15}}
+*[[Mehdi Taremi|Taremi]] {{goal|29}}
+|stadium    = [[Volksparkstadion]], [[Hamburg]], Germany{{refn|group=note|name=Ukraine|Due to the [[2022 Russian invasion of Ukraine|Russian invasion of Ukraine]], Ukrainian teams were required to play their home matches at neutral venues until further notice.<ref>{{cite news |url=https://www.uefa.com/news-media/news/0272-148740475a92-1b97baa3e9d7-1000/|title=Decisions from today's extraordinary UEFA Executive Committee meeting |work=[[UEFA]] |publisher=Union of European Football Associations |date=25 February 2022 |access-date=25 February 2022}}</ref><ref>{{cite news |url=https://www.bundesliga.com/en/bundesliga/news/hamburg-volksparkstadion-to-host-shakhtar-donestk-champions-league-matches-2023-24-24408 |title=Hamburg's Volksparkstadion to host Shakhtar Donetsk UEFA Champions League matches in 2023/24 |publisher=Bundesliga |date=18 August 2023 |access-date=8 September 2023}}</ref>}}
+|attendance = 46,729<ref>{{UEFA match attendance|2039193|Shakhtar Donetsk vs. Porto|date=19 September 2023|access-date=19 September 2023}}</ref>
+|referee    = [[Davide Massa]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039193/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|10|4|df=y}}
+|time       = 18:45
+|team1      = [[Royal Antwerp F.C.|Antwerp]] {{fbaicon|BEL}}
+|score      = 2–3
+|team2      = {{fbaicon|UKR}} [[FC Shakhtar Donetsk|Shakhtar Donetsk]]
+|goals1     =
+*[[Arbnor Muja|Muja]] {{goal|3}}
+*[[Michel-Ange Balikwisha|Balikwisha]] {{goal|33}}
+|goals2     =
+*[[Danylo Sikan|Sikan]] {{goal|48||76}}
+*[[Yaroslav Rakitskyi|Rakitskyi]] {{goal|71}}
+|stadium    = [[Bosuilstadion]], [[Antwerp]]
+|attendance = 13,509<ref>{{UEFA match attendance|2039107|Antwerp vs. Shakhtar Donetsk|date=4 October 2023|access-date=4 October 2023}}</ref>
+|referee    = [[Rade Obrenovič]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039107/
+}}
+{{Football box
+|date       = {{Start date|2023|10|4|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[FC Porto|Porto]] {{fbaicon|POR}}
+|score      = 0–1
+|team2      = {{fbaicon|ESP}} [[FC Barcelona|Barcelona]]
+|goals1     =
+|goals2     =
+*[[Ferran Torres|Torres]] {{goal|45+1}}
+|stadium    = [[Estádio do Dragão]], [[Porto]]
+|attendance = 49,722<ref>{{UEFA match attendance|2039113|Porto vs. Barcelona|date=4 October 2023|access-date=4 October 2023}}</ref>
+|referee    = [[Anthony Taylor (referee)|Anthony Taylor]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039113/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|10|25|df=y}}
+|time       = 18:45
+|team1      = [[FC Barcelona|Barcelona]] {{fbaicon|ESP}}
+|score      = 2–1
+|team2      = {{fbaicon|UKR}} [[FC Shakhtar Donetsk|Shakhtar Donetsk]]
+|goals1     =
+*[[Ferran Torres|Torres]] {{goal|28}}
+*[[Fermín López|López]] {{goal|36}}
+|goals2     =
+*[[Heorhiy Sudakov|Sudakov]] {{goal|62}}
+|stadium    = [[Estadi Olímpic Lluís Companys]], [[Barcelona]]{{refn|group=note|name=Barcelona}}
+|attendance = 41,409<ref>{{UEFA match attendance|2039123|Barcelona vs. Shakhtar Donetsk|date=25 October 2023|access-date=25 October 2023}}</ref>
+|referee    = [[Ivan Kružliak]] ([[Slovak Football Association|Slovakia]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039123/
+}}
+{{Football box
+|date       = {{Start date|2023|10|25|df=y}}
+|time       = 21:00
+|team1      = [[Royal Antwerp F.C.|Antwerp]] {{fbaicon|BEL}}
+|score      = 1–4
+|team2      = {{fbaicon|POR}} [[FC Porto|Porto]]
+|goals1     =
+*[[Alhassan Yusuf|Yusuf]] {{goal|37}}
+|goals2     =
+*[[Evanilson (footballer, born 1999)|Evanilson]] {{goal|46||69||84}}
+*[[Stephen Eustáquio|Eustáquio]] {{goal|54}}
+|stadium    = [[Bosuilstadion]], [[Antwerp]]
+|attendance = 13,651<ref>{{UEFA match attendance|2039129|Antwerp vs. Porto|date=25 October 2023|access-date=25 October 2023}}</ref>
+|referee    = [[Benoît Bastien]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039129/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|11|7|df=y}}
+|time       = 18:45
+|team1      = [[FC Shakhtar Donetsk|Shakhtar Donetsk]] {{fbaicon|UKR}}
+|score      = 1–0
+|team2      = {{fbaicon|ESP}} [[FC Barcelona|Barcelona]]
+|goals1     =
+*[[Danylo Sikan|Sikan]] {{goal|40}}
+|goals2     =
+|stadium    = [[Volksparkstadion]], [[Hamburg]], Germany{{refn|group=note|name=Ukraine}}
+|attendance = 49,147<ref>{{UEFA match attendance|2039131|Shakhtar Donetsk vs. Barcelona|date=7 November 2023|access-date=7 November 2023}}</ref>
+|referee    = [[Irfan Peljto]] ([[Football Association of Bosnia and Herzegovina|Bosnia and Herzegovina]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039131/
+}}
+{{Football box
+|date       = {{Start date|2023|11|7|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[FC Porto|Porto]] {{fbaicon|POR}}
+|score      = 2–0
+|team2      = {{fbaicon|BEL}} [[Royal Antwerp F.C.|Antwerp]]
+|goals1     =
+*[[Evanilson (footballer, born 1999)|Evanilson]] {{goal|32|pen.}}
+*[[Pepe (footballer, born 1983)|Pepe]] {{goal|90+1}}
+|goals2     =
+|stadium    = [[Estádio do Dragão]], [[Porto]]
+|attendance = 44,830<ref>{{UEFA match attendance|2039137|Porto vs. Antwerp|date=7 November 2023|access-date=7 November 2023}}</ref>
+|referee    = [[Maurizio Mariani]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039137/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|11|28|df=y}}
+|time       = 18:45
+|team1      = [[FC Shakhtar Donetsk|Shakhtar Donetsk]] {{fbaicon|UKR}}
+|score      = 1–0
+|team2      = {{fbaicon|BEL}} [[Royal Antwerp F.C.|Antwerp]]
+|goals1     =
+*[[Mykola Matviyenko|Matviyenko]] {{goal|12}}
+|goals2     =
+|stadium    = [[Volksparkstadion]], [[Hamburg]], Germany{{refn|group=note|name=Ukraine}}
+|attendance = 47,209<ref>{{UEFA match attendance|2039147|Shakhtar Donetsk vs. Antwerp|date=28 November 2023|access-date=28 November 2023}}</ref>
+|referee    = [[Bartosz Frankowski]] ([[Polish Football Association|Poland]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039147/
+}}
+{{Football box
+|date       = {{Start date|2023|11|28|df=y}}
+|time       = 21:00
+|team1      = [[FC Barcelona|Barcelona]] {{fbaicon|ESP}}
+|score      = 2–1
+|team2      = {{fbaicon|POR}} [[FC Porto|Porto]]
+|goals1     =
+*[[João Cancelo|Cancelo]] {{goal|32}}
+*[[João Félix|Félix]] {{goal|57}}
+|goals2     =
+*[[Pepê (footballer, born 1997)|Pepê]] {{goal|30}}
+|stadium    = [[Estadi Olímpic Lluís Companys]], [[Barcelona]]{{refn|group=note|name=Barcelona}}
+|attendance = 43,533<ref>{{UEFA match attendance|2039153|Barcelona vs. Porto|date=28 November 2023|access-date=28 November 2023}}</ref>
+|referee    = [[Daniele Orsato]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039153/
+}}
+----
+{{Football box
+|date       = {{Start date|2023|12|13|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[FC Porto|Porto]] {{fbaicon|POR}}
+|score      = 5–3
+|team2      = {{fbaicon|UKR}} [[FC Shakhtar Donetsk|Shakhtar Donetsk]]
+|goals1     =
+*[[Galeno]] {{goal|9||43}}
+*[[Mehdi Taremi|Taremi]] {{goal|62}}
+*[[Pepe (footballer, born 1983)|Pepe]] {{goal|75}}
+*[[Francisco Conceição|Conceição]] {{goal|82}}
+|goals2     =
+*[[Danylo Sikan|Sikan]] {{goal|29}}
+*[[Stephen Eustáquio|Eustáquio]] {{goal|72|o.g.}}
+*[[Eguinaldo]] {{goal|88}}
+|stadium    = [[Estádio do Dragão]], [[Porto]]
+|attendance = 48,113<ref>{{UEFA match attendance|2039176|Porto vs. Shakhtar Donetsk|date=13 December 2023|access-date=13 December 2023}}</ref>
+|referee    = [[István Kovács (referee)|István Kovács]] ([[Romanian Football Federation|Romania]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039176/
+}}
+{{Football box
+|date       = {{Start date|2023|12|13|df=y}}
+|time       = 21:00
+|team1      = [[Royal Antwerp F.C.|Antwerp]] {{fbaicon|BEL}}
+|score      = 3–2
+|team2      = {{fbaicon|ESP}} [[FC Barcelona|Barcelona]]
+|goals1     =
+*[[Arthur Vermeeren|Vermeeren]] {{goal|2}}
+*[[Vincent Janssen|Janssen]] {{goal|56}}
+*[[George Ilenikhena|Ilenikhena]] {{goal|90+2}}
+|goals2     =
+*[[Ferran Torres|Torres]] {{goal|35}}
+*[[Marc Guiu|Guiu]] {{goal|90+1}}
+|stadium    = [[Bosuilstadion]], [[Antwerp]]
+|attendance = 13,550<ref>{{UEFA match attendance|2039177|Antwerp vs. Barcelona|date=13 December 2023|access-date=13 December 2023}}</ref>
+|referee    = [[Marco Guida]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefachampionsleague/match/2039177/
+}}
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{reflist}}
+
+==External links==
+*{{Official website|https://www.uefa.com/uefachampionsleague/}}
+
+{{UEFA Champions League phases}}
+{{2023–24 in European football (UEFA)}}
+
+{{DEFAULTSORT:Uefa Champions League Group Stage 2023-24}}
+[[Category:2023–24 UEFA Champions League|*2]]
+[[Category:UEFA Champions League group stages|2023-24]]
+[[Category:September 2023 sports events in Europe]]
+[[Category:October 2023 sports events in Europe]]
+[[Category:November 2023 sports events in Europe]]
+[[Category:December 2023 sports events in Europe]]

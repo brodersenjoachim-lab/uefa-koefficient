@@ -1,0 +1,3067 @@
+{{Short description|European football competition}}
+{{main|2023–24 UEFA Europa Conference League|2023–24 UEFA Europa Conference League qualifying}}
+{{see also|2023–24 UEFA Europa Conference League qualifying (third and play-off round matches)}}
+{{Use dmy dates|date=July 2025}}
+This page summarises the matches of the '''first and second qualifying rounds''' of '''2023–24 UEFA Europa Conference League qualifying'''.
+
+Times are [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]]), as listed by UEFA (local times, if different, are in parentheses).
+
+==First qualifying round==
+
+===Summary===
+<section begin=Q1 />
+The first legs were played on 12 and 13 July, and the second legs were played on 18 and 20 July 2023.
+
+The winners of the ties advanced to the Main Path second qualifying round. The losers were eliminated from European competitions for the season.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[FK Sutjeska Nikšić|Sutjeska]]|MNE|2–1|[[S.S. Cosmos|Cosmos]]|SMR|1–0|1–1
+|[[NK Domžale|Domžale]]|SVN|4–5|[[Balzan F.C.|Balzan]]|MLT|1–4|3–1 (aet)
+|[[FC Vaduz|Vaduz]]|LIE|2–3|[[FC Neman Grodno|Neman Grodno]]|BLR|1–2|1–1
+|[[FC Ararat-Armenia|Ararat-Armenia]]|ARM|5–5 (4–2 p)|[[KF Egnatia Rrogozhinë|Egnatia]]|ALB|1–1|4–4 (aet)
+|[[FC Torpedo Kutaisi|Torpedo Kutaisi]]|GEO|3–3 (4–2 p)|[[FK Sarajevo|Sarajevo]]|BIH|2–2|1–1 (aet)
+|[[FC Alashkert|Alashkert]]|ARM|7–2|[[FK Arsenal Tivat|Arsenal Tivat]]|MNE|1–1|6–1
+|[[FK Željezničar Sarajevo|Željezničar]]|BIH|4–3|[[FC Dinamo Minsk|Dinamo Minsk]]|BLR|2–2|2–1
+|[[SP La Fiorita|La Fiorita]]|SMR|1–2|[[FC Zimbru Chișinău|Zimbru Chișinău]]|MDA|1–1|0–1
+|[[NK Maribor|Maribor]]|SVN|3–2|[[Birkirkara F.C.|Birkirkara]]|MLT|1–1|2–1
+|[[KF Tirana|Tirana]]|ALB|3–2|[[FC Dinamo Batumi|Dinamo Batumi]]|GEO|1–1|2–1
+|[[F.C. Magpies|FCB Magpies]]|GIB|1–3|[[Dundalk F.C.|Dundalk]]|IRL|0–0|1–3
+|[[Inter Club d'Escaldes]]|AND|3–2|[[Víkingur Gøta]]|FRO|2–1|1–1
+|[[FC Progrès Niederkorn|Progrès Niederkorn]]|LUX|4–2|[[SC Gjilani|Gjilani]]|KOS|2–2|2–0
+|[[Linfield F.C.|Linfield]]|NIR|3–2|[[KF Vllaznia Shkodër|Vllaznia]]|ALB|3–1|0–1
+|[[Knattspyrnufélag Akureyrar|KA]]|ISL|4–0|[[Connah's Quay Nomads F.C.|Connah's Quay Nomads]]|WAL|2–0|2–0
+|[[KF Shkëndija|Shkëndija]]|MKD|1–1 (2–3 p)|[[Haverfordwest County A.F.C.|Haverfordwest County]]|WAL|1–0|0–1 (aet)
+|[[FC Haka|Haka]]|FIN|2–3|[[Crusaders F.C.|Crusaders]]|NIR|2–2|0–1
+|[[Havnar Bóltfelag|HB]]|FRO|0–1|[[Derry City F.C.|Derry City]]|IRL|0–0|0–1
+|[[Riga FC|Riga]]|LVA|2–1|[[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]|ISL|2–0|0–1
+|[[MŠK Žilina|Žilina]]|SVK|4–2|[[FCI Levadia Tallinn|FCI Levadia]]|EST|2–1|2–1
+|[[FC Pyunik|Pyunik]]|ARM|5–0|[[JK Narva Trans|Narva Trans]]|EST|2–0|3–0
+|[[FK Panevėžys|Panevėžys]]|LTU|3–2|[[FC Milsami Orhei|Milsami Orhei]]|MDA|2–2|1–0
+|[[FC Tobol|Tobol]]|KAZ|2–1|[[FC Honka|Honka]]|FIN|2–1|0–0
+|[[FC DAC 1904 Dunajská Streda|DAC Dunajská Streda]]|SVK|2–3|[[FC Dila Gori|Dila Gori]]|GEO|2–1|0–2
+|[[FK Makedonija G.P.|Makedonija GP]]|MKD|1–5|[[FK RFS|RFS]]|LVA|0–1|1–4
+|[[KF Dukagjini|Dukagjini]]|KOS|5–3|[[Europa F.C.|Europa]]|GIB|2–1|3–2
+|[[Penybont F.C.|Penybont]]|WAL|1–3|[[FC Santa Coloma]]|AND|1–1|0–2 (aet)
+|[[FC Hegelmann|Hegelmann]]|LTU|0–5|[[KF Shkupi|Shkupi]]|MKD|0–5|0–0
+|[[F91 Dudelange]]|LUX|5–3|[[St Patrick's Athletic F.C.|St Patrick's Athletic]]|IRL|2–1|3–2
+|[[B36 Tórshavn|B36]]|FRO|2–0|[[Paide Linnameeskond]]|EST|0–0|2–0 (aet)
+|[[Gżira United F.C.|Gżira United]]|MLT|3–3 (14–13 p)|[[Glentoran F.C.|Glentoran]]|NIR|2–2|1–1 (aet)
+
+|note_agg_2=Order of legs reversed after original draw.
+|note_agg_11=agg_2
+|note_agg_12=agg_2
+}}<section end=Q1 />
+
+===Matches===
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 20:30
+|team1      = [[FK Sutjeska Nikšić|Sutjeska]] {{fbaicon|MNE}}
+|score      = 1–0
+|team2      = {{fbaicon|SMR}} [[S.S. Cosmos|Cosmos]]
+|goals1     =
+*[[Božo Marković|Marković]] {{goal|79}}
+|goals2     =
+|stadium    = [[DG Arena]], [[Podgorica]]{{refn|group=note|name=Sutjeska|Sutjeska played their home matches at the DG Arena in Podgorica, instead of their regular stadium, the [[Gradski stadion (Nikšić)|Gradski stadion]] in [[Nikšić]], which did not meet UEFA requirements.}}
+|attendance = 550<ref>{{UEFA match attendance|2038534|Sutjeska Nikšić vs. Cosmos|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Jason Barcelo]] ([[Gibraltar Football Association|Gibraltar]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038534/ |title=Sutjeska vs Cosmos |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 20:45
+|team1      = Cosmos {{fbaicon|SMR}}
+|score      = 1–1
+|team2      = {{fbaicon|MNE}} Sutjeska
+|goals1     =
+*[[Lorenzo Nisi|Nisi]] {{goal|41}}
+|goals2     =
+*[[Srdjan Krstović|Krstović]] {{goal|73}}
+|stadium    = [[Stadio Olimpico di San Marino|San Marino Stadium]], [[Serravalle (San Marino)|Serravalle]]
+|attendance = 559<ref>{{UEFA match attendance|2038565|Cosmos vs. Sutjeska Nikšić|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Dominik Stary]] ([[Football Association of the Czech Republic|Czech Republic]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038565/ |title=Cosmos vs Sutjeska |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''Sutjeska won 2–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 19:00
+|team1      = [[NK Domžale|Domžale]] {{fbaicon|SVN}}
+|score      = 1–4
+|team2      = {{fbaicon|MLT}} [[Balzan F.C.|Balzan]]
+|goals1     =
+*[[Franko Kovačević|Kovačević]] {{goal|57|pen.}}
+|goals2     =
+*[[Aleksa Andrejić|Andrejić]] {{goal|8}}
+*[[Jake Grech|J. Grech]] {{goal|44|pen.}}
+*[[Peter Olawale|Olawale]] {{goal|53}}
+*[[Nikola Žerjal|Žerjal]] {{goal|90+4}}
+|stadium    = [[Domžale Sports Park]], [[Domžale]]
+|attendance = 1,215<ref>{{UEFA match attendance|2038535|Domžale vs. Balzan|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Paul McLaughlin (referee)|Paul McLaughlin]] ([[Football Association of Ireland|Republic of Ireland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038535/ |title=Domžale vs Balzan |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|18|df=y}}
+|time       = 19:30
+|team1      = Balzan {{fbaicon|MLT}}
+|score      = 1–3
+|aet        = yes
+|team2      = {{fbaicon|SVN}} Domžale
+|goals1     =
+*[[André Fausto|Fausto]] {{goal|94}}
+|goals2     =
+*[[Abraham Nwankwo|Nwankwo]] {{goal|44}}
+*[[Jošt Pišek|Pišek]] {{goal|63}}
+*[[Franko Kovačević|Kovačević]] {{goal|73}}
+|stadium    = [[Centenary Stadium]], [[Ta' Qali]]
+|attendance = 593<ref>{{UEFA match attendance|2038566|Balzan vs. Domžale|date=18 July 2023|access-date=18 July 2023}}</ref>
+|referee    = [[Visar Kastrati]] ([[Football Federation of Kosovo|Kosovo]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038566/ |title=Balzan vs Domžale |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2023}}</ref>
+}}
+''Balzan won 5–4 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 20:00
+|team1      = [[FC Vaduz|Vaduz]] {{fbaicon|LIE}}
+|score      = 1–2
+|team2      = {{fbaicon|BLR}} [[FC Neman Grodno|Neman Grodno]]
+|goals1     =
+*[[Fabrizio Cavegn|Cavegn]] {{goal|22}}
+|goals2     =
+*[[Yahor Zubovich|Zubovich]] {{goal|29}}
+*[[Alimardon Shukurov|Shukurov]] {{goal|82}}
+|stadium    = [[Rheinpark Stadion]], [[Vaduz]]
+|attendance = 815<ref>{{UEFA match attendance|2038536|Vaduz vs. Neman Grodno|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Jovan Kachevski]] ([[Football Federation of North Macedonia|North Macedonia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038536/ |title=Vaduz vs Neman |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 20:00
+|team1      = Neman Grodno {{fbaicon|BLR}}
+|score      = 1–1
+|team2      = {{fbaicon|LIE}} Vaduz
+|goals1     =
+*[[Pavel Savitsky|Savitsky]] {{goal|16|pen.}}
+|goals2     =
+*[[Théo Golliard|Golliard]] {{goal|86}}
+|stadium    = [[Ménfői úti Stadion]], [[Győr]], Hungary{{refn|group=note|name=Belarus|Due to the country's involvement in the [[Russian invasion of Ukraine]], Belarusian teams were required to play their home matches at neutral venues and [[Behind closed doors (sport)|behind closed doors]] until further notice.<ref>{{cite news |url=https://www.uefa.com/news-media/news/0273-1493944bb9c8-f5773a44dabd-1000/ |title=Belarus teams to play on neutral ground in UEFA competitions |work=[[UEFA]] |publisher=Union of European Football Associations |date=3 March 2022 |access-date=3 March 2022}}</ref>}}
+|attendance = 0<ref>{{UEFA match attendance|2038567|Neman Grodno vs. Vaduz|date=20 July 2023|access-date=20 July 2023}}</ref>{{refn|group=note|name=Belarus}}
+|referee    = [[Nenad Minaković]] ([[Football Federation of Serbia|Serbia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038567/ |title=Neman vs Vaduz |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''Neman Grodno won 3–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 17:00 {{small|(19:00 [[UTC+04:00|UTC+4]])}}
+|team1      = [[FC Ararat-Armenia|Ararat-Armenia]] {{fbaicon|ARM}}
+|score      = 1–1
+|team2      = {{fbaicon|ALB}} [[KF Egnatia Rrogozhinë|Egnatia]]
+|goals1     =
+*[[Alemão (footballer, born 1992)|Alemão]] {{goal|36}}
+|goals2     =
+*[[Raphael Dwamena|Dwamena]] {{goal|90+7}}
+|stadium    = [[Yerevan Football Academy Stadium]], [[Yerevan]]
+|attendance = 1,380<ref>{{UEFA match attendance|2038537|Ararat-Armenia vs. Egnatia|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Trustin Farrugia Cann]] ([[Malta Football Association|Malta]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038537/ |title=Ararat-Armenia vs Egnatia |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 20:00
+|team1      = Egnatia {{fbaicon|ALB}}
+|score      = 4–4
+|aet        = yes
+|team2      = {{fbaicon|ARM}} Ararat-Armenia
+|goals1     =
+*[[Fernando Medeiros|Medeiros]] {{goal|4}}
+*[[Redi Kasa|Kasa]] {{goal|36}}
+*[[Raphael Dwamena|Dwamena]] {{goal|108||120+4}}
+|goals2     =
+*[[Wilfried Eza|Eza]] {{goal|17}}
+*[[Adriano Castanheira|Castanheira]] {{goal|58}}
+*[[Tenton Yenne|Yenne]] {{goal|110}}
+*[[Junior Bueno|Bueno]] {{goal|113}}
+|stadium    = [[Elbasan Arena]], [[Elbasan]]{{refn|group=note|name=Egnatia|Egnatia played their home match at the Elbasan Arena in Elbasan, instead of their regular stadium, the [[Arena Egnatia]] in [[Rrogozhinë]], which did not meet UEFA requirements.}}
+|attendance = 1,200<ref>{{UEFA match attendance|2038568|Egnatia vs. Ararat-Armenia|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Dragomir Draganov (referee)|Dragomir Draganov]] ([[Bulgarian Football Union|Bulgaria]])
+|penalties1 =
+*[[Raphael Dwamena|Dwamena]] {{pengoal}}
+*[[Arbin Zejnullai|Zejnullai]] {{penmiss}}
+*[[Emiljano Musta|Musta]] {{penmiss}}
+*[[Albano Aleksi|Aleksi]] {{pengoal}}
+|penaltyscore = 2–4
+|penalties2 =
+*{{pengoal}} [[Alemão (footballer, born 1992)|Alemão]]
+*{{pengoal}} [[Artur Serobyan|Serobyan]]
+*{{pengoal}} [[Adriano Castanheira|Castanheira]]
+*{{pengoal}} [[Tenton Yenne|Yenne]]
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038568/ |title=Egnatia vs Ararat-Armenia |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''5–5 on aggregate; Ararat-Armenia won 4–2 on penalties.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 19:00 {{small|(21:00 [[UTC+04:00|UTC+4]])}}
+|team1      = [[FC Torpedo Kutaisi|Torpedo Kutaisi]] {{fbaicon|GEO}}
+|score      = 2–2
+|team2      = {{fbaicon|BIH}} [[FK Sarajevo|Sarajevo]]
+|goals1     =
+*[[Nika Sandokhadze|Sandokhadze]] {{goal|44}}
+*[[Irakli Bugridze|Bugridze]] {{goal|48}}
+|goals2     =
+*[[Renan Oliveira (footballer, born 1997)|Oliveira]] {{goal|47}}
+*[[Dal Varešanović|Varešanović]] {{goal|52}}
+|stadium    = [[Ramaz Shengelia Stadium]], [[Kutaisi]]
+|attendance = 7,900<ref>{{UEFA match attendance|2038538|Torpedo Kutaisi vs. Sarajevo|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Snir Levy]] ([[Israel Football Association|Israel]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038538/ |title=Torpedo Kutaisi vs Sarajevo |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 21:00
+|team1      = Sarajevo {{fbaicon|BIH}}
+|score      = 1–1
+|aet        = yes
+|team2      = {{fbaicon|GEO}} Torpedo Kutaisi
+|goals1     =
+*[[Almedin Ziljkić|Ziljkić]] {{goal|12}}
+|goals2     =
+*[[Merab Gigauri|Gigauri]] {{goal|90+1}}
+|stadium    = [[Koševo City Stadium]], [[Sarajevo]]
+|attendance = 19,774<ref>{{UEFA match attendance|2038569|Sarajevo vs. Torpedo Kutaisi|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Ion Orlic]] ([[Moldovan Football Federation|Moldova]])
+|penalties1 =
+*[[Ivan Ikić|Ikić]] {{penmiss}}
+*[[Hamza Čataković|Čataković]] {{pengoal}}
+*[[Daniel Avramovski|Avramovski]] {{pengoal}}
+*[[Amar Beganović|Beganović]] {{penmiss}}
+|penaltyscore = 2–4
+|penalties2 =
+*{{pengoal}} [[Mauro Caballero (footballer, born 1994)|Caballero]]
+*{{pengoal}} [[Lasha Shergelashvili|Shergelashvili]]
+*{{pengoal}} [[Giuli Mandzhgaladze|Mandzhgaladze]]
+*{{pengoal}} [[Giorgi Kobuladze|Kobuladze]]
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038569/ |title=Sarajevo vs Torpedo Kutaisi |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''3–3 on aggregate; Torpedo Kutaisi won 4–2 on penalties.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 19:00 {{small|(21:00 [[UTC+04:00|UTC+4]])}}
+|team1      = [[FC Alashkert|Alashkert]] {{fbaicon|ARM}}
+|score      = 1–1
+|team2      = {{fbaicon|MNE}} [[FK Arsenal Tivat|Arsenal Tivat]]
+|goals1     =
+*[[Vitali Ustinov|Ustinov]] {{goal|66}}
+|goals2     =
+*[[Julián Montenegro|Montenegro]] {{goal|23}}
+|stadium    = [[Urartu Stadium]], [[Yerevan]]{{refn|group=note|name=Alashkert|Alashkert played their first qualifying round home match at the Urartu Stadium in Yerevan, instead of their regular stadium, the [[Alashkert Stadium]] in [[Yerevan]], which did not meet UEFA requirements.}}
+|attendance = 1,253<ref>{{UEFA match attendance|2038539|Alashkert vs. Arsenal Tivat|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Ádám Farkas (referee)|Ádám Farkas]] ([[Hungarian Football Federation|Hungary]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038539/ |title=Alashkert vs Arsenal Tivat |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 20:30
+|team1      = Arsenal Tivat {{fbaicon|MNE}}
+|score      = 1–6
+|team2      = {{fbaicon|ARM}} Alashkert
+|goals1     =
+*[[Boban Đorđević|Đorđević]] {{goal|58}}
+|goals2     =
+*[[Agdon Menezes|Agdon]] {{goal|40||45+1||48}}
+*[[Yeison Racines|Racines]] {{goal|74}}
+*[[Serob Grigoryan|Grigoryan]] {{goal|90+2}}
+*[[Annan Mensah|Mensah]] {{goal|90+5}}
+|stadium    = [[DG Arena]], [[Podgorica]]{{refn|group=note|name=Arsenal Tivat|Arsenal Tivat played their home match at the DG Arena in Podgorica, instead of their regular stadium, the [[Stadion u Parku]] in [[Tivat]], which did not meet UEFA requirements.}}
+|attendance = 479<ref>{{UEFA match attendance|2038570|Arsenal Tivat vs. Alashkert|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Oleksii Derevinskyi]] ([[Ukrainian Association of Football|Ukraine]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038570/ |title=FK Arsenal Tivat vs Alashkert |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''Alashkert won 7–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 20:30
+|team1      = [[FK Željezničar Sarajevo|Željezničar]] {{fbaicon|BIH}}
+|score      = 2–2
+|team2      = {{fbaicon|BLR}} [[FC Dinamo Minsk|Dinamo Minsk]]
+|goals1     =
+*[[Dženan Haračić|Haračić]] {{goal|85||90+1}}
+|goals2     =
+*[[Ivan Bakhar|Bakhar]] {{goal|41}}
+*[[Vladislav Morozov|Morozov]] {{goal|50}}
+|stadium    = [[Stadion Grbavica]], [[Sarajevo]]
+|attendance = 13,050<ref>{{UEFA match attendance|2038540|Željezničar vs. Dinamo Minsk|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Evangelos Manouchos]] ([[Hellenic Football Federation|Greece]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038540/ |title=Željezničar vs Dinamo Minsk |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 19:00 {{small|(21:00 [[UTC+04:00|UTC+4]])}}
+|team1      = Dinamo Minsk {{fbaicon|BLR}}
+|score      = 1–2
+|team2      = {{fbaicon|BIH}} Željezničar
+|goals1     =
+*[[Pavel Sedko|Sedko]] {{goal|64|pen.}}
+|goals2     =
+*[[Alyaksandr Sachywka|Sachywka]] {{goal|44|o.g.}}
+*[[Sulejman Krpić|Krpić]] {{goal|78}}
+|stadium    = [[Azersun Arena]], [[Baku]], Azerbaijan{{refn|group=note|name=Belarus}}
+|attendance = 0<ref>{{UEFA match attendance|2038571|Dinamo Minsk vs. Željezničar|date=20 July 2023|access-date=20 July 2023}}</ref>{{refn|group=note|name=Belarus}}
+|referee    = [[Michal Ocenáš]] ([[Slovak Football Association|Slovakia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038571/ |title=Dinamo Minsk vs Željezničar |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''Željezničar won 4–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 20:45
+|team1      = [[SP La Fiorita|La Fiorita]] {{fbaicon|SMR}}
+|score      = 1–1
+|team2      = {{fbaicon|MDA}} [[FC Zimbru Chișinău|Zimbru Chișinău]]
+|goals1     =
+*[[Francesco Casolla|Casolla]] {{goal|34}}
+|goals2     =
+*[[Marin Căruntu|Căruntu]] {{goal|64}}
+|stadium    = [[Stadio Olimpico di San Marino|San Marino Stadium]], [[Serravalle (San Marino)|Serravalle]]{{refn|group=note|name=La Fiorita|La Fiorita played their home match at the San Marino Stadium in Serravalle, instead of their regular stadium, the [[Stadio Igor Crescentini]] in [[Montegiardino]], which did not meet UEFA requirements.}}
+|attendance = 521<ref>{{UEFA match attendance|2038541|La Fiorita vs. Zimbru Chișinău|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Luís Teixeira (referee)|Luís Teixeira]] ([[Andorran Football Federation|Andorra]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038541/ |title=La Fiorita vs Zimbru |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Zimbru Chișinău {{fbaicon|MDA}}
+|score      = 1–0
+|team2      = {{fbaicon|SMR}} La Fiorita
+|goals1     =
+*[[Denys Dedechko|Dedechko]] {{goal|35}}
+|goals2     =
+|stadium    = [[Zimbru Stadium]], [[Chișinău]]
+|attendance = 4,200<ref>{{UEFA match attendance|2038572|Zimbru Chișinău vs. La Fiorita|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Mervan Bejtullahu]] ([[Football Federation of Kosovo|Kosovo]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038572/ |title=Zimbru vs La Fiorita |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''Zimbru Chișinău won 2–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 21:00
+|team1      = [[NK Maribor|Maribor]] {{fbaicon|SVN}}
+|score      = 1–1
+|team2      = {{fbaicon|MLT}} [[Birkirkara F.C.|Birkirkara]]
+|goals1     =
+*[[Ivan Brnić|Brnić]] {{goal|67|pen.}}
+|goals2     =
+*[[Paul Mbong|Mbong]] {{goal|31}}
+|stadium    = [[Ljudski vrt]], [[Maribor]]
+|attendance = 5,600<ref>{{UEFA match attendance|2038542|Maribor vs. Birkirkara|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Mohammed Al-Emara]] ([[Football Association of Finland|Finland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038542/ |title=Maribor vs Birkirkara |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 17:00
+|team1      = Birkirkara {{fbaicon|MLT}}
+|score      = 1–2
+|team2      = {{fbaicon|SVN}} Maribor
+|goals1     =
+*[[Yannick Yankam|Yankam]] {{goal|19|pen.}}
+|goals2     =
+*[[Arnel Jakupović|Jakupović]] {{goal|80}}
+*[[Xhuliano Skuka|Skuka]] {{goal|88}}
+|stadium    = [[Centenary Stadium]], [[Ta' Qali]]
+|attendance = 868<ref>{{UEFA match attendance|2038573|Birkirkara vs. Maribor|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Martin Dohál]] ([[Slovak Football Association|Slovakia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038573/ |title=Birkirkara vs Maribor |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''Maribor won 3–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 20:00
+|team1      = [[KF Tirana|Tirana]] {{fbaicon|ALB}}
+|score      = 1–1
+|team2      = {{fbaicon|GEO}} [[FC Dinamo Batumi|Dinamo Batumi]]
+|goals1     =
+*[[Regi Lushkja|Lushkja]] {{goal|90+3}}
+|goals2     =
+*[[Flamarion (footballer, born 1996)|Flamarion]] {{goal|66}}
+|stadium    = [[Arena Kombëtare]], [[Tirana]]
+|attendance = 5,000<ref>{{UEFA match attendance|2038543|Tirana vs. Dinamo Batumi|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Robert Jones (referee)|Robert Jones]] ([[The Football Association|England]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038543/ |title=Tirana vs Dinamo Batumi |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 19:00 {{small|(21:00 [[UTC+04:00|UTC+4]])}}
+|team1      = Dinamo Batumi {{fbaicon|GEO}}
+|score      = 1–2
+|team2      = {{fbaicon|ALB}} Tirana
+|goals1     =
+*[[Tornike Kapanadze|Kapanadze]] {{goal|90}}
+|goals2     =
+*[[Regi Lushkja|Lushkja]] {{goal|28}}
+*[[Ardit Deliu|Deliu]] {{goal|77}}
+|stadium    = [[Adjarabet Arena]], [[Batumi]]
+|attendance = 17,691<ref>{{UEFA match attendance|2038574|Dinamo Batumi vs. Tirana|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Fabio Maresca]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038574/ |title=Dinamo Batumi vs Tirana |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''Tirana won 3–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 18:00
+|team1      = [[F.C. Magpies|FCB Magpies]] {{fbaicon|GIB}}
+|score      = 0–0
+|team2      = {{fbaicon|IRL}} [[Dundalk F.C.|Dundalk]]
+|goals1     =
+|goals2     =
+|stadium    = [[Victoria Stadium, Gibraltar|Victoria Stadium]], [[Gibraltar]]
+|attendance = 847<ref>{{UEFA match attendance|2038544|FCB Magpies vs. Dundalk|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Mohammad Usman Aslam]] ([[Norwegian Football Federation|Norway]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038544/ |title=Magpies vs Dundalk |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = Dundalk {{fbaicon|IRL}}
+|score      = 3–1
+|team2      = {{fbaicon|GIB}} FCB Magpies
+|goals1     =
+*[[Patrick Hoban|Hoban]] {{goal|3}}
+*[[John Martin (footballer, born 1999)|Martin]] {{goal|48}}
+*[[André dos Santos (footballer)|dos Santos]] {{goal|83|o.g.}}
+|goals2     =
+*[[Joe (footballer)|Joe]] {{goal|33}}
+|stadium    = [[Oriel Park]], [[Dundalk]]
+|attendance = 2,900<ref>{{UEFA match attendance|2038575|Dundalk vs. FCB Magpies|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Patrik Kolarić]] ([[Croatian Football Federation|Croatia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038575/ |title=Dundalk vs Magpies |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''Dundalk won 3–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 17:00
+|team1      = [[Inter Club d'Escaldes]] {{fbaicon|AND}}
+|score      = 2–1
+|team2      = {{fbaicon|FRO}} [[Víkingur Gøta]]
+|goals1     =
+*[[Raul Feher|Feher]] {{goal|28}}
+*[[Ander El Haddadi|El Haddadi]] {{goal|45+1}}
+|goals2     =
+*[[Sølvi Vatnhamar|Vatnhamar]] {{goal|59|pen.}}
+|stadium    = [[Estadi Comunal d'Andorra la Vella|Estadi Comunal]], [[Andorra la Vella]]
+|attendance = 197<ref>{{UEFA match attendance|2038545|Inter Club d'Escaldes vs. Víkingur|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Jérémy Muller]] ([[Luxembourg Football Federation|Luxembourg]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038545/ |title=Inter Escaldes vs Vikingur |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 20:00 {{small|(19:00 [[UTC+01:00|UTC+1]])}}
+|team1      = Víkingur Gøta {{fbaicon|FRO}}
+|score      = 1–1
+|team2      = {{fbaicon|AND}} Inter Club d'Escaldes
+|goals1     =
+*[[Sølvi Vatnhamar|Vatnhamar]] {{goal|76|pen.}}
+|goals2     =
+*[[Sascha Andreu|Andreu]] {{goal|65}}
+|stadium    = [[Við Djúpumýrar]], [[Klaksvík]]{{refn|group=note|name=Víkingur|Víkingur played their home match at the Við Djúpumýrar in Klaksvík, instead of their regular stadium, the [[Sarpugerði]] in [[Norðragøta]], which did not meet UEFA requirements.}}
+|attendance = 678<ref>{{UEFA match attendance|2038576|Víkingur vs. Inter Club d'Escaldes|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Jan Machálek]] ([[Football Association of the Czech Republic|Czech Republic]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038576/ |title=Vikingur vs Inter Escaldes |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''Inter Club d'Escaldes won 3–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 19:30
+|team1      = [[FC Progrès Niederkorn|Progrès Niederkorn]] {{fbaicon|LUX}}
+|score      = 2–2
+|team2      = {{fbaicon|KOS}} [[SC Gjilani|Gjilani]]
+|goals1     =
+*[[Mayron De Almeida|De Almeida]] {{goal|11}}
+*[[Omar Natami|Natami]] {{goal|62}}
+|goals2     =
+*[[Arbnor Ramadani|Ramadani]] {{goal|48|pen.|66|pen.}}
+|stadium    = [[Stade Municipal de la Ville de Differdange|Stade Municipal]], [[Differdange]]{{refn|group=note|name=Progrès Niederkorn|Progrès Niederkorn played their home matches at the Stade Municipal in Differdange, instead of their regular stadium, the [[Stade Jos Haupert]] in [[Niederkorn]], which did not meet UEFA requirements.}}
+|attendance = 1,900<ref>{{UEFA match attendance|2038546|Progrès Niederkorn vs. Gjilani|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Oliver Reitala]] ([[Football Association of Finland|Finland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038546/ |title=Progrès vs Gjilani |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 20:00
+|team1      = Gjilani {{fbaicon|KOS}}
+|score      = 0–2
+|team2      = {{fbaicon|LUX}} Progrès Niederkorn
+|goals1     =
+|goals2     =
+*[[Antoine Mazure|Mazure]] {{goal|65}}
+*[[Walid Jarmouni|Jarmouni]] {{goal|90+1}}
+|stadium    = [[Fadil Vokrri Stadium]], [[Pristina]]{{refn|group=note|name=Gjilani|Gjilani played their home match at the Fadil Vokrri Stadium in Pristina, instead of their regular stadium, the [[Gjilan City Stadium]] in [[Gjilan]], which did not meet UEFA requirements.}}
+|attendance = 2,000<ref>{{UEFA match attendance|2038577|Gjilani vs. Progrès Niederkorn|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Yasar Kemal Ugurlu]] ([[Turkish Football Federation|Turkey]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038577/ |title=Gjilani vs Progrès |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''Progrès Niederkorn won 4–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Linfield F.C.|Linfield]] {{fbaicon|NIR}}
+|score      = 3–1
+|team2      = {{fbaicon|ALB}} [[KF Vllaznia Shkodër|Vllaznia]]
+|goals1     =
+*[[Chris McKee|McKee]] {{goal|57||68}}
+*[[Jack Scott (footballer, born 2002)|Scott]] {{goal|76}}
+|goals2     =
+*[[Marko Jurić|Jurić]] {{goal|89}}
+|stadium    = [[Windsor Park]], [[Belfast]]
+|attendance = 4,646<ref>{{UEFA match attendance|2038547|Linfield vs. Vllaznia|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Ivo Torres]] ([[Luxembourg Football Federation|Luxembourg]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038547/ |title=Linfield vs Vllaznia |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 20:45
+|team1      = Vllaznia {{fbaicon|ALB}}
+|score      = 1–0
+|team2      = {{fbaicon|NIR}} Linfield
+|goals1     =
+*[[Bekim Balaj|Balaj]] {{goal|54}}
+|goals2     =
+|stadium    = [[Loro Boriçi Stadium]], [[Shkodër]]
+|attendance = 6,000<ref>{{UEFA match attendance|2038578|Vllaznia vs. Linfield|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Rauf Jabarov]] ([[Association of Football Federations of Azerbaijan|Azerbaijan]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038578/ |title=Vllaznia vs Linfield |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''Linfield won 3–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 20:00 {{small|(18:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Knattspyrnufélag Akureyrar|KA]] {{fbaicon|ISL}}
+|score      = 2–0
+|team2      = {{fbaicon|WAL}} [[Connah's Quay Nomads F.C.|Connah's Quay Nomads]]
+|goals1     =
+*[[Hallgrímur Mar Steingrímsson|H. M. Steingrímsson]] {{goal|60}}
+*[[Daníel Hafsteinsson|Hafsteinsson]] {{goal|83}}
+|goals2     =
+|stadium    = [[Framvöllur]], [[Reykjavík]]{{refn|group=note|name=KA|KA played their home matches at the Framvöllur in Reykjavík, instead of their regular stadium, the [[Greifavöllurinn]] in [[Akureyri]], which did not meet UEFA requirements.}}
+|attendance = 930<ref>{{UEFA match attendance|2038548|KA vs. Connah's Quay Nomads|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Antoine Paul Chiaramonti]] ([[Andorran Football Federation|Andorra]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038548/ |title=KA vs Connah's Quay |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 20:00 {{small|(19:00 [[UTC+01:00|UTC+1]])}}
+|team1      = Connah's Quay Nomads {{fbaicon|WAL}}
+|score      = 0–2
+|team2      = {{fbaicon|ISL}} KA
+|goals1     =
+|goals2     =
+*[[Daníel Hafsteinsson|Hafsteinsson]] {{goal|16}}
+*[[Elfar Árni Aðalsteinsson|E. Aðalsteinsson]] {{goal|77}}
+|stadium    = [[Park Hall (Oswestry)|Park Hall]], [[Oswestry]], England{{refn|group=note|name=Connah's Quay|Connah's Quay Nomads played their home match at Park Hall in Oswestry, England, instead of their regular stadium, [[Deeside Stadium]], [[Connah's Quay]], which did not meet UEFA requirements.<ref>{{cite web |url=https://www.deeside.com/nomads-to-play-next-seasons-uefa-conference-league-home-games-at-park-hall-stadium/ |title=Nomads to play next season's UEFA Conference League home games at Park Hall Stadium |publisher=Deeside.com |date=19 April 2023 |access-date=28 June 2023}}</ref>}}
+|attendance = 522<ref>{{UEFA match attendance|2038579|Connah's Quay Nomads vs. KA|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Gustavo Correia]] ([[Portuguese Football Federation|Portugal]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038579/ |title=Connah's Quay vs KA |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''KA won 4–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 20:00
+|team1      = [[KF Shkëndija|Shkëndija]] {{fbaicon|MKD}}
+|score      = 1–0
+|team2      = {{fbaicon|WAL}} [[Haverfordwest County A.F.C.|Haverfordwest County]]
+|goals1     =
+*[[Adenis Shala|Shala]] {{goal|47}}
+|goals2     =
+|stadium    = [[Toše Proeski Arena]], [[Skopje]]{{refn|group=note|name=Shkëndija|Shkëndija played their home match at the Toše Proeski Arena in Skopje, instead of their regular stadium, the [[Ecolog Arena]] in [[Tetovo]], which did not meet UEFA requirements.}}
+|attendance = 2,500<ref>{{UEFA match attendance|2038549|Shkëndija vs. Haverfordwest County|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Joey Kooij]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038549/ |title=Shkëndija vs Haverfordwest |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = Haverfordwest County {{fbaicon|WAL}}
+|score      = 1–0
+|aet        = yes
+|team2      = {{fbaicon|MKD}} Shkëndija
+|goals1     =
+*[[Lee Jenkins (footballer, born 2001)|Jenkins]] {{goal|89}}
+|goals2     =
+|stadium    = [[Cardiff City Stadium]], [[Cardiff]]{{refn|group=note|name=Haverfordwest|Haverfordwest County played their home matches at the Cardiff City Stadium in Cardiff, instead of their regular stadium, the [[Bridge Meadow Stadium]] in [[Haverfordwest]], which did not meet UEFA requirements.}}
+|attendance = 1,716<ref>{{UEFA match attendance|2038580|Haverfordwest County vs. Shkëndija|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Ivar Orri Kristjansson]] ([[Football Association of Iceland|Iceland]])
+|penalties1 =
+*[[Dan Hawkins (footballer)|Hawkins]] {{penmiss}}
+*[[Jazz Richards|Richards]] {{pengoal}}
+*[[Jack Wilson (footballer, born 2001)|Wilson]] {{pengoal}}
+*[[Kai Whitmore|Whitmore]] {{pengoal}}
+*[[Ben Fawcett (footballer)|Fawcett]] {{penmiss}}
+|penaltyscore = 3–2
+|penalties2 =
+*{{pengoal}} [[Endrit Krasniqi|Krasniqi]]
+*{{penmiss}} [[Eraldo Çinari|Çinari]]
+*{{penmiss}} [[Mevlan Adili|Adili]]
+*{{pengoal}} [[Kamer Qaka|Qaka]]
+*{{penmiss}} [[Florent Ramadani|Ramadani]]
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038580/ |title=Haverfordwest vs Shkëndija |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''1–1 on aggregate; Haverfordwest County won 3–2 on penalties.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FC Haka|Haka]] {{fbaicon|FIN}}
+|score      = 2–2
+|team2      = {{fbaicon|NIR}} [[Crusaders F.C.|Crusaders]]
+|goals1     =
+*[[Logan Rogerson|Rogerson]] {{goal|33|pen.}}
+*[[Tiemoko Fofana|Fofana]] {{goal|36}}
+|goals2     =
+*[[Jordan Forsythe|Forsythe]] {{goal|22}}
+*[[Ross Clarke (footballer)|Clarke]] {{goal|68}}
+|stadium    = [[Tehtaan kenttä]], [[Valkeakoski]]
+|attendance = 2,146<ref>{{UEFA match attendance|2038550|Haka vs. Crusaders|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Sivert Øksnes Amland]] ([[Norwegian Football Federation|Norway]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038550/ |title=Haka vs Crusaders |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = Crusaders {{fbaicon|NIR}}
+|score      = 1–0
+|team2      = {{fbaicon|FIN}} Haka
+|goals1     =
+*[[Paul Heatley|Heatley]] {{goal|73}}
+|goals2     =
+|stadium    = [[Seaview (football ground)|Seaview]], [[Belfast]]
+|attendance = 2,189<ref>{{UEFA match attendance|2038581|Crusaders vs. Haka|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Jan Petrik]] ([[Football Association of the Czech Republic|Czech Republic]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038581/ |title=Crusaders vs Haka |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''Crusaders won 3–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 20:00 {{small|(19:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Havnar Bóltfelag|HB]] {{fbaicon|FRO}}
+|score      = 0–0
+|team2      = {{fbaicon|IRL}} [[Derry City F.C.|Derry City]]
+|goals1     =
+|goals2     =
+|stadium    = [[Tórsvøllur]], [[Tórshavn]]
+|attendance = 600<ref>{{UEFA match attendance|2038551|HB Tórshavn vs. Derry City|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Kristoffer Hagenes]] ([[Norwegian Football Federation|Norway]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038551/ |title=HB vs Derry |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = Derry City {{fbaicon|IRL}}
+|score      = 1–0
+|team2      = {{fbaicon|FRO}} HB
+|goals1     =
+*[[Sadou Diallo|Diallo]] {{goal|23}}
+|goals2     =
+|stadium    = [[Ryan McBride Brandywell Stadium]], [[Derry]]
+|attendance = 3,700<ref>{{UEFA match attendance|2038582|Derry City vs. HB Tórshavn|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Tomás Klíma]] ([[Football Association of the Czech Republic|Czech Republic]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038582/ |title=Derry vs HB |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''Derry City won 1–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Riga FC|Riga]] {{fbaicon|LVA}}
+|score      = 2–0
+|team2      = {{fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]
+|goals1     =
+*[[Douglas Aurélio|Aurélio]] {{goal|31}}
+*[[Marko Regža|Regža]] {{goal|52}}
+|goals2     =
+|stadium    = [[Skonto Stadium]], [[Riga]]
+|attendance = 5,315<ref>{{UEFA match attendance|2038552|Riga vs. Víkingur Reykjavík|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Tom Owen (referee)|Tom Owen]] ([[Football Association of Wales|Wales]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038552/ |title=Riga vs Víkingur Reykjavík |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 20:45 {{small|(18:45 [[UTC+00:00|UTC+0]])}}
+|team1      = Víkingur Reykjavík {{fbaicon|ISL}}
+|score      = 1–0
+|team2      = {{fbaicon|LVA}} Riga
+|goals1     =
+*[[Helgi Guðjónsson|Guðjónsson]] {{goal|83}}
+|goals2     =
+|stadium    = [[Víkingsvöllur]], [[Reykjavík]]
+|attendance = 1,050<ref>{{UEFA match attendance|2038583|Víkingur Reykjavík vs. Riga|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Alessandro Dudic]] ([[Swiss Football Association|Switzerland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038583/ |title=Víkingur Reykjavík vs Riga |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''Riga won 2–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 17:30
+|team1      = [[MŠK Žilina|Žilina]] {{fbaicon|SVK}}
+|score      = 2–1
+|team2      = {{fbaicon|EST}} [[FCI Levadia Tallinn|FCI Levadia]]
+|goals1     =
+*[[Dávid Ďuriš|Ďuriš]] {{goal|7}}
+*[[Patrik Myslovič|Myslovič]] {{goal|90+3|pen.}}
+|goals2     =
+*[[Ernest Agyiri|Agyiri]] {{goal|51}}
+|stadium    = [[Štadión pod Dubňom]], [[Žilina]]
+|attendance = 3,579<ref>{{UEFA match attendance|2038553|Žilina vs. FCI Levadia|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[David Dickinson (referee)|David Dickinson]] ([[Scottish Football Association|Scotland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038553/ |title=Žilina vs Levadia |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+03:00|UTC+3]])}}
+|team1      = FCI Levadia {{fbaicon|EST}}
+|score      = 1–2
+|team2      = {{fbaicon|SVK}} Žilina
+|goals1     =
+*[[Ernest Agyiri|Agyiri]] {{goal|10}}
+|goals2     =
+*[[Matúš Rusnák|Rusnák]] {{goal|3}}
+*[[Andrej Stojchevski|Stojchevski]] {{goal|45+2}}
+|stadium    = [[Lilleküla Stadium]], [[Tallinn]]
+|attendance = 2,495<ref>{{UEFA match attendance|2038584|FCI Levadia vs. Žilina|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Miloš Savović]] ([[Football Association of Montenegro|Montenegro]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038584/ |title=Levadia vs Žilina |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''Žilina won 4–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 17:00 {{small|(19:00 [[UTC+04:00|UTC+4]])}}
+|team1      = [[FC Pyunik|Pyunik]] {{fbaicon|ARM}}
+|score      = 2–0
+|team2      = {{fbaicon|EST}} [[JK Narva Trans|Narva Trans]]
+|goals1     =
+*[[Luka Juričić (footballer)|Juričić]] {{goal|65}}
+*[[Aleksandr Kraizmer|Kraizmer]] {{goal|88|o.g.}}
+|goals2     =
+|stadium    = [[Abovyan City Stadium]], [[Abovyan]]{{refn|group=note|name=Pyunik|Pyunik played their home match at the Abovyan City Stadium in Abovyan, instead of their regular stadium, the [[Vazgen Sargsyan Republican Stadium]] in [[Yerevan]].}}
+|attendance = 2,500<ref>{{UEFA match attendance|2038554|Pyunik vs. Narva Trans|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Kyriakos Athanasiou]] ([[Cyprus Football Association|Cyprus]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038554/ |title=Pyunik vs Trans |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 17:30 {{small|(18:30 [[UTC+03:00|UTC+3]])}}
+|team1      = Narva Trans {{fbaicon|EST}}
+|score      = 0–3
+|team2      = {{fbaicon|ARM}} Pyunik
+|goals1     =
+|goals2     =
+*[[Artak Dashyan|Dashyan]] {{goal|8}}
+*[[Juninho (footballer, born July 1995)|Juninho]] {{goal|14}}
+*[[Luka Juričić (footballer)|Juričić]] {{goal|66}}
+|stadium    = [[Rakvere Linnastaadion]], [[Rakvere]]{{refn|group=note|name=Narva Trans|Narva Trans played their home match at the Rakvere Linnastaadion in Rakvere, instead of their regular stadium, the [[Narva Kreenholm Stadium]] in [[Narva]], which did not meet UEFA requirements.}}
+|attendance = 394<ref>{{UEFA match attendance|2038585|Narva Trans vs. Pyunik|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Andrew Davey (referee)|Andrew Davey]] ([[Irish Football Association|Northern Ireland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038585/ |title=Trans vs Pyunik |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''Pyunik won 5–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FK Panevėžys|Panevėžys]] {{fbaicon|LTU}}
+|score      = 2–2
+|team2      = {{fbaicon|MDA}} [[FC Milsami Orhei|Milsami Orhei]]
+|goals1     =
+*[[Jovan Čađenović|Čađenović]] {{goal|17|pen.}}
+*[[Ariagner Smith|Smith]] {{goal|48}}
+|goals2     =
+*[[Radu Gînsari|Gînsari]] {{goal|51|pen.|67}}
+|stadium    = [[Sūduva Stadium]], [[Marijampolė]]{{refn|group=note|name=Panevėžys|Panevėžys played their home matches at the Sūduva Stadium in Marijampolė, instead of their regular stadium, the [[Aukštaitija Stadium]] in [[Panevėžys]], which did not meet UEFA requirements.}}
+|attendance = 672<ref>{{UEFA match attendance|2038555|Panevėžys vs. Milsami Orhei|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Antoni Bandić]] ([[Football Association of Bosnia and Herzegovina|Bosnia and Herzegovina]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038555/ |title=Panevezys vs Milsami |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Milsami Orhei {{fbaicon|MDA}}
+|score      = 0–1
+|team2      = {{fbaicon|LTU}} Panevėžys
+|goals1     =
+|goals2     =
+*[[Seydina Keita|Keita]] {{goal|56}}
+|stadium    = [[CSR Orhei]], [[Orhei]]
+|attendance = 3,160<ref>{{UEFA match attendance|2038586|Milsami Orhei vs. Panevėžys|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Erkan Özdamar]] ([[Turkish Football Federation|Turkey]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038586/ |title=Milsami vs Panevezys |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''Panevėžys won 3–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 16:00 {{small|(20:00 [[UTC+06:00|UTC+6]])}}
+|team1      = [[FC Tobol|Tobol]] {{fbaicon|KAZ}}
+|score      = 2–1
+|team2      = {{fbaicon|FIN}} [[FC Honka|Honka]]
+|goals1     =
+*[[Miljan Vukadinović|Vukadinović]] {{goal|62||75}}
+|goals2     =
+*[[Lucas Kaufmann|Kaufmann]] {{goal|39}}
+|stadium    = [[Kostanay Central Stadium|Central Stadium]], [[Kostanay]]
+|attendance = 7,543<ref>{{UEFA match attendance|2038556|Tobol vs. Honka|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Dzmitry Dzmitryieu]] ([[Football Federation of Belarus|Belarus]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038556/ |title=Tobol vs Honka |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Honka {{fbaicon|FIN}}
+|score      = 0–0
+|team2      = {{fbaicon|KAZ}} Tobol
+|goals1     =
+|goals2     =
+|stadium    = [[Myyrmäen jalkapallostadion]], [[Vantaa]]{{refn|group=note|name=Honka|Honka played their home match at the Myyrmäen jalkapallostadion in Vantaa, instead of their regular stadium, the [[Tapiolan urheilupuisto]] in [[Espoo]], which did not meet UEFA requirements.}}
+|attendance = 1,611<ref>{{UEFA match attendance|2038587|Honka vs. Tobol|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Lazar Lukić]] ([[Football Association of Serbia|Serbia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038587/ |title=Honka vs Tobol |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''Tobol won 2–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 19:30
+|team1      = [[FC DAC 1904 Dunajská Streda|DAC Dunajská Streda]] {{fbaicon|SVK}}
+|score      = 2–1
+|team2      = {{fbaicon|GEO}} [[FC Dila Gori|Dila Gori]]
+|goals1     =
+*[[Matej Trusa|Trusa]] {{goal|33}}
+*[[Ammar Manaf Ramadan|Ramadan]] {{goal|36}}
+|goals2     =
+*[[Mykola Kovtalyuk|Kovtalyuk]] {{goal|43}}
+|stadium    = [[MOL Aréna]], [[Dunajská Streda]]
+|attendance = 6,269<ref>{{UEFA match attendance|2038557|DAC Dunajská Streda vs. Dila Gori|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Jarred Gillett]] ([[The Football Association|England]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038557/ |title=Dunajská Streda vs Dila |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 19:00 {{small|(21:00 [[UTC+04:00|UTC+4]])}}
+|team1      = Dila Gori {{fbaicon|GEO}}
+|score      = 2–0
+|team2      = {{fbaicon|SVK}} DAC Dunajská Streda
+|goals1     =
+*[[Thierry Gale|Gale]] {{goal|33}}
+*[[Alef Santos|Alef]] {{goal|78}}
+|goals2     =
+|stadium    = [[Tengiz Burjanadze Stadium]], [[Gori, Georgia|Gori]]
+|attendance = 3,680<ref>{{UEFA match attendance|2038588|Dila Gori vs. DAC Dunajská Streda|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Ante Čulina]] ([[Croatian Football Federation|Croatia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038588/ |title=Dila vs Dunajská Streda |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''Dila Gori won 3–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 17:30
+|team1      = [[FK Makedonija G.P.|Makedonija GP]] {{fbaicon|MKD}}
+|score      = 0–1
+|team2      = {{fbaicon|LVA}} [[FK RFS|RFS]]
+|goals1     =
+|goals2     =
+*[[Andrej Ilić|Ilić]] {{goal|34}}
+|stadium    = [[Petar Miloševski Training Centre]], [[Skopje]]{{refn|group=note|name=Makedonija GP|Makedonija GP played their home match at the Petar Miloševski Training Centre in Skopje, instead of their regular stadium, the [[Gjorče Petrov Stadium]] in [[Skopje]], which did not meet UEFA requirements.}}
+|attendance = 400<ref>{{UEFA match attendance|2038558|Makedonija GP vs. RFS|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Mikkel Redder]] ([[Danish Football Association|Denmark]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038558/ |title=Makedonija vs FC RFS |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 17:30 {{small|(18:30 [[UTC+03:00|UTC+3]])}}
+|team1      = RFS {{fbaicon|LVA}}
+|score      = 4–1
+|team2      = {{fbaicon|MKD}} Makedonija GP
+|goals1     =
+*[[Cedric Kouadio|Kouadio]] {{goal|43||58}}
+*[[Stefan Panić|Panić]] {{goal|68}}
+*[[Andrej Ilić|Ilić]] {{goal|86}}
+|goals2     =
+*[[Kristijan Stojkoski|Stojkoski]] {{goal|50}}
+|stadium    = [[Sloka Stadium]], [[Jūrmala]]{{refn|group=note|name=RFS|RFS played their home matches at the Sloka Stadium in Jūrmala, instead of their regular stadium, the [[LNK Sporta Parks]] in [[Riga]], which did not meet UEFA requirements.}}
+|attendance = 1,754<ref>{{UEFA match attendance|2038589|RFS vs. Makedonija GP|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Urs Schnyder]] ([[Swiss Football Association|Switzerland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038589/ |title=FC RFS vs Makedonija |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''RFS won 5–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 19:00
+|team1      = [[KF Dukagjini|Dukagjini]] {{fbaicon|KOS}}
+|score      = 2–1
+|team2      = {{fbaicon|GIB}} [[Europa F.C.|Europa]]
+|goals1     =
+*[[Bujar Shabani|Shabani]] {{goal|30}}
+*[[Iljasa Zulfiu|Zulfiu]] {{goal|90+6}}
+|goals2     =
+*[[Jesús Pozo (footballer)|Jesús Pozo]] {{goal|45+6}}
+|stadium    = [[Fadil Vokrri Stadium]], [[Pristina]]{{refn|group=note|name=Dukagjini|Dukagjini played their home matches at the Fadil Vokrri Stadium in Pristina, instead of their regular stadium, the [[18 June Stadium]] in [[Klina]], which did not meet UEFA requirements.}}
+|attendance = 3,000<ref>{{UEFA match attendance|2038559|Dukagjini vs. Europa|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Jóhan Hendrik Ellefsen]] ([[Faroe Islands Football Association|Faroe Islands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038559/ |title=Dukagjini vs Europa |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 17:00
+|team1      = Europa {{fbaicon|GIB}}
+|score      = 2–3
+|team2      = {{fbaicon|KOS}} Dukagjini
+|goals1     =
+*[[Alberto Quintana (footballer, born 1996)|Quintana]] {{goal|38|pen.}}
+*[[Antonio Vera (footballer, born 1997)|Vera]] {{goal|87}}
+|goals2     =
+*[[Iljasa Zulfiu|Zulfiu]] {{goal|23|pen.|79}}
+*[[Arbër Shala|Shala]] {{goal|47}}
+|stadium    = [[Victoria Stadium, Gibraltar|Victoria Stadium]], [[Gibraltar]]
+|attendance = 350<ref>{{UEFA match attendance|2038590|Europa vs. Dukagjini|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Neil Doyle]] ([[Football Association of Ireland|Republic of Ireland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038590/ |title=Europa vs Dukagjini |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''Dukagjini won 5–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 19:30 {{small|(18:30 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Penybont F.C.|Penybont]] {{fbaicon|WAL}}
+|score      = 1–1
+|team2      = {{fbaicon|AND}} [[FC Santa Coloma]]
+|goals1     =
+*[[Chris Venables|Venables]] {{goal|66}}
+|goals2     =
+*[[Mario Mourelo|Mourelo]] {{goal|36}}
+|stadium    = [[Brewery Field]], [[Bridgend]]{{refn|group=note|name=Penybont|Penybont played their home match at Brewery Field in Bridgend, instead of their regular stadium, [[Bryntirion Park]], [[Bridgend]], which did not meet UEFA requirements.}}
+|attendance = 1,410<ref>{{UEFA match attendance|2038560|Penybont vs. FC Santa Coloma|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Andreas Argyrou]] ([[Cyprus Football Association|Cyprus]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038560/ |title=Penybont vs FC Santa Coloma |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 17:00
+|team1      = FC Santa Coloma {{fbaicon|AND}}
+|score      = 2–0
+|aet        = yes
+|team2      = {{fbaicon|WAL}} Penybont
+|goals1     =
+*[[Iván Garrido (footballer, born 1994)|Garrido]] {{goal|105+1}}
+*[[Christian Novoa|Novoa]] {{goal|119}}
+|goals2     =
+|stadium    = [[Estadi Comunal d'Andorra la Vella|Estadi Comunal]], [[Andorra la Vella]]
+|attendance = 363<ref>{{UEFA match attendance|2038591|FC Santa Coloma vs. Penybont|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Roman Jitari]] ([[Moldovan Football Federation|Moldova]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038591/ |title=FC Santa Coloma vs Penybont |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''FC Santa Coloma won 3–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FC Hegelmann|Hegelmann]] {{fbaicon|LTU}}
+|score      = 0–5
+|team2      = {{fbaicon|MKD}} [[KF Shkupi|Shkupi]]
+|goals1     =
+|goals2     =
+*[[Renaldo Cephas|Cephas]] {{goal|11||45+1||56||62}}
+*[[Queven (footballer)|Queven]] {{goal|23}}
+|stadium    = [[Darius and Girėnas Stadium]], [[Kaunas]]{{refn|group=note|name=Hegelmann|Hegelmann played their home match at the Darius and Girėnas Stadium in Kaunas, instead of their regular stadium, the [[LFF Kaunas Training Centre]] in [[Kaunas]], which did not meet UEFA requirements.}}
+|attendance = 2,054<ref>{{UEFA match attendance|2038561|Hegelmann vs. Shkupi|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Menelaos Antoniou]] ([[Cyprus Football Association|Cyprus]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038561/ |title=Hegelmann Litauen vs Shkupi |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 21:00
+|team1      = Shkupi {{fbaicon|MKD}}
+|score      = 0–0
+|team2      = {{fbaicon|LTU}} Hegelmann
+|goals1     =
+|goals2     =
+|stadium    = [[Toše Proeski Arena]], [[Skopje]]{{refn|group=note|name=Shkupi|Shkupi played their home matches at the Toše Proeski Arena in Skopje, instead of their regular stadium, the [[Čair Stadium (North Macedonia)|Čair Stadium]] in [[Skopje]], which did not meet UEFA requirements.}}
+|attendance = 1,260<ref>{{UEFA match attendance|2038592|Shkupi vs. Hegelmann|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Tim Marshall (referee)|Tim Marshall]] ([[Irish Football Association|Northern Ireland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038592/ |title=Shkupi vs Hegelmann Litauen |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''Shkupi won 5–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|12|df=y}}
+|time       = 19:30
+|team1      = [[F91 Dudelange]] {{fbaicon|LUX}}
+|score      = 2–1
+|team2      = {{fbaicon|IRL}} [[St Patrick's Athletic F.C.|St Patrick's Athletic]]
+|goals1     =
+*[[Oege-Sietse van Lingen|Van Lingen]] {{goal|24}}
+*[[Yahcuroo Roemer|Roemer]] {{goal|61}}
+|goals2     =
+*[[Mark Doyle (footballer)|Doyle]] {{goal|90+3}}
+|stadium    = [[Stade Jos Nosbaum]], [[Dudelange]]
+|attendance = 1,469<ref>{{UEFA match attendance|2038562|F91 Dudelange vs. St Patrick's Athletic|date=12 July 2023|access-date=12 July 2023}}</ref>
+|referee    = [[Radoslav Gidzhenov]] ([[Bulgarian Football Union|Bulgaria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038562/ |title=Diddeleng vs St Patrick's |website=UEFA.com |publisher=Union of European Football Associations |access-date=12 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = St Patrick's Athletic {{fbaicon|IRL}}
+|score      = 2–3
+|team2      = {{fbaicon|LUX}} F91 Dudelange
+|goals1     =
+*[[Didier Desprez|Desprez]] {{goal|22|o.g.}}
+*[[Adam Murphy|Murphy]] {{goal|60}}
+|goals2     =
+*[[Oege-Sietse van Lingen|Van Lingen]] {{goal|9||67||90+5}}
+|stadium    = [[Richmond Park (football ground)|Richmond Park]], [[Dublin]]
+|attendance = 2,434<ref>{{UEFA match attendance|2038593|St Patrick's Athletic vs. F91 Dudelange|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Edgars Maļcevs]] ([[Latvian Football Federation|Latvia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038593/ |title=St Patrick's vs Diddeleng |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''F91 Dudelange won 5–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|12|df=y}}
+|time       = 20:00 {{small|(19:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[B36 Tórshavn|B36]] {{fbaicon|FRO}}
+|score      = 0–0
+|team2      = {{fbaicon|EST}} [[Paide Linnameeskond]]
+|goals1     =
+|goals2     =
+|stadium    = [[Gundadalur]], [[Tórshavn]]
+|attendance = 645<ref>{{UEFA match attendance|2038563|B36 Tórshavn vs. Paide Linnameeskond|date=12 July 2023|access-date=12 July 2023}}</ref>
+|referee    = [[Lothar D'hondt]] ([[Royal Belgian Football Association|Belgium]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038563/ |title=B36 vs Paide |website=UEFA.com |publisher=Union of European Football Associations |access-date=12 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 17:30 {{small|(18:30 [[UTC+03:00|UTC+3]])}}
+|team1      = Paide Linnameeskond {{fbaicon|EST}}
+|score      = 0–2
+|aet        = yes
+|team2      = {{fbaicon|FRO}} B36
+|goals1     =
+|goals2     =
+*[[Eli Nielsen|Nielsen]] {{goal|92}}
+*[[Michał Przybylski|Przybylski]] {{goal|95}}
+|stadium    = [[Kadriorg Stadium]], [[Tallinn]]{{refn|group=note|name=Paide Linnameeskond|Paide Linnameeskond played their home match at the Kadriorg Stadium in Tallinn, instead of their regular stadium, the [[Paide linnastaadion]] in [[Paide]], which did not meet UEFA requirements.}}
+|attendance = 1,391<ref>{{UEFA match attendance|2038594|Paide Linnameeskond vs. B36 Tórshavn|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Vitaliy Romanov]] ([[Ukrainian Association of Football|Ukraine]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038594/ |title=Paide vs B36 |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''B36 won 2–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|13|df=y}}
+|time       = 19:00
+|team1      = [[Gżira United F.C.|Gżira United]] {{fbaicon|MLT}}
+|score      = 2–2
+|team2      = {{fbaicon|NIR}} [[Glentoran F.C.|Glentoran]]
+|goals1     =
+*[[Jose Wilkson|Wilkson]] {{goal|29}}
+*[[Brooklyn Borg|B. Borg]] {{goal|40}}
+|goals2     =
+*[[Junior Ogedi-Uzokwe|Ogedi-Uzokwe]] {{goal|9}}
+*[[Rhys Marshall (footballer)|Marshall]] {{goal|48}}
+|stadium    = [[Centenary Stadium]], [[Ta' Qali]]
+|attendance = 458<ref>{{UEFA match attendance|2038564|Gżira United vs. Glentoran|date=13 July 2023|access-date=13 July 2023}}</ref>
+|referee    = [[Stefan Ebner]] ([[Austrian Football Association|Austria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038564/ |title=Gżira vs Glentoran |website=UEFA.com |publisher=Union of European Football Associations |access-date=13 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|20|df=y}}
+|time       = 20:30 {{small|(19:30 [[UTC+01:00|UTC+1]])}}
+|team1      = Glentoran {{fbaicon|NIR}}
+|score      = 1–1
+|aet        = yes
+|team2      = {{fbaicon|MLT}} Gżira United
+|goals1     =
+*[[Bobby Burns (footballer)|Burns]] {{goal|90+13}}
+|goals2     =
+*[[Lucas Macula]] {{goal|67}}
+|stadium    = [[The Oval (Belfast)|The Oval]], [[Belfast]]
+|attendance = 3,200<ref>{{UEFA match attendance|2038595|Glentoran vs. Gżira United|date=20 July 2023|access-date=20 July 2023}}</ref>
+|referee    = [[Sigurd Kringstad]] ([[Norwegian Football Federation|Norway]])
+|penalties1 =
+*[[Jay Donnelly|J. Donnelly]] {{pengoal}}
+*[[Luke McCullough|McCullough]] {{pengoal}}
+*[[Leon Boyd (footballer)|Boyd]] {{pengoal}}
+*[[Jordan Jenkins (footballer)|Jenkins]] {{pengoal}}
+*[[Bobby Burns (footballer)|Burns]] {{pengoal}}
+*[[Rhys Walsh|Walsh]] {{pengoal}}
+*[[Rhys Marshall (footballer)|Marshall]] {{pengoal}}
+*[[Fuad Sule|Sule]] {{pengoal}}
+*[[Aidan Wilson|Wilson]] {{pengoal}}
+*[[James Singleton (footballer)|Singleton]] {{pengoal}}
+*[[Aaron McCarey|McCarey]] {{pengoal}}
+*[[Jay Donnelly|J. Donnelly]] {{pengoal}}
+*[[Luke McCullough|McCullough]] {{pengoal}}
+*[[Leon Boyd (footballer)|Boyd]] {{penmiss}}
+|penaltyscore = 13–14
+|penalties2 =
+*{{pengoal}} [[Jose Wilkson|Wilkson]]
+*{{pengoal}} [[Jackson Mendoza (footballer)|Mendoza]]
+*{{pengoal}} [[Zachary Scerri|Scerri]]
+*{{pengoal}} [[Ryan Essaka|Essaka]]
+*{{pengoal}} [[Brooklyn Borg|B. Borg]]
+*{{pengoal}} [[Carlos Chabá|Chabá]]
+*{{pengoal}} [[Farid Romero|Romero]]
+*{{pengoal}} [[Thiaguinho (footballer, born 1993)|Thiaguinho]]
+*{{pengoal}} [[Andrew Borg|A. Borg]]
+*{{pengoal}} [[Marcelo Dias (footballer)|Dias]]
+*{{pengoal}} [[David Cassar|Cassar]]
+*{{pengoal}} [[Jose Wilkson|Wilkson]]
+*{{pengoal}} [[Jackson Mendoza (footballer)|Mendoza]]
+*{{pengoal}} [[Zachary Scerri|Scerri]]
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038595/ |title=Glentoran vs Gżira |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''3–3 on aggregate; Gżira United won 14–13 on penalties.''
+
+==Second qualifying round==
+
+===Summary===
+<section begin=Q2 />
+The first legs were played on 25, 26 and 27 July, and the second legs were played on 1, 2 and 3 August 2023.
+
+The winners of the ties advanced to the third qualifying round of their respective path. The losers were eliminated from European competitions for the season.
+
+{{#invoke:Sports series|main|generate_links=y
+
+|heading1=Champions Path
+|'''[[Lincoln Red Imps F.C.|Lincoln Red Imps]]'''|GIB|[[Bye (sports)|Bye]]|N/A||null|null
+|'''[[FC Flora|Flora]]'''|EST|Bye|N/A||null|null
+|[[SP Tre Penne|Tre Penne]]|SMR|0–10|[[Valmiera FC|Valmiera]]|LVA|0–3|0–7
+|[[Ferencvárosi TC|Ferencváros]]|HUN|6–0|[[Shamrock Rovers F.C.|Shamrock Rovers]]|IRL|4–0|2–0
+|[[The New Saints F.C.|The New Saints]]|WAL|3–4|[[FC Swift Hesperange|Swift Hesperange]]|LUX|1–1|2–3
+|[[Atlètic Club d'Escaldes]]|AND|1–5|[[FK Partizani Tirana|Partizani]]|ALB|0–1|1–4
+|[[Hamrun Spartans F.C.|Hamrun Spartans]]|MLT|3–1|[[FC Dinamo Tbilisi|Dinamo Tbilisi]]|GEO|2–1|1–0
+|[[FCV Farul Constanța|Farul Constanța]]|ROU|6–4|[[FC Urartu|Urartu]]|ARM|3–2|3–2
+|[[FC Struga|Struga]]|MKD|5–3|[[FK Budućnost Podgorica|Budućnost Podgorica]]|MNE|1–0|4–3
+|[[FC Ballkani|Ballkani]]|KOS|7–1|[[Larne F.C.|Larne]]|NIR|3–0|4–1
+
+|heading11=Main Path
+|[[KF Dukagjini|Dukagjini]]|KOS|1–7|[[HNK Rijeka|Rijeka]]|CRO|0–1|1–6
+|[[Gżira United F.C.|Gżira United]]|MLT|3–2|[[F91 Dudelange]]|LUX|2–0|1–2
+|[[Djurgårdens IF Fotboll|Djurgårdens IF]]|SWE|2–3|[[FC Luzern|Luzern]]|SUI|1–2|1–1
+|[[NK Celje|Celje]]|SVN|4–4 (4–2 p)|[[Vitória S.C.|Vitória de Guimarães]]|POR|3–4|1–0 (aet)
+|[[FK Sutjeska Nikšić|Sutjeska]]|MNE|2–3|[[FC Santa Coloma]]|AND|2–0|0–3 (aet)
+|[[Hapoel Be'er Sheva F.C.|Hapoel Be'er Sheva]]|ISR|2–1|[[FK Panevėžys|Panevėžys]]|LTU|1–0|1–1
+|[[FC Vorskla Poltava|Vorskla Poltava]]|UKR|3–4|[[FC Dila Gori|Dila Gori]]|GEO|2–1|1–3
+|[[CFR Cluj]]|ROU|2–3|[[Adana Demirspor]]|TUR|1–1|1–2
+|[[FC Ordabasy|Ordabasy]]|KAZ|4–5|[[Legia Warsaw]]|POL|2–2|2–3
+|[[FK RFS|RFS]]|LVA|1–4|[[Sabah FC (Azerbaijan)|Sabah]]|AZE|0–2|1–2
+|[[Beşiktaş J.K.|Beşiktaş]]|TUR|5–1|[[KF Tirana|Tirana]]|ALB|3–1|2–0
+|[[FK Željezničar Sarajevo|Željezničar]]|BIH|2–4|[[Neftçi PFK|Neftçi]]|AZE|2–2|0–2
+|[[APOEL FC|APOEL]]|CYP|4–2|[[FK Vojvodina|Vojvodina]]|SRB|2–1|2–1
+|[[FC CSKA 1948 Sofia|CSKA 1948]]|BUL|2–4|[[FCSB]]|ROU|0–1|2–3
+|[[FC Alashkert|Alashkert]]|ARM|2–2 (1–3 p)|[[Debreceni VSC|Debrecen]]|HUN|0–1|2–1 (aet)
+|[[Lech Poznań]]|POL|5–2|[[FK Kauno Žalgiris|Kauno Žalgiris]]|LTU|3–1|2–1
+|[[Kalmar FF]]|SWE|2–4|[[FC Pyunik|Pyunik]]|ARM|1–2|1–2
+|[[FK Bodø/Glimt|Bodø/Glimt]]|NOR|7–2|[[Bohemians 1905]]|CZE|3–0|4–2
+|[[FK Auda|Auda]]|LVA|2–5|[[FC Spartak Trnava|Spartak Trnava]]|SVK|1–1|1–4
+|[[NK Osijek|Osijek]]|CRO|3–1|[[Zalaegerszegi TE|Zalaegerszeg]]|HUN|1–0|2–1
+|[[FC Twente|Twente]]|NED|2–1|[[Hammarby Fotboll|Hammarby IF]]|SWE|1–0|1–1 (aet)
+|[[Knattspyrnufélag Akureyrar|KA]]|ISL|5–3|[[Dundalk F.C.|Dundalk]]|IRL|3–1|2–2
+|[[Club Brugge KV|Club Brugge]]|BEL|3–1|[[Aarhus Gymnastikforening|AGF]]|DEN|3–0|0–1
+|[[Crusaders F.C.|Crusaders]]|NIR|4–5|[[Rosenborg BK|Rosenborg]]|NOR|2–2|2–3 (aet)
+|[[Inter Club d'Escaldes]]|AND|3–7|[[Hibernian F.C.|Hibernian]]|SCO|2–1|1–6
+|[[FC Viktoria Plzeň|Viktoria Plzeň]]|CZE|2–1|[[FC Drita|Drita]]|KOS|0–0|2–1
+|[[B36 Tórshavn|B36]]|FRO|3–2|[[Haverfordwest County A.F.C.|Haverfordwest County]]|WAL|2–1|1–1 (aet)
+|[[FC Basel|Basel]]|SUI|3–4|[[FC Tobol|Tobol]]|KAZ|1–3|2–1
+|[[FC Differdange 03|Differdange 03]]|LUX|4–5|[[NK Maribor|Maribor]]|SVN|1–1|3–4 (aet)
+|[[FK Austria Wien|Austria Wien]]|AUT|3–1|[[FK Borac Banja Luka|Borac Banja Luka]]|BIH|1–0|2–1
+|[[PFC CSKA Sofia|CSKA Sofia]]|BUL|0–6|[[Sepsi OSK Sfântu Gheorghe|Sepsi OSK]]|ROU|0–2|0–4
+|[[FC Ararat-Armenia|Ararat-Armenia]]|ARM|1–2|[[Aris Thessaloniki F.C.|Aris]]|GRE|1–1|0–1
+|[[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]]|ISR|5–0|[[FC Petrocub Hîncești|Petrocub Hîncești]]|MDA|3–0|2–0
+|[[FC Torpedo-BelAZ Zhodino|Torpedo-BelAZ Zhodino]]|BLR|3–4|[[AEK Larnaca FC|AEK Larnaca]]|CYP|2–3|1–1
+|[[FC Torpedo Kutaisi|Torpedo Kutaisi]]|GEO|3–5|[[FC Aktobe|Aktobe]]|KAZ|1–4|2–1
+|[[FC Midtjylland|Midtjylland]]|DEN|3–2|[[FC Progrès Niederkorn|Progrès Niederkorn]]|LUX|2–0|1–2 (aet)
+|[[Derry City F.C.|Derry City]]|IRL|5–4|[[Kuopion Palloseura|KuPS]]|FIN|2–1|3–3
+|[[KAA Gent|Gent]]|BEL|10–3|[[MŠK Žilina|Žilina]]|SVK|5–1|5–2
+|[[Kecskeméti TE|Kecskemét]]|HUN|3–4|[[Riga FC|Riga]]|LVA|2–1|1–3 (aet)
+|[[Linfield F.C.|Linfield]]|NIR|4–8|[[Pogoń Szczecin]]|POL|2–5|2–3
+|[[PAOK FC|PAOK]]|GRE|4–1|[[Beitar Jerusalem F.C.|Beitar Jerusalem]]|ISR|0–0|4–1
+|[[FC Neman Grodno|Neman Grodno]]|BLR|2–0|[[Balzan F.C.|Balzan]]|MLT|2–0|0–0
+|[[Fenerbahçe S.K. (football)|Fenerbahçe]]|TUR|9–0|[[FC Zimbru Chișinău|Zimbru Chișinău]]|MDA|5–0|4–0
+|[[Gabala SC|Gabala]]|AZE|3–7|[[AC Omonia|Omonia]]|CYP|2–3|1–4
+|[[KF Shkupi|Shkupi]]|MKD|0–3|[[PFC Levski Sofia|Levski Sofia]]|BUL|0–2|0–1
+
+|note_agg_11=Order of legs reversed after original draw.
+|note_agg_35=agg_11
+|note_agg_52=agg_11
+}}<section end=Q2 />
+
+===Champions Path matches===
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|25|df=y}}
+|time       = 20:45
+|team1      = [[SP Tre Penne|Tre Penne]] {{fbaicon|SMR}}
+|score      = 0–3
+|team2      = {{fbaicon|LVA}} [[Valmiera FC|Valmiera]]
+|goals1     =
+|goals2     =
+*[[Camilo Mena|Mena]] {{goal|33||54}}
+*[[Alioune Ndoye|Ndoye]] {{goal|47}}
+|stadium    = [[Stadio Olimpico di San Marino]], [[Serravalle (San Marino)|Serravalle]]{{refn|group=note|name=Tre Penne|Tre Penne played their home match at the Stadio Olimpico di San Marino in Serravalle, instead of their regular stadium, the [[Stadio Fonte dell'Ovo]] in [[City of San Marino|San Marino]], which did not meet UEFA requirements.}}
+|attendance = 303<ref>{{UEFA match attendance|2038620|Tre Penne vs. Valmiera|date=25 July 2023|access-date=25 July 2023}}</ref>
+|referee    = [[Miloš Bošković (referee)|Miloš Bošković]] ([[Football Association of Montenegro|Montenegro]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038620/ |title=Tre Penne-Valmiera |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=25 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|1|df=y}}
+|time       = 17:00 {{small|(18:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Valmiera {{fbaicon|LVA}}
+|score      = 7–0
+|team2      = {{fbaicon|SMR}} Tre Penne
+|goals1     =
+*[[Maksims Toņiševs|Toņiševs]] {{goal|3||68}}
+*[[Giacomo Nigretti|Nigretti]] {{goal|6|o.g.}}
+*[[Roberts Veips|Veips]] {{goal|9}}
+*[[Fraj Kayramani|Kayramani]] {{goal|12}}
+*[[Alioune Ndoye|Ndoye]] {{goal|73}}
+*[[Alvis Jaunzems|Jaunzems]] {{goal|90+3}}
+|goals2     =
+|stadium    = [[Jānis Daliņš Stadium]], [[Valmiera]]
+|attendance = 978<ref>{{UEFA match attendance|2038673|Valmiera vs. Tre Penne|date=1 August 2023|access-date=1 August 2023}}</ref>
+|referee    = [[Tomáš Klíma (referee)|Tomáš Klíma]] ([[Football Association of the Czech Republic|Czech Republic]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038673/ |title=Valmiera-Tre Penne |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=25 July 2023}}</ref>
+}}
+''Valmiera won 10–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 19:00
+|team1      = [[Ferencvárosi TC|Ferencváros]] {{fbaicon|HUN}}
+|score      = 4–0
+|team2      = {{fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]]
+|goals1     =
+*[[Dávid Sigér|Sigér]] {{goal|16}}
+*[[Cristian Ramírez (Ecuadorian footballer)|Ramírez]] {{goal|32}}
+*[[Adama Traoré (footballer, born 5 June 1995)|Traoré]] {{goal|47}}
+*[[Barnabás Varga|B. Varga]] {{goal|74}}
+|goals2     =
+|stadium    = [[Ferencváros Stadion]], [[Budapest]]
+|attendance = 10,735<ref>{{UEFA match attendance|2038621|Ferencváros vs. Shamrock Rovers|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Ashot Ghaltakhchyan]] ([[Armenian Football Federation|Armenia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038621/ |title=Ferencváros-Shamrock Rovers |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=24 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = Shamrock Rovers {{fbaicon|IRL}}
+|score      = 0–2
+|team2      = {{fbaicon|HUN}} Ferencváros
+|goals1     =
+|goals2     =
+*[[Kristoffer Zachariassen|Zachariassen]] {{goal|31}}
+*[[Samy Mmaee|Mmaee]] {{goal|90}}
+|stadium    = [[Tallaght Stadium]], [[Tallaght]]
+|attendance = 3,737<ref>{{UEFA match attendance|2038674|Shamrock Rovers vs. Ferencváros|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Tomasz Musiał]] ([[Polish Football Federation|Poland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038674/ |title=Shamrock Rovers-Ferencváros |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=26 July 2023}}</ref>
+}}
+''Ferencváros won 6–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|25|df=y}}
+|time       = 20:00 {{small|(19:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[The New Saints F.C.|The New Saints]] {{fbaicon|WAL}}
+|score      = 1–1
+|team2      = {{fbaicon|LUX}} [[FC Swift Hesperange|Swift Hesperange]]
+|goals1     =
+*[[Rory Holden|Holden]] {{goal|74}}
+|goals2     =
+*[[Simão Martins|Martins]] {{goal|14}}
+|stadium    = [[Park Hall (Oswestry)|Park Hall]], [[Oswestry]]
+|attendance = 789<ref>{{UEFA match attendance|2038622|The New Saints vs. Swift Hesperange|date=25 July 2023|access-date=25 July 2023}}</ref>
+|referee    = [[Jasper Vergoote]] ([[Belgian Football Association|Belgium]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038622/ |title=TNS-Swift |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|1|df=y}}
+|time       = 20:00
+|team1      = Swift Hesperange {{fbaicon|LUX}}
+|score      = 3–2
+|team2      = {{fbaicon|WAL}} The New Saints
+|goals1     =
+*[[Dominik Stolz|Stolz]] {{goal|2}}
+*[[Rachid Alioui|Alioui]] {{goal|62}}
+*[[Simão Martins|Martins]] {{goal|66}}
+|goals2     =
+*[[Declan McManus|McManus]] {{goal|22|pen.|71|pen.}}
+|stadium    = [[Stade de Luxembourg]], [[Luxembourg City]]{{refn|group=note|name=Swift|Swift Hesperange played their home match at the Stade de Luxembourg in Luxembourg City, instead of their regular stadium, [[Stade Alphonse Theis]], in [[Hesperange]], which did not meet UEFA requirements.}}
+|attendance = 1,541<ref>{{UEFA match attendance|2038675|Swift Hesperange vs. The New Saints|date=1 August 2023|access-date=1 August 2023}}</ref>
+|referee    = [[Ishmael Barbara]] ([[Malta Football Association|Malta]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038675/ |title=Swift-TNS |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=26 July 2023}}</ref>
+}}
+''Swift Hesperange won 4–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|25|df=y}}
+|time       = 17:00
+|team1      = [[Atlètic Club d'Escaldes]] {{fbaicon|AND}}
+|score      = 0–1
+|team2      = {{fbaicon|ALB}} [[FK Partizani Tirana|Partizani]]
+|goals1     =
+|goals2     =
+*[[Christian Mba|Mba]] {{goal|53}}
+|stadium    = [[Estadi Comunal d'Andorra la Vella|Estadi Comunal]], [[Andorra la Vella]]
+|attendance = 155<ref>{{UEFA match attendance|2038623|Atlètic Club d'Escaldes vs. Partizani|date=25 July 2023|access-date=25 July 2023}}</ref>
+|referee    = [[Robert Ian Jenkins]] ([[Football Association of Wales|Wales]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038623/ |title=Atlètic Escaldes-Partizani |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|1|df=y}}
+|time       = 20:45
+|team1      = Partizani {{fbaicon|ALB}}
+|score      = 4–1
+|team2      = {{fbaicon|AND}} Atlètic Club d'Escaldes
+|goals1     =
+*[[Tedi Cara|Cara]] {{goal|28||45+1}}
+*[[Arinaldo Rrapaj|Rrapaj]] {{goal|64}}
+*[[Eros Grezda|Grezda]] {{goal|90+5}}
+|goals2     =
+*[[Guillaume Lopez|Lopez]] {{goal|90+4|pen.}}
+|stadium    = [[Arena Kombëtare]], [[Tirana]]
+|attendance = 2,600<ref>{{UEFA match attendance|2038676|Partizani vs. Atlètic Club d'Escaldes|date=1 August 2023|access-date=1 August 2023}}</ref>
+|referee    = [[Zaven Hovhannisyan]] ([[Football Federation of Armenia|Armenia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038676/ |title=Partizani-Atlètic Escaldes |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''Partizani won 5–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|25|df=y}}
+|time       = 20:00
+|team1      = [[Hamrun Spartans F.C.|Hamrun Spartans]] {{fbaicon|MLT}}
+|score      = 2–1
+|team2      = {{fbaicon|GEO}} [[FC Dinamo Tbilisi|Dinamo Tbilisi]]
+|goals1     =
+*[[Joseph Mbong|Mbong]] {{goal|81||90+8}}
+|goals2     =
+*[[Zoran Marušić|Marušić]] {{goal|60}}
+|stadium    = [[Centenary Stadium]], [[Ta' Qali]]{{refn|group=note|name=Hamrun Spartans|Hamrun Spartans played their home match at the Centenary Stadium in Ta' Qali, instead of their regular stadium, [[Victor Tedesco Stadium]], in [[Hamrun]], which did not meet UEFA requirements.}}
+|attendance = 1,319<ref>{{UEFA match attendance|2038624|Hamrun Spartans vs. Dinamo Tbilisi|date=25 July 2023|access-date=25 July 2023}}</ref>
+|referee    = [[Miloš Gigovic]] ([[Football Federation of Bosnia and Herzegovina|Bosnia and Herzegovina]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038624/ |title=Hamrun-Dinamo Tbilisi |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+04:00|UTC+4]])}}
+|team1      = Dinamo Tbilisi {{fbaicon|GEO}}
+|score      = 0–1
+|team2      = {{fbaicon|MLT}} Hamrun Spartans
+|goals1     =
+|goals2     =
+*[[Uroš Đuranović|Đuranović]] {{goal|45+2}}
+|stadium    = [[Boris Paichadze Dinamo Arena]], [[Tbilisi]]
+|attendance = 2,500<ref>{{UEFA match attendance|2038677|Dinamo Tbilisi vs. Hamrun Spartans|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Viktor Shimusik]] ([[Football Federation of Belarus|Belarus]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038677/ |title=Dinamo Tbilisi-Hamrun |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=26 July 2023}}</ref>
+}}
+''Hamrun Spartans won 3–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 19:30 {{small|(20:30 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FCV Farul Constanța|Farul Constanța]] {{fbaicon|ROU}}
+|score      = 3–2
+|team2      = {{fbaicon|ARM}} [[FC Urartu|Urartu]]
+|goals1     =
+*[[Tudor Băluță|Băluță]] {{goal|27}}
+*[[Adrian Mazilu|Mazilu]] {{goal|45+4}}
+*[[Ionuț Larie|Larie]] {{goal|90+5}}
+|goals2     =
+*[[Artyom Maksimenko|Maksimenko]] {{goal|23}}
+*[[Ivan Zotko|Zotko]] {{goal|38}}
+|stadium    = [[Stadionul Viitorul (Ovidiu)|Stadionul Viitorul]], [[Ovidiu]]
+|attendance = 3,912<ref>{{UEFA match attendance|2038625|Farul Constanța vs. Urartu|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Martin Dohál]] ([[Slovak Football Association|Slovakia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038625/ |title=Farul Constanța-Urartu |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+04:00|UTC+4]])}}
+|team1      = Urartu {{fbaicon|ARM}}
+|score      = 2–3
+|team2      = {{fbaicon|ROU}} Farul Constanța
+|goals1     =
+*[[Nana Kwame Antwi|Antwi]] {{goal|11}}
+*[[Leon Sabua|Sabua]] {{goal|47}}
+|goals2     =
+*[[Dragoș Nedelcu|Nedelcu]] {{goal|53}}
+*[[Denis Alibec|Alibec]] {{goal|57||90+1}}
+|stadium    = [[Urartu Stadium]], [[Yerevan]]
+|attendance = 3,500<ref>{{UEFA match attendance|2038678|Urartu vs. Farul Constanța|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Tom Owen (referee)|Tom Owen]] ([[Welsh Football Association|Wales]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038678/ |title=Urartu-Farul Constanța |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=26 July 2023}}</ref>
+}}
+''Farul Constanța won 6–4 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|26|df=y}}
+|time       = 17:00
+|team1      = [[FC Struga|Struga]] {{fbaicon|MKD}}
+|score      = 1–0
+|team2      = {{fbaicon|MNE}} [[FK Budućnost Podgorica|Budućnost Podgorica]]
+|goals1     =
+*[[Besart Ibraimi|Ibraimi]] {{goal|30}}
+|goals2     =
+|stadium    = [[SRC Biljanini Izvori]], [[Ohrid]]{{refn|group=note|name=Struga|Struga played their home match at the SRC Biljanini Izvori in Ohrid, instead of their regular stadium, the [[Gradska Plaža Stadium]], in [[Struga]], which did not meet UEFA requirements.}}
+|attendance = 700<ref>{{UEFA match attendance|2038626|Struga vs. Budućnost Podgorica|date=26 July 2023|access-date=26 July 2023}}</ref>
+|referee    = [[Artyom Kuchin]] ([[Football Federation of Kazakhstan|Kazakhstan]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038626/ |title=Struga-Budućnost Podgorica |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|1|df=y}}
+|time       = 21:00
+|team1      = Budućnost Podgorica {{fbaicon|MNE}}
+|score      = 3–4
+|team2      = {{fbaicon|MKD}} Struga
+|goals1     =
+*[[Miomir Đuričković|Đuričković]] {{goal|7}}
+*[[Vasilije Adžić|Va. Adžić]] {{goal|45+9}}
+*[[Petar Sekulović|Sekulović]] {{goal|82}}
+|goals2     =
+*[[Marjan Radeski|Radeski]] {{goal|11||45+3||74}}
+*[[Besart Ibraimi|Ibraimi]] {{goal|66}}
+|stadium    = [[Podgorica City Stadium]], [[Podgorica]]
+|attendance = 3,200<ref>{{UEFA match attendance|2038679|Budućnost Podgorica vs. Struga|date=1 August 2023|access-date=1 August 2023}}</ref>
+|referee    = [[David Munro (referee)|David Munro]] ([[Scottish Football Association|Scotland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038679/ |title=Budućnost Podgorica-Struga |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=26 July 2023}}</ref>
+}}
+''Struga won 5–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|25|df=y}}
+|time       = 20:45
+|team1      = [[FC Ballkani|Ballkani]] {{fbaicon|KOS}}
+|score      = 3–0
+|team2      = {{fbaicon|NIR}} [[Larne F.C.|Larne]]
+|goals1     =
+*[[Albion Rrahmani|Rrahmani]] {{goal|26|pen.}}
+*[[Almir Kryeziu|Kryeziu]] {{goal|33}}
+*[[Nazmi Gripshi|Gripshi]] {{goal|67}}
+|goals2     =
+|stadium    = [[Fadil Vokrri Stadium]], [[Pristina]]{{refn|group=note|name=Ballkani|Ballkani played their home match at the Fadil Vokrri Stadium in Pristina, instead of their regular stadium, the [[Theranda City Stadium]], in [[Suva Reka]], which did not meet UEFA requirements.}}
+|attendance = 2,500<ref>{{UEFA match attendance|2038627|Ballkani vs. Larne|date=25 July 2023|access-date=25 July 2023}}</ref>
+|referee    = [[Denys Shurman]] ([[Ukrainian Association of Football|Ukraine]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038627/ |title=Ballkani-Larne |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=25 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 20:30 {{small|(19:30 [[UTC+01:00|UTC+1]])}}
+|team1      = Larne {{fbaicon|NIR}}
+|score      = 1–4
+|team2      = {{fbaicon|KOS}} Ballkani
+|goals1     =
+*[[Lee Bonis|Bonis]] {{goal|60|pen.}}
+|goals2     =
+*[[Nazmi Gripshi|Gripshi]] {{goal|27||36}}
+*[[Albion Rrahmani|Rrahmani]] {{goal|46}}
+*[[Almir Kryeziu|Kryeziu]] {{goal|66}}
+|stadium    = [[Solitude (football ground)|Solitude]], [[Belfast]]{{refn|group=note|name=Larne|Larne played their home match at the Solitude in Belfast, instead of their regular stadium, the [[Inver Park]] in [[Larne]], which did not meet UEFA requirements.}}
+|attendance = 1,301<ref>{{UEFA match attendance|2038680|Larne vs. Ballkani|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Vilhjalmur Thorarinsson]] ([[Football Association of Iceland|Iceland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038680/ |title=Larne-Ballkani |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=26 July 2023}}</ref>
+}}
+''Ballkani won 7–1 on aggregate.''
+
+===Main Path matches===
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 20:00
+|team1      = [[KF Dukagjini|Dukagjini]] {{fbaicon|KOS}}
+|score      = 0–1
+|team2      = {{fbaicon|CRO}} [[HNK Rijeka|Rijeka]]
+|goals1     =
+|goals2     =
+*[[Niko Janković|Janković]] {{goal|30}}
+|stadium    = [[Fadil Vokrri Stadium]], [[Pristina]]{{refn|group=note|name=Dukagjini}}
+|attendance = 2,000<ref>{{UEFA match attendance|2038628|Dukagjini vs. Rijeka|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Jasmin Sabotic]] ([[Luxembourg Football Federation|Luxembourg]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038628/ |title=Dukagjini vs Rijeka |website=UEFA.com |publisher=Union of European Football Associations |access-date=22 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 20:15
+|team1      = Rijeka {{fbaicon|CRO}}
+|score      = 6–1
+|team2      = {{fbaicon|KOS}} Dukagjini
+|goals1     =
+*[[Marco Pašalić|Pašalić]] {{goal|27}}
+*[[Franjo Ivanović|Ivanović]] {{goal|39||45+3||90+2}}
+*[[Bruno Goda|Goda]] {{goal|64}}
+*[[Naïs Djouahra|Djouahra]] {{goal|81}}
+|goals2     =
+*[[Iljasa Zulfiu|Zulfiu]] {{goal|42}}
+|stadium    = [[Stadion Rujevica]], [[Rijeka]]
+|attendance = 6,827<ref>{{UEFA match attendance|2038681|Rijeka vs. Dukagjini|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Jamie Robinson (referee)|Jamie Robinson]] ([[Irish Football Association|Northern Ireland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038681/ |title=Rijeka vs Dukagjini |website=UEFA.com |publisher=Union of European Football Associations |access-date=22 July 2023}}</ref>
+}}
+''Rijeka won 7–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 19:00
+|team1      = [[Gżira United F.C.|Gżira United]] {{fbaicon|MLT}}
+|score      = 2–0
+|team2      = {{fbaicon|LUX}} [[F91 Dudelange]]
+|goals1     =
+*[[Lucas Macula]] {{goal|54}}
+*[[Zachary Scerri|Scerri]] {{goal|79}}
+|goals2     =
+|stadium    = [[Centenary Stadium]], [[Ta' Qali]]
+|attendance = 358<ref>{{UEFA match attendance|2038629|Gżira United vs. F91 Dudelange|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Tomáš Klíma (referee)|Tomáš Klíma]] ([[Football Association of the Czech Republic|Czech Republic]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038629/ |title=Gżira vs Diddeleng |website=UEFA.com |publisher=Union of European Football Associations |access-date=22 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|2|df=y}}
+|time       = 19:30
+|team1      = F91 Dudelange {{fbaicon|LUX}}
+|score      = 2–1
+|team2      = {{fbaicon|MLT}} Gżira United
+|goals1     =
+*[[Samir Hadji|Hadji]] {{goal|38||84}}
+|goals2     =
+*[[Jose Wilkson|Wilkson]] {{goal|87}}
+|stadium    = [[Stade Jos Nosbaum]], [[Dudelange]]
+|attendance = 888<ref>{{UEFA match attendance|2038682|F91 Dudelange vs. Gżira United|date=2 August 2023|access-date=2 August 2023}}</ref>
+|referee    = [[Yigal Frid]] ([[Israel Football Association|Israel]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038682/ |title=Diddeleng vs Gżira |website=UEFA.com |publisher=Union of European Football Associations |access-date=22 July 2023}}</ref>
+}}
+''Gżira United won 3–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 19:00
+|team1      = [[Djurgårdens IF Fotboll|Djurgårdens IF]] {{fbaicon|SWE}}
+|score      = 1–2
+|team2      = {{fbaicon|SUI}} [[FC Luzern|Luzern]]
+|goals1     =
+*[[Jesper Löfgren|Löfgren]] {{goal|5}}
+|goals2     =
+*[[Kemal Ademi|Ademi]] {{goal|29}}
+*[[Jakub Kadák|Kadák]] {{goal|82}}
+|stadium    = [[Tele2 Arena]], [[Stockholm]]
+|attendance = 17,921<ref>{{UEFA match attendance|2038630|Djurgårdens IF vs. Luzern|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Sander van der Eijk]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038630/ |title=Djurgården vs Luzern |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 20:45
+|team1      = Luzern {{fbaicon|SUI}}
+|score      = 1–1
+|team2      = {{fbaicon|SWE}} Djurgårdens IF
+|goals1     =
+*[[Marco Burch|Burch]] {{goal|27}}
+|goals2     =
+*[[Joel Asoro|Asoro]] {{goal|45+6}}
+|stadium    = [[Swissporarena]], [[Lucerne]]
+|attendance = 13,374<ref>{{UEFA match attendance|2038683|Luzern vs. Djurgårdens IF|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Genc Nuza]] ([[Football Federation of Kosovo|Kosovo]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038683/ |title=Luzern vs Djurgården |website=UEFA.com |publisher=Union of European Football Associations |access-date=22 July 2023}}</ref>
+}}
+''Luzern won 3–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 20:00
+|team1      = [[NK Celje|Celje]] {{fbaicon|SVN}}
+|score      = 3–4
+|team2      = {{fbaicon|POR}} [[Vitória S.C.|Vitória de Guimarães]]
+|goals1     =
+*[[Luka Bobičanec|Bobičanec]] {{goal|1}}
+*[[Aljoša Matko|Matko]] {{goal|59}}
+*[[Edmilson (footballer, born 1997)|Edmilson]] {{goal|90+6}}
+|goals2     =
+*[[Jota Silva|J. Silva]] {{goal|25}}
+*[[André Silva (footballer, born 1997)|A. Silva]] {{goal|35}}
+*[[André Amaro|Amaro]] {{goal|70}}
+*[[Gonçalo Nogueira|Nogueira]] {{goal|80}}
+|stadium    = [[Stadion Z'dežele]], [[Celje]]
+|attendance = 2,840<ref>{{UEFA match attendance|2038631|Celje vs. Vitória de Guimarães|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Chrysovalantis Theouli]] ([[Cyprus Football Association|Cyprus]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038631/ |title=Celje vs Vitória SC |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 21:15 {{small|(20:15 [[UTC+01:00|UTC+1]])}}
+|team1      = Vitória de Guimarães {{fbaicon|POR}}
+|score      = 0–1
+|aet        = yes
+|team2      = {{fbaicon|SVN}} Celje
+|goals1     =
+|goals2     =
+*[[Gregor Bajde|Bajde]] {{goal|65}}
+|stadium    = [[Estádio D. Afonso Henriques]], [[Guimarães]]
+|attendance = 18,639<ref>{{UEFA match attendance|2038684|Vitória de Guimarães vs. Celje|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Viktor Kopiievskyi]] ([[Ukrainian Association of Football|Ukraine]])
+|penalties1 =
+*[[Tiago Silva (footballer, born 1993)|T. Silva]] {{penmiss}}
+*[[Zé Carlos (footballer, born 2001)|Zé Carlos]] {{penmiss}}
+*[[Mikel Villanueva|Villanueva]] {{pengoal}}
+*[[Bruno Gaspar|Gaspar]] {{pengoal}}
+|penaltyscore = 2–4
+|penalties2 =
+*{{pengoal}} [[Denis Popović|Popović]]
+*{{penmiss}} [[Nino Kouter|Kouter]]
+*{{pengoal}} [[Lovro Bizjak|Bizjak]]
+*{{pengoal}} [[Matic Vrbanec|Vrbanec]]
+*{{pengoal}} [[David Zec|Zec]]
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038684/ |title=Vitória SC vs Celje |website=UEFA.com |publisher=Union of European Football Associations |access-date=22 July 2023}}</ref>
+}}
+''4–4 on aggregate; Celje won 4–2 on penalties.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 21:00
+|team1      = [[FK Sutjeska Nikšić|Sutjeska]] {{fbaicon|MNE}}
+|score      = 2–0
+|team2      = {{fbaicon|AND}} [[FC Santa Coloma]]
+|goals1     =
+*[[Đorđe Šaletić|Šaletić]] {{goal|24}}
+*[[Vuk Striković|Striković]] {{goal|73}}
+|goals2     =
+|stadium    = [[DG Arena]], [[Podgorica]]{{refn|group=note|name=Sutjeska}}
+|attendance = 350<ref>{{UEFA match attendance|2038632|Sutjeska Nikšić vs. FC Santa Coloma|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Sandi Putros]] ([[Danish Football Association|Denmark]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038632/ |title=Sutjeska vs FC Santa Coloma |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 17:00
+|team1      = FC Santa Coloma {{fbaicon|AND}}
+|score      = 3–0
+|aet        = yes
+|team2      = {{fbaicon|MNE}} Sutjeska
+|goals1     =
+*[[Mario Mourelo|Mourelo]] {{goal|35}}
+*[[Marc Nierga|Nierga]] {{goal|71}}
+*[[Iván Garrido Ciaurriz|Garrido]] {{goal|96}}
+|goals2     =
+|stadium    = [[Estadi Comunal d'Andorra la Vella|Estadi Comunal]], [[Andorra la Vella]]
+|attendance = 212<ref>{{UEFA match attendance|2038685|FC Santa Coloma vs. Sutjeska Nikšić|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Kristoffer Karlsson]] ([[Swedish Football Association|Sweden]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038685/ |title=FC Santa Coloma vs Sutjeska |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''FC Santa Coloma won 3–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 20:00 {{small|(21:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Hapoel Be'er Sheva F.C.|Hapoel Be'er Sheva]] {{fbaicon|ISR}}
+|score      = 1–0
+|team2      = {{fbaicon|LTU}} [[FK Panevėžys|Panevėžys]]
+|goals1     =
+*[[Shay Elias|Elias]] {{goal|35}}
+|goals2     =
+|stadium    = [[Turner Stadium]], [[Beersheba|Be'er Sheva]]
+|attendance = 12,343<ref>{{UEFA match attendance|2038633|Hapoel Be'er Sheva vs. Panevėžys|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Rob Hennessy]] ([[Football Association of Ireland|Republic of Ireland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038633/ |title=H. Beer-Sheva vs Panevezys |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Panevėžys {{fbaicon|LTU}}
+|score      = 1–1
+|team2      = {{fbaicon|ISR}} Hapoel Be'er Sheva
+|goals1     =
+*[[Noel Mbo|Mbo]] {{goal|79}}
+|goals2     =
+*[[Miguel Vítor|Vítor]] {{goal|53}}
+|stadium    = [[Sūduva Stadium]], [[Marijampolė]]{{refn|group=note|name=Panevėžys}}
+|attendance = 920<ref>{{UEFA match attendance|2038686|Panevėžys vs. Hapoel Be'er Sheva|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Jan Petřík]] ([[Football Association of the Czech Republic|Czech Republic]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038686/ |title=Panevezys-H. Beer vs Sheva |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Hapoel Be'er Sheva won 2–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 19:30
+|team1      = [[FC Vorskla Poltava|Vorskla Poltava]] {{fbaicon|UKR}}
+|score      = 2–1
+|team2      = {{fbaicon|GEO}} [[FC Dila Gori|Dila Gori]]
+|goals1     =
+*[[Felipe Rodrigues|Rodrigues]] {{goal|73}}
+*[[Ibrahim Kane|Kane]] {{goal|90+3}}
+|goals2     =
+*[[Mykola Kovtalyuk|Kovtalyuk]] {{goal|57}}
+|stadium    = [[Stadion Miejski (Tychy)|Stadion Miejski]], [[Tychy]], Poland{{refn|group=note|name=Ukraine|Due to the [[2022 Russian invasion of Ukraine|Russian invasion of Ukraine]], Ukrainian teams were required to play their home matches at neutral venues until further notice.<ref>{{cite news |url=https://www.uefa.com/news-media/news/0272-148740475a92-1b97baa3e9d7-1000/ |title=Decisions from today's extraordinary UEFA Executive Committee meeting |work=[[UEFA]] |publisher=Union of European Football Associations |date=25 February 2022 |access-date=25 February 2022}}</ref>}}
+|attendance = 886<ref>{{UEFA match attendance|2038634|Vorskla Poltava vs. Dila Gori|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Nikola Popov]] ([[Bulgarian Football Union|Bulgaria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038634/ |title=Vorskla vs Dila |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 19:00 {{small|(21:00 [[UTC+04:00|UTC+4]])}}
+|team1      = Dila Gori {{fbaicon|GEO}}
+|score      = 3–1
+|team2      = {{fbaicon|UKR}} Vorskla Poltava
+|goals1     =
+*[[Otar Parulava|Parulava]] {{goal|45}}
+*[[Mykola Kovtalyuk|Kovtalyuk]] {{goal|71}}
+*[[Thierry Gale|Gale]] {{goal|86}}
+|goals2     =
+*[[Ruslan Stepanyuk|Stepanyuk]] {{goal|74}}
+|stadium    = [[Tengiz Burjanadze Stadium]], [[Gori, Georgia|Gori]]
+|attendance = 4,100<ref>{{UEFA match attendance|2038687|Dila Gori vs. Vorskla Poltava|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Simone Sozza]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038687/ |title=Dila vs Vorskla |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Dila Gori won 4–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 19:30 {{small|(20:30 [[UTC+03:00|UTC+3]])}}
+|team1      = [[CFR Cluj]] {{fbaicon|ROU}}
+|score      = 1–1
+|team2      = {{fbaicon|TUR}} [[Adana Demirspor]]
+|goals1     =
+*[[Jefté Betancor|Betancor]] {{goal|6}}
+|goals2     =
+*[[Benjamin Stambouli|Stambouli]] {{goal|77}}
+|stadium    = [[Stadionul Dr. Constantin Rădulescu]], [[Cluj-Napoca]]
+|attendance = 9,847<ref>{{UEFA match attendance|2038635|CFR Cluj vs. Adana Demirspor|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Elchin Masiyev]] ([[Association of Football Federations of Azerbaijan|Azerbaijan]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038635/ |title=CFR Cluj vs Adana Demirspor |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 20:00 {{small|(21:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Adana Demirspor {{fbaicon|TUR}}
+|score      = 2–1
+|team2      = {{fbaicon|ROU}} CFR Cluj
+|goals1     =
+*[[Babajide David|David]] {{goal|43}}
+*[[Cherif Ndiaye|Ndiaye]] {{goal|90+4}}
+|goals2     =
+*[[Vasile Mogoș|Mogoș]] {{goal|68|pen.}}
+|stadium    = [[New Adana Stadium]], [[Adana]]
+|attendance = 22,256<ref>{{UEFA match attendance|2038688|Adana Demirspor vs. CFR Cluj|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Nathan Verboomen]] ([[Royal Belgian Football Association|Belgium]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038688/ |title=Adana Demirspor vs CFR Cluj |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Adana Demirspor won 3–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 17:00 {{small|(21:00 [[UTC+06:00|UTC+6]])}}
+|team1      = [[FC Ordabasy|Ordabasy]] {{fbaicon|KAZ}}
+|score      = 2–2
+|team2      = {{fbaicon|POL}} [[Legia Warsaw]]
+|goals1     =
+*[[Vsevolod Sadovsky|Sadovsky]] {{goal|13}}
+*[[Mamadou Mbodj|Mbodj]] {{goal|48}}
+|goals2     =
+*[[Tomáš Pekhart|Pekhart]] {{goal|63}}
+*[[Blaž Kramer|Kramer]] {{goal|86}}
+|stadium    = [[Kazhymukan Munaitpasov Stadium, Shymkent|Kazhymukan Munaitpasov Stadium]], [[Shymkent]]
+|attendance = 18,056<ref>{{UEFA match attendance|2038636|Ordabasy vs. Legia Warsaw|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Helgi Mikael Jónasson]] ([[Football Association of Iceland|Iceland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038636/ |title=Ordabasy vs Legia |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 21:00
+|team1      = Legia Warsaw {{fbaicon|POL}}
+|score      = 3–2
+|team2      = {{fbaicon|KAZ}} Ordabasy
+|goals1     =
+*[[Paweł Wszołek|Wszołek]] {{goal|18}}
+*[[Yuri Ribeiro]] {{goal|42}}
+*[[Tomáš Pekhart|Pekhart]] {{goal|71}}
+|goals2     =
+*[[Vsevolod Sadovsky|Sadovsky]] {{goal|57}}
+*[[Serhiy Malyi|Malyi]] {{goal|84}}
+|stadium    = [[Stadion Wojska Polskiego]], [[Warsaw]]
+|attendance = 23,517<ref>{{UEFA match attendance|2038689|Legia Warsaw vs. Ordabasy|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Kevin Clancy]] ([[Scottish Football Association|Scotland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038689/ |title=Legia vs Ordabasy |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Legia Warsaw won 5–4 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|26|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FK RFS|RFS]] {{fbaicon|LVA}}
+|score      = 0–2
+|team2      = {{fbaicon|AZE}} [[Sabah FC (Azerbaijan)|Sabah]]
+|goals1     =
+|goals2     =
+*[[Bojan Letić|Letić]] {{goal|22}}
+*[[Davit Volkovi|Volkovi]] {{goal|56}}
+|stadium    = [[Sloka Stadium]], [[Jūrmala]]{{refn|group=note|name=RFS}}
+|attendance = 1,855<ref>{{UEFA match attendance|2038637|RFS vs. Sabah|date=26 July 2023|access-date=26 July 2023}}</ref>
+|referee    = [[Jan Machálek]] ([[Football Association of the Czech Republic|Czech Republic]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038637/ |title=FC RFS vs Sabah |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+04:00|UTC+4]])}}
+|team1      = Sabah {{fbaicon|AZE}}
+|score      = 2–1
+|team2      = {{fbaicon|LVA}} RFS
+|goals1     =
+*[[Joy-Lance Mickels|Mickels]] {{goal|77}}
+*[[Emmanuel Apeh|Apeh]] {{goal|90+4}}
+|goals2     =
+*[[Jānis Ikaunieks (footballer)|Ikaunieks]] {{goal|67}}
+|stadium    = [[Bank Respublika Arena]], [[Masazır]]
+|attendance = 4,730<ref>{{UEFA match attendance|2038690|Sabah vs. RFS|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Fedayi San]] ([[Swiss Football Association|Switzerland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038690/ |title=Sabah vs FC RFS |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Sabah won 4–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 20:00 {{small|(21:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Beşiktaş J.K.|Beşiktaş]] {{fbaicon|TUR}}
+|score      = 3–1
+|team2      = {{fbaicon|ALB}} [[KF Tirana|Tirana]]
+|goals1     =
+*[[Onur Bulut|Bulut]] {{goal|21}}
+*[[Jackson Muleka|Muleka]] {{goal|42}}
+*[[Semih Kılıçsoy|Kılıçsoy]] {{goal|90+4}}
+|goals2     =
+*[[Kainã Nunes|Kainã]] {{goal|83}}
+|stadium    = [[Beşiktaş Stadium|Beşiktaş Park]], [[Istanbul]]
+|attendance = 22,820<ref>{{UEFA match attendance|2038638|Beşiktaş vs. Tirana|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Daniel Schlager (referee)|Daniel Schlager]] ([[German Football Association|Germany]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038638/ |title=Beşiktaş vs Tirana |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 20:00
+|team1      = Tirana {{fbaicon|ALB}}
+|score      = 0–2
+|team2      = {{fbaicon|TUR}} Beşiktaş
+|goals1     =
+|goals2     =
+*[[Daniel Amartey|Amartey]] {{goal|57}}
+*[[Vincent Aboubakar|Aboubakar]] {{goal|75}}
+|stadium    = [[Arena Kombëtare]], [[Tirana]]
+|attendance = 10,865<ref>{{UEFA match attendance|2038691|Tirana vs. Beşiktaş|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Stuart Attwell]] ([[The Football Association|England]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038691/ |title=Tirana vs Beşiktaş |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Beşiktaş won 5–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 21:00
+|team1      = [[FK Željezničar Sarajevo|Željezničar]] {{fbaicon|BIH}}
+|score      = 2–2
+|team2      = {{fbaicon|AZE}} [[Neftçi PFK|Neftçi]]
+|goals1     =
+*[[Dženan Haračić|Haračić]] {{goal|14}}
+*[[Joseph Amoah (footballer, born 2002)|Amoah]] {{goal|45+8}}
+|goals2     =
+*[[Aleksandar Kosorić|Kosorić]] {{goal|44|o.g.}}
+*[[Rahman Hajiyev (footballer)|Hajiyev]] {{goal|90+5}}
+|stadium    = [[Stadion Grbavica]], [[Sarajevo]]
+|attendance = 13,157<ref>{{UEFA match attendance|2038639|Željezničar vs. Neftçi|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Juri Frischer]] ([[Estonian Football Association|Estonia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038639/ |title=Željezničar vs Neftçi |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 19:00 {{small|(21:00 [[UTC+04:00|UTC+4]])}}
+|team1      = Neftçi {{fbaicon|AZE}}
+|score      = 2–0
+|team2      = {{fbaicon|BIH}} Željezničar
+|goals1     =
+*[[Kenny Saief|Saief]] {{goal|20}}
+*[[Eddy Pascual|Eddy]] {{goal|68}}
+|goals2     =
+|stadium    = [[Neftçi Arena|Bakcell Arena]], [[Baku]]
+|attendance = 10,000<ref>{{UEFA match attendance|2038692|Neftçi vs. Željezničar|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Balázs Berke (referee)|Balázs Berke]] ([[Hungarian Football Federation|Hungary]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038692/ |title=Neftçi vs Željezničar |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Neftçi won 4–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[APOEL FC|APOEL]] {{fbaicon|CYP}}
+|score      = 2–1
+|team2      = {{fbaicon|SRB}} [[FK Vojvodina|Vojvodina]]
+|goals1     =
+*[[Giorgi Kvilitaia|Kvilitaia]] {{goal|32}}
+*[[Lasha Dvali|Dvali]] {{goal|65}}
+|goals2     =
+*[[Dejan Zukić|Zukić]] {{goal|56}}
+|stadium    = [[GSP Stadium]], [[Nicosia]]
+|attendance = 12,024<ref>{{UEFA match attendance|2038640|APOEL vs. Vojvodina|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Don Robertson (referee)|Don Robertson]] ([[Scottish Football Association|Scotland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038640/ |title=APOEL vs Vojvodina |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 20:00
+|team1      = Vojvodina {{fbaicon|SRB}}
+|score      = 1–2
+|team2      = {{fbaicon|CYP}} APOEL
+|goals1     =
+*[[Dejan Zukić|Zukić]] {{goal|37}}
+|goals2     =
+*[[Kingsley Sarfo|Sarfo]] {{goal|27}}
+*[[Georgios Efrem|Efrem]] {{goal|74|pen.}}
+|stadium    = [[Karađorđe Stadium]], [[Novi Sad]]
+|attendance = 6,705<ref>{{UEFA match attendance|2038693|Vojvodina vs. APOEL|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Vitālijs Spasjoņņikovs]] ([[Latvian Football Federation|Latvia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038693/ |title=Vojvodina vs APOEL |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''APOEL won 4–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|26|df=y}}
+|time       = 19:30 {{small|(20:30 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FC CSKA 1948 Sofia|CSKA 1948]] {{fbaicon|BUL}}
+|score      = 0–1
+|team2      = {{fbaicon|ROU}} [[FCSB]]
+|goals1     =
+|goals2     =
+*[[Florinel Coman|Coman]] {{goal|28}}
+|stadium    = [[Vasil Levski National Stadium]], [[Sofia]]{{refn|group=note|name=CSKA1948|CSKA 1948 played their home match at the Vasil Levski National Stadium in Sofia, instead of their regular stadium, the [[Stadion Bistritsa]] in [[Bistritsa, Sofia|Bistritsa]], which did not meet UEFA requirements.}}
+|attendance = 1,381<ref>{{UEFA match attendance|2038641|CSKA 1948 vs. FCSB|date=26 July 2023|access-date=26 July 2023}}</ref>
+|referee    = [[Luca Pairetto]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038641/ |title=CSKA 1948 vs FCSB |website=UEFA.com |publisher=Union of European Football Associations |access-date=26 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 20:30 {{small|(21:30 [[UTC+03:00|UTC+3]])}}
+|team1      = FCSB {{fbaicon|ROU}}
+|score      = 3–2
+|team2      = {{fbaicon|BUL}} CSKA 1948
+|goals1     =
+*[[Damjan Đoković|Đoković]] {{goal|27||82}}
+*[[Octavian Popescu (footballer, born 2002)|Oc. Popescu]] {{goal|90+1}}
+|goals2     =
+*[[Pedrinho (footballer, born December 1996)|Pedrinho]] {{goal|49}}
+*[[Reyan Daskalov|Daskalov]] {{goal|68}}
+|stadium    = [[Stadionul Arcul de Triumf]], [[Bucharest]]{{refn|group=note|name=FCSB|FCSB played their home match at the Stadionul Arcul de Triumf in Bucharest instead of their regular stadium, the [[Arena Națională]] in [[Bucharest]].}}
+|attendance = 0<ref>{{UEFA match attendance|2038694|FCSB vs. CSKA 1948|date=3 August 2023|access-date=3 August 2023}}</ref>{{refn|group=note|The FCSB v CSKA 1948 match was played [[Behind closed doors (sport)|behind closed doors]] due to a punishment by [[UEFA]] to FCSB for racist behaviour of fans during a match against [[West Ham United F.C.|West Ham United]] in the [[2022–23 UEFA Europa Conference League group stage#FCSB v West Ham United|2022–23 UEFA Europa Conference League group stage]].<ref>{{cite web |url=https://www.bbc.com/sport/football/63902747 |title=Sevilla & FCSB punished for "racist behaviour" of fans against Man City and West Ham |website=BBC Sport |publisher=BBC |date=8 December 2022 |access-date=4 August 2023}}</ref>}}
+|referee    = [[Juxhin Xhaja]] ([[Albanian Football Association|Albania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038694/ |title=FCSB vs CSKA 1948 |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''FCSB won 4–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 17:00 {{small|(19:00 [[UTC+04:00|UTC+4]])}}
+|team1      = [[FC Alashkert|Alashkert]] {{fbaicon|ARM}}
+|score      = 0–1
+|team2      = {{fbaicon|HUN}} [[Debreceni VSC|Debrecen]]
+|goals1     =
+|goals2     =
+*[[Stefan Lončar|Lončar]] {{goal|50}}
+|stadium    = [[Abovyan City Stadium]], [[Abovyan]]{{refn|group=note|name=Alashkert2|Alashkert played their second qualifying round home match at the Abovyan City Stadium in Abovyan, instead of their regular stadium, the [[Alashkert Stadium]] in [[Yerevan]], which did not meet UEFA requirements.}}
+|attendance = 2,870<ref>{{UEFA match attendance|2038642|Alashkert vs. Debrecen|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Vassilis Fotias]] ([[Hellenic Football Federation|Greece]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038642/ |title=Alashkert vs Debrecen |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 21:00
+|team1      = Debrecen {{fbaicon|HUN}}
+|score      = 1–2
+|aet        = yes
+|team2      = {{fbaicon|ARM}} Alashkert
+|goals1     =
+*[[Balázs Dzsudzsák|Dzsudzsák]] {{goal|76}}
+|goals2     =
+*[[Vitali Ustinov|Ustinov]] {{goal|18}}
+*[[Mimito Biai|Mimito]] {{goal|67}}
+|stadium    = [[Nagyerdei Stadion]], [[Debrecen]]
+|attendance = 10,708<ref>{{UEFA match attendance|2038695|Debrecen vs. Alashkert|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Robert Schröder]] ([[German Football Association|Germany]])
+|penalties1 =
+*[[Ádám Bódi|Bódi]] {{pengoal}}
+*[[Antonio Mance|Mance]] {{pengoal}}
+*[[Donát Bárány|Bárány]] {{pengoal}}
+|penaltyscore = 3–1
+|penalties2 =
+*{{penmiss}} [[Artak Yedigaryan|Yedigaryan]]
+*{{penmiss}} [[Mimito Biai|Mimito]]
+*{{pengoal}} [[Mateo Mužek|Mužek]]
+*{{penmiss}} [[Sodiq Fatai|Fatai]]
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038695/ |title=Debrecen vs Alashkert |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''2–2 on aggregate; Debrecen won 3–1 on penalties.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 20:30
+|team1      = [[Lech Poznań]] {{fbaicon|POL}}
+|score      = 3–1
+|team2      = {{fbaicon|LTU}} [[FK Kauno Žalgiris|Kauno Žalgiris]]
+|goals1     =
+*[[Dino Hotić|Hotić]] {{goal|11}}
+*[[Antonio Milić|Milić]] {{goal|41}}
+*[[Radosław Murawski|Murawski]] {{goal|45+2}}
+|goals2     =
+*[[Anton Fase|Fase]] {{goal|57}}
+|stadium    = [[Stadion Poznań]], [[Poznań]]
+|attendance = 26,157<ref>{{UEFA match attendance|2038643|Lech Poznań vs. Kauno Žalgiris|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Luka Bilbija]] ([[Football Association of Bosnia and Herzegovina|Bosnia and Herzegovina]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038643/ |title=Lech vs Kauno Žalgiris |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Kauno Žalgiris {{fbaicon|LTU}}
+|score      = 1–2
+|team2      = {{fbaicon|POL}} Lech Poznań
+|goals1     =
+*[[Karolis Uzėla|Uzėla]] {{goal|90+5}}
+|goals2     =
+*[[Filip Marchwiński|Marchwiński]] {{goal|14}}
+*[[Adriel Ba Loua|Ba Loua]] {{goal|90+2}}
+|stadium    = [[Darius and Girėnas Stadium]], [[Kaunas]]
+|attendance = 5,180<ref>{{UEFA match attendance|2038696|Kauno Žalgiris vs. Lech Poznań|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Mads-Kristoffer Kristoffersen]] ([[Danish Football Association|Denmark]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038696/ |title=Kauno Žalgiris vs Lech |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Lech Poznań won 5–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 19:00
+|team1      = [[Kalmar FF]] {{fbaicon|SWE}}
+|score      = 1–2
+|team2      = {{fbaicon|ARM}} [[FC Pyunik|Pyunik]]
+|goals1     =
+*[[Jacob Trenskow|Trenskow]] {{goal|44}}
+|goals2     =
+*[[Luka Juričić (footballer)|Juričić]] {{goal|55}}
+*[[Juan Bravo (footballer)|Bravo]] {{goal|81}}
+|stadium    = [[Guldfågeln Arena]], [[Kalmar]]
+|attendance = 7,421<ref>{{UEFA match attendance|2038644|Kalmar FF vs. Pyunik|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Ian McNabb (referee)|Ian McNabb]] ([[Irish Football Association|Northern Ireland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038644/ |title=Kalmar vs Pyunik |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 17:00 {{small|(19:00 [[UTC+04:00|UTC+4]])}}
+|team1      = Pyunik {{fbaicon|ARM}}
+|score      = 2–1
+|team2      = {{fbaicon|SWE}} Kalmar FF
+|goals1     =
+*[[Artak Dashyan|Dashyan]] {{goal|75}}
+*[[Hovhannes Harutyunyan|Harutyunyan]] {{goal|77}}
+|goals2     =
+*[[Mileta Rajović|Rajović]] {{goal|88}}
+|stadium    = [[Abovyan City Stadium]], [[Abovyan]]{{refn|group=note|name=Pyunik|Pyunik played their home match at the Abovyan City Stadium in Abovyan, instead of their regular stadium, the [[Vazgen Sargsyan Republican Stadium]] in [[Yerevan]].}}
+|attendance = 3,100<ref>{{UEFA match attendance|2038697|Pyunik vs. Kalmar FF|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Igor Stojchevski]] ([[Football Federation of North Macedonia|North Macedonia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038697/ |title=Pyunik vs Kalmar |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Pyunik won 4–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 18:00
+|team1      = [[FK Bodø/Glimt|Bodø/Glimt]] {{fbaicon|NOR}}
+|score      = 3–0
+|team2      = {{fbaicon|CZE}} [[Bohemians 1905]]
+|goals1     =
+*[[Albert Grønbæk|Grønbæk]] {{goal|44}}
+*[[Amahl Pellegrino|Pellegrino]] {{goal|50}}
+*[[Runar Espejord|Espejord]] {{goal|90+2}}
+|goals2     =
+|stadium    = [[Aspmyra Stadion]], [[Bodø (town)|Bodø]]
+|attendance = 7,476<ref>{{UEFA match attendance|2038645|Bodø/Glimt vs. Bohemians 1905|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Arda Kardeşler]] ([[Turkish Football Federation|Turkey]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038645/ |title=Bodø/Glimt vs Bohemians Praha 1905 |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 19:05
+|team1      = Bohemians 1905 {{fbaicon|CZE}}
+|score      = 2–4
+|team2      = {{fbaicon|NOR}} Bodø/Glimt
+|goals1     =
+*[[Jan Matoušek|Matoušek]] {{goal|26}}
+*[[Antonín Křapka|Křapka]] {{goal|55}}
+|goals2     =
+*[[Sondre Sørli|Sørli]] {{goal|22}}
+*[[Faris Pemi Moumbagna|Moumbagna]] {{goal|42}}
+*[[Albert Grønbæk|Grønbæk]] {{goal|78}}
+*[[Adam Sørensen|Sørensen]] {{goal|87}}
+|stadium    = [[Stadion Letná]], [[Prague]]{{refn|group=note|name=Bohemians|Bohemians played their home match at the Letná Stadion in Prague, instead of their regular stadium, the [[Ďolíček]] in [[Prague]], which did not meet UEFA requirements.}}
+|attendance = 12,089<ref>{{UEFA match attendance|2038698|Bohemians 1905 vs. Bodø/Glimt|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Marcel Bîrsan]] ([[Romanian Football Federation|Romania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038698/ |title=Bohemians Praha 1905 vs Bodø/Glimt |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Bodø/Glimt won 7–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FK Auda|Auda]] {{fbaicon|LVA}}
+|score      = 1–1
+|team2      = {{fbaicon|SVK}} [[FC Spartak Trnava|Spartak Trnava]]
+|goals1     =
+*[[Reginaldo Ramires|Ramires]] {{goal|60}}
+|goals2     =
+*[[Sebastian Kóša|Kóša]] {{goal|7}}
+|stadium    = [[Skonto Stadium]], [[Riga]]{{refn|group=note|name=Auda|Auda played their home match at the Skonto Stadium in Riga, instead of their regular stadium, the [[Auda stadions]] in [[Ķekava]], which did not meet UEFA requirements.}}
+|attendance = 1,134<ref>{{UEFA match attendance|2038646|Auda vs. Spartak Trnava|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Kári Á Høvdanum]] ([[Faroe Islands Football Association|Faroe Islands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038646/ |title=Auda vs Spartak Trnava |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 17:30
+|team1      = Spartak Trnava {{fbaicon|SVK}}
+|score      = 4–1
+|team2      = {{fbaicon|LVA}} Auda
+|goals1     =
+*[[Erik Daniel|Daniel]] {{goal|36}}
+*[[Marco Djuricin|Djuricin]] {{goal|38}}
+*[[Lukáš Štetina|Štetina]] {{goal|45+1}}
+*[[Roman Procházka|Procházka]] {{goal|75}}
+|goals2     =
+*[[Manyumow Achol|Achol]] {{goal|88}}
+|stadium    = [[Anton Malatinský Stadium]], [[Trnava]]
+|attendance = 7,394<ref>{{UEFA match attendance|2038699|Spartak Trnava vs. Auda|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Luca Cibelli]] ([[Swiss Football Association|Switzerland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038699/ |title=Spartak Trnava vs Auda |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Spartak Trnava won 5–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 20:00
+|team1      = [[NK Osijek|Osijek]] {{fbaicon|CRO}}
+|score      = 1–0
+|team2      = {{fbaicon|HUN}} [[Zalaegerszegi TE|Zalaegerszeg]]
+|goals1     =
+*[[Ramón Miérez|Miérez]] {{goal|90+1}}
+|goals2     =
+|stadium    = [[Opus Arena]], [[Osijek]]
+|attendance = 12,011<ref>{{UEFA match attendance|2038647|Osijek vs. Zalaegerszeg|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Bastian Dankert]] ([[German Football Association|Germany]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038647/ |title=Osijek vs ZTE FC |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 18:45
+|team1      = Zalaegerszeg {{fbaicon|HUN}}
+|score      = 1–2
+|team2      = {{fbaicon|CRO}} Osijek
+|goals1     =
+*[[Eduvie Ikoba|Ikoba]] {{goal|82}}
+|goals2     =
+*[[Bence Gergényi|Gergényi]] {{goal|9|o.g.}}
+*[[Josip Špoljarić|Špoljarić]] {{goal|73}}
+|stadium    = [[ZTE Arena|ZTE Aréna]], [[Zalaegerszeg]]
+|attendance = 5,347<ref>{{UEFA match attendance|2038700|Zalaegerszeg vs. Osijek|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Gal Leibovitz]] ([[Israel Football Association|Israel]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038700/ |title=ZTE FC vs Osijek |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Osijek won 3–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 20:00
+|team1      = [[FC Twente|Twente]] {{fbaicon|NED}}
+|score      = 1–0
+|team2      = {{fbaicon|SWE}} [[Hammarby Fotboll|Hammarby IF]]
+|goals1     =
+*[[Sem Steijn|Steijn]] {{goal|53}}
+|goals2     =
+|stadium    = [[De Grolsch Veste]], [[Enschede]]
+|attendance = 29,500<ref>{{UEFA match attendance|2038648|Twente vs. Hammarby IF|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[John Brooks (referee)|John Brooks]] ([[The Football Association|England]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038648/ |title=Twente vs Hammarby |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 20:00
+|team1      = Hammarby IF {{fbaicon|SWE}}
+|score      = 1–1
+|aet        = yes
+|team2      = {{fbaicon|NED}} Twente
+|goals1     =
+*[[Jusef Erabi|Erabi]] {{goal|38}}
+|goals2     =
+*[[Sem Steijn|Steijn]] {{goal|115}}
+|stadium    = [[Tele2 Arena]], [[Stockholm]]
+|attendance = 24,542<ref>{{UEFA match attendance|2038701|Hammarby IF vs. Twente|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Manfredas Lukjančukas]] ([[Lithuanian Football Federation|Lithuania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038701/ |title=Hammarby vs Twente |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Twente won 2–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 20:00 {{small|(18:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Knattspyrnufélag Akureyrar|KA]] {{fbaicon|ISL}}
+|score      = 3–1
+|team2      = {{fbaicon|IRL}} [[Dundalk F.C.|Dundalk]]
+|goals1     =
+*[[Bjarni Aðalsteinsson|B. Aðalsteinsson]] {{goal|28}}
+*[[Sveinn Margeir Hauksson|Hauksson]] {{goal|37||45}}
+|goals2     =
+*[[Daniel Kelly (footballer, born 2005)|Kelly]]{{goal|32}}
+|stadium    = [[Framvöllur]], [[Reykjavík]]{{refn|group=note|name=KA}}
+|attendance = 915<ref>{{UEFA match attendance|2038649|KA vs. Dundalk|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Georgi Davidov]] ([[Bulgarian Football Union|Bulgaria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038649/ |title=KA vs Dundalk |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = Dundalk {{fbaicon|IRL}}
+|score      = 2–2
+|team2      = {{fbaicon|ISL}} KA
+|goals1     =
+*[[John Martin (footballer, born 1999)|Martin]] {{goal|33}}
+*[[Gregory Sloggett|Sloggett]] {{goal|89}}
+|goals2     =
+*[[Jóan Símun Edmundsson|Edmundsson]] {{goal|14}}
+*[[Hallgrimur Mar Steingrimsson|H. M. Steingrimsson]] {{goal|81|pen.}}
+|stadium    = [[Oriel Park]], [[Dundalk]]
+|attendance = 2,900<ref>{{UEFA match attendance|2038702|Dundalk vs. KA|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Walter Altmann]] ([[Austrian Football Association|Austria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038702/ |title=Dundalk vs KA |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''KA won 5–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 20:00
+|team1      = [[Club Brugge KV|Club Brugge]] {{fbaicon|BEL}}
+|score      = 3–0
+|team2      = {{fbaicon|DEN}} [[Aarhus Gymnastikforening|AGF]]
+|goals1     =
+*[[Tajon Buchanan|Buchanan]] {{goal|10}}
+*[[Mats Rits|Rits]] {{goal|48}}
+*[[Hugo Vetlesen|Vetlesen]] {{goal|76}}
+|goals2     =
+|stadium    = [[Jan Breydel Stadium]], [[Bruges]]
+|attendance = 18,925<ref>{{UEFA match attendance|2038650|Club Brugge vs. AGF|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Goga Kikacheishvili]] ([[Georgian Football Federation|Georgia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038650/ |title=Club Brugge vs AGF |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 20:00
+|team1      = AGF {{fbaicon|DEN}}
+|score      = 1–0
+|team2      = {{fbaicon|BEL}} Club Brugge
+|goals1     =
+*[[Felix Beijmo|Beijmo]] {{goal|3}}
+|goals2     =
+|stadium    = [[Aarhus Stadium]], [[Aarhus]]
+|attendance = 12,651<ref>{{UEFA match attendance|2038703|AGF vs. Club Brugge|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Atilla Karaoğlan]] ([[Turkish Football Federation|Turkey]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038703/ |title=AGF vs Club Brugge |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Club Brugge won 3–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Crusaders F.C.|Crusaders]] {{fbaicon|NIR}}
+|score      = 2–2
+|team2      = {{fbaicon|NOR}} [[Rosenborg BK|Rosenborg]]
+|goals1     =
+*[[Philip Lowry|Lowry]] {{goal|11}}
+*[[Erlend Dahl Reitan|Reitan]] {{goal|74|o.g.}}
+|goals2     =
+*[[Carlo Holse|Holse]] {{goal|30}}
+*[[Ole Sæter|Sæter]] {{goal|42|pen.}}
+|stadium    = [[Seaview (football ground)|Seaview]], [[Belfast]]
+|attendance = 2,278<ref>{{UEFA match attendance|2038651|Crusaders vs. Rosenborg|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Evangelos Manouchos]] ([[Hellenic Football Federation|Greece]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038651/ |title=Crusaders vs Rosenborg |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 19:00
+|team1      = Rosenborg {{fbaicon|NOR}}
+|score      = 3–2
+|aet        = yes
+|team2      = {{fbaicon|NIR}} Crusaders
+|goals1     =
+*[[Jayden Nelson|Nelson]] {{goal|34}}
+*[[Ísak Þorvaldsson|Þorvaldsson]] {{goal|102}}
+*[[Leo Cornic|Cornic]] {{goal|108}}
+|goals2     =
+*[[Philip Lowry|Lowry]] {{goal|45}}
+*[[Paul Heatley|Heatley]] {{goal|105}}
+|stadium    = [[Lerkendal Stadion]], [[Trondheim]]
+|attendance = 11,288<ref>{{UEFA match attendance|2038704|Rosenborg vs. Crusaders|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Ádám Farkas (referee)|Ádám Farkas]] ([[Hungarian Football Federation|Hungary]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038704/ |title=Rosenborg vs Crusaders |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Rosenborg won 5–4 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 17:00
+|team1      = [[Inter Club d'Escaldes]] {{fbaicon|AND}}
+|score      = 2–1
+|team2      = {{fbaicon|SCO}} [[Hibernian F.C.|Hibernian]]
+|goals1     =
+*[[Adrià Gallego|Gallego]] {{goal|15}}
+*[[Jean Luc Gbayara Assoubre|Jean Luc]] {{goal|71}}
+|goals2     =
+*[[Joe Newell|Newell]] {{goal|90+1}}
+|stadium    = [[Estadi Comunal d'Andorra la Vella|Estadi Comunal]], [[Andorra la Vella]]
+|attendance = 223<ref>{{UEFA match attendance|2038652|Inter Club d'Escaldes vs. Hibernian|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Joni Hyytiä]] ([[Football Association of Finland|Finland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038652/ |title=Inter Club d'Escaldes vs Hibernian |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 20:15 {{small|(19:15 [[UTC+01:00|UTC+1]])}}
+|team1      = Hibernian {{fbaicon|SCO}}
+|score      = 6–1
+|team2      = {{fbaicon|AND}} Inter Club d'Escaldes
+|goals1     =
+*[[Martin Boyle|Boyle]] {{goal|10||22}}
+*[[Christian Doidge|Doidge]] {{goal|29}}
+*[[Josh Campbell (footballer)|Campbell]] {{goal|48||61}}
+*[[Élie Youan|Youan]] {{goal|65}}
+|goals2     =
+*[[Ángel De La Torre|De La Torre]] {{goal|83}}
+|stadium    = [[Easter Road]], [[Edinburgh]]
+|attendance = 13,840<ref>{{UEFA match attendance|2038705|Hibernian vs. Inter Club d'Escaldes|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Peter Kráľovič]] ([[Slovak Football Association|Slovakia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038705/ |title=Hibernian vs Inter Club d'Escaldes |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Hibernian won 7–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 19:00
+|team1      = [[FC Viktoria Plzeň|Viktoria Plzeň]] {{fbaicon|CZE}}
+|score      = 0–0
+|team2      = {{fbaicon|KOS}} [[FC Drita|Drita]]
+|goals1     =
+|goals2     =
+|stadium    = [[Doosan Arena]], [[Plzeň]]
+|attendance = 10,334<ref>{{UEFA match attendance|2038653|Viktoria Plzeň vs. Drita|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Henrik Nalbandyan]] ([[Football Federation of Armenia|Armenia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038653/ |title=Plzeň vs Drita |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 20:00
+|team1      = Drita {{fbaicon|KOS}}
+|score      = 1–2
+|team2      = {{fbaicon|CZE}} Viktoria Plzeň
+|goals1     =
+*[[Blerim Krasniqi|Bl. Krasniqi]] {{goal|90+2}}
+|goals2     =
+*[[Rafiu Durosinmi|Durosinmi]] {{goal|76}}
+*[[Erik Jirka|Jirka]] {{goal|90+21|pen.}}
+|stadium    = [[Fadil Vokrri Stadium]], [[Pristina]]{{refn|group=note|name=Drita|Drita played their home match at the Fadil Vokrri Stadium in Pristina, instead of their regular stadium, the [[Gjilan City Stadium]] in [[Gjilan]], which did not meet UEFA requirements.}}
+|attendance = 8,000<ref>{{UEFA match attendance|2038706|Drita vs. Viktoria Plzeň|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Jakob Alexander Sundberg]] ([[Danish Football Association|Denmark]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038706/ |title=Drita vs Plzeň |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Viktoria Plzeň won 2–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 20:00 {{small|(19:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[B36 Tórshavn|B36]] {{fbaicon|FRO}}
+|score      = 2–1
+|team2      = {{fbaicon|WAL}} [[Haverfordwest County A.F.C.|Haverfordwest County]]
+|goals1     =
+*[[Hannes Agnarsson|Agnarsson]] {{goal|11}}
+*[[Andrass Johansen|Johansen]] {{goal|60}}
+|goals2     =
+*[[Martell Taylor-Crossdale|Taylor-Crossdale]] {{goal|80}}
+|stadium    = [[Gundadalur]], [[Tórshavn]]
+|attendance = 1,231<ref>{{UEFA match attendance|2038654|B36 Tórshavn vs. Haverfordwest County|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Snir Levy]] ([[Israel Football Association|Israel]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038654/ |title=B36 vs Haverfordwest |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = Haverfordwest County {{fbaicon|WAL}}
+|score      = 1–1
+|aet        = yes
+|team2      = {{fbaicon|FRO}} B36
+|goals1     =
+*[[Ben Fawcett (footballer)|Fawcett]] {{goal|66}}
+|goals2     =
+*[[Jan Benjaminsen|Benjaminsen]] {{goal|100|pen.}}
+|stadium    = [[Cardiff City Stadium]], [[Cardiff]]{{refn|group=note|name=Haverfordwest}}
+|attendance = 2,119<ref>{{UEFA match attendance|2038707|Haverfordwest County vs. B36 Tórshavn|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Christian-Petru Ciochirca]] ([[Austrian Football Association|Austria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038707/ |title=Haverfordwest vs B36 |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''B36 won 3–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 19:30
+|team1      = [[FC Basel|Basel]] {{fbaicon|SUI}}
+|score      = 1–3
+|team2      = {{fbaicon|KAZ}} [[FC Tobol|Tobol]]
+|goals1     =
+*[[Thierno Barry (footballer, born 2002)|Barry]] {{goal|25}}
+|goals2     =
+*[[Serges Déblé|Déblé]] {{goal|57|pen.}}
+*[[Ramazan Orazov|Orazov]] {{goal|62}}
+*[[Islam Chesnokov|Chesnokov]] {{goal|71}}
+|stadium    = [[St. Jakob-Park]], [[Basel]]
+|attendance = 12,287<ref>{{UEFA match attendance|2038655|Basel vs. Tobol|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Gustavo Correia]] ([[Portuguese Football Federation|Portugal]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038655/ |title=Basel vs Tobol |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 16:00 {{small|(20:00 [[UTC+06:00|UTC+6]])}}
+|team1      = Tobol {{fbaicon|KAZ}}
+|score      = 1–2
+|team2      = {{fbaicon|SUI}} Basel
+|goals1     =
+*[[Serges Déblé|Déblé]] {{goal|43|pen.}}
+|goals2     =
+*[[Anton Kade|Kade]] {{goal|26}}
+*[[Jean-Kévin Augustin|Augustin]] {{goal|32|pen.}}
+|stadium    = [[Kostanay Central Stadium|Central Stadium]], [[Kostanay]]
+|attendance = 8,420<ref>{{UEFA match attendance|2038708|Tobol vs. Basel|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Miloš Milanović (referee)|Miloš Milanović]] ([[Football Association of Serbia|Serbia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038708/ |title=Tobol vs Basel |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Tobol won 4–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 19:30
+|team1      = [[FC Differdange 03|Differdange 03]] {{fbaicon|LUX}}
+|score      = 1–1
+|team2      = {{fbaicon|SVN}} [[NK Maribor|Maribor]]
+|goals1     =
+*[[Érico Castro|Castro]] {{goal|25}}
+|goals2     =
+*[[Arnel Jakupović|Jakupović]] {{goal|90+6}}
+|stadium    = [[Stade Municipal de la Ville de Differdange|Stade Municipal]], [[Differdange]]
+|attendance = 1,925<ref>{{UEFA match attendance|2038656|Differdange vs. Maribor|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Joonas Jaanovits]] ([[Estonian Football Association|Estonia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038656/ |title=Differdange vs Maribor |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 20:30
+|team1      = Maribor {{fbaicon|SVN}}
+|score      = 4–3
+|aet        = yes
+|team2      = {{fbaicon|LUX}} Differdange 03
+|goals1     =
+*[[Marko Kolar|Kolar]] {{goal|5}}
+*[[Jan Repas|Repas]] {{goal|62}}
+*[[Ivan Brnić|Brnić]] {{goal|82}}
+*[[Josip Iličić|Iličić]] {{goal|120+2|pen.}}
+|goals2     =
+*[[Erico Castro|Castro]] {{goal|27|pen.}}
+*[[Guillaume Trani|Trani]] {{goal|42||46}}
+|stadium    = [[Ljudski vrt]], [[Maribor]]
+|attendance = 6,000<ref>{{UEFA match attendance|2038709|Maribor vs. Differdange|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Krzysztof Jakubik]] ([[Polish Football Association|Poland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038709/ |title=Maribor vs Differdange |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Maribor won 5–4 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 20:30
+|team1      = [[FK Austria Wien|Austria Wien]] {{fbaicon|AUT}}
+|score      = 1–0
+|team2      = {{fbaicon|BIH}} [[FK Borac Banja Luka|Borac Banja Luka]]
+|goals1     =
+*[[Haris Tabaković|Tabaković]] {{goal|90+4}}
+|goals2     =
+|stadium    = [[Franz Horr Stadium]], [[Vienna]]
+|attendance = 9,717<ref>{{UEFA match attendance|2038657|Austria Wien vs. Borac Banja Luka|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Joey Kooij]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038657/ |title=Austria Wien vs Borac |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 20:30
+|team1      = Borac Banja Luka {{fbaicon|BIH}}
+|score      = 1–2
+|team2      = {{fbaicon|AUT}} Austria Wien
+|goals1     =
+*[[José Cortés (footballer)|Cortés]] {{goal|49}}
+|goals2     =
+*[[Andreas Gruber (footballer)|Gruber]] {{goal|53}}
+*[[Manuel Polster|Polster]] {{goal|65}}
+|stadium    = [[Banja Luka City Stadium]], [[Banja Luka]]
+|attendance = 8,653<ref>{{UEFA match attendance|2038710|Borac Banja Luka vs. Austria Wien|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Urs Schnyder]] ([[Swiss Football Association|Switzerland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038710/ |title=Borac vs Austria Wien |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Austria Wien won 3–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[PFC CSKA Sofia|CSKA Sofia]] {{fbaicon|BUL}}
+|score      = 0–2
+|team2      = {{fbaicon|ROU}} [[Sepsi OSK Sfântu Gheorghe|Sepsi OSK]]
+|goals1     =
+|goals2     =
+*[[Nicolae Păun (footballer)|Păun]] {{goal|68}}
+*[[Roland Varga|Varga]] {{goal|81}}
+|stadium    = [[Stadion Balgarska Armia]], [[Sofia]]
+|attendance = 7,966<ref>{{UEFA match attendance|2038658|CSKA Sofia vs. Sepsi OSK|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Jochem Kamphuis]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038658/ |title=CSKA-Sofia vs Sepsi Sfantu Gheorghe |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Sepsi OSK {{fbaicon|ROU}}
+|score      = 4–0
+|team2      = {{fbaicon|BUL}} CSKA Sofia
+|goals1     =
+*[[Cosmin Matei|Matei]] {{goal|19|pen.}}
+*[[Adnan Aganović|Aganović]] {{goal|70}}
+*[[Roland Varga|Varga]] {{goal|90}}
+*[[Isnik Alimi|Alimi]] {{goal|90+5|pen.}}
+|goals2     =
+|stadium    = [[Stadionul Sepsi Arena]], [[Sfântu Gheorghe]]
+|attendance = 8,270<ref>{{UEFA match attendance|2038711|Sepsi OSK vs. CSKA Sofia|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Eldorjan Hamiti]] ([[Albanian Football Association|Albania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038711/ |title=Sepsi Sfantu Gheorghe-CSKA vs Sofia |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Sepsi OSK won 6–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 17:00 {{small|(19:00 [[UTC+04:00|UTC+4]])}}
+|team1      = [[FC Ararat-Armenia|Ararat-Armenia]] {{fbaicon|ARM}}
+|score      = 1–1
+|team2      = {{fbaicon|GRE}} [[Aris Thessaloniki F.C.|Aris]]
+|goals1     =
+*[[Wilfried Eza|Eza]] {{goal|11}}
+|goals2     =
+*[[Luis Palma|Palma]] {{goal|20}}
+|stadium    = [[Yerevan Football Academy Stadium]], [[Yerevan]]
+|attendance = 1,400<ref>{{UEFA match attendance|2038659|Ararat-Armenia vs. Aris|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Bulat Sariyev]] ([[Kazakhstan Football Federation|Kazakhstan]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038659/ |title=Ararat-Armenia vs Aris |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 20:15 {{small|(21:15 [[UTC+03:00|UTC+3]])}}
+|team1      = Aris {{fbaicon|GRE}}
+|score      = 1–0
+|team2      = {{fbaicon|ARM}} Ararat-Armenia
+|goals1     =
+*[[Fabiano Leismann|Fabiano]] {{goal|80}}
+|goals2     =
+|stadium    = [[Kleanthis Vikelidis Stadium]], [[Thessaloniki]]
+|attendance = 11,217<ref>{{UEFA match attendance|2038712|Aris vs. Ararat-Armenia|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Michael Fabbri (referee)|Michael Fabbri]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038712/ |title=Aris vs Ararat-Armenia |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Aris won 2–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 19:30 {{small|(20:30 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]] {{fbaicon|ISR}}
+|score      = 3–0
+|team2      = {{fbaicon|MDA}} [[FC Petrocub Hîncești|Petrocub Hîncești]]
+|goals1     =
+*[[Dan Biton (footballer)|Biton]] {{goal|13}}
+*[[Eran Zahavi|Zahavi]] {{goal|63}}
+*[[Dor Peretz|Do. Peretz]] {{goal|90+4}}
+|goals2     =
+|stadium    = [[Bloomfield Stadium]], [[Tel Aviv]]
+|attendance = 20,091<ref>{{UEFA match attendance|2038660|Maccabi Tel Aviv vs. Petrocub Hîncești|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Matthew De Gabriele]] ([[Malta Football Association|Malta]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038660/ |title=M. Tel-Aviv vs Petrocub |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Petrocub Hîncești {{fbaicon|MDA}}
+|score      = 0–2
+|team2      = {{fbaicon|ISR}} Maccabi Tel Aviv
+|goals1     =
+|goals2     =
+*[[Parfait Guiagon|Guiagon]] {{goal|90+1}}
+*[[Dor Peretz|Do. Peretz]] {{goal|90+3}}
+|stadium    = [[Zimbru Stadium]], [[Chișinău]]{{refn|group=note|name=Petrocub|Petrocub played their home match at the Zimbru Stadium in Chișinău, instead of their regular stadium, the [[Stadionul Municipal (Hîncești)|Stadionul Municipal]] in [[Hîncești]], which did not meet UEFA requirements.}}
+|attendance = 5,348<ref>{{UEFA match attendance|2038713|Petrocub Hîncești vs. Maccabi Tel Aviv|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Peter Kjæsgaard]] ([[Danish Football Association|Denmark]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038713/ |title=Petrocub vs M. Tel-Aviv |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Maccabi Tel Aviv won 5–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 20:00
+|team1      = [[FC Torpedo-BelAZ Zhodino|Torpedo-BelAZ Zhodino]] {{fbaicon|BLR}}
+|score      = 2–3
+|team2      = {{fbaicon|CYP}} [[AEK Larnaca FC|AEK Larnaca]]
+|goals1     =
+*[[Kirill Glushchenkov|Glushchenkov]] {{goal|70}}
+*[[Emmanuel Ovono|Ovono]] {{goal|73}}
+|goals2     =
+*[[Ádám Gyurcsó|Gyurcsó]] {{goal|6|pen.}}
+*[[Ismael Casas|Casas]] {{goal|16}}
+*[[Imad Faraj|Faraj]] {{goal|40}}
+|stadium    = [[Mezőkövesdi Városi Stadion|Városi-Stadion]], [[Mezőkövesd]], Hungary{{refn|group=note|name=Belarus}}
+|attendance = 0<ref>{{UEFA match attendance|2038661|Torpedo-BelAZ Zhodino vs. AEK Larnaca|date=27 July 2023|access-date=27 July 2023}}</ref>{{refn|group=note|name=Belarus}}
+|referee    = [[Tim Marshall (referee)|Tim Marshall]] ([[Irish Football Association|Northern Ireland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038661/ |title=Torpedo Zhodino vs AEK Larnaca |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|2|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = AEK Larnaca {{fbaicon|CYP}}
+|score      = 1–1
+|team2      = {{fbaicon|BLR}} Torpedo-BelAZ Zhodino
+|goals1     =
+*[[Pere Pons|Pons]] {{goal|90+6}}
+|goals2     =
+*[[Valery Gorbachik|Gorbachik]] {{goal|90+8}}
+|stadium    = [[AEK Arena – Georgios Karapatakis]], [[Larnaca]]
+|attendance = 3,925<ref>{{UEFA match attendance|2038714|AEK Larnaca vs. Torpedo-BelAZ Zhodino|date=2 August 2023|access-date=2 August 2023}}</ref>
+|referee    = [[Marian Alexandru Barbu]] ([[Romanian Football Federation|Romania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038714/ |title=AEK Larnaca vs Torpedo Zhodino |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+''AEK Larnaca won 4–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 19:00 {{small|(21:00 [[UTC+04:00|UTC+4]])}}
+|team1      = [[FC Torpedo Kutaisi|Torpedo Kutaisi]] {{fbaicon|GEO}}
+|score      = 1–4
+|team2      = {{fbaicon|KAZ}} [[FC Aktobe|Aktobe]]
+|goals1     =
+*[[Giorgi Arabidze|Arabidze]] {{goal|89}}
+|goals2     =
+*[[Alibek Kasym|Kasym]] {{goal|34|pen.}}
+*[[Miloš Raičković (footballer)|Raičković]] {{goal|43}}
+*[[Maksim Samorodov|Samorodov]] {{goal|73}}
+*[[Andrija Filipović|Filipović]] {{goal|90+3}}
+|stadium    = [[Ramaz Shengelia Stadium]], [[Kutaisi]]
+|attendance = 9,976<ref>{{UEFA match attendance|2038662|Torpedo Kutaisi vs. Aktobe|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Jonathan Lardot]] ([[Royal Belgian Football Association|Belgium]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038662/ |title=Torpedo Kutaisi vs Aktobe |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 18:00 {{small|(21:00 [[UTC+05:00|UTC+5]])}}
+|team1      = Aktobe {{fbaicon|KAZ}}
+|score      = 1–2
+|team2      = {{fbaicon|GEO}} Torpedo Kutaisi
+|goals1     =
+*[[Maksim Samorodov|Samorodov]] {{goal|31}}
+|goals2     =
+*[[Giorgi Arabidze|Arabidze]] {{goal|58}}
+*[[Irakli Bugridze|Bugridze]] {{goal|66}}
+|stadium    = [[Central Stadium (Aktobe)|Central Stadium]], [[Aktobe]]
+|attendance = 12,354<ref>{{UEFA match attendance|2038715|Aktobe vs. Torpedo Kutaisi|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Trustin Farrugia Cann]] ([[Malta Football Association|Malta]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038715/ |title=Aktobe vs Torpedo Kutaisi |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Aktobe won 5–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|26|df=y}}
+|time       = 18:45
+|team1      = [[FC Midtjylland|Midtjylland]] {{fbaicon|DEN}}
+|score      = 2–0
+|team2      = {{fbaicon|LUX}} [[FC Progrès Niederkorn|Progrès Niederkorn]]
+|goals1     =
+*[[Henrik Dalsgaard|Dalsgaard]] {{goal|38}}
+*[[Sory Kaba|Kaba]] {{goal|59}}
+|goals2     =
+|stadium    = [[MCH Arena]], [[Herning]]
+|attendance = 6,609<ref>{{UEFA match attendance|2038663|Midtjylland vs. Progrès Niederkorn|date=26 July 2023|access-date=26 July 2023}}</ref>
+|referee    = [[Volen Chinkov]] ([[Bulgarian Football Union|Bulgaria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038663/ |title=Midtjylland vs Progrès |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 19:30
+|team1      = Progrès Niederkorn {{fbaicon|LUX}}
+|score      = 2–1
+|aet        = yes
+|team2      = {{fbaicon|DEN}} Midtjylland
+|goals1     =
+*[[Mayron De Almeida|De Almeida]] {{goal|15||52}}
+|goals2     =
+*[[Edward Chilufya|Chilufya]] {{goal|112}}
+|stadium    = [[Stade Municipal de la Ville de Differdange|Stade Municipal]], [[Differdange]]{{refn|group=note|name=Progrès Niederkorn}}
+|attendance = 1,780<ref>{{UEFA match attendance|2038716|Progrès Niederkorn vs. Midtjylland|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Ferenc Karakó]] ([[Hungarian Football Federation|Hungary]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038716/ |title=Progrès vs Midtjylland |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Midtjylland won 3–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Derry City F.C.|Derry City]] {{fbaicon|IRL}}
+|score      = 2–1
+|team2      = {{fbaicon|FIN}} [[Kuopion Palloseura|KuPS]]
+|goals1     =
+*[[Will Patching|Patching]] {{goal|69}}
+*[[Cian Kavanagh|C. Kavanagh]] {{goal|79}}
+|goals2     =
+*[[Axel Vidjeskog|Vidjeskog]] {{goal|45|pen.}}
+|stadium    = [[Ryan McBride Brandywell Stadium]], [[Derry]]
+|attendance = 3,355<ref>{{UEFA match attendance|2038664|Derry City vs. KuPS|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Robertas Valikonis]] ([[Lithuanian Football Federation|Lithuania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038664/ |title=Derry vs KuPS |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = KuPS {{fbaicon|FIN}}
+|score      = 3–3
+|team2      = {{fbaicon|IRL}} Derry City
+|goals1     =
+*[[Jasse Tuominen|Tuominen]] {{goal|24}}
+*[[Saku Savolainen|Savolainen]] {{goal|44||58}}
+|goals2     =
+*[[Cian Kavanagh|C. Kavanagh]] {{goal|13}}
+*[[Sadou Diallo|Diallo]] {{goal|55}}
+*[[Michael Duffy (footballer)|Duffy]] {{goal|69}}
+|stadium    = [[Kuopio Football Stadium]], [[Kuopio]]
+|attendance = 2,524<ref>{{UEFA match attendance|2038717|KuPS vs. Derry City|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Dario Bel]] ([[Croatian Football Federation|Croatia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038717/ |title=KuPS vs Derry |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Derry City won 5–4 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 20:00
+|team1      = [[KAA Gent|Gent]] {{fbaicon|BEL}}
+|score      = 5–1
+|team2      = {{fbaicon|SVK}} [[MŠK Žilina|Žilina]]
+|goals1     =
+*[[Gift Orban|Orban]] {{goal|23}}
+*[[Julien De Sart|De Sart]] {{goal|55}}
+*[[Hugo Cuypers|Cuypers]] {{goal|67||85}}
+*[[Tsuyoshi Watanabe|Watanabe]] {{goal|76}}
+|goals2     =
+*[[Adrián Kaprálik|Kaprálik]] {{goal|79}}
+|stadium    = [[Ghelamco Arena]], [[Ghent]]
+|attendance = 8,904<ref>{{UEFA match attendance|2038665|Gent vs. Žilina|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Visar Kastrati]] ([[Football Federation of Kosovo|Kosovo]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038665/ |title=Gent vs Žilina |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 20:00
+|team1      = Žilina {{fbaicon|SVK}}
+|score      = 2–5
+|team2      = {{fbaicon|BEL}} Gent
+|goals1     =
+*[[Adrián Kaprálik|Kaprálik]] {{goal|66}}
+*[[Kristián Bari|Bari]] {{goal|77}}
+|goals2     =
+*[[Andrew Hjulsager|Hjulsager]] {{goal|30}}
+*[[Hugo Cuypers|Cuypers]] {{goal|62||89}}
+*[[Tarik Tissoudali|Tissoudali]] {{goal|70}}
+*[[Pieter Gerkens|Gerkens]] {{goal|72}}
+|stadium    = [[Štadión pod Dubňom]], [[Žilina]]
+|attendance = 6,224<ref>{{UEFA match attendance|2038718|Žilina vs. Gent|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Dumitri Muntean]] ([[Moldovan Football Federation|Moldova]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038718/ |title=Žilina vs Gent |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Gent won 10–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 19:00
+|team1      = [[Kecskeméti TE|Kecskemét]] {{fbaicon|HUN}}
+|score      = 2–1
+|team2      = {{fbaicon|LVA}} [[Riga FC|Riga]]
+|goals1     =
+*[[Soma Szuhodovszki|Szuhodovszki]] {{goal|52|pen.}}
+*[[Gergő Pálinkás|Pálinkás]] {{goal|85}}
+|goals2     =
+*[[Anthony Contreras|Contreras]] {{goal|86}}
+|stadium    = [[Széktói Stadion]], [[Kecskemét]]
+|attendance = 3,991<ref>{{UEFA match attendance|2038666|Kecskemét vs. Riga|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Irakli Kvirikashvili]] ([[Georgian Football Federation|Georgia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038666/ |title=Kecskemét vs Riga |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Riga {{fbaicon|LVA}}
+|score      = 3–1
+|aet        = yes
+|team2      = {{fbaicon|HUN}} Kecskemét
+|goals1     =
+*[[Ngonda Muzinga|Muzinga]] {{goal|62}}
+*[[Gauthier Mankenda|Mankenda]] {{goal|90+5}}
+*[[Mouhamed El Bachir Ngom|Ngom]] {{goal|120+2}}
+|goals2     =
+*[[Levente Vágó|Vágó]] {{goal|8}}
+|stadium    = [[Skonto Stadium]], [[Riga]]
+|attendance = 5,533<ref>{{UEFA match attendance|2038719|Riga vs. Kecskemét|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Iwan Arwel Griffith]] ([[Football Association of Wales|Wales]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038719/ |title=Riga vs Kecskemét |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Riga won 4–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Linfield F.C.|Linfield]] {{fbaicon|NIR}}
+|score      = 2–5
+|team2      = {{fbaicon|POL}} [[Pogoń Szczecin]]
+|goals1     =
+*[[Daniel Finlayson|Finlayson]] {{goal|56}}
+*[[Ben Hall (footballer, born 1997)|Hall]] {{goal|80}}
+|goals2     =
+*[[Kamil Grosicki|Grosicki]] {{goal|14|pen.}}
+*[[João Gamboa|Gamboa]] {{goal|40}}
+*[[Mariusz Malec|Malec]] {{goal|63}}
+*[[Efthymis Koulouris|Koulouris]] {{goal|66}}
+*[[Mariusz Fornalczyk|Fornalczyk]] {{goal|90+5}}
+|stadium    = [[Windsor Park]], [[Belfast]]
+|attendance = 4,570<ref>{{UEFA match attendance|2038667|Linfield vs. Pogoń Szczecin|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[David Šmajc]] ([[Football Association of Slovenia|Slovenia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038667/ |title=Linfield vs Pogoń |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 18:00
+|team1      = Pogoń Szczecin {{fbaicon|POL}}
+|score      = 3–2
+|team2      = {{fbaicon|NIR}} Linfield
+|goals1     =
+*[[Efthymis Koulouris|Koulouris]] {{goal|49}}
+*[[Linus Wahlqvist|Wahlqvist]] {{goal|58}}
+*[[Vahan Bichakhchyan|Bichakhchyan]] {{goal|75}}
+|goals2     =
+*[[Jamie Mulgrew|Mulgrew]] {{goal|16}}
+*[[Kyle McClean|McClean]] {{goal|51}}
+|stadium    = [[Stadion Miejski im. Floriana Krygiera]], [[Szczecin]]
+|attendance = 16,839<ref>{{UEFA match attendance|2038720|Pogoń Szczecin vs. Linfield|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Abdulkadir Bitigen]] ([[Turkish Football Federation|Turkey]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038720/ |title=Pogoń vs Linfield |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''Pogoń Szczecin won 8–4 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 19:30 {{small|(20:30 [[UTC+03:00|UTC+3]])}}
+|team1      = [[PAOK FC|PAOK]] {{fbaicon|GRE}}
+|score      = 0–0
+|team2      = {{fbaicon|ISR}} [[Beitar Jerusalem F.C.|Beitar Jerusalem]]
+|goals1     =
+|goals2     =
+|stadium    = [[Toumba Stadium]], [[Thessaloniki]]
+|attendance = 16,851<ref>{{UEFA match attendance|2038668|PAOK vs. Beitar Jerusalem|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Mykola Balakin]] ([[Ukrainian Association of Football|Ukraine]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038668/ |title=PAOK vs Beitar Jerusalem |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 19:30 {{small|(20:30 [[UTC+03:00|UTC+3]])}}
+|team1      = Beitar Jerusalem {{fbaicon|ISR}}
+|score      = 1–4
+|team2      = {{fbaicon|GRE}} PAOK
+|goals1     =
+*[[Fred Friday|Friday]] {{goal|45+7}}
+|goals2     =
+*[[Edi Gotlieb|Gotlieb]] {{goal|12|o.g.}}
+*[[Brandon Thomas (footballer)|Brandon]] {{goal|45+1}}
+*[[Trazié Thomas|Thomas]] {{goal|90+2|o.g.}}
+*[[Giannis Konstantelias|Konstantelias]] {{goal|90+6}}
+|stadium    = [[Teddy Stadium]], [[Jerusalem]]
+|attendance = 26,557<ref>{{UEFA match attendance|2038721|Beitar Jerusalem vs. PAOK|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Benoît Millot]] ([[French Football Federation|France]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038721/ |title=Beitar Jerusalem vs PAOK |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+''PAOK won 4–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|26|df=y}}
+|time       = 20:00
+|team1      = [[FC Neman Grodno|Neman Grodno]] {{fbaicon|BLR}}
+|score      = 2–0
+|team2      = {{fbaicon|MLT}} [[Balzan F.C.|Balzan]]
+|goals1     =
+*[[Pavel Savitsky|Savitsky]] {{goal|54}}
+*[[Sergey Karpovich|Karpovich]] {{goal|85}}
+|goals2     =
+|stadium    = [[Ménfői úti Stadion]], [[Győr]], Hungary{{refn|group=note|name=Belarus}}
+|attendance = 0<ref>{{UEFA match attendance|2038669|Neman Grodno vs. Balzan|date=26 July 2023|access-date=26 July 2023}}</ref>{{refn|group=note|name=Belarus}}
+|referee    = [[Ívar Orri Kristjánsson]] ([[Football Association of Iceland|Iceland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038669/ |title=Neman vs Balzan |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|1|df=y}}
+|time       = 20:30
+|team1      = Balzan {{fbaicon|MLT}}
+|score      = 0–0
+|team2      = {{fbaicon|BLR}} Neman Grodno
+|goals1     =
+|goals2     =
+|stadium    = [[Centenary Stadium]], [[Ta' Qali]]
+|attendance = 568<ref>{{UEFA match attendance|2038722|Balzan vs. Neman Grodno|date=1 August 2023|access-date=1 August 2023}}</ref>
+|referee    = [[Ioannis Papadopoulos (referee)|Ioannis Papadopoulos]] ([[Hellenic Football Federation|Greece]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038722/ |title=Balzan vs Neman |website=UEFA.com |publisher=Union of European Football Associations |access-date=1 August 2023}}</ref>
+}}
+''Neman Grodno won 2–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|26|df=y}}
+|time       = 20:00 {{small|(21:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Fenerbahçe S.K. (football)|Fenerbahçe]] {{fbaicon|TUR}}
+|score      = 5–0
+|team2      = {{fbaicon|MDA}} [[FC Zimbru Chișinău|Zimbru Chișinău]]
+|goals1     =
+*[[Ferdi Kadıoğlu|Kadıoğlu]] {{goal|11}}
+*[[Ryan Kent|Kent]] {{goal|14}}
+*[[Edin Džeko|Džeko]] {{goal|61}}
+*[[Sebastian Szymański|Szymański]] {{goal|63}}
+*[[Joshua King (footballer, born 1992)|King]] {{goal|88}}
+|goals2     =
+|stadium    = [[Şükrü Saracoğlu Stadium]], [[Istanbul]]
+|attendance = 26,526<ref>{{UEFA match attendance|2038670|Fenerbahçe vs. Zimbru Chișinău|date=26 July 2023|access-date=26 July 2023}}</ref>
+|referee    = [[Nenad Minaković]] ([[Football Association of Serbia|Serbia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038670/ |title=Fenerbahçe vs Zimbru |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|1|df=y}}
+|time       = 19:30 {{small|(20:30 [[UTC+03:00|UTC+3]])}}
+|team1      = Zimbru Chișinău {{fbaicon|MDA}}
+|score      = 0–4
+|team2      = {{fbaicon|TUR}} Fenerbahçe
+|goals1     =
+|goals2     =
+*[[Dušan Tadić|Tadić]] {{goal|48}}
+*[[Michy Batshuayi|Batshuayi]] {{goal|57||59}}
+*[[İsmail Yüksek|Yüksek]] {{goal|77}}
+|stadium    = [[Zimbru Stadium]], [[Chișinău]]
+|attendance = 7,569<ref>{{UEFA match attendance|2038723|Zimbru Chișinău vs. Fenerbahçe|date=1 August 2023|access-date=1 August 2023}}</ref>
+|referee    = [[Rob Harvey (referee)|Rob Harvey]] ([[Football Association of Ireland|Republic of Ireland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038723/ |title=Zimbru vs Fenerbahçe |website=UEFA.com |publisher=Union of European Football Associations |access-date=1 August 2023}}</ref>
+}}
+''Fenerbahçe won 9–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+04:00|UTC+4]])}}
+|team1      = [[Gabala SC|Gabala]] {{fbaicon|AZE}}
+|score      = 2–3
+|team2      = {{fbaicon|CYP}} [[AC Omonia|Omonia]]
+|goals1     =
+*[[Ayyoub Allach|Allach]] {{goal|4||62}}
+|goals2     =
+*[[Roman Bezus|Bezus]] {{goal|45+1||50||82|pen.}}
+|stadium    = [[Gabala City Stadium]], [[Qabala|Gabala]]
+|attendance = 1,957<ref>{{UEFA match attendance|2038671|Gabala vs. Omonia|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[Andrei Chivulete]] ([[Romanian Football Federation|Romania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038671/ |title=Gabala vs Omonoia |website=UEFA.com |publisher=Union of European Football Associations |access-date=20 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Omonia {{fbaicon|CYP}}
+|score      = 4–1
+|team2      = {{fbaicon|AZE}} Gabala
+|goals1     =
+*[[Roman Bezus|Bezus]] {{goal|5||30|pen.}}
+*[[Ádám Lang|Lang]] {{goal|38}}
+*[[Senou Coulibaly|Coulibaly]] {{goal|59}}
+|goals2     =
+*[[Ahmed Isaiah|Isaiah]] {{goal|56}}
+|stadium    = [[GSP Stadium]], [[Nicosia]]
+|attendance = 15,048<ref>{{UEFA match attendance|2038724|Omonia vs. Gabala|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Adam Ladebäck]] ([[Swedish Football Association|Sweden]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038724/ |title=Omonoia vs Gabala |website=UEFA.com |publisher=Union of European Football Associations |access-date=22 July 2023}}</ref>
+}}
+''Omonia won 7–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2023|7|27|df=y}}
+|time       = 21:00
+|team1      = [[KF Shkupi|Shkupi]] {{fbaicon|MKD}}
+|score      = 0–2
+|team2      = {{fbaicon|BUL}} [[PFC Levski Sofia|Levski Sofia]]
+|goals1     =
+|goals2     =
+*[[Welton Felipe (footballer, born 1997)|Welton Felipe]] {{goal|31}}
+*[[Ronaldo (footballer, born December 2000)|Ronaldo]] {{goal|90+4}}
+|stadium    = [[Toše Proeski Arena]], [[Skopje]]{{refn|group=note|name=Shkupi}}
+|attendance = 6,000<ref>{{UEFA match attendance|2038672|Shkupi vs. Levski Sofia|date=27 July 2023|access-date=27 July 2023}}</ref>
+|referee    = [[David Fuxman]] ([[Israel Football Association|Israel]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038672/ |title=Shkupi vs Levski |website=UEFA.com |publisher=Union of European Football Associations |access-date=21 July 2023}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2023|8|3|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Levski Sofia {{fbaicon|BUL}}
+|score      = 1–0
+|team2      = {{fbaicon|MKD}} Shkupi
+|goals1     =
+*[[Marin Petkov (footballer)|Petkov]] {{goal|90+11}}
+|goals2     =
+|stadium    = [[Stadion Georgi Asparuhov]], [[Sofia]]
+|attendance = 16,424<ref>{{UEFA match attendance|2038725|Levski Sofia vs. Shkupi|date=3 August 2023|access-date=3 August 2023}}</ref>
+|referee    = [[Lionel Tschudi]] ([[Swiss Football Association|Switzerland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2038725/ |title=Levski vs Shkupi |website=UEFA.com |publisher=Union of European Football Associations |access-date=21 July 2023}}</ref>
+}}
+''Levski Sofia won 3–0 on aggregate.''
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{reflist}}
+
+==External links==
+*{{Official website|https://www.uefa.com/uefaconferenceleague/}}
+
+{{UEFA Conference League phases}}
+{{2023–24 in European football (UEFA)}}
+
+{{DEFAULTSORT:2023-24 Uefa Europa Conference League qualifying}}
+[[Category:2023–24 UEFA Europa Conference League|*1.1]]
+[[Category:UEFA Conference League qualifying rounds|Matches 2023-24 1]]

@@ -1,0 +1,1030 @@
+{{Short description|none}}
+{{use dmy dates|date=December 2023}}
+
+The '''2023–24 UEFA Europa Conference League knockout phase''' began on 15 February with the knockout round play-offs and ended on 29 May 2024 with the [[2024 UEFA Europa Conference League final|final]] at the [[Agia Sophia Stadium]] in [[Athens]], Greece, to decide the champions of the [[2023–24 UEFA Europa Conference League]].<ref name="schedule"/> A total of 24 teams competed in the knockout phase.<ref name="regulations">{{cite web |url=https://documents.uefa.com/r/Regulations-of-the-UEFA-Europa-Conference-League-2023/24-Online |title=Regulations of the UEFA Europa Conference League, 2023/24 Season |website=[[UEFA]] |publisher=Union of European Football Associations |date=1 May 2022 |access-date=10 May 2022}}</ref>
+
+Times are [[Central European Time|CET]]/[[Central European Summer Time|CEST]],{{refn|group=note|[[Central European Time|CET]] ([[UTC+01:00|UTC+1]]) for dates up to 25 March 2023 (round of 16), and [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]]) for dates thereafter (quarter-finals, semi-finals and final).}} as listed by UEFA (local times, if different, are in parentheses).
+
+==Qualified teams==
+The knockout phase involved 24 teams: the 16 teams which qualified as winners and runners-up of each of the eight groups in the [[2023–24 UEFA Europa Conference League group stage|group stage]], and the eight third-placed teams from the [[2023–24 UEFA Europa League group stage|Europa League group stage]].
+
+===Europa Conference League group stage winners and runners-up===
+<section begin=Qualified teams (Conference) />
+{| class="wikitable" style="white-space:nowrap"
+|-
+!Group
+!width=210|Winners<br />(advance to round of 16<br />and seeded in draw)
+!width=210|Runners-up<br />(advance to {{Abbr|KO|knockout round}} play-offs<br />and seeded in draw)
+|-
+![[2023–24 UEFA Europa Conference League group stage#Group A|A]]
+|bgcolor=#BBF3BB|{{fbaicon|FRA}} [[Lille OSC|Lille]]
+|bgcolor=#BBF3FF|{{fbaicon|SVK}} [[ŠK Slovan Bratislava|Slovan Bratislava]]
+|-
+![[2023–24 UEFA Europa Conference League group stage#Group B|B]]
+|bgcolor=#BBF3BB|{{fbaicon|ISR}} [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]]
+|bgcolor=#BBF3FF|{{fbaicon|BEL}} [[KAA Gent|Gent]]
+|-
+![[2023–24 UEFA Europa Conference League group stage#Group C|C]]
+|bgcolor=#BBF3BB|{{fbaicon|CZE}} [[FC Viktoria Plzeň|Viktoria Plzeň]]
+|bgcolor=#BBF3FF|{{fbaicon|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]]
+|-
+![[2023–24 UEFA Europa Conference League group stage#Group D|D]]
+|bgcolor=#BBF3BB|{{fbaicon|BEL}} [[Club Brugge KV|Club Brugge]]
+|bgcolor=#BBF3FF|{{fbaicon|NOR}} [[FK Bodø/Glimt|Bodø/Glimt]]
+|-
+![[2023–24 UEFA Europa Conference League group stage#Group E|E]]
+|bgcolor=#BBF3BB|{{fbaicon|ENG}} [[Aston Villa F.C.|Aston Villa]]
+|bgcolor=#BBF3FF|{{fbaicon|POL}} [[Legia Warsaw]]
+|-
+![[2023–24 UEFA Europa Conference League group stage#Group F|F]]
+|bgcolor=#BBF3BB|{{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+|bgcolor=#BBF3FF|{{fbaicon|HUN}} [[Ferencvárosi TC|Ferencváros]]
+|-
+![[2023–24 UEFA Europa Conference League group stage#Group G|G]]
+|bgcolor=#BBF3BB|{{fbaicon|GRE}} [[PAOK FC|PAOK]]
+|bgcolor=#BBF3FF|{{fbaicon|GER}} [[Eintracht Frankfurt]]
+|-
+![[2023–24 UEFA Europa Conference League group stage#Group H|H]]
+|bgcolor=#BBF3BB| {{fbaicon|TUR}} [[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|bgcolor=#BBF3FF| {{fbaicon|BUL}} [[PFC Ludogorets Razgrad|Ludogorets Razgrad]]
+|}<section end=Qualified teams (Conference) />
+
+===Europa League group stage third-placed teams===
+<section begin=Qualified teams (Europa) />
+{| class="wikitable"
+|-
+!Group
+!width=210|Third-placed teams<br />(advance to {{Abbr|KO|knockout round}} play-offs<br />and unseeded in draw)
+|-
+![[2023–24 UEFA Europa League group stage#Group A|A]]
+|bgcolor=#BBF3FF|{{fbaicon|GRE}} [[Olympiacos F.C.|Olympiacos]]
+|-
+![[2023–24 UEFA Europa League group stage#Group B|B]]
+|bgcolor=#BBF3FF|{{fbaicon|NED}} [[AFC Ajax|Ajax]]
+|-
+![[2023–24 UEFA Europa League group stage#Group C|C]]
+|bgcolor=#BBF3FF|{{fbaicon|ESP}} [[Real Betis]]
+|-
+![[2023–24 UEFA Europa League group stage#Group D|D]]
+|bgcolor=#BBF3FF|{{fbaicon|AUT}} [[SK Sturm Graz|Sturm Graz]]
+|-
+![[2023–24 UEFA Europa League group stage#Group E|E]]
+|bgcolor=#BBF3FF|{{fbaicon|BEL}} [[Royale Union Saint-Gilloise|Union Saint-Gilloise]]
+|-
+![[2023–24 UEFA Europa League group stage#Group F|F]]
+|bgcolor=#BBF3FF|{{fbaicon|ISR}} [[Maccabi Haifa F.C.|Maccabi Haifa]]
+|-
+![[2023–24 UEFA Europa League group stage#Group G|G]]
+|bgcolor=#BBF3FF|{{fbaicon|SUI}} [[Servette FC|Servette]]
+|-
+![[2023–24 UEFA Europa League group stage#Group H|H]]
+|bgcolor=#BBF3FF|{{fbaicon|NOR}} [[Molde FK|Molde]]
+|}<section end=Qualified teams (Europa) />
+
+==Format==
+Each tie in the [[Single-elimination tournament|knockout phase]], apart from the final, was played over [[Two-legged tie|two legs]], with each team playing one leg at home. The team that scored more goals on aggregate over the two legs advanced to the next round. If the aggregate score was level, then 30 minutes of [[Overtime (sports)#Association football|extra time]] were played (the [[away goals rule]] was not applied). If the score was still level at the end of extra time, the winners were decided by a [[Penalty shoot-out (association football)|penalty shoot-out]]. In the final, which was played as a single match, if the score was level at the end of normal time, extra time was played, followed by a penalty shoot-out if the score was still level.<ref name="regulations"/>
+<section begin=Format />
+The mechanism of the draws for each round was as follows:
+*In the draw for the knockout round play-offs, the eight group runners-up were seeded, and the eight Europa League group third-placed teams were unseeded. The seeded teams were drawn against the unseeded teams, with the seeded teams hosting the second leg. Teams from the same association could not be drawn against each other.
+*In the draw for the round of 16, the eight group winners were seeded, and the eight winners of the knockout round play-offs were unseeded. Again, the seeded teams were drawn against the unseeded teams, with the seeded teams hosting the second leg. Teams from the same association could not be drawn against each other.
+*In the draws for the quarter-finals onwards, there were no seedings, and teams from the same association could be drawn against each other. As the draws for the quarter-finals and semi-finals were held together before the quarter-finals were played, the identity of the quarter-final winners was not known at the time of the semi-final draw. A draw was also held to determine which semi-final winner would be designated as the "home" team for the final (for administrative purposes as it was played at a neutral venue).<section end=Format />
+
+==Schedule==
+The schedule was as follows (all draws were held at the UEFA headquarters in [[Nyon]], Switzerland).<ref name="schedule">{{cite web |url=https://www.uefa.com/uefaconferenceleague/news/027a-1641db958909-46702780984f-1000/ |title=2023/24 UEFA Europa Conference League: Matches, final, key dates |publisher=[[UEFA]] |date=20 December 2022 |access-date=1 January 2023}}</ref>
+
+{| class="wikitable" style="text-align:center"
+|-
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|Knockout round play-offs
+|18 December 2023, 14:00
+|15 February 2024
+|22 February 2024
+|-
+|Round of 16
+|23 February 2024, 13:00
+|7 March 2024
+|14 March 2024
+|-
+|Quarter-finals
+|rowspan="3"|15 March 2024, 14:00
+|11 April 2024
+|18 April 2024
+|-
+|Semi-finals
+|2 May 2024
+|9 May 2024
+|-
+|Final
+|colspan="2"|29 May 2024 at [[Agia Sophia Stadium]], [[Athens]]
+|}
+
+==Bracket==
+<section begin=Bracket />{{24TeamBracket-Info
+<!--Bracket settings-->
+|paramstyle=numbered
+|above=y
+|legs=2
+|RD5-legs=1
+|agg-width=40
+|score-width=20
+|aggregate=y
+|nowrap=y
+<!--Headings-->
+|RD1=[[#Knockout round play-offs|Knockout round play-offs]]
+|RD2=[[#Round of 16|Round of 16]]
+|RD3=[[#Quarter-finals|Quarter-finals]]
+|RD4=[[#Semi-finals|Semi-finals]]
+|RD5=[[#Final|Final]]
+<!--Knockout round play-offs-->
+||{{fbaicon|NED}} '''[[AFC Ajax|Ajax]]''' {{aet}}|2|2|'''4'''|{{fbaicon|NOR}} [[FK Bodø/Glimt|Bodø/Glimt]]|2|1|'''3'''
+||{{fbaicon|AUT}} '''[[SK Sturm Graz|Sturm Graz]]'''|4|1|'''5'''|{{fbaicon|SVK}} [[ŠK Slovan Bratislava|Slovan Bratislava]]|1|0|'''1'''
+||{{fbaicon|GRE}} '''[[Olympiacos F.C.|Olympiacos]]'''|1|1|'''2'''|{{fbaicon|HUN}} [[Ferencvárosi TC|Ferencváros]]|0|0|'''0'''
+||{{fbaicon|BEL}} '''[[Royale Union Saint-Gilloise|Union Saint-Gilloise]]'''|2|2|'''4'''|{{fbaicon|GER}} [[Eintracht Frankfurt]]|2|1|'''3'''
+||{{fbaicon|SUI}} '''[[Servette FC|Servette]]'''|0|1|'''1'''|{{fbaicon|BUL}} [[PFC Ludogorets Razgrad|Ludogorets Razgrad]]|0|0|'''0'''
+||{{fbaicon|ISR}} '''[[Maccabi Haifa F.C.|Maccabi Haifa]]'''|1|1|'''2'''|{{fbaicon|BEL}} [[KAA Gent|Gent]]|0|1|'''1'''
+||{{fbaicon|NOR}} '''[[Molde FK|Molde]]'''|3|3|'''6'''|{{fbaicon|POL}} [[Legia Warsaw]]|2|0|'''2'''
+||{{fbaicon|ESP}} [[Real Betis]]|0|1|'''1'''|{{fbaicon|CRO}} '''[[GNK Dinamo Zagreb|Dinamo Zagreb]]'''|1|1|'''2'''
+<!--Round of 16-->
+||{{fbaicon|NED}} [[AFC Ajax|Ajax]]|0|0|'''0'''|{{fbaicon|ENG}} '''[[Aston Villa F.C.|Aston Villa]]'''|0|4|'''4'''
+||{{fbaicon|AUT}} [[SK Sturm Graz|Sturm Graz]]|0|1|'''1'''|{{fbaicon|FRA}} '''[[Lille OSC|Lille]]'''|3|1|'''4'''
+||{{fbaicon|GRE}} '''[[Olympiacos F.C.|Olympiacos]]''' {{aet}}|1|6|'''7'''|{{fbaicon|ISR}} [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]]|4|1|'''5'''
+||{{fbaicon|BEL}} [[Royale Union Saint-Gilloise|Union Saint-Gilloise]]|0|1|'''1'''|{{fbaicon|TUR}} '''[[Fenerbahçe S.K. (football)|Fenerbahçe]]'''|3|0|'''3'''
+||{{fbaicon|SUI}} [[Servette FC|Servette]]|0|0|'''0 (1)'''|{{fbaicon|CZE}} '''[[FC Viktoria Plzeň|Viktoria Plzeň]]''' {{pso}}|0|0|'''0 (3)'''
+||{{fbaicon|ISR}} [[Maccabi Haifa F.C.|Maccabi Haifa]]|3|1|'''4'''|{{fbaicon|ITA}} '''[[ACF Fiorentina|Fiorentina]]'''|4|1|'''5'''
+||{{fbaicon|NOR}} [[Molde FK|Molde]]|2|0|'''2'''|{{fbaicon|BEL}} '''[[Club Brugge KV|Club Brugge]]'''|1|3|'''4'''
+||{{fbaicon|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]]|2|1|'''3'''|{{fbaicon|GRE}} '''[[PAOK FC|PAOK]]'''|0|5|'''5'''
+<!--Quarter-finals-->
+||{{fbaicon|ENG}} '''[[Aston Villa F.C.|Aston Villa]]''' {{pso}}|2|1|'''3 (4)'''|{{fbaicon|FRA}} [[Lille OSC|Lille]]|1|2|'''3 (3)'''
+||{{fbaicon|GRE}} '''[[Olympiacos F.C.|Olympiacos]]''' {{pso}}|3|0|'''3 (3)'''|{{fbaicon|TUR}} [[Fenerbahçe S.K. (football)|Fenerbahçe]]|2|1|'''3 (2)'''
+||{{fbaicon|CZE}} [[FC Viktoria Plzeň|Viktoria Plzeň]]|0|0|'''0'''|{{fbaicon|ITA}} '''[[ACF Fiorentina|Fiorentina]]''' {{aet}}|0|2|'''2'''
+||{{fbaicon|BEL}} '''[[Club Brugge KV|Club Brugge]]'''|1|2|'''3'''|{{fbaicon|GRE}} [[PAOK FC|PAOK]]|0|0|'''0'''
+<!--Semi-finals-->
+||{{fbaicon|ENG}} [[Aston Villa F.C.|Aston Villa]]|2|0|'''2'''|{{fbaicon|GRE}} '''[[Olympiacos F.C.|Olympiacos]]'''|4|2|'''6'''
+||{{fbaicon|ITA}} '''[[ACF Fiorentina|Fiorentina]]'''|3|1|'''4'''|{{fbaicon|BEL}} [[Club Brugge KV|Club Brugge]]|2|1|'''3'''
+<!--Final-->
+|29 May – [[Agia Sophia Stadium|Athens]]|{{fbaicon|GRE}} '''[[Olympiacos F.C.|Olympiacos]]''' {{aet}}|'''1'''|{{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]|'''0'''
+}}<section end=Bracket />
+
+==Knockout round play-offs==
+<section begin=KRP />
+The draw for the knockout round play-offs was held on 18 December 2023, 14:00 [[Central European Time|CET]].<ref name="KRP_draw">{{Cite web |last=UEFA.com |date=2023-12-18 |title=UEFA Europa Conference League knockout round play-off draw: Olympiacos vs Ferencváros, Ajax vs Bodø/Glimt {{!}} UEFA Europa Conference League |url=https://www.uefa.com/uefaconferenceleague/news/0288-19b946b9dc92-7be4eea1ae97-1000--uefa-europa-conference-league-knockout-round-play-off-draw/ |access-date=2024-04-01 |website=[[UEFA]] |language=en}}</ref><section end=KRP />
+
+===Summary===
+<section begin=KRP />
+The first legs were played on 15 February, and the second legs were played on 21 and 22 February 2024.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[SK Sturm Graz|Sturm Graz]]|AUT|5–1|[[ŠK Slovan Bratislava|Slovan Bratislava]]|SVK|4–1|1–0
+|[[Servette FC|Servette]]|SUI|1–0|[[PFC Ludogorets Razgrad|Ludogorets Razgrad]]|BUL|0–0|1–0
+|[[Royale Union Saint-Gilloise|Union Saint-Gilloise]]|BEL|4–3|[[Eintracht Frankfurt]]|GER|2–2|2–1
+|[[Real Betis]]|ESP|1–2|[[GNK Dinamo Zagreb|Dinamo Zagreb]]|CRO|0–1|1–1
+|[[Olympiacos F.C.|Olympiacos]]|GRE|2–0|[[Ferencvárosi TC|Ferencváros]]|HUN|1–0|1–0
+|[[AFC Ajax|Ajax]]|NED|4–3|[[FK Bodø/Glimt|Bodø/Glimt]]|NOR|2–2|2–1 (aet)
+|[[Molde FK|Molde]]|NOR|6–2|[[Legia Warsaw]]|POL|3–2|3–0
+|[[Maccabi Haifa F.C.|Maccabi Haifa]]|ISR|2–1|[[KAA Gent|Gent]]|BEL|1–0|1–1
+}}<section end=KRP />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2024|2|15|df=y}}
+|time       = 18:45
+|team1      = [[SK Sturm Graz|Sturm Graz]] {{fbaicon|AUT}}
+|score      = 4–1
+|team2      = {{fbaicon|SVK}} [[ŠK Slovan Bratislava|Slovan Bratislava]]
+|goals1     =
+*[[Mika Biereth|Biereth]] {{goal|4}}
+*[[Jon Gorenc Stanković|Stanković]] {{goal|27}}
+*[[Otar Kiteishvili|Kiteishvili]] {{goal|64|pen.}}
+*[[Amady Camara|Camara]] {{goal|90+1}}
+|goals2     =
+*[[Gerson Rodrigues (footballer, born 1995)|Rodrigues]] {{goal|8}}
+|stadium    = [[Liebenauer Stadium]], [[Graz]]
+|attendance = 12,817<ref>{{UEFA match attendance|2039946|Sturm Graz vs. Slovan Bratislava|date=15 February 2024|access-date=15 February 2024}}</ref>
+|referee    = [[Mohammed Al-Hakim]] ([[Swedish Football Association|Sweden]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2039946/
+}}
+{{Football box
+|date       = {{Start date|2024|2|22|df=y}}
+|time       = 21:00
+|team1      = Slovan Bratislava {{fbaicon|SVK}}
+|score      = 0–1
+|team2      = {{fbaicon|AUT}} Sturm Graz
+|goals1     =
+|goals2     =
+*[[Mika Biereth|Biereth]] {{goal|52}}
+|stadium    = [[Tehelné pole]], [[Bratislava]]
+|attendance = 19,870<ref>{{UEFA match attendance|2039954|Slovan Bratislava vs. Sturm Graz|date=22 February 2024|access-date=22 February 2024}}</ref>
+|referee    = [[Orel Grinfeld]] ([[Israel Football Association|Israel]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2039954/
+}}
+''Sturm Graz won 5–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|2|15|df=y}}
+|time       = 21:00
+|team1      = [[Servette FC|Servette]] {{fbaicon|SUI}}
+|score      = 0–0
+|team2      = {{fbaicon|BUL}} [[PFC Ludogorets Razgrad|Ludogorets Razgrad]]
+|goals1     =
+|goals2     =
+|stadium    = [[Stade de Genève]], [[Geneva]]
+|attendance = 13,847<ref>{{UEFA match attendance|2039947|Servette vs. Ludogorets Razgrad|date=15 February 2024|access-date=15 February 2024}}</ref>
+|referee    = [[Filip Glova]] ([[Slovak Football Association|Slovakia]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2039947/
+}}
+{{Football box
+|date       = {{Start date|2024|2|22|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+02:00|UTC+2]])}}
+|team1      = Ludogorets Razgrad {{fbaicon|BUL}}
+|score      = 0–1
+|team2      = {{fbaicon|SUI}} Servette
+|goals1     =
+|goals2     =
+*[[Timothé Cognat|Cognat]] {{goal|6}}
+|stadium    = [[Huvepharma Arena]], [[Razgrad]]
+|attendance = 6,487<ref>{{UEFA match attendance|2039955|Ludogorets Razgrad vs. Servette|date=22 February 2024|access-date=22 February 2024}}</ref>
+|referee    = [[Aliyar Aghayev]] ([[Association of Football Federations of Azerbaijan|Azerbaijan]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2039955/
+}}
+''Servette won 1–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|2|15|df=y}}
+|time       = 18:45
+|team1      = [[Royale Union Saint-Gilloise|Union Saint-Gilloise]] {{fbaicon|BEL}}
+|score      = 2–2
+|team2      = {{fbaicon|GER}} [[Eintracht Frankfurt]]
+|goals1     =
+*[[Mathias Rasmussen|Rasmussen]] {{goal|31}}
+*[[Gustaf Nilsson (footballer, born 1997)|Nilsson]] {{goal|68}}
+|goals2     =
+*[[Farès Chaïbi|Chaïbi]] {{goal|3}}
+*[[Saša Kalajdžić|Kalajdžić]] {{goal|10}}
+|stadium    = [[Constant Vanden Stock Stadium]], [[Brussels]]{{refn|group=note|name=Union Saint-Gilloise|Union Saint-Gilloise played their home matches at the Constant Vanden Stock Stadium, in Brussels, instead of their regular stadium, [[Joseph Marien Stadium]], in Brussels, which did not meet UEFA requirements.}}
+|attendance = 9,015<ref>{{UEFA match attendance|2039948|Union Saint-Gilloise vs. Eintracht Frankfurt|date=15 February 2024|access-date=15 February 2024}}</ref>
+|referee    = [[Craig Pawson]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2039948/
+}}
+{{Football box
+|date       = {{Start date|2024|2|22|df=y}}
+|time       = 21:00
+|team1      = Eintracht Frankfurt {{fbaicon|GER}}
+|score      = 1–2
+|team2      = {{fbaicon|BEL}} Union Saint-Gilloise
+|goals1     =
+*[[Éric Junior Dina Ebimbe|Dina Ebimbe]] {{goal|87}}
+|goals2     =
+*[[Cameron Puertas|Puertas]] {{goal|47}}
+*[[Dennis Eckert|Eckert]] {{goal|80}}
+|stadium    = [[Waldstadion (Frankfurt)|Waldstadion]], [[Frankfurt]]
+|attendance = 57,300<ref>{{UEFA match attendance|2039956|Eintracht Frankfurt vs. Union Saint-Gilloise|date=22 February 2024|access-date=22 February 2024}}</ref>
+|referee    = [[Espen Eskås]] ([[Football Association of Norway|Norway]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2039956/
+}}
+''Union Saint-Gilloise won 4–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|2|15|df=y}}
+|time       = 21:00
+|team1      = [[Real Betis]] {{fbaicon|ESP}}
+|score      = 0–1
+|team2      = {{fbaicon|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]]
+|goals1     =
+|goals2     =
+*[[Bruno Petković|Petković]] {{goal|75|pen.}}
+|stadium    = [[Estadio Benito Villamarín|Benito Villamarín]], [[Seville]]
+|attendance = 25,091<ref>{{UEFA match attendance|2039949|Real Betis vs. Dinamo Zagreb|date=15 February 2024|access-date=15 February 2024}}</ref>
+|referee    = [[Mykola Balakin]] ([[Ukrainian Association of Football|Ukraine]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2039949/
+}}
+{{Football box
+|date       = {{Start date|2024|2|22|df=y}}
+|time       = 18:45
+|team1      = Dinamo Zagreb {{fbaicon|CRO}}
+|score      = 1–1
+|team2      = {{fbaicon|ESP}} Real Betis
+|goals1     =
+*[[Takuro Kaneko|Kaneko]] {{goal|59}}
+|goals2     =
+*[[Cédric Bakambu|Bakambu]] {{goal|38}}
+|stadium    = [[Stadion Maksimir]], [[Zagreb]]
+|attendance = 18,002<ref>{{UEFA match attendance|2039957|Dinamo Zagreb vs. Real Betis|date=22 February 2024|access-date=22 February 2024}}</ref>
+|referee    = [[Urs Schnyder]] ([[Swiss Football Association|Switzerland]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2039957/
+}}
+''Dinamo Zagreb won 2–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|2|15|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+02:00|UTC+2]])}}
+|team1      = [[Olympiacos F.C.|Olympiacos]] {{fbaicon|GRE}}
+|score      = 1–0
+|team2      = {{fbaicon|HUN}} [[Ferencvárosi TC|Ferencváros]]
+|goals1     =
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|83}}
+|goals2     =
+|stadium    = [[Karaiskakis Stadium]], [[Piraeus]]
+|attendance = 30,300<ref>{{UEFA match attendance|2039950|Olympiacos vs. Ferencváros|date=15 February 2024|access-date=15 February 2024}}</ref>
+|referee    = [[Glenn Nyberg]] ([[Swedish Football Association|Sweden]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2039950/
+}}
+{{Football box
+|date       = {{Start date|2024|2|22|df=y}}
+|time       = 21:00
+|team1      = Ferencváros {{fbaicon|HUN}}
+|score      = 0–1
+|team2      = {{fbaicon|GRE}} Olympiacos
+|goals1     =
+|goals2     =
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|45|pen.}}
+|stadium    = [[Ferencváros Stadion]], [[Budapest]]
+|attendance = 21,057<ref>{{UEFA match attendance|2039958|Ferencváros vs. Olympiacos|date=22 February 2024|access-date=22 February 2024}}</ref>
+|referee    = [[Clément Turpin]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2039958/
+}}
+''Olympiacos won 2–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|2|15|df=y}}
+|time       = 21:00
+|team1      = [[AFC Ajax|Ajax]] {{fbaicon|NED}}
+|score      = 2–2
+|team2      = {{fbaicon|NOR}} [[FK Bodø/Glimt|Bodø/Glimt]]
+|goals1     =
+*[[Branco van den Boomen|Van den Boomen]] {{goal|90+1|pen.}}
+*[[Steven Berghuis|Berghuis]] {{goal|90+7}}
+|goals2     =
+*[[Albert Grønbæk|Grønbæk]] {{goal|16||64}}
+|stadium    = [[Johan Cruyff Arena]], [[Amsterdam]]
+|attendance = 52,267<ref>{{UEFA match attendance|2039951|Ajax vs. Bodø/Glimt|date=15 February 2024|access-date=15 February 2024}}</ref>
+|referee    = [[António Nobre (referee)|António Nobre]] ([[Portuguese Football Federation|Portugal]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2039951/
+}}
+{{Football box
+|date       = {{Start date|2024|2|22|df=y}}
+|time       = 18:45
+|team1      = Bodø/Glimt {{fbaicon|NOR}}
+|score      = 1–2
+|aet        = yes
+|team2      = {{fbaicon|NED}} Ajax
+|goals1     =
+*[[Patrick Berg|Berg]] {{goal|83}}
+|goals2     =
+*[[Steven Berghuis|Berghuis]] {{goal|34}}
+*[[Kenneth Taylor (footballer, born 2002)|Taylor]] {{goal|114}}
+|stadium    = [[Aspmyra Stadion]], [[Bodø (town)|Bodø]]
+|attendance = 7,885<ref>{{UEFA match attendance|2039959|Bodø/Glimt vs. Ajax|date=22 February 2024|access-date=22 February 2024}}</ref>
+|referee    = [[Anastasios Sidiropoulos]] ([[Hellenic Football Federation|Greece]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2039959/
+}}
+''Ajax won 4–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|2|15|df=y}}
+|time       = 18:45
+|team1      = [[Molde FK|Molde]] {{fbaicon|NOR}}
+|score      = 3–2
+|team2      = {{fbaicon|POL}} [[Legia Warsaw]]
+|goals1     =
+*[[Fredrik Gulbrandsen|Gulbrandsen]] {{goal|12||19}}
+*[[Markus André Kaasa|Kaasa]] {{goal|24}}
+|goals2     =
+*[[Josué Pesqueira|Josué]] {{goal|64}}
+*[[Rafał Augustyniak|Augustyniak]] {{goal|71}}
+|stadium    = [[Aker Stadion]], [[Molde]]
+|attendance = 3,996<ref>{{UEFA match attendance|2039952|Molde vs. Legia Warsaw|date=15 February 2024|access-date=15 February 2024}}</ref>
+|referee    = [[Enea Jorgji]] ([[Albanian Football Association|Albania]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2039952/
+}}
+{{Football box
+|date       = {{Start date|2024|2|22|df=y}}
+|time       = 21:00
+|team1      = Legia Warsaw {{fbaicon|POL}}
+|score      = 0–3
+|team2      = {{fbaicon|NOR}} Molde
+|goals1     =
+|goals2     =
+*[[Fredrik Gulbrandsen|Gulbrandsen]] {{goal|2||67}}
+*[[Eirik Hestad|Hestad]] {{goal|20}}
+|stadium    = [[Stadion Wojska Polskiego]], [[Warsaw]]
+|attendance = 27,459<ref>{{UEFA match attendance|2039960|Legia Warsaw vs. Molde|date=22 February 2024|access-date=22 February 2024}}</ref>
+|referee    = [[Harm Osmers]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2039960/
+}}
+''Molde won 6–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|2|15|df=y}}
+|time       = 21:00
+|team1      = [[Maccabi Haifa F.C.|Maccabi Haifa]] {{fbaicon|ISR}}
+|score      = 1–0
+|team2      = {{fbaicon|BEL}} [[KAA Gent|Gent]]
+|goals1     =
+*[[Frantzdy Pierrot|Pierrot]] {{goal|65}}
+|goals2     =
+|stadium    = [[Bozsik Aréna]], [[Budapest]], Hungary{{refn|group=note|name=Maccabi Haifa|Due to the [[Gaza war]], Maccabi Haifa played their home matches at a neutral venue.<ref name="UEFA19Oct">{{cite web |url=https://www.uefa.com/news-media/news/0286-194079070fc0-ee97b2cd5400-1000--european-qualifier-match-between-belgium-and-sweden-declared/ |title=European Qualifier match between Belgium and Sweden declared abandoned with half-time result confirmed as final |website=[[UEFA]]|publisher=Union of European Football Associations |date=19 October 2023 |access-date=19 October 2023}}</ref><ref name="UEFA19Jan">{{cite web |url=https://www.uefa.com/news-media/news/0289-19f9de1fc0d8-6bff960bb6ae-1000--venue-announced-for-uefa-europa-conference-league-matches-f/|title=Venue announced for UEFA Europa Conference League matches featuring Maccabi Haifa FC|website=[[UEFA]]|publisher=Union of European Football Associations |date=19 January 2024 |access-date=19 January 2024}}</ref>}}
+|attendance = 1,274<ref>{{UEFA match attendance|2039953|Maccabi Haifa vs. Gent|date=15 February 2024|access-date=15 February 2024}}</ref>
+|referee    = [[Willie Collum]] ([[Scottish Football Association|Scotland]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2039953/
+}}
+{{Football box
+|date       = {{Start date|2024|2|21|df=y}}
+|time       = 18:00
+|team1      = Gent {{fbaicon|BEL}}
+|score      = 1–1
+|team2      = {{fbaicon|ISR}} Maccabi Haifa
+|goals1     =
+*[[Abdoulaye Seck (footballer, born 1992)|Seck]] {{goal|69|o.g.}}
+|goals2     =
+*[[Frantzdy Pierrot|Pierrot]] {{goal|4}}
+|stadium    = [[Ghelamco Arena]], [[Ghent]]
+|attendance = 60<ref>{{UEFA match attendance|2039961|Gent vs. Maccabi Haifa|date=21 February 2024|access-date=21 February 2024}}</ref>{{refn|group=note|name=Gent|Due to anticipated crowd trouble [[Gaza war protests|in protest against the Gaza war]], no spectators were allowed to the Gent v Maccabi Haifa match.<ref>{{Cite web|url=https://onefootball.com/en/news/gent-crash-out-of-europe-in-front-of-empty-stadium-as-10-man-maccabi-haifa-hold-on-39085816|title=Gent crash out of Europe in front of empty stadium as 10-man Maccabi Haifa hold on|date=22 February 2024|website=OneFootball}}</ref><ref>{{Cite web|url=https://www.sandiegouniontribune.com/sports/national/story/2024-01-19/kaa-gent-and-israeli-side-maccabi-haifa-will-face-off-with-no-fan-over-fears-of-gaza-related-trouble|title=KAA Gent and Israeli side Maccabi Haifa will meet with no fans over fears of Gaza-related trouble|agency=Associated Press|date=19 January 2024|website=San Diego Union-Tribune}}</ref>}}
+|referee    = [[Matej Jug]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2039961/
+}}
+''Maccabi Haifa won 2–1 on aggregate.''
+
+==Round of 16==
+<section begin=R16 />
+The draw for the round of 16 was held on 23 February 2024, 13:00 [[Central European Time|CET]].<ref name="R16_draw">{{cite web |url=https://www.uefa.com/uefaconferenceleague/news/028a-1a3ff76b12f7-8f87af4e42dc-1000--round-of-16-draw/ |title=UEFA Europa Conference League last-16 draw |website=[[UEFA]] |publisher=Union of European Football Associations }}</ref><section end=R16 />
+
+===Summary===
+<section begin=R16 />
+The first legs were played on 7 March, and the second legs were played on 14 March 2024.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[Servette FC|Servette]]|SUI|0–0 (1–3 p)|[[FC Viktoria Plzeň|Viktoria Plzeň]]|CZE|0–0|0–0 (aet)
+|[[AFC Ajax|Ajax]]|NED|0–4|[[Aston Villa F.C.|Aston Villa]]|ENG|0–0|0–4
+|[[Molde FK|Molde]]|NOR|2–4|[[Club Brugge KV|Club Brugge]]|BEL|2–1|0–3
+|[[Royale Union Saint-Gilloise|Union Saint-Gilloise]]|BEL|1–3|[[Fenerbahçe S.K. (football)|Fenerbahçe]]|TUR|0–3|1–0
+|[[GNK Dinamo Zagreb|Dinamo Zagreb]]|CRO|3–5|[[PAOK FC|PAOK]]|GRE|2–0|1–5
+|[[SK Sturm Graz|Sturm Graz]]|AUT|1–4|[[Lille OSC|Lille]]|FRA|0–3|1–1
+|[[Maccabi Haifa F.C.|Maccabi Haifa]]|ISR|4–5|[[ACF Fiorentina|Fiorentina]]|ITA|3–4|1–1
+|[[Olympiacos F.C.|Olympiacos]]|GRE|7–5|[[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]]|ISR|1–4|6–1 (aet)
+}}<section end=R16 />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2024|3|7|df=y}}
+|time       = 21:00
+|team1      = [[Servette FC|Servette]] {{fbaicon|SUI}}
+|score      = 0–0
+|team2      = {{fbaicon|CZE}} [[FC Viktoria Plzeň|Viktoria Plzeň]]
+|goals1     =
+|goals2     =
+|stadium    = [[Stade de Genève]], [[Geneva]]
+|attendance = 15,354<ref>{{UEFA match attendance|2040294|Servette vs. Viktoria Plzeň|date=7 March 2024|access-date=7 March 2024}}</ref>
+|referee    = [[Morten Krogh (referee)|Morten Krogh]] ([[Danish Football Association|Denmark]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040294/
+}}
+{{Football box
+|date       = {{Start date|2024|3|14|df=y}}
+|time       = 18:45
+|team1      = Viktoria Plzeň {{fbaicon|CZE}}
+|score      = 0–0
+|aet        = yes
+|team2      = {{fbaicon|SUI}} Servette
+|goals1     =
+|goals2     =
+|stadium    = [[Doosan Arena]], [[Plzeň]]
+|attendance = 11,225<ref>{{UEFA match attendance|2040302|Viktoria Plzeň vs. Servette|date=14 March 2024|access-date=14 March 2024}}</ref>
+|referee    = [[Willie Collum]] ([[Scottish Football Association|Scotland]])
+|penalties1 =
+*[[Tomáš Chorý|Chorý]] {{pengoal}}
+*[[Jhon Mosquera (footballer, born 1990)|Mosquera]] {{pengoal}}
+*[[Pavel Šulc|Šulc]] {{pengoal}}
+|penaltyscore = 3–1
+|penalties2 =
+*{{penmiss}} [[Miroslav Stevanović|Stevanović]]
+*{{pengoal}} [[Jérémy Guillemenot|Gullemenot]]
+*{{penmiss}} [[Yoan Severin|Severin]]
+*{{penmiss}} [[Keigo Tsunemoto|Tsunemoto]]
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040302/
+}}
+''0–0 on aggregate; Viktoria Plzeň won 3–1 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2024|3|7|df=y}}
+|time       = 18:45
+|team1      = [[AFC Ajax|Ajax]] {{fbaicon|NED}}
+|score      = 0–0
+|team2      = {{fbaicon|ENG}} [[Aston Villa F.C.|Aston Villa]]
+|goals1     =
+|goals2     =
+|stadium    = [[Johan Cruyff Arena]], [[Amsterdam]]
+|attendance = 52,197<ref>{{UEFA match attendance|2040295|Ajax vs. Aston Villa|date=7 March 2024|access-date=7 March 2024}}</ref>
+|referee    = [[Enea Jorgji]] ([[Albanian Football Association|Albania]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040295/
+}}
+{{Football box
+|date       = {{Start date|2024|3|14|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = Aston Villa {{fbaicon|ENG}}
+|score      = 4–0
+|team2      = {{fbaicon|NED}} Ajax
+|goals1     =
+*[[Ollie Watkins|Watkins]] {{goal|25}}
+*[[Leon Bailey|Bailey]] {{goal|60}}
+*[[Jhon Durán|Durán]] {{goal|75}}
+*[[Moussa Diaby|Diaby]] {{goal|81}}
+|goals2     =
+|stadium    = [[Villa Park]], [[Birmingham]]
+|attendance = 37,916<ref>{{UEFA match attendance|2040303|Aston Villa vs. Ajax|date=14 March 2024|access-date=14 March 2024}}</ref>
+|referee    = [[Orel Grinfeld]] ([[Israel Football Association|Israel]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040303/
+}}
+''Aston Villa won 4–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|3|7|df=y}}
+|time       = 18:45
+|team1      = [[Molde FK|Molde]] {{fbaicon|NOR}}
+|score      = 2–1
+|team2      = {{fbaicon|BEL}} [[Club Brugge KV|Club Brugge]]
+|goals1     =
+*[[Halldor Stenevik|Stenevik]] {{goal|43}}
+*[[Fredrik Gulbrandsen|Gulbrandsen]] {{goal|90+2}}
+|goals2     =
+*[[Maxim De Cuyper|De Cuyper]] {{goal|85|pen.}}
+|stadium    = [[Aker Stadion]], [[Molde]]
+|attendance = 9,267<ref>{{UEFA match attendance|2040296|Molde vs. Club Brugge|date=7 March 2024|access-date=7 March 2024}}</ref>
+|referee    = [[Filip Glova]] ([[Slovak Football Association|Slovakia]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040296/
+}}
+{{Football box
+|date       = {{Start date|2024|3|14|df=y}}
+|time       = 21:00
+|team1      = Club Brugge {{fbaicon|BEL}}
+|score      = 3–0
+|team2      = {{fbaicon|NOR}} Molde
+|goals1     =
+*[[Andreas Skov Olsen|Skov Olsen]] {{goal|45+1||48}}
+*[[Michał Skóraś|Skóraś]] {{goal|70}}
+|goals2     =
+|stadium    = [[Jan Breydel Stadium]], [[Bruges]]
+|attendance = 11,858<ref>{{UEFA match attendance|2040304|Club Brugge vs. Molde|date=14 March 2024|access-date=14 March 2024}}</ref>
+|referee    = [[Radu Petrescu (referee, born 1982)|Radu Petrescu]] ([[Romanian Football Federation|Romania]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040304/
+}}
+''Club Brugge won 4–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|3|7|df=y}}
+|time       = 21:00
+|team1      = [[Royale Union Saint-Gilloise|Union Saint-Gilloise]] {{fbaicon|BEL}}
+|score      = 0–3
+|team2      = {{fbaicon|TUR}} [[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|goals1     =
+|goals2     =
+*[[Michy Batshuayi|Batshuayi]] {{goal|20}}
+*[[Jayden Oosterwolde|Oosterwolde]] {{goal|84}}
+*[[Dušan Tadić|Tadić]] {{goal|90+4|pen.}}
+|stadium    = [[Constant Vanden Stock Stadium]], [[Brussels]]{{refn|group=note|name=Union Saint-Gilloise}}
+|attendance = 13,522<ref>{{UEFA match attendance|2040297|Union Saint-Gilloise vs. Fenerbahçe|date=7 March 2024|access-date=7 March 2024}}</ref>
+|referee    = [[João Pinheiro (referee)|João Pinheiro]] ([[Portuguese Football Federation|Portugal]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040297/
+}}
+{{Football box
+|date       = {{Start date|2024|3|14|df=y}}
+|time       = 18:45 {{small|(20:45 [[UTC+03:00|UTC+3]])}}
+|team1      = Fenerbahçe {{fbaicon|TUR}}
+|score      = 0–1
+|team2      = {{fbaicon|BEL}} Union Saint-Gilloise
+|goals1     =
+|goals2     =
+*[[Mathias Rasmussen|Rasmussen]] {{goal|68}}
+|stadium    = [[Şükrü Saracoğlu Stadium]], [[Istanbul]]
+|attendance = 35,605<ref>{{UEFA match attendance|2040305|Fenerbahçe vs. Union Saint-Gilloise|date=14 March 2024|access-date=14 March 2024}}</ref>
+|referee    = [[Nikola Dabanović]] ([[Football Association of Montenegro|Montenegro]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040305/
+}}
+''Fenerbahçe won 3–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|3|7|df=y}}
+|time       = 21:00
+|team1      = [[GNK Dinamo Zagreb|Dinamo Zagreb]] {{fbaicon|CRO}}
+|score      = 2–0
+|team2      = {{fbaicon|GRE}} [[PAOK FC|PAOK]]
+|goals1     =
+*[[Bruno Petković|Petković]] {{goal|37||71}}
+|goals2     =
+|stadium    = [[Stadion Maksimir]], [[Zagreb]]
+|attendance = 18,562<ref>{{UEFA match attendance|2040298|Dinamo Zagreb vs. PAOK|date=7 March 2024|access-date=7 March 2024}}</ref>
+|referee    = [[Aliyar Aghayev]] ([[Association of Football Federations of Azerbaijan|Azerbaijan]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040298/
+}}
+{{Football box
+|date       = {{Start date|2024|3|14|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+02:00|UTC+2]])}}
+|team1      = PAOK {{fbaicon|GRE}}
+|score      = 5–1
+|team2      = {{fbaicon|CRO}} Dinamo Zagreb
+|goals1     =
+*[[Baba Rahman|Rahman]] {{goal|27}}
+*[[Petar Sučić|Sučić]] {{goal|33|o.g.}}
+*[[Brandon Thomas (footballer)|Brandon]] {{goal|42}}
+*[[Konstantinos Koulierakis|Koulierakis]] {{goal|72}}
+*[[Andrija Živković|A. Živković]] {{goal|88|pen.}}
+|goals2     =
+*[[Arbër Hoxha|Hoxha]] {{goal|49}}
+|stadium    = [[Toumba Stadium]], [[Thessaloniki]]
+|attendance = 19,701<ref>{{UEFA match attendance|2040306|PAOK vs. Dinamo Zagreb|date=14 March 2024|access-date=14 March 2024}}</ref>
+|referee    = [[Harm Osmers]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040306/
+}}
+''PAOK won 5–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|3|7|df=y}}
+|time       = 18:45
+|team1      = [[SK Sturm Graz|Sturm Graz]] {{fbaicon|AUT}}
+|score      = 0–3
+|team2      = {{fbaicon|FRA}} [[Lille OSC|Lille]]
+|goals1     =
+|goals2     =
+*[[Jonathan David|David]] {{goal|28||51}}
+*[[Edon Zhegrova|Zhegrova]] {{goal|71}}
+|stadium    = [[Liebenauer Stadium]], [[Graz]]
+|attendance = 13,825<ref>{{UEFA match attendance|2040299|Sturm Graz vs. Lille|date=7 March 2024|access-date=7 March 2024}}</ref>
+|referee    = [[Bartosz Frankowski]] ([[Polish Football Association|Poland]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040299/
+}}
+{{Football box
+|date       = {{Start date|2024|3|14|df=y}}
+|time       = 21:00
+|team1      = Lille {{fbaicon|FRA}}
+|score      = 1–1
+|team2      = {{fbaicon|AUT}} Sturm Graz
+|goals1     =
+*[[Tiago Santos|Santos]] {{goal|43}}
+|goals2     =
+*[[Mika Biereth|Biereth]] {{goal|45+1}}
+|stadium    = [[Stade Pierre-Mauroy]], [[Villeneuve-d'Ascq]]
+|attendance = 17,888<ref>{{UEFA match attendance|2040307|Lille vs. Sturm Graz|date=14 March 2024|access-date=14 March 2024}}</ref>
+|referee    = [[Matej Jug]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040307/
+}}
+''Lille won 4–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|3|7|df=y}}
+|time       = 21:00
+|team1      = [[Maccabi Haifa F.C.|Maccabi Haifa]] {{fbaicon|ISR}}
+|score      = 3–4
+|team2      = {{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+|goals1     =
+*[[Abdoulaye Seck (footballer, born 1992)|Seck]] {{goal|12}}
+*[[Gadi Kinda|Kinda]] {{goal|29}}
+*[[Anan Khalaily|Khalaily]] {{goal|67}}
+|goals2     =
+*[[M'Bala Nzola|Nzola]] {{goal|2}}
+*[[Lucas Beltrán|Beltrán]] {{goal|58}}
+*[[Rolando Mandragora|Mandragora]] {{goal|73}}
+*[[Antonín Barák|Barák]] {{goal|90+5}}
+|stadium    = [[Bozsik Aréna]], [[Budapest]], Hungary{{refn|group=note|name=Maccabi Haifa}}
+|attendance = 1,589<ref>{{UEFA match attendance|2040300|Maccabi Haifa vs. Fiorentina|date=7 March 2024|access-date=7 March 2024}}</ref>
+|referee    = [[Donatas Rumšas]] ([[Lithuanian Football Federation|Lithuania]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040300/
+}}
+{{Football box
+|date       = {{Start date|2024|3|14|df=y}}
+|time       = 18:45
+|team1      = Fiorentina {{fbaicon|ITA}}
+|score      = 1–1
+|team2      = {{fbaicon|ISR}} Maccabi Haifa
+|goals1     =
+*[[Antonín Barák|Barák]] {{goal|59}}
+|goals2     =
+*[[Anan Khalaily|Khalaily]] {{goal|88}}
+|stadium    = [[Stadio Artemio Franchi]], [[Florence]]
+|attendance = 6,838<ref>{{UEFA match attendance|2040308|Fiorentina vs. Maccabi Haifa|date=14 March 2024|access-date=14 March 2024}}</ref>
+|referee    = [[Irfan Peljto]] ([[Football Association of Bosnia and Herzegovina|Bosnia and Herzegovina]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040308/
+}}
+''Fiorentina won 5–4 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|3|7|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+02:00|UTC+2]])}}
+|team1      = [[Olympiacos F.C.|Olympiacos]] {{fbaicon|GRE}}
+|score      = 1–4
+|team2      = {{fbaicon|ISR}} [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]]
+|goals1     =
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|13}}
+|goals2     =
+*[[Eran Zahavi|Zahavi]] {{goal|4||30}}
+*[[Ido Shahar|Shahar]] {{goal|9}}
+*[[Dor Peretz|Peretz]] {{goal|74}}
+|stadium    = [[Karaiskakis Stadium]], [[Piraeus]]
+|attendance = 31,054<ref>{{UEFA match attendance|2040301|Olympiacos vs. Maccabi Tel Aviv|date=7 March 2024|access-date=7 March 2024}}</ref>
+|referee    = [[Craig Pawson]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040301/
+}}
+{{Football box
+|date       = {{Start date|2024|3|14|df=y}}
+|time       = 21:00
+|team1      = Maccabi Tel Aviv {{fbaicon|ISR}}
+|score      = 1–6
+|aet        = yes
+|team2      = {{fbaicon|GRE}} Olympiacos
+|goals1     =
+*[[Eran Zahavi|Zahavi]] {{goal|57|pen.}}
+|goals2     =
+*[[Daniel Podence|Podence]] {{goal|10}}
+*[[Kostas Fortounis|Fortounis]] {{goal|36}}
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|45+3||65}}
+*[[Stevan Jovetić|Jovetić]] {{goal|93}}
+*[[Youssef El-Arabi|El-Arabi]] {{goal|103}}
+|stadium    = [[TSC Arena]], [[Bačka Topola]], Serbia{{refn|group=note|name=Maccabi Tel Aviv|Due to the [[Gaza war]], Maccabi Tel Aviv played their home match at a neutral venue.<ref name="UEFA19Oct"/><ref name="UEFA16Nov">{{cite web |url=https://www.uefa.com/news-media/news/0287-1978ab43277e-20d55faa81f5-1000--venues-announced-for-uefa-europa-league-and-uefa-europa-con/|title=Venues announced for UEFA Europa League and UEFA Europa Conference League matches featuring Maccabi Haifa FC and Maccabi Tel Aviv|website=[[UEFA]]|publisher=Union of European Football Associations |date=16 November 2023 |access-date=16 November 2023}}</ref>}}
+|attendance = 370<ref>{{UEFA match attendance|2040309|Maccabi Tel Aviv vs. Olympiacos|date=14 March 2024|access-date=14 March 2024}}</ref>
+|referee    = [[Maurizio Mariani]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040309/
+}}
+''Olympiacos won 7–5 on aggregate.''
+
+==Quarter-finals==
+<section begin=QF />
+The draw for the quarter-finals was held on 15 March 2024, 14:00 [[Central European Time|CET]].<ref name="QF_SF_F_draw">{{cite news |date=15 March 2024 |title=UEFA Europa Conference League quarter-final, semi-final and final draws: All you need to know |url=https://www.uefa.com/uefaconferenceleague/news/028a-1a4c478b1ede-b2492a20e432-1000--uefa-europa-conference-league-quarter-final-semi-final-a/ |access-date=1 April 2024 |website=[[UEFA]]}}</ref><section end=QF />
+
+===Summary===
+<section begin=QF />
+The first legs were played on 11 April, and the second legs were played on 18 April 2024.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[Club Brugge KV|Club Brugge]]|BEL|3–0|[[PAOK FC|PAOK]]|GRE|1–0|2–0
+|[[Olympiacos F.C.|Olympiacos]]|GRE|3–3 (3–2 p)|[[Fenerbahçe S.K. (football)|Fenerbahçe]]|TUR|3–2|0–1 (aet)
+|[[Aston Villa F.C.|Aston Villa]]|ENG|3–3 (4–3 p)|[[Lille OSC|Lille]]|FRA|2–1|1–2 (aet)
+|[[FC Viktoria Plzeň|Viktoria Plzeň]]|CZE|0–2|[[ACF Fiorentina|Fiorentina]]|ITA|0–0|0–2 (aet)
+}}<section end=QF />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2024|4|11|df=y}}
+|time       = 21:00
+|team1      = [[Club Brugge KV|Club Brugge]] {{fbaicon|BEL}}
+|score      = 1–0
+|team2      = {{fbaicon|GRE}} [[PAOK FC|PAOK]]
+|goals1     =
+*[[Hugo Vetlesen|Vetlesen]] {{goal|6}}
+|goals2     =
+|stadium    = [[Jan Breydel Stadium]], [[Bruges]]
+|attendance = 19,917<ref>{{UEFA match attendance|2040504|Club Brugge vs. PAOK|date=11 April 2024|access-date=11 April 2024}}</ref>
+|referee    = [[Daniel Siebert (referee)|Daniel Siebert]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040504/
+}}
+{{Football box
+|date       = {{Start date|2024|4|18|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+03:00|UTC+3]])}}
+|team1      = PAOK {{fbaicon|GRE}}
+|score      = 0–2
+|team2      = {{fbaicon|BEL}} Club Brugge
+|goals1     =
+|goals2     =
+*[[Ferran Jutglà|Jutglà]] {{goal|33||45}}
+|stadium    = [[Toumba Stadium]], [[Thessaloniki]]
+|attendance = 24,738<ref>{{UEFA match attendance|2040508|PAOK vs. Club Brugge|date=18 April 2024|access-date=18 April 2024}}</ref>
+|referee    = [[Davide Massa]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040508/
+}}
+''Club Brugge won 3–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|4|11|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Olympiacos F.C.|Olympiacos]] {{fbaicon|GRE}}
+|score      = 3–2
+|team2      = {{fbaicon|TUR}} [[Fenerbahçe S.K. (football)|Fenerbahçe]]
+|goals1     =
+*[[Kostas Fortounis|Fortounis]] {{goal|8}}
+*[[Stevan Jovetić|Jovetić]] {{goal|32}}
+*[[Chiquinho (footballer, born 1995)|Chiquinho]] {{goal|57}}
+|goals2     =
+*[[Dušan Tadić|Tadić]] {{goal|68|pen.}}
+*[[İrfan Kahveci|Kahveci]] {{goal|74}}
+|stadium    = [[Karaiskakis Stadium]], [[Piraeus]]
+|attendance = 32,000<ref>{{UEFA match attendance|2040505|Olympiacos vs. Fenerbahçe|date=11 April 2024|access-date=11 April 2024}}</ref>
+|referee    = [[Sandro Schärer]] ([[Swiss Football Association|Switzerland]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040505/
+}}
+{{Football box
+|date       = {{Start date|2024|4|18|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Fenerbahçe {{fbaicon|TUR}}
+|score      = 1–0
+|aet        = yes
+|team2      = {{fbaicon|GRE}} Olympiacos
+|goals1     =
+*[[İrfan Kahveci|Kahveci]] {{goal|11}}
+|goals2     =
+|stadium    = [[Şükrü Saracoğlu Stadium]], [[Istanbul]]
+|attendance = 44,040<ref>{{UEFA match attendance|2040509|Fenerbahçe vs. Olympiacos|date=18 April 2024|access-date=18 April 2024}}</ref>
+|referee    = [[Tobias Stieler]] ([[German Football Association|Germany]])
+|penalties1 =
+*[[Dušan Tadić|Tadić]] {{penmiss}}
+*[[Michy Batshuayi|Batshuayi]] {{pengoal}}
+*[[Cengiz Ünder|Ünder]] {{penmiss}}
+*[[Alexander Djiku|Djiku]] {{pengoal}}
+*[[Leonardo Bonucci|Bonucci]] {{penmiss}}
+|penaltyscore = 2–3
+|penalties2 =
+*{{pengoal}} [[Ayoub El Kaabi|El Kaabi]]
+*{{penmiss}} [[Youssef El-Arabi|El-Arabi]]
+*{{pengoal}} [[André Horta|Horta]]
+*{{pengoal}} [[Georgios Masouras|Masouras]]
+*{{penmiss}} [[Rodinei]]
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040509/
+}}
+''3–3 on aggregate; Olympiacos won 3–2 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2024|4|11|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Aston Villa F.C.|Aston Villa]] {{fbaicon|ENG}}
+|score      = 2–1
+|team2      = {{fbaicon|FRA}} [[Lille OSC|Lille]]
+|goals1     =
+*[[Ollie Watkins|Watkins]] {{goal|13}}
+*[[John McGinn|McGinn]] {{goal|56}}
+|goals2     =
+*[[Bafodé Diakité|Diakité]] {{goal|84}}
+|stadium    = [[Villa Park]], [[Birmingham]]
+|attendance = 37,220<ref>{{UEFA match attendance|2040506|Aston Villa vs. Lille|date=11 April 2024|access-date=11 April 2024}}</ref>
+|referee    = [[Espen Eskås]] ([[Football Association of Norway|Norway]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040506/
+}}
+{{Football box
+|date       = {{Start date|2024|4|18|df=y}}
+|time       = 18:45
+|team1      = Lille {{fbaicon|FRA}}
+|score      = 2–1
+|aet        = yes
+|team2      = {{fbaicon|ENG}} Aston Villa
+|goals1     =
+*[[Yusuf Yazıcı|Yazıcı]] {{goal|15}}
+*[[Benjamin André|André]] {{goal|68}}
+|goals2     =
+*[[Matty Cash|Cash]] {{goal|87}}
+|stadium    = [[Stade Pierre-Mauroy]], [[Villeneuve-d'Ascq]]
+|attendance = 47,093<ref>{{UEFA match attendance|2040510|Lille vs. Aston Villa|date=18 April 2024|access-date=18 April 2024}}</ref>
+|referee    = [[Ivan Kružliak]] ([[Slovak Football Association|Slovakia]])
+|penalties1 =
+*[[Nabil Bentaleb|Bentaleb]] {{penmiss}}
+*[[Jonathan David|David]] {{pengoal}}
+*[[Angel Gomes|Gomes]] {{pengoal}}
+*[[Rémy Cabella|Cabella]] {{pengoal}}
+*[[Benjamin André|André]] {{penmiss}}
+|penaltyscore = 3–4
+|penalties2 =
+*{{pengoal}} [[Youri Tielemans|Tielemans]]
+*{{pengoal}} [[Ollie Watkins|Watkins]]
+*{{pengoal}} [[Matty Cash|Cash]]
+*{{penmiss}} [[Leon Bailey|Bailey]]
+*{{pengoal}} [[Douglas Luiz]]
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040510/
+}}
+''3–3 on aggregate; Aston Villa won 4–3 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2024|4|11|df=y}}
+|time       = 18:45
+|team1      = [[FC Viktoria Plzeň|Viktoria Plzeň]] {{fbaicon|CZE}}
+|score      = 0–0
+|team2      = {{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+|goals1     =
+|goals2     =
+|stadium    = [[Doosan Arena]], [[Plzeň]]
+|attendance = 11,470<ref>{{UEFA match attendance|2040507|Viktoria Plzeň vs. Fiorentina|date=11 April 2024|access-date=11 April 2024}}</ref>
+|referee    = [[Orel Grinfeld]] ([[Israel Football Association|Israel]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040507/
+}}
+{{Football box
+|date       = {{Start date|2024|4|18|df=y}}
+|time       = 18:45
+|team1      = Fiorentina {{fbaicon|ITA}}
+|score      = 2–0
+|aet        = yes
+|team2      = {{fbaicon|CZE}} Viktoria Plzeň
+|goals1     =
+*[[Nicolás González (footballer, born 1998)|González]] {{goal|92}}
+*[[Cristiano Biraghi|Biraghi]] {{goal|108}}
+|goals2     =
+|stadium    = [[Stadio Artemio Franchi]], [[Florence]]
+|attendance = 19,418<ref>{{UEFA match attendance|2040511|Fiorentina vs. Viktoria Plzeň|date=18 April 2024|access-date=18 April 2024}}</ref>
+|referee    = [[Jesús Gil Manzano]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040511/
+}}
+''Fiorentina won 2–0 on aggregate.''
+
+==Semi-finals==
+<section begin=SF />
+The draw for the semi-finals was held on 15 March 2024, 14:00 [[Central European Time|CET]], after the quarter-final draw.<ref name="QF_SF_F_draw"/><section end=SF />
+
+===Summary===
+<section begin=SF />
+The first legs were played on 2 May, and the second legs were played on 8 and 9 May 2024.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[Aston Villa F.C.|Aston Villa]]|ENG|2–6|[[Olympiacos F.C.|Olympiacos]]|GRE|2–4|0–2
+|[[ACF Fiorentina|Fiorentina]]|ITA|4–3|[[Club Brugge KV|Club Brugge]]|BEL|3–2|1–1
+}}<section end=SF />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2024|5|2|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Aston Villa F.C.|Aston Villa]] {{fbaicon|ENG}}
+|score      = 2–4
+|team2      = {{fbaicon|GRE}} [[Olympiacos F.C.|Olympiacos]]
+|goals1     =
+*[[Ollie Watkins|Watkins]] {{goal|45+1}}
+*[[Moussa Diaby|Diaby]] {{goal|52}}
+|goals2     =
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|16||29||56|pen.}}
+*[[Santiago Hezze|Hezze]] {{goal|67}}
+|stadium    = [[Villa Park]], [[Birmingham]]
+|attendance = 41,220<ref>{{UEFA match attendance|2040512|Aston Villa vs. Olympiacos|date=2 May 2024|access-date=2 May 2024}}</ref>
+|referee    = [[Marco Guida]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040512/
+}}
+{{Football box
+|date       = {{Start date|2024|5|9|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Olympiacos {{fbaicon|GRE}}
+|score      = 2–0
+|team2      = {{fbaicon|ENG}} Aston Villa
+|goals1     =
+*[[Ayoub El Kaabi|El Kaabi]] {{goal|10||78}}
+|goals2     =
+|stadium    = [[Karaiskakis Stadium]], [[Piraeus]]
+|attendance = 33,000<ref>{{UEFA match attendance|2040514|Olympiacos vs. Aston Villa|date=9 May 2024|access-date=9 May 2024}}</ref>
+|referee    = [[Felix Zwayer]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040514/
+}}
+''Olympiacos won 6–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|5|2|df=y}}
+|time       = 21:00
+|team1      = [[ACF Fiorentina|Fiorentina]] {{fbaicon|ITA}}
+|score      = 3–2
+|team2      = {{fbaicon|BEL}} [[Club Brugge KV|Club Brugge]]
+|goals1     =
+*[[Riccardo Sottil|Sottil]] {{goal|5}}
+*[[Andrea Belotti|Belotti]] {{goal|37}}
+*[[M'Bala Nzola|Nzola]] {{goal|90+1}}
+|goals2     =
+*[[Hans Vanaken|Vanaken]] {{goal|17|pen.}}
+*[[Igor Thiago|Thiago]] {{goal|63}}
+|stadium    = [[Stadio Artemio Franchi]], [[Florence]]
+|attendance = 27,516<ref>{{UEFA match attendance|2040513|Fiorentina vs. Club Brugge|date=2 May 2024|access-date=2 May 2024}}</ref>
+|referee    = [[Michael Oliver (referee)|Michael Oliver]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040513/
+}}
+{{Football box
+|date       = {{Start date|2024|5|8|df=y}}{{refn|group=note|The Club Brugge v Fiorentina match was rescheduled due to the [[Procession of the Holy Blood|Holy Blood Procession]] on 9 May 2024.<ref>{{cite web|url=https://www.hln.be/club-brugge/waarom-club-brugge-vandaag-al-tegen-fiorentina-speelt-en-pas-op-maandag-tegen-union~a1e83758/|title=Waarom Club Brugge vandaag al tegen Fiorentina speelt en pas op maandag tegen Union|language=nl|publisher=HLN|date=8 May 2024|access-date=8 May 2024}}</ref>}}
+|time       = 18:45
+|team1      = Club Brugge {{fbaicon|BEL}}
+|score      = 1–1
+|team2      = {{fbaicon|ITA}} Fiorentina
+|goals1     =
+*[[Hans Vanaken|Vanaken]] {{goal|20}}
+|goals2     =
+*[[Lucas Beltrán|Beltrán]] {{goal|85|pen.}}
+|stadium    = [[Jan Breydel Stadium]], [[Bruges]]
+|attendance = 26,936<ref>{{UEFA match attendance|2040515|Club Brugge vs. Fiorentina|date=8 May 2024|access-date=8 May 2024}}</ref>
+|referee    = [[Halil Umut Meler]] ([[Turkish Football Federation|Turkey]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2040515/
+}}
+''Fiorentina won 4–3 on aggregate.''
+
+==Final==
+<section begin=F />
+{{main|2024 UEFA Europa Conference League final}}
+
+The final was played on 29 May 2024 at the [[Agia Sophia Stadium]] in [[Athens]], Greece. A draw was held on 15 March 2024, after the quarter-final and semi-final draws, to determine the "home" team for administrative purposes.<ref name="QF_SF_F_draw"/>
+{{:2024 UEFA Europa Conference League final}}<section end=F />
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{reflist}}
+
+==External links==
+*{{Official website|https://www.uefa.com/uefaeuropaconferenceleague/}}
+
+{{UEFA Europa Conference League phases}}
+{{2023–24 in European football (UEFA)}}
+
+{{DEFAULTSORT:UEFA Europa Conference League Knockout Phase 2023-24}}
+[[Category:2023–24 UEFA Europa Conference League|*3]]
+[[Category:February 2024 sports events in Europe]]
+[[Category:March 2024 sports events in Europe]]
+[[Category:April 2024 sports events in Europe]]
+[[Category:May 2024 sports events in Europe]]
+[[Category:UEFA Conference League knockout phases|2023-24]]

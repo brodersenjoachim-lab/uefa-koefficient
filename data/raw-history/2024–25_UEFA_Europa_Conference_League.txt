@@ -1,0 +1,1095 @@
+{{Short description|European club football competition}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox international football competition
+|name           = UEFA Conference League
+|year           = 2024–25
+|image          = Wroclaw Munincipal Stadium 2019 (cropped).jpg
+|image_size     = 275px
+|caption        = The [[Wrocław Stadium]] in [[Wrocław]] hosted the final
+|dates          = {{nowrap|''Qualifying:''<br />10 July – 29 August 2024<br />''Competition proper:''<br />2 October 2024 – 28 May 2025}}
+|num_teams      = ''Competition proper:'' 24''+12''<br />''Total:'' 110''+54''
+|associations   = 54
+|champions_other = {{fbaicon|ENG}} [[Chelsea F.C.|Chelsea]]
+|count          = 1
+|runner_up_other = {{fbaicon|ESP}} [[Real Betis]]
+|matches        = 153
+|goals          = 451
+|attendance     = {{#invoke:Football attendance summation|main|groups=leaguephase}}
+|top_scorer     = {{flagicon|DRC}} {{nowrap|[[Afimico Pululu]] ([[Jagiellonia Białystok]])}}<br />8 goals
+|best_player    = {{flagicon|ESP}} [[Isco]] (Real Betis)<ref name="UCL player"/>
+|best_young_player = {{flagicon|NOR}} [[Tobias Gulliksen]] ([[Djurgårdens IF Fotboll|Djurgårdens IF]])<ref name="UCL Young Player"/>
+|prev_season    = [[2023–24 UEFA Europa Conference League|2023–24]]
+|next_season    = [[2025–26 UEFA Conference League|2025–26]]
+|updated        = 
+}}
+The '''2024–25 UEFA Conference League''' was the fourth season of the [[UEFA Conference League]], Europe's tertiary club [[association football|football]] tournament organised by [[UEFA]].
+
+From this season, the competition was renamed from the UEFA Europa Conference League to the UEFA Conference League.<ref>{{Cite web |date=28 June 2023|title=UEFA Europa Conference League to be renamed UEFA Conference League next season|publisher=Union of European Football Associations |url=https://www.uefa.com/uefaconferenceleague/news/0282-185d6b03cbe4-4763e115dd7f-1000--uefa-europa-conference-league-to-be-renamed-uefa-conferenc/ |access-date=29 June 2023 |website=UEFA.com }}</ref> This was also the first edition of the tournament played under a new format involving a 36-team league phase.<ref name="UEFA New Format">{{cite web |title=UEFA approves final format and access list for its club competitions as of the 2024/25 season |website=UEFA.com |date=10 May 2022|publisher=Union of European Football Associations |url=https://www.uefa.com/insideuefa/mediaservices/mediareleasesnews-media/news/0275-151c779310c3-b92bbf0d24f9-1000--uefa-approves-final-format-and-access-list-for-its-club-competico/}}{{dead link|date=March 2025|bot=medic}}{{cbignore|bot=medic}}</ref> This increased the total number of matches played in the competition proper from 141 to 153. The new format also did not allow teams to transfer from the Europa League league or knockout phase to the Conference League knockout phase, and thus Conference League winners ([[Olympiacos F.C.|Olympiacos]] in the [[2023–24 UEFA Conference League|2023–24 edition]]) could no longer defend their title as the winner of the Conference League automatically qualified for the Europa League league phase.
+
+The [[2025 UEFA Conference League final|final]] was played at the [[Wrocław Stadium]] in [[Wrocław]], Poland, between [[Chelsea F.C.|Chelsea]] and [[Real Betis]], with Chelsea winning the match 4–1.<ref>{{cite web |title=2025 Conference League final: All you need to know |url=https://www.uefa.com/uefaconferenceleague/news/0296-1d285bac699b-26d3da48f66c-1000--2025-conference-league-final-all-you-need-to-know/ |website=UEFA.com |publisher=Union of European Football Associations|access-date=28 May 2025}}</ref><ref>{{cite web |last1=Verri |first1=Matt |title=Real Betis 1-4 Chelsea: Cole Palmer inspires Blues comeback to win Conference League final |url=https://www.standard.co.uk/sport/football/real-betis-vs-chelsea-fc-conference-league-final-result-palmer-fernandez-jackson-b1230172.html |website=The Standard |date=28 May 2025 |publisher=The London Standard |access-date=28 May 2025}}</ref> The victory made Chelsea the first club to [[UEFA club competition records and statistics#List of teams to have won the main European club competitions|win all four major European trophies]], including all three of the current European competitions. Chelsea’s triumph marked the first English team to beat a Spanish team in a European final since [[Liverpool F.C.|Liverpool]] defeated [[Deportivo Alavés|Alavés]] in the [[2001 UEFA Cup final]].<ref>{{cite web |title=Chelsea 4–1 Real Betis: Chelsea come from behind to thrash Betis & win Conference League|date=28 May 2025 |url=https://www.bbc.com/sport/football/live/crk2zx2e1xet |website=BBC Sport|publisher=British Broadcasting Corporation|access-date=28 May 2025|first=Emlyn |last=Begley }}</ref>
+
+==Association team allocation==
+A total of 164 teams from 54 of the 55 [[UEFA]] member associations participated in the 2024–25 UEFA Conference League. The association ranking based on the [[UEFA coefficient#Men's association coefficient|UEFA association coefficients]] was used to determine the number of participating teams for each association:<ref name="regulations">{{cite web|url=https://documents.uefa.com/r/Regulations-of-the-UEFA-Conference-League-2024/25-Online |title=Regulations of the UEFA Conference League, 2024/25 Season|website=UEFA.com|publisher=Union of European Football Associations|location=[[Nyon]]|year=2024 |access-date=4 April 2024}}</ref>
+*Associations 1–12 each had one team.
+*Associations 13–33 and 51–55 (except Russia){{Cref2|Note RUS}} each had two teams.
+*Associations 34–50 each had three teams (except Liechtenstein, which had one).{{Cref2|Note LIE}}
+*14 teams eliminated from the [[2024–25 UEFA Champions League]] and 41 teams eliminated from the [[2024–25 UEFA Europa League]] were transferred to the Conference League.
+
+===Association ranking===
+For the 2024–25 UEFA Conference League, the associations were allocated places according to their 2023 [[UEFA coefficient#Men's association coefficient|UEFA association coefficients]], which took into account their performance in European competitions from 2018–19 to 2022–23.<ref name="country coefficients">{{cite web |url=https://www.uefa.com/nationalassociations/uefarankings/country/#/yr/2023 |title=Association coefficients 2022/23 |website=UEFA.com |date=July 2018 |publisher=Union of European Football Associations |access-date=1 June 2023}}</ref>
+
+Apart from the allocation based on the association coefficients, associations could have additional teams participating in the Conference League, as noted below:
+*{{small|(UCL)}} – Additional teams transferred from the UEFA Champions League
+*{{small|(UEL)}} – Additional/vacated teams transferred from/to the UEFA Europa League
+<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
+<!-- DO NOT CHANGE RANKINGS! THEY ARE FINAL AND CORRECT!! -->
+<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
+{|
+|+'''Association ranking for 2024–25 UEFA Conference League'''
+|-valign=top style="font-size:90%"
+|
+{| class="wikitable"
+|-
+!Rank
+!Association
+!Coeff.
+!Teams
+!Notes
+|-
+!1
+|{{fba|ENG}}
+|align=right|109.570
+|align=center rowspan=12|1
+|
+|-
+!2
+|{{fba|ESP}}
+|align=right|92.998
+|
+|-
+!3
+|{{fba|GER}}
+|align=right|82.481
+|
+|-
+!4
+|{{fba|ITA}}
+|align=right|81.926
+|
+|-
+!5
+|{{fba|FRA}}
+|align=right|61.164
+|
+|-
+!6
+|{{fba|NED}}
+|align=right|59.900
+|
+|-
+!7
+|{{fba|POR}}
+|align=right|56.216
+|
+|-
+!8
+|{{fba|BEL}}
+|align=right|42.200
+|{{small|+1 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!9
+|{{fba|SCO}}
+|align=right|36.400
+|{{small|+2 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!10
+|{{fba|AUT}}
+|align=right|34.000
+|{{small|+2 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!11
+|{{fba|SRB}}
+|align=right|32.375
+|{{small|+3 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!12
+|{{fba|TUR}}
+|align=right|32.100
+|{{small|+1 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!13
+|{{fba|SUI}}
+|align=right|31.675
+|align=center rowspan=5|2
+|{{small|+2 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!14
+|{{fba|UKR}}
+|align=right|29.500
+|{{small|+1 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!15
+|{{fba|CZE}}
+|align=right|29.050
+|
+|-
+!16
+|{{fba|NOR}}
+|align=right|29.000
+|{{small|+1 ([[:2024–25 UEFA Europa League|UEL]])}}
+|-
+!17
+|{{fba|DEN}}
+|align=right|27.825
+|{{small|+1 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!18
+|{{fba|RUS}}
+|align=right|26.215
+|align=center|0
+|{{Cref2|Note RUS}}
+|-
+!19
+|{{fba|CRO}}
+|align=right|25.400
+|align=center|2
+|{{small|+1 ([[2024–25 UEFA Europa League|UEL]])}}
+|}
+|
+{| class="wikitable"
+|-
+!Rank
+!Association
+!Coeff.
+!Teams
+!Notes
+|-
+!20
+|{{fba|GRE}}
+|align=right|25.225
+|align=center rowspan=14|2
+|{{small|–1 ([[2024–25 UEFA Europa League|UEL]])}} {{small|{{Cref2|Note GRE}}}} <br> {{small|+1 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!21
+|{{fba|ISR}}
+|align=right|25.000
+|{{small|+1 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!22
+|{{fba|CYP}}
+|align=right|24.475
+|{{small|+2 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!23
+|{{fba|SWE}}
+|align=right|23.750
+|
+|-
+!24
+|{{fba|POL}}
+|align=right|20.750
+|{{small|+2 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!25
+|{{fba|HUN}}
+|align=right|20.625
+|{{small|+1 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!26
+|{{fba|ROU}}
+|align=right|20.500
+|{{small|+1 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!27
+|{{fba|BUL}}
+|align=right|20.000
+|{{small|+1 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!28
+|{{fba|SVK}}
+|align=right|19.750
+|{{small|+1 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!29
+|{{fba|AZE}}
+|align=right|16.625
+|{{small|+1 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!30
+|{{fba|KAZ}}
+|align=right|12.625
+|{{small|+1 ([[2024–25 UEFA Champions League|UCL]])}}<br/>{{small|+1 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!31
+|{{fba|SVN}}
+|align=right|12.500
+|{{small|+2 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!32
+|{{fba|MDA}}
+|align=right|12.250
+|{{small|+2 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!33
+|{{fba|KOS}}
+|align=right|11.041
+|{{small|+1 ([[2024–25 UEFA Champions League|UCL]])}}<br/>{{small|+1 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!34
+|{{fba|LIE}}
+|align=right|11.000
+|align=center|1
+|{{Cref2|Note LIE}}
+|-
+!35
+|{{fba|LVA}}
+|align=right|10.625
+|align=center rowspan=4|3
+|
+|-
+!36
+|{{fba|IRL}}
+|align=right|10.375
+|{{small|+1 ([[:2024–25 UEFA Europa League|UEL]])}}
+|-
+!37
+|{{fba|FIN}}
+|align=right|10.250
+|{{small|+1 ([[2024–25 UEFA Champions League|UCL]])}}
+|-
+!38
+|{{fba|LTU}}
+|align=right|10.000
+|{{small|+1 ([[:2024–25 UEFA Europa League|UEL]])}}
+|}
+|
+{| class="wikitable"
+|-
+!Rank
+!Association
+!Coeff.
+!Teams
+!Notes
+|-
+!39
+|{{fba|ARM}}
+|align=right|9.875
+|align=center rowspan=12|3
+|{{small|+1 ([[2024–25 UEFA Champions League|UCL]])}}
+|-
+!40
+|{{fba|BLR}}
+|align=right|9.875
+|{{small|+1 ([[:2024–25 UEFA Europa League|UEL]])}}
+|-
+!41
+|{{fba|BIH}}
+|align=right|9.750
+|{{small|+1 ([[:2024–25 UEFA Europa League|UEL]])}}
+|-
+!42
+|{{fba|LUX}}
+|align=right|9.000
+|{{small|+1 ([[2024–25 UEFA Champions League|UCL]])}}
+|-
+!43
+|{{fba|FRO}}
+|align=right|8.750
+|{{small|+1 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!44
+|{{fba|NIR}}
+|align=right|8.583
+|{{small|+1 ([[2024–25 UEFA Champions League|UCL]])}}
+|-
+!45
+|{{fba|MLT}}
+|align=right|8.250
+|{{small|+1 ([[2024–25 UEFA Champions League|UCL]])}}
+|-
+!46
+|{{fba|GEO}}
+|align=right|8.000
+|{{small|+1 ([[2024–25 UEFA Champions League|UCL]])}}
+|-
+!47
+|{{fba|EST}}
+|align=right|7.582
+|{{small|+1 ([[2024–25 UEFA Champions League|UCL]])}}
+|-
+!48
+|{{fba|ISL}}
+|align=right|7.250
+|{{small|+1 ([[2024–25 UEFA Champions League|UCL]])}}
+|-
+!49
+|{{fba|ALB}}
+|align=right|6.250
+|{{small|+1 ([[2024–25 UEFA Champions League|UCL]])}}
+|-
+!50
+|{{fba|WAL}}
+|align=right|6.166
+|{{small|+1 ([[:2024–25 UEFA Europa League|UEL]])}}
+|-
+!51
+|{{fba|GIB}}
+|align=right|5.791
+|align=center rowspan=5|2
+|{{small|+1 ([[2024–25 UEFA Europa League|UEL]])}}
+|-
+!52
+|{{fba|MKD}}
+|align=right|5.500
+|{{small|+1 ([[2024–25 UEFA Champions League|UCL]])}}
+|-
+!53
+|{{fba|AND}}
+|align=right|5.165
+|{{small|+1 ([[:2024–25 UEFA Europa League|UEL]])}}
+|-
+!54
+|{{fba|MNE}}
+|align=right|4.750
+|{{small|+1 ([[2024–25 UEFA Champions League|UCL]])}}
+|-
+!55
+|{{fba|SMR}}
+|align=right|1.999
+|{{small|+1 ([[2024–25 UEFA Champions League|UCL]])}}
+|}
+|}
+
+===Distribution===
+The following is the access list for this season.
+
+{| class="wikitable"
+|-
+!colspan=2|
+!Teams entering in this round
+!Teams advancing from previous round
+!Teams transferred from Champions League
+!Teams transferred from Europa League
+|-
+!colspan=2|First qualifying round<br /> (50 teams)
+|
+*9 domestic cup winners from associations 47–55
+*21 domestic league runners-up from associations 34–55 (except Liechtenstein){{Cref2|Note LIE}}
+*20 domestic league third-placed teams from associations 30–50 (except Liechtenstein){{Cref2|Note LIE}}
+|
+|
+|
+|-
+!rowspan=2|Second qualifying round <br /> (98 teams)
+!Champions Path<br />(12 teams)
+|
+|
+|
+*12 teams eliminated from Champions League first qualifying round
+|
+|-
+!League Path<br />(86 teams)
+|
+*13 domestic cup winners from associations 34–46
+*17 domestic league runners-up from associations 16–33 (except Russia){{Cref2|Note RUS}}
+*15 domestic league third-placed teams from associations 13–29 (except Russia{{Cref2|Note RUS}} and title holders)
+*9 domestic league fourth-placed teams from associations 7–15
+*1 domestic league fifth-placed team from association 6
+|
+*25 winners from the first qualifying round
+|
+|
+*6 teams eliminated from Europa League first qualifying round
+|-
+!rowspan=2|Third qualifying round<br /> (60 teams)
+!Champions Path<br />(8 teams)
+|
+|
+*6 winners from the second qualifying round (Champions Path)
+|
+*2 teams eliminated from Champions League first qualifying round {{Cref2|Note UCL Q1}}
+|
+|-
+!League Path<br />(52 teams)
+|
+|
+*43 winners from the second qualifying round (League Path)
+|
+|
+*9 teams eliminated from Europa League second qualifying round
+|-
+!rowspan=2|Play-off round<br /> (48 teams)
+!Champions Path<br />(10 teams)
+|
+|
+*4 winners from the third qualifying round (Champions Path)
+|
+|
+*6 teams eliminated from Europa League third qualifying round (Champions Path)
+|-
+!League Path<br />(38 teams)
+|
+*5 domestic league sixth-placed teams from associations 1–5 (EFL Cup winners for England)
+|
+*26 winners from the third qualifying round (League Path)
+|
+|
+*7 teams eliminated from Europa League third qualifying round (League Path)
+|-
+!colspan=2|League phase<br /> (36 teams)
+|
+|
+*5 winners from the play-off round (Champions Path)
+*19 winners from the play-off round (League Path)
+|
+|
+*12 teams eliminated from Europa League play-off round
+|-
+!colspan=2|Knockout phase play-offs<br />(16 teams)
+|
+|
+* 16 teams ranked 9–24 from the league phase
+|
+|
+|-
+!colspan=2|Round of 16<br />(16 teams)
+|
+|
+* 8 teams ranked 1–8 from the league phase
+* 8 winners from the knockout phase play-offs
+|
+|
+|}
+
+The information here reflects the ongoing suspension of Russia in European football, and so the following changes to the default access list were made:
+
+* The cup winners of associations 39 to 44 (Armenia, Belarus, Bosnia and Herzegovina, Luxembourg, Faroe Islands and Northern Ireland) entered the second qualifying round instead of the first qualifying round.
+* As a result of corresponding changes to the Champions League access list, there was one fewer loser from the Champions League first qualifying round transferred to the Conference League second qualifying round (Champions Path) so one transferred team received a bye to the third qualifying round (Champions Path).
+
+As the [[2023–24 UEFA Champions League|Champions League title holders]] ([[Real Madrid CF|Real Madrid]]) qualified for the Champions League via their domestic league's standard berth allocation, the following changes to the default access list were made:
+
+* As a result of corresponding changes to the Champions League access list, there was one fewer loser from the Champions League first qualifying round (two fewer in total) transferred to the Conference League second qualifying round (Champions Path), so one transferred team (two in total) received a bye to the third qualifying round (Champions Path).
+
+As the [[2023–24 UEFA Europa Conference League|Europa Conference League title holders]] ([[Olympiacos F.C.|Olympiacos]]) entered the [[2024–25 UEFA Europa League|Europa League]], the berth they qualified for via league position (Conference League second qualifying round) was vacated, and the following changes to the default access list were made:
+
+* The cup winners of associations 45 (Malta) and 46 (Georgia) entered the second qualifying round instead of the first qualifying round.
+
+===Teams===
+The labels in the parentheses show how each team qualified for the place of its starting round:
+*CW: Domestic cup winners
+*2nd, 3rd, 4th, 5th, 6th, etc.: League position of the previous season
+*LC: League cup winners
+*RW: Regular season winners
+*PW: End-of-season Conference League play-offs winners
+*UCL: Transferred from the Champions League
+**Q1: Losers from the first qualifying round
+*UEL: Transferred from the Europa League
+**PO: Losers from the play-off round
+**CH/MP Q3: Losers from the third qualifying round (Champions/Main Path)
+**Q2: Losers from the second qualifying round
+**Q1: Losers from the first qualifying round
+
+The second qualifying round, third qualifying round and play-off round were divided into Champions Path ('''CH''') and Main Path ('''MP''').
+
+{| class="wikitable"
+|+Qualified teams for 2024–25 UEFA Conference League
+|-
+!colspan=2|Entry round
+!colspan=4|Teams
+|-
+!colspan=2 rowspan=3|[[#League phase|League phase]]
+|style="min-width:10em"|{{fbaicon|SCO}} [[Heart of Midlothian F.C.|Heart of Midlothian]] {{small|([[2024–25 UEFA Europa League#Play-off round|UEL PO]])}}
+|style="min-width:10em"|{{fbaicon|AUT}} [[LASK]] {{small|([[2024–25 UEFA Europa League#Play-off round|UEL PO]])}}
+|style="min-width:10em"|{{fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]] {{small|([[2024–25 UEFA Europa League#Play-off round|UEL PO]])}}
+|style="min-width:10em"|{{fbaicon|SRB}} [[FK TSC|TSC]] {{small|([[2024–25 UEFA Europa League#Play-off round|UEL PO]])}}
+|-
+|style="min-width:10em"|{{fbaicon|SUI}} [[FC Lugano|Lugano]] {{small|([[2024–25 UEFA Europa League#Play-off round|UEL PO]])}}
+|style="min-width:10em"|{{fbaicon|NOR}} [[Molde FK|Molde]] {{small|([[2024–25 UEFA Europa League#Play-off round|UEL PO]])}}
+|style="min-width:10em"|{{fbaicon|CYP}} [[APOEL FC|APOEL]] {{small|([[2024–25 UEFA Europa League#Play-off round|UEL PO]])}}
+|style="min-width:10em"|{{fbaicon|POL}} [[Jagiellonia Białystok]] {{small|([[2024–25 UEFA Europa League#Play-off round|UEL PO]])}}
+|-
+|style="min-width:10em"|{{fbaicon|MDA}} [[FC Petrocub Hîncești|Petrocub Hîncești]] {{small|([[2024–25 UEFA Europa League#Play-off round|UEL PO]])}}
+|style="min-width:10em"|{{fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]] {{small|([[2024–25 UEFA Europa League#Play-off round|UEL PO]])}}
+|style="min-width:10em"|{{fbaicon|BLR}} [[FC Dinamo Minsk|Dinamo Minsk]] {{small|([[2024–25 UEFA Europa League#Play-off round|UEL PO]])}}
+|style="min-width:10em"|{{fbaicon|BIH}} [[FK Borac Banja Luka|Borac Banja Luka]] {{small|([[2024–25 UEFA Europa League#Play-off round|UEL PO]])}}
+|-
+!colspan=6|
+|-
+!rowspan=5|[[2024–25 UEFA Conference League#Play-off round|Play-off round]]
+!rowspan=2|{{Abbr|CH|Champions Path}}
+|{{fbaicon|SVN}} [[NK Celje|Celje]] {{small|([[2024–25 UEFA Europa League#Third qualifying round|UEL CH Q3]])}}
+|{{fbaicon|LTU}} [[FK Panevėžys|Panevėžys]] {{small|([[2024–25 UEFA Europa League#Third qualifying round|UEL CH Q3]])}}
+|{{fbaicon|FRO}} [[Klaksvíkar Ítróttarfelag|KÍ]] {{small|([[2024–25 UEFA Europa League#Third qualifying round|UEL CH Q3]])}}
+|{{fbaicon|WAL}} [[The New Saints F.C.|The New Saints]] {{small|([[2024–25 UEFA Europa League#Third qualifying round|UEL CH Q3]])}}
+|-
+|{{fbaicon|GIB}} [[Lincoln Red Imps F.C.|Lincoln Red Imps]] {{small|([[2024–25 UEFA Europa League#Third qualifying round|UEL CH Q3]])}}
+|{{fbaicon|AND}} [[UE Santa Coloma]] {{small|([[2024–25 UEFA Europa League#Third qualifying round|UEL CH Q3]])}}
+|colspan=2|
+|-
+!rowspan=3|{{Abbr|MP|Main Path}}
+|{{fbaicon|ENG}} [[Chelsea F.C.|Chelsea]] {{small|([[2023–24 Premier League|6th]])}}
+|{{fbaicon|ESP}} [[Real Betis]] {{small|([[2023–24 La Liga|7th]])}}
+|{{fbaicon|GER}} [[1. FC Heidenheim]] {{small|([[2023–24 Bundesliga|8th]])}}
+|{{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]] {{small|([[2023–24 Serie A|8th]])}}
+|-
+|{{fbaicon|FRA}} [[RC Lens|Lens]] {{small|([[2023–24 Ligue 1|7th]])}}
+|{{fbaicon|BEL}} [[Cercle Brugge K.S.V.|Cercle Brugge]] {{small|([[2024–25 UEFA Europa League#Third qualifying round|UEL MP Q3]])}}
+|{{fbaicon|SRB}} [[FK Partizan|Partizan]] {{small|([[2024–25 UEFA Europa League#Third qualifying round|UEL MP Q3]])}}
+|{{fbaicon|TUR}} [[Trabzonspor]] {{small|([[2024–25 UEFA Europa League#Third qualifying round|UEL MP Q3]])}}
+|-
+|{{fbaicon|SUI}} [[Servette FC|Servette]] {{small|([[2024–25 UEFA Europa League#Third qualifying round|UEL MP Q3]])}}
+|{{fbaicon|UKR}} [[FC Kryvbas Kryvyi Rih|Kryvbas Kryvyi Rih]] {{small|([[2024–25 UEFA Europa League#Third qualifying round|UEL MP Q3]])}}
+|{{fbaicon|CRO}} [[HNK Rijeka|Rijeka]] {{small|([[2024–25 UEFA Europa League#Third qualifying round|UEL MP Q3]])}}
+|{{fbaicon|GRE}} [[Panathinaikos F.C.|Panathinaikos]] {{small|([[2024–25 UEFA Europa League#Third qualifying round|UEL MP Q3]])}}
+|-
+!colspan=6|
+|-
+!colspan=1 rowspan=4|[[2024–25 UEFA Conference League#Third qualifying round|Third qualifying round]]
+!{{Abbr|CH|Champions Path}}
+|{{fbaicon|FIN}} [[Helsingin Jalkapalloklubi|HJK]] {{small|([[2024–25 UEFA Champions League#First qualifying round|UCL Q1]])}}{{Cref2|Note UCL Q1}}
+|{{fbaicon|NIR}} [[Larne F.C.|Larne]] {{small|([[2024–25 UEFA Champions League#First qualifying round|UCL Q1]])}}{{Cref2|Note UCL Q1}}
+|colspan=2|
+|-
+!rowspan=3|{{Abbr|MP|Main Path}}
+|{{fbaicon|SCO}} [[Kilmarnock F.C.|Kilmarnock]] {{small|([[2024–25 UEFA Europa League#Second qualifying round|UEL Q2]])}}
+|{{fbaicon|SRB}} [[FK Vojvodina|Vojvodina]] {{small|([[2024–25 UEFA Europa League#Second qualifying round|UEL Q2]])}}
+|{{fbaicon|DEN}} [[Silkeborg IF|Silkeborg]] {{small|([[2024–25 UEFA Europa League#Second qualifying round|UEL Q2]])}}
+|{{fbaicon|ISR}} [[Maccabi Petah Tikva F.C.|Maccabi Petah Tikva]] {{small|([[2024–25 UEFA Europa League#Second qualifying round|UEL Q2]])}}
+|-
+|{{fbaicon|POL}} [[Wisła Kraków]] {{small|([[2024–25 UEFA Europa League#Second qualifying round|UEL Q2]])}}
+|{{fbaicon|ROU}} [[FC Corvinul Hunedoara|Corvinul Hunedoara]] {{small|([[2024–25 UEFA Europa League#Second qualifying round|UEL Q2]])}}
+|{{fbaicon|BUL}} [[Botev Plovdiv]] {{small|([[2024–25 UEFA Europa League#Second qualifying round|UEL Q2]])}}
+|{{fbaicon|SVK}} [[MFK Ružomberok|Ružomberok]] {{small|([[2024–25 UEFA Europa League#Second qualifying round|UEL Q2]])}}
+|-
+|{{fbaicon|MDA}} [[FC Sheriff Tiraspol|Sheriff Tiraspol]] {{small|([[2024–25 UEFA Europa League#Second qualifying round|UEL Q2]])}}
+|colspan=3|
+|-
+!colspan=6|
+|-
+!rowspan=19|[[2024–25 UEFA Conference League#Second qualifying round|Second qualifying round]]
+!rowspan=3|{{Abbr|CH|Champions Path}}
+|{{fbaicon|KAZ}} [[FC Ordabasy|Ordabasy]] {{small|([[2024–25 UEFA Champions League#First qualifying round|UCL Q1]])}}
+|{{fbaicon|KOS}} [[FC Ballkani|Ballkani]] {{small|([[2024–25 UEFA Champions League#First qualifying round|UCL Q1]])}}
+|{{fbaicon|ARM}} [[FC Pyunik|Pyunik]] {{small|([[2024–25 UEFA Champions League#First qualifying round|UCL Q1]])}}
+|{{fbaicon|LUX}} [[FC Differdange 03|Differdange 03]] {{small|([[2024–25 UEFA Champions League#First qualifying round|UCL Q1]])}}
+|-
+|{{fbaicon|MLT}} [[Hamrun Spartans F.C.|Hamrun Spartans]] {{small|([[2024–25 UEFA Champions League#First qualifying round|UCL Q1]])}}
+|{{fbaicon|GEO}} [[FC Dinamo Batumi|Dinamo Batumi]] {{small|([[2024–25 UEFA Champions League#First qualifying round|UCL Q1]])}}
+|{{fbaicon|EST}} [[FC Flora|Flora]] {{small|([[2024–25 UEFA Champions League#First qualifying round|UCL Q1]])}}
+|{{fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]] {{small|([[2024–25 UEFA Champions League#First qualifying round|UCL Q1]])}}
+|-
+|{{fbaicon|ALB}} [[KF Egnatia Rrogozhinë|Egnatia]] {{small|([[2024–25 UEFA Champions League#First qualifying round|UCL Q1]])}}
+|{{fbaicon|MKD}} [[FC Struga|Struga]] {{small|([[2024–25 UEFA Champions League#First qualifying round|UCL Q1]])}}
+|{{fbaicon|MNE}} [[FK Dečić|Dečić]] {{small|([[2024–25 UEFA Champions League#First qualifying round|UCL Q1]])}}
+|{{fbaicon|SMR}} [[AC Virtus|Virtus]] {{small|([[2024–25 UEFA Champions League#First qualifying round|UCL Q1]])}}
+|-
+!rowspan=16|{{Abbr|MP|Main Path}}
+|{{fbaicon|CYP}} [[Pafos FC|Pafos]] {{small|([[2024–25 UEFA Europa League#First qualifying round|UEL Q1]])}}
+|{{fbaicon|HUN}} [[Paksi FC|Paks]] {{small|([[2024–25 UEFA Europa League#First qualifying round|UEL Q1]])}}
+|{{fbaicon|AZE}} [[Zira FK|Zira]] {{small|([[2024–25 UEFA Europa League#First qualifying round|UEL Q1]])}}
+|{{fbaicon|KAZ}} [[FC Tobol|Tobol]] {{small|([[2024–25 UEFA Europa League#First qualifying round|UEL Q1]])}}
+|-
+|{{fbaicon|SVN}} [[NK Maribor|Maribor]] {{small|([[2024–25 UEFA Europa League#First qualifying round|UEL Q1]])}}
+|{{fbaicon|KOS}} [[KF Llapi|Llapi]] {{small|([[2024–25 UEFA Europa League#First qualifying round|UEL Q1]])}}
+|{{fbaicon|NED}} [[Go Ahead Eagles]] {{small|([[2023–24 Eredivisie#European competition play-offs|PW]])}}
+|{{fbaicon|POR}} [[Vitória S.C.|Vitória de Guimarães]] {{small|([[2023–24 Primeira Liga|5th]])}}
+|-
+|{{fbaicon|BEL}} [[KAA Gent|Gent]] {{small|([[2023–24 Belgian Pro League#European competition play-off|PW]])}}
+|{{fbaicon|SCO}} [[St Mirren F.C.|St Mirren]] {{small|([[2023–24 Scottish Premiership|5th]])}}
+|{{fbaicon|AUT}} [[FK Austria Wien|Austria Wien]] {{small|([[2023–24 Austrian Football Bundesliga#Conference League play-offs|PW]])}}
+|{{fbaicon|SRB}} [[FK Radnički 1923|Radnički 1923]] {{small|([[2023–24 Serbian SuperLiga|5th]])}}
+|-
+|{{fbaicon|TUR}} [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]] {{small|([[2023–24 Süper Lig|4th]])}}
+|{{fbaicon|SUI}} [[FC Zürich|Zürich]] {{small|([[2023–24 Swiss Super League|4th]])}}
+|{{fbaicon|SUI}} [[FC St. Gallen|St. Gallen]] {{small|([[2023–24 Swiss Super League|5th]])}}
+|{{fbaicon|UKR}} [[SC Dnipro-1|Dnipro-1]] {{small|([[2023–24 Ukrainian Premier League|4th]])}}
+|-
+|{{fbaicon|UKR}} [[FC Polissya Zhytomyr|Polissya Zhytomyr]] {{small|([[2023–24 Ukrainian Premier League|5th]])}}
+|{{fbaicon|CZE}} [[FC Baník Ostrava|Baník Ostrava]] {{small|([[2023–24 Czech First League|4th]])}}
+|{{fbaicon|CZE}} [[FK Mladá Boleslav|Mladá Boleslav]] {{small|([[2023–24 Czech First League#Conference League play-off|PW]])}}
+|{{fbaicon|NOR}} [[SK Brann|Brann]] {{small|([[2023 Eliteserien|2nd]])}}
+|-
+|{{fbaicon|NOR}} [[Tromsø IL|Tromsø]] {{small|([[2023 Eliteserien|3rd]])}}
+|{{fbaicon|DEN}} [[Brøndby IF|Brøndby]] {{small|([[2023–24 Danish Superliga|2nd]])}}
+|{{fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]] {{small|([[2023–24 Danish Superliga#European play-offs|PW]])}}
+|{{fbaicon|CRO}} [[HNK Hajduk Split|Hajduk Split]] {{small|([[2023–24 Croatian Football League|3rd]])}}
+|-
+|{{fbaicon|CRO}} [[NK Osijek|Osijek]] {{small|([[2023–24 Croatian Football League|4th]])}}
+|{{fbaicon|GRE}} [[AEK Athens F.C.|AEK Athens]] {{small|([[2023–24 Super League Greece|2nd]])}}{{Cref2|Note GRE}} 
+|{{fbaicon|ISR}} [[Maccabi Haifa F.C.|Maccabi Haifa]] {{small|([[2023–24 Israeli Premier League|2nd]])}}
+|{{fbaicon|ISR}} [[Hapoel Be'er Sheva F.C.|Hapoel Be'er Sheva]] {{small|([[2023–24 Israeli Premier League|3rd]])}}
+|-
+|{{fbaicon|CYP}} [[AEK Larnaca FC|AEK Larnaca]] {{small|([[2023–24 Cypriot First Division|2nd]])}}
+|{{fbaicon|CYP}} [[AC Omonia|Omonia]] {{small|([[2023–24 Cypriot First Division|3rd]])}}
+|{{fbaicon|SWE}} [[BK Häcken]] {{small|([[2023 Allsvenskan|3rd]])}}
+|{{fbaicon|SWE}} [[Djurgårdens IF Fotboll|Djurgårdens IF]] {{small|([[2023 Allsvenskan|4th]])}}
+|-
+|{{fbaicon|POL}} [[Śląsk Wrocław]] {{small|([[2023–24 Ekstraklasa|2nd]])}}
+|{{fbaicon|POL}} [[Legia Warsaw]] {{small|([[2023–24 Ekstraklasa|3rd]])}} 
+|{{fbaicon|HUN}} [[Puskás Akadémia FC|Puskás Akadémia]] {{small|([[2023–24 Nemzeti Bajnokság I|3rd]])}}
+|{{fbaicon|HUN}} [[Fehérvár FC|Fehérvár]] {{small|([[2023–24 Nemzeti Bajnokság I|4th]])}}
+|-
+|{{fbaicon|ROU}} [[CFR Cluj]] {{small|([[2023–24 Liga I|2nd]])}}
+|{{fbaicon|ROU}} [[CS Universitatea Craiova|Universitatea Craiova]]  {{small|([[2023–24 Liga I#European play-offs|PW]])}}
+|{{fbaicon|BUL}} [[PFC Cherno More Varna|Cherno More]] {{small|([[2023–24 First Professional Football League (Bulgaria)|2nd]])}}
+|{{fbaicon|BUL}} [[FC CSKA 1948 Sofia|CSKA 1948]] {{small|([[2023–24 First Professional Football League (Bulgaria)#Conference League play-off|PW]])}}
+|-
+|{{fbaicon|SVK}} [[FC DAC 1904 Dunajská Streda|DAC Dunajská Streda]] {{small|([[2023–24 Slovak First Football League|2nd]])}}
+|{{fbaicon|SVK}} [[FC Spartak Trnava|Spartak Trnava]] {{small|([[2023–24 Slovak First Football League|3rd]])}}
+|{{fbaicon|AZE}} [[Sabah FC (Azerbaijan)|Sabah]] {{small|([[2023–24 Azerbaijan Premier League|3rd]])}}
+|{{fbaicon|AZE}} [[Sumgayit FK|Sumgayit]] {{small|([[2023–24 Azerbaijan Premier League|4th]])}}
+|-
+|{{fbaicon|KAZ}} [[FC Astana|Astana]] {{small|([[2023 Kazakhstan Premier League|2nd]])}}
+|{{fbaicon|SVN}} [[NK Olimpija Ljubljana|Olimpija Ljubljana]] {{small|([[2023–24 Slovenian PrvaLiga|3rd]])}}
+|{{fbaicon|MDA}} [[FC Zimbru Chișinău|Zimbru Chișinău]] {{small|([[2023–24 Moldovan Super Liga|3rd]])}}
+|{{fbaicon|KOS}} [[FC Drita|Drita]] {{small|([[2023–24 Football Superleague of Kosovo|3rd]])}}
+|-
+|{{fbaicon|LIE}} [[FC Vaduz|Vaduz]] {{small|([[2023–24 Liechtenstein Cup|CW]])}}
+|{{fbaicon|LVA}} [[Riga FC|Riga]] {{small|([[2023 Latvian Football Cup|CW]])}}
+|{{fbaicon|IRL}} [[St Patrick's Athletic F.C.|St Patrick's Athletic]] {{small|([[2023 FAI Cup|CW]])}}
+|{{fbaicon|FIN}} [[Ilves (football)|Ilves]] {{small|([[2023 Finnish Cup|CW]])}}
+|-
+|{{fbaicon|LTU}} [[FK TransINVEST|TransINVEST]] {{small|([[2023 Lithuanian Football Cup|CW]])}}{{Cref2|Note LTU}}
+|{{fbaicon|ARM}} [[FC Ararat-Armenia|Ararat-Armenia]] {{small|([[2023–24 Armenian Cup|CW]])}}
+|{{fbaicon|BLR}} [[FC Neman Grodno|Neman Grodno]] {{small|([[2023–24 Belarusian Cup|CW]])}}
+|{{fbaicon|BIH}} [[HŠK Zrinjski Mostar|Zrinjski Mostar]] {{small|([[2023–24 Bosnia and Herzegovina Football Cup|CW]])}}
+|-
+|{{fbaicon|LUX}} [[FC Progrès Niederkorn|Progrès Niederkorn]] {{small|([[2023–24 Luxembourg Cup|CW]])}}
+|{{fbaicon|FRO}} [[Havnar Bóltfelag|HB]] {{small|([[2023 Faroe Islands Cup|CW]])}}
+|{{fbaicon|NIR}} [[Cliftonville F.C.|Cliftonville]] {{small|([[2023–24 Irish Cup|CW]])}}
+|{{fbaicon|MLT}} [[Sliema Wanderers F.C.|Sliema Wanderers]] {{small|([[2023–24 Maltese FA Trophy|CW]])}}
+|-
+|{{fbaicon|GEO}} [[FC Iberia 1999|Iberia 1999]] {{small|([[2023 Georgian Cup|CW]])}}{{Cref2|Note GEO}}
+|colspan=3|
+|-
+!colspan=6|
+|-
+!colspan=2 rowspan=13|[[2024–25 UEFA Conference League#First qualifying round|First qualifying round]]
+|{{fbaicon|KAZ}} [[FC Aktobe|Aktobe]] {{small|([[2023 Kazakhstan Premier League|3rd]])}}
+|{{fbaicon|SVN}} [[NK Bravo|Bravo]] {{small|([[2023–24 Slovenian PrvaLiga|4th]])}}
+|{{fbaicon|MDA}} [[FC Milsami Orhei|Milsami Orhei]] {{small|([[2023–24 Moldovan Super Liga|4th]])}}
+|{{fbaicon|KOS}} [[KF Malisheva|Malisheva]] {{small|([[2023–24 Football Superleague of Kosovo|4th]])}}
+|-
+|{{fbaicon|LVA}} [[FK Auda|Auda]] {{small|([[2023 Latvian Higher League|3rd]])}}
+|{{fbaicon|LVA}} [[FK Liepāja|Liepāja]] {{small|([[2023 Latvian Higher League|5th]])}}{{Cref2|Note LVA}} 
+|{{fbaicon|IRL}} [[Derry City F.C.|Derry City]] {{small|([[2023 League of Ireland Premier Division|2nd]])}}
+|{{fbaicon|IRL}} [[Shelbourne F.C.|Shelbourne]] {{small|([[2023 League of Ireland Premier Division|4th]])}}
+|-
+|{{fbaicon|FIN}} [[Kuopion Palloseura|KuPS]] {{small|([[2023 Veikkausliiga|2nd]])}}
+|{{fbaicon|FIN}} [[Vaasan Palloseura|VPS]] {{small|([[2023 Veikkausliiga|PW]])}}
+|{{fbaicon|LTU}} [[FK Žalgiris|Žalgiris]] {{small|([[2023 A Lyga|2nd]])}}
+|{{fbaicon|LTU}} [[FA Šiauliai|Šiauliai]] {{small|([[2023 A Lyga|3rd]])}}
+|-
+|{{fbaicon|ARM}} [[FC Noah|Noah]] {{small|([[2023–24 Armenian Premier League|2nd]])}}
+|{{fbaicon|ARM}} [[FC Urartu|Urartu]] {{small|([[2023–24 Armenian Premier League|4th]])}}
+|{{fbaicon|BLR}} [[FC Torpedo-BelAZ Zhodino|Torpedo-BelAZ Zhodino]] {{small|([[2023 Belarusian Premier League|3rd]])}}
+|{{fbaicon|BLR}} [[FC Isloch Minsk Raion|Isloch Minsk Raion]] {{small|([[2023 Belarusian Premier League|4th]])}}
+|-
+|{{fbaicon|BIH}} [[FK Velež Mostar|Velež Mostar]] {{small|([[2023–24 Premier League of Bosnia and Herzegovina|3rd]])}}
+|{{fbaicon|BIH}} [[FK Sarajevo|Sarajevo]] {{small|([[2023–24 Premier League of Bosnia and Herzegovina|4th]])}}
+|{{fbaicon|LUX}} [[F91 Dudelange]] {{small|([[2023–24 Luxembourg National Division|3rd]])}}
+|{{fbaicon|LUX}} [[FC UNA Strassen|UNA Strassen]] {{small|([[2023–24 Luxembourg National Division|6th]])}}{{Cref2|Note LUX}}
+|-
+|{{fbaicon|FRO}} [[Víkingur Gøta]] {{small|([[2023 Faroe Islands Premier League|2nd]])}}
+|{{fbaicon|FRO}} [[B36 Tórshavn|B36]] {{small|([[2023 Faroe Islands Premier League|4th]])}}
+|{{fbaicon|NIR}} [[Linfield F.C.|Linfield]] {{small|([[2023–24 NIFL Premiership|2nd]])}}
+|{{fbaicon|NIR}} [[Crusaders F.C.|Crusaders]] {{small|([[2023–24 NIFL Premiership#Conference League play-off|PW]])}}
+|-
+|{{fbaicon|MLT}} [[Floriana F.C.|Floriana]] {{small|([[2023–24 Maltese Premier League|2nd]])}}
+|{{fbaicon|MLT}} [[Marsaxlokk F.C.|Marsaxlokk]] {{small|([[2023–24 Maltese Premier League|4th]])}}
+|{{fbaicon|GEO}} [[FC Dinamo Tbilisi|Dinamo Tbilisi]] {{small|([[2023 Erovnuli Liga|2nd]])}}
+|{{fbaicon|GEO}} [[FC Torpedo Kutaisi|Torpedo Kutaisi]] {{small|([[2023 Erovnuli Liga|3rd]])}}
+|-
+|{{fbaicon|EST}} [[FCI Levadia Tallinn|FCI Levadia]] {{small|([[2023 Meistriliiga|2nd]])}}
+|{{fbaicon|EST}} [[JK Tallinna Kalev|Tallinna Kalev]] {{small|([[2023 Meistriliiga|3rd]])}}
+|{{fbaicon|EST}} [[Paide Linnameeskond]] {{small|([[2023 Meistriliiga|4th]])}}
+|{{fbaicon|ISL}} [[Valur (men's football)|Valur]] {{small|([[2023 Besta deild karla|2nd]])}}
+|-
+|{{fbaicon|ISL}} [[Stjarnan (men's football)|Stjarnan]] {{small|([[2023 Besta deild karla|3rd]])}}
+|{{fbaicon|ISL}} [[Breiðablik (men's football)|Breiðablik]] {{small|([[2023 Besta deild karla|4th]])}}
+|{{fbaicon|ALB}} [[FK Partizani Tirana|Partizani]] {{small|([[2023–24 Kategoria Superiore|2nd]])}}
+|{{fbaicon|ALB}} [[KF Vllaznia Shkodër|Vllaznia]] {{small|([[2023–24 Kategoria Superiore|4th]])}}
+|-
+|{{fbaicon|ALB}} [[KF Tirana|Tirana]] {{small|([[2023–24 Kategoria Superiore|5th]])}}{{Cref2|Note ALB}}
+|{{fbaicon|WAL}} [[Connah's Quay Nomads F.C.|Connah's Quay Nomads]] {{small|([[2023–24 Welsh Cup|CW]])}}
+|{{fbaicon|WAL}} [[Bala Town F.C.|Bala Town]] {{small|([[2023–24 Cymru Premier|3rd]])}}
+|{{fbaicon|WAL}} [[Caernarfon Town F.C.|Caernarfon Town]] {{small|([[2023–24 Cymru Premier|PW]])}}
+|-
+|{{fbaicon|GIB}} [[St Joseph's F.C.|St Joseph's]] {{small|([[2023–24 Gibraltar Football League|2nd]])}}
+|{{fbaicon|GIB}} [[F.C. Magpies|FCB Magpies]] {{small|([[2023–24 Gibraltar Football League|3rd]])}}
+|{{fbaicon|MKD}} [[GFK Tikvesh|Tikvesh]] {{small|([[2023–24 Macedonian Football Cup|CW]])}}
+|{{fbaicon|MKD}} [[KF Shkëndija|Shkëndija]] {{small|([[2023–24 Macedonian First Football League|2nd]])}}
+|-
+|{{fbaicon|AND}} [[Inter Club d'Escaldes]] {{small|([[2023–24 Primera Divisió|2nd]])}}
+|{{fbaicon|AND}} [[Atlètic Club d'Escaldes]] {{small|([[2023–24 Primera Divisió|3rd]])}}
+|{{fbaicon|MNE}} [[FK Budućnost Podgorica|Budućnost Podgorica]] {{small|([[2023–24 Montenegrin Cup|CW]])}}
+|{{fbaicon|MNE}} [[FK Mornar|Mornar]] {{small|([[2023–24 Montenegrin First League|2nd]])}}
+|-
+|{{fbaicon|SMR}} [[SP La Fiorita|La Fiorita]] {{small|([[2023–24 Coppa Titano|CW]])}}
+|{{fbaicon|SMR}} [[SP Tre Penne|Tre Penne]] {{small|([[2023–24 Campionato Sammarinese di Calcio|PW]])}}
+|colspan=2|
+|}
+Three teams not playing in a national top division took part in the competition: [[FC Corvinul Hunedoara|Corvinul Hunedoara]] ([[2024–25 Liga II|2nd tier]]), [[FC Vaduz|Vaduz]] ([[2024–25 Swiss Challenge League|2nd tier]]) and [[Wisła Kraków]] ([[I liga|2nd tier]]).
+
+'''Notes'''
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|Note UCL Q1|'''Champions League (UCL Q1):''' Two of the Champions League first qualifying round losers were drawn to receive byes to the third qualifying round (Champions Path), as two fewer losers were transferred to the second qualifying round (Champions Path), due to Champions League league phase berths vacated following the Champions League title holders ([[Real Madrid CF|Real Madrid]]) qualifying via league position and the suspension of Russia from the 2024–25 European season.}}
+{{Cnote2|Note ALB|'''Albania (ALB):''' [[KF Skënderbeu Korçë|Skënderbeu]], who finished third in the [[2023–24 Kategoria Superiore]], were banned from entering UEFA competitions. As a result, their berth in the competition was passed onto the fifth-placed team, Tirana.}}
+{{Cnote2|Note GEO|'''Georgia (GEO):''' Georgian Cup winners FC Saburtalo Tbilisi changed their name to FC Iberia 1999 on 27 February 2024.}}
+{{Cnote2|Note GRE|'''Greece (GRE):''' [[Olympiacos F.C.|Olympiacos]] qualified for the [[2024–25 UEFA Europa League]] league phase by winning the [[2023–24 UEFA Europa Conference League]], so their third place berth was vacated.}}
+{{Cnote2|Note LVA|'''Latvia (LVA):''' [[Valmiera FC|Valmiera]], who finished fourth in the [[2023 Latvian Higher League]], were denied a UEFA licence. As a result, their place in the competition was passed onto the fifth-placed team, Liepāja.}}
+{{Cnote2|Note LIE|'''Liechtenstein (LIE):''' The seven teams affiliated with the [[Liechtenstein Football Association]] (LFV) all played in the [[Swiss football league system]]. The only competition organised by the LFV was the [[Liechtenstein Football Cup]] – the winners of which qualified for the UEFA Conference League for the 2024–25 season.}}
+{{Cnote2|Note LTU|'''Lithuania (LTU):''' Due to the three-year rule, cup winners [[FK TransINVEST]] were not expected to compete as they were less than three years old. However, they were granted an exception and allowed to participate in European competitions.<ref>{{cite web |title="TransINVEST" klubui – palankios žinios dėl dalyvavimo Konferencijų lygos atrankoje |url=https://www.lff.lt/transinvest-klubui-palankios-zinios-del-dalyvavimo-konferenciju-lygos-atrankoje/ |website=lff.lt |publisher=Lithuanian Football Federation |access-date=29 April 2024 |language=lt |date=26 April 2024}}</ref>}}
+{{Cnote2|Note LUX|'''Luxembourg (LUX):''' [[FC Swift Hesperange|Swift Hesperange]], who finished second, were denied a UEFA licence. Consequently, their place in the competition was passed onto the next highest-ranked team granted a UEFA licence by the [[Luxembourg Football Federation|FLF]], [[FC UNA Strassen|UNA Strassen]], who finished sixth.}}
+{{Cnote2|Note RUS|'''Russia (RUS):''' On 28 February 2022, Russian football clubs and national teams were suspended from FIFA and UEFA competitions due to the [[Russian invasion of Ukraine]].<ref>{{cite news  |url=https://www.bbc.com/sport/athletics/60560567/ |title=Ukraine crisis: Fifa and Uefa suspend all Russian clubs and national teams |website=BBC Sport |publisher=British Broadcasting Corporation |date=28 February 2022 |access-date=28 February 2022}}</ref> The tables reflect Russia's ongoing suspension from UEFA competitions.<ref name="rus-susp-22/23">{{cite press release|url=https://www.uefa.com/news-media/news/0275-150c9887cacb-882c686f407f-1000/ |title=UEFA decisions for upcoming competitions relating to the ongoing suspension of Russian national teams and clubs |website=UEFA.com|publisher=Union of European Football Associations|location=[[Nyon]]|date=2 May 2022 |access-date=2 May 2022}}</ref>}}
+{{Cnote2 End}}
+
+==Schedule==
+The schedule of the competition was as follows.<ref>{{Cite web |url=https://rankinguefa.pl/europejskie-puchary-od-sezonu-2024-25-czesc-szczegolow-potwierdzona/ |title=Europejskie puchary od sezonu 2024/25 – część szczegółów potwierdzona |date=10 July 2023 |access-date=11 July 2023 |language=pl}}</ref><ref name="Dates">{{cite web |url=https://www.uefa.com/uefaconferenceleague/news/0287-1964b9e98427-5f4f03309ec1-1000--2024-25-uefa-conference-league-matches-final-key-dates/ |title=2024/25 UEFA Conference League: Matches, final, key dates |publisher=UEFA |date=30 April 2024 |access-date=5 May 2024}}</ref> Matches were scheduled for Thursdays, with an exclusive day of 19 December, apart from the final, which took place on a Wednesday, though exceptionally could take place on Tuesdays or Wednesdays due to scheduling conflicts.<ref>{{cite news |date=25 October 2023 |title=New format for Champions League post-2024: Everything you need to know |url=https://www.uefa.com/uefachampionsleague/news/0268-12157d69ce2d-9f011c70f6fa-1000--new-format-for-champions-league-post-2024-everything-you-ne/ |access-date=11 December 2023}}</ref><ref>{{cite news |last=Sheldon |first=Dan |title=How the new Champions League format works |url=https://www.nytimes.com/athletic/4523470/2024/04/22/champions-league-format-new-2024/ |access-date=11 December 2023 |website=The Athletic}}</ref><ref>{{cite news |date=10 July 2023 |title=More national derby games possible when revamped Champions League starts next year |url=https://apnews.com/article/uefa-champions-league-format-c4eab40e77053bfbfbc8efd6bb1ac48f |access-date=11 December 2023 |publisher=Associated Press}}</ref>
+
+{| class="wikitable" style="text-align:center"
+|+Schedule for 2024–25 UEFA Conference League
+|-
+!Phase
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|rowspan="3"|Qualifying
+|First qualifying round
+|18 June 2024
+|11 July 2024
+|18 July 2024
+|-
+|Second qualifying round
+|19 June 2024
+|25 July 2024
+|1 August 2024
+|-
+|Third qualifying round
+|22 July 2024
+|8 August 2024
+|15 August 2024
+|-
+|Play-offs
+|Play-off round
+|5 August 2024
+|22 August 2024
+|29 August 2024
+|-
+|rowspan="6"|League phase
+|Matchday 1
+|rowspan="6"|30 August 2024
+|colspan="2"|3 October 2024
+|-
+|Matchday 2
+|colspan="2"|24 October 2024
+|-
+|Matchday 3
+|colspan="2"|7 November 2024
+|-
+|Matchday 4
+|colspan="2"|28 November 2024
+|-
+|Matchday 5
+|colspan="2"|12 December 2024
+|-
+|Matchday 6
+|colspan="2"|19 December 2024
+|-
+|rowspan="5"|Knockout phase
+|Knockout phase play-offs
+|20 December 2024
+|13 February 2025
+|20 February 2025
+|-
+|Round of 16
+|rowspan="3"|21 February 2025
+|6 March 2025
+|13 March 2025
+|-
+|Quarter-finals
+|10 April 2025
+|17 April 2025
+|-
+|Semi-finals
+|1 May 2025
+|8 May 2025
+|-
+|Final
+|{{N/a}}
+|colspan="2"|28 May 2025 at [[Wrocław Stadium]], [[Wrocław]]
+|}
+
+==Qualifying rounds==
+{{main|1=2024–25 UEFA Conference League qualifying phase and play-off round|l1=2024–25 UEFA Conference League qualifying rounds}}
+
+===First qualifying round===
+{{#lst:2024–25 UEFA Conference League qualifying phase and play-off round|Q1}}
+
+===Second qualifying round===
+{{#lst:2024–25 UEFA Conference League qualifying phase and play-off round|Q2}}
+
+===Third qualifying round===
+{{#lst:2024–25 UEFA Conference League qualifying phase and play-off round|Q3}}
+
+==Play-off round==
+{{main|1=2024–25 UEFA Conference League qualifying phase and play-off round#Play-off round|l1=2024–25 UEFA Conference League play-off round}}
+{{#lst:2024–25 UEFA Conference League qualifying phase and play-off round|PO}}
+
+==League phase==
+{{main|2024–25 UEFA Conference League league phase}}
+{{Location map+|Europe|width=650|float=right |caption=Location of teams of the '''2024–25 UEFA Conference League''' league phase
+|places=
+<!--Armenia-->
+{{Location map~|Europe|lat=40.16473|long=44.04544|label={{small|[[FC Noah|Noah]]}}|position=left}}
+<!--Austria-->
+{{Location map~|Europe|lat=48.3069|long=14.2858|label={{small|[[LASK]]}}|position=top}}
+{{Location map~|Europe|lat=48.1945|long=16.2659|label={{small|[[SK Rapid Wien|Rapid]]}}|position=right}}
+<!--Belarus-->
+{{Location map~|Europe|lat=53.6375|long=27.7420|label={{small|[[FC Dinamo Minsk|Dinamo Minsk]]}}|position=right}}
+<!--Belgium-->
+{{Location map~|Europe|lat=51.016111|long=3.734167|label={{small|[[KAA Gent|Gent]]}}|position=right}}
+{{Location map~|Europe|lat=51.193333|long=3.180556|label={{small|[[Cercle Brugge K.S.V.|Cercle]]}}|position=top}}
+<!--Bosnia and Herzegovina-->
+{{Location map~|Europe|lat=44.7761|long=17.1996|label={{small|[[FK Borac Banja Luka|Borac]]}}|position=bottom}}
+<!--Cyprus-->
+{{Location map~|Europe|lat=35.1856|long=33.3823|label_size=80|label='''Nicosia'''|mark=Black pog.svg|position=right}}
+{{Location map~|Europe|lat=34.769186|long=32.440144|label={{small|[[Pafos FC|Pafos]]}}|position=left}}
+<!--Czechia-->
+{{Location map~|Europe|lat=50.427083|long=14.914783|label={{nowrap|{{small|[[FK Mladá Boleslav|Mladá Boleslav]]}}|position=right}}}}
+<!--Denmark-->
+{{Location map~|Europe|lat=55.6995|long=12.5721|label={{small|[[F.C. Copenhagen|Copenhagen]]}}|position=right}}
+<!--England-->
+{{Location map~|Europe|lat=51.50722|long=-0.1275|label={{small|[[Chelsea F.C.|Chelsea]]}}|position=left}}
+<!--Finland-->
+{{Location map~|Europe|lat=60.1875|long=24.9225|label={{small|[[Helsingin Jalkapalloklubi|HJK]]}}|position=right}}
+<!--Germany-->
+{{Location map~|Europe|lat=48.668611|long=10.139444|label={{small|[[1. FC Heidenheim|Heidenheim]]}}|position=left}}
+<!--Greece-->
+{{Location map~|Europe|lat=37.987169|long=23.754194|label={{small|[[Panathinaikos F.C.|Panathinaikos]]}}|position=left}}
+<!--Iceland-->
+{{Location map~|Europe|lat=64.116389|long=-21.855139|label={{small|[[Knattspyrnufélagið Víkingur|Víkingur]]}}|position=right}}
+<!--Italy-->
+{{Location map~|Europe|lat=43.780792|long=11.282725|label={{small|[[ACF Fiorentina|Fiorentina]]}}|position=left}}
+<!--Kazakhstan-->
+{{Location map~|Europe|lat=47.88403|long=52.410000|label_size=75|label=[[FC Astana|Astana]]<br/>{{small|(see inset)}}|position=left}}
+{{Location map~|Europe|lat=47.46000|long=53.260000|mark=Right arrow.svg|position=right}}
+<!--Moldova-->
+{{Location map~|Europe|lat=46.974829434|long=28.866829866|label={{small|[[FC Petrocub Hîncești|Petrocub]]}}|position=right}}
+<!--Northern Ireland-->
+{{Location map~|Europe|lat=54.849803|long=-5.826258|label={{small|[[Larne F.C.|Larne]]}}|position=left}}
+<!--Norway-->
+{{Location map~|Europe|lat=62.733333|long=7.147806|label={{small|[[Molde FK|Molde]]}}|position=left}}
+<!--Poland-->
+{{Location map~|Europe|lat=52.220461|long=21.040628|label={{small|[[Legia Warsaw|Legia]]}}|position=left}}
+{{Location map~|Europe|lat=53.105972|long=23.149306|label={{small|[[Jagiellonia Białystok|Jagiellonia]]}}|position=right}}
+<!--Portugal-->
+{{Location map~|Europe|lat=41.5043|long=-8.3654|label={{small|[[Vitória S.C.|V.&nbsp;Guimarães]]}}|position=right}}
+<!--Republic of Ireland-->
+{{Location map~|Europe|lat=53.283517|long=-6.373748|label={{small|[[Shamrock Rovers F.C.|Shamrock Rovers]]}}|position=left}}
+<!--Scotland-->
+{{Location map~|Europe|lat=55.939167|long=-3.232222|label={{small|[[Heart of Midlothian F.C.|Hearts]]}}|position=right}}
+<!--Serbia-->
+{{Location map~|Europe|lat=45.8144|long=19.6380|label={{small|[[FK TSC|TSC]]}}|position=right}}
+<!--Slovenia-->
+{{Location map~|Europe|lat=46.080444|long=14.524306|label={{small|[[NK Olimpija Ljubljana|Olimpija]]}}|position=bottom}}
+{{Location map~|Europe|lat=46.246667|long=15.27|label={{small|[[NK Celje|Celje]]}}|position=top}}
+<!--Spain-->
+{{Location map~|Europe|lat=37.35644|long=-5.98177|label={{small|[[Real Betis|Betis]]}}|position=right}}
+<!--Sweden-->
+{{Location map~|Europe|lat=59.2911|long=18.0845|label={{small|[[Djurgårdens IF Fotboll|Djurgården]]}}|position=left}}
+<!--Switzerland-->
+{{Location map~|Europe|lat=46.023611|long=8.961667|label={{small|[[FC Lugano|Lugano]]}}|position=left}}
+{{Location map~|Europe|lat=47.408333|long=9.306389|label={{small|[[FC St. Gallen|St. Gallen]]}}|position=left}}
+<!--Turkey-->
+{{Location map~|Europe|lat=41.122889|long=28.808583|label={{small|[[İstanbul Başakşehir F.K.|Başakşehir]]}}|position=right}}
+<!--Wales-->
+{{Location map~|Europe|lat=52.875869|long=-3.026306|label={{small|[[The New Saints F.C.|TNS]]}}|position=right}}
+{{Location map~|Europe|mark=TransparentPlaceholder.png|marksize=1|lat=59.1|long=-21|label_size=75|label=
+{{nowrap|'''Nicosia teams'''}}<br />
+[[File:Red pog.svg|8px]] [[APOEL FC|APOEL]]<br />
+[[File:Red pog.svg|8px]] [[AC Omonia|Omonia]]
+|position=right}}
+}}
+<!-- KAZAKHSTAN MAP / Picture in Picture style -->
+<div style="position:relative;bottom:603px;right:5px">{{Location map+ |Kazakhstan |width=190 |float=right|caption=
+|places=
+{{Location map~|Kazakhstan|lat=51.108167|long=71.4025|label_size=80|label=[[FC Astana|Astana]]}}|mark=Red_pog.svg|position=left}}</div>
+The league phase draw for the 2024–25 UEFA Conference League took place at the [[Grimaldi Forum]] in [[Monaco]] on 30 August 2024, 14:30 [[Central European Summer Time|CEST]].<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/draws/2025/2001910/ |title=UEFA Conference League: League phase draw |website=UEFA.com |publisher=Union of European Football Associations |access-date=26 August 2024}}</ref><ref>{{cite web |url=https://www.grimaldiforum.com/en/events-schedule-monaco/uefa-men-s-club-competition-season-kick-off |title=UEFA: Men's Club Competition Season Kick-Off |publisher=[[Grimaldi Forum]] |access-date=27 August 2024 |url-status=live |archive-url=https://web.archive.org/web/20240827170248/https://www.grimaldiforum.com/en/events-schedule-monaco/uefa-men-s-club-competition-season-kick-off |archive-date=27 August 2024}}</ref> The 36 teams were divided into six pots of six teams each based on their [[UEFA coefficient#Men's club coefficient|UEFA club coefficient]].
+
+The 36 teams were manually drawn and then automated software digitally drew their six different opponents at random, determining which of their matches were at home and which ones away. Each team faced one opponent from each of the six pots. Teams could not face opponents from their own association, and could only be drawn against a maximum of two sides from the same association.<ref>{{Cite web|url=https://www.uefa.com/news-media/news/028f-1b7f80216368-4c26e95cc15b-1000/|title=UEFA Club Competitions 2024/25 onwards: new league phase draw procedures explained|publisher=UEFA|date=31 July 2024|access-date=31 July 2024}}</ref><ref name="DrawDoc">{{cite news |url=https://documents.uefa.com/r/Regulations-of-the-UEFA-Conference-League-2024/25/Article-16-Draw-system-league-phase-Online |title=UEFA Documents – Article 16 Draw system – league phase |website=UEFA.com |publisher=Union of European Football Associations |access-date=1 August 2024 }}</ref>
+
+[[FK Borac Banja Luka|Borac Banja Luka]], [[NK Celje|Celje]], [[Cercle Brugge K.S.V.|Cercle Brugge]], [[1. FC Heidenheim]], [[Jagiellonia Białystok]], [[Larne F.C.|Larne]], [[FC Noah|Noah]], [[Pafos FC|Pafos]], [[FC Petrocub Hîncești|Petrocub Hîncești]], [[The New Saints F.C.|The New Saints]], and [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]] all made their debut appearances in a major UEFA competition group or league phase. In addition, Noah were the first club in Conference League history to successfully navigate all four rounds of qualification, while The New Saints and Larne were the first teams from the [[Football Association of Wales|Wales]] and [[Irish Football Association|Northern Ireland]] associations, respectively, to play in a major UEFA competition group or league stage.{{refn|group=note|[[Swansea City A.F.C.|Swansea City]], a Wales-based club playing in the [[English football league system]], had previously qualified via one of England's berths. The New Saints are in fact an England-based club but play in the [[Welsh football league system]] and qualified via one of Wales' berths.}}
+
+A total of 29 national associations were represented in the league phase.
+
+{{Clear}}
+
+===Table===
+The top eight ranked teams received a bye to the round of 16. Teams ranked from 9th to 24th contested the knockout phase play-offs, with the teams ranked from 9th to 16th seeded for the draw, while those ranked 17th to 24th were not. Teams ranked from 25th to 36th were eliminated from the competition.
+
+{{:2024–25 UEFA Conference League league phase|transcludesection=Table}}
+
+===Results===
+{{:2024–25 UEFA Conference League league phase|transcludesection=Results summary}}
+
+==Knockout phase==
+{{main|2024–25 UEFA Conference League knockout phase}}
+
+In the [[Single-elimination tournament|knockout phase]], teams played against each other over [[Two-legged tie|two legs]] on a home-and-away basis, except for the one-match final. The bracket structure for the knockout phase was partially fixed in advance using [[Seeding (sports)|seeding]], with teams' positions in the bracket determined by the final standings in the league phase.{{#lst:2024–25 UEFA Conference League knockout phase|Format}}
+
+===Bracket===
+{{#lst:2024–25 UEFA Conference League knockout phase|Bracket}}
+
+===Knockout phase play-offs===
+{{#lst:2024–25 UEFA Conference League knockout phase|KPP}}
+
+===Round of 16===
+{{#lst:2024–25 UEFA Conference League knockout phase|R16}}
+
+===Quarter-finals===
+{{#lst:2024–25 UEFA Conference League knockout phase|QF}}
+
+===Semi-finals===
+{{#lst:2024–25 UEFA Conference League knockout phase|SF}}
+
+===Final===
+{{#lst:2024–25 UEFA Conference League knockout phase|F}}
+
+==Statistics==
+Statistics exclude qualifying rounds and play-off round.
+
+===Top goalscorers===
+{|class="wikitable" style="text-align:center"
+|-
+!Rank<ref>{{cite web|url=https://www.uefa.com/uefaconferenceleague/statistics/players/?sortBy=goals|title=UEFA Conference League – Top Scorers|website=UEFA.com|publisher=Union of European Football Associations|access-date=28 May 2025}}</ref>!!Player!!Team!!Goals!!Minutes played
+|-
+|1
+|align=left|{{flagicon|DRC}} [[Afimico Pululu]]
+|align=left|{{fbaicon|POL}} [[Jagiellonia Białystok]]
+|8
+|1005
+|-
+|2
+|align=left|{{flagicon|COD}} [[Cédric Bakambu]]
+|align=left|{{fbaicon|ESP}} [[Real Betis]]
+|7
+|1015
+|-
+|rowspan="2"|3
+|align=left|{{flagicon|ESP}} [[Marc Guiu]]
+|align=left|{{fbaicon|ENG}} [[Chelsea F.C.|Chelsea]]
+|rowspan="2"|6
+|287
+|-
+|align=left|{{flagicon|LTU}} [[Armandas Kučys]]
+|align=left|{{fbaicon|SVN}} [[NK Celje|Celje]]
+|570
+|-
+|rowspan="6"|5
+|align=left|{{flagicon|POL}} [[Krzysztof Piątek]]
+|align=left|{{fbaicon|TUR}} [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|rowspan="6"|5
+|465
+|-
+|align=left|{{flagicon|IRL}} [[Johnny Kenny]]
+|align=left|{{fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]]
+|475
+|-
+|align=left|{{flagicon|SRB}} [[Miloš Pantović (footballer, born 2002)|Miloš Pantović]]
+|align=left|{{fbaicon|SRB}} [[FK TSC|TSC]]
+|520
+|-
+|align=left|{{flagicon|FRA}} [[Christopher Nkunku]]
+|align=left|{{fbaicon|ENG}} [[Chelsea F.C.|Chelsea]]
+|635
+|-
+|align=left|{{flagicon|CRO}} [[Dion Drena Beljo|Dion Beljo]]
+|align=left|{{fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]]
+|847
+|-
+|align=left|{{flagicon|ITA}} [[Rolando Mandragora]]
+|align=left|{{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+|962
+|}
+
+===Team of the Season===
+The UEFA technical study group selected the following players as the team of the tournament.<ref>{{cite news|url=https://www.uefa.com/uefaconferenceleague/news/0299-1ddf88ed7508-8d7f67b21f73-1000--2024-25-uefa-conference-league-team-of-the-season/ |title=2024/25 UEFA Conference League Team of the Season |website=[[UEFA]] |publisher=Union of European Football Associations |date=29 May 2025 |access-date=29 May 2025}}</ref>
+
+{| class="wikitable" style="text-align:center"
+|-
+!{{Tooltip|Pos.|Position}}
+!Player
+!Team
+|-
+|{{Tooltip|GK|Goalkeeper}}
+|align=left|{{flagicon|DEN}} [[Filip Jörgensen]]
+|align=left|{{fbaicon|ENG}} [[Chelsea F.C.|Chelsea]]
+|-
+|rowspan=4|{{Tooltip|DF|Defender}}
+|align=left|{{flagicon|SEN}} [[Youssouf Sabaly]]
+|align=left|{{fbaicon|ESP}} [[Real Betis]]
+|-
+|align=left|{{flagicon|ENG}} [[Tosin Adarabioyo]]
+|align=left|{{fbaicon|ENG}} [[Chelsea F.C.|Chelsea]]
+|-
+|align=left|{{flagicon|BRA}} [[Natan (footballer, born 2001)|Natan]]
+|align=left|{{fbaicon|ESP}} [[Real Betis]]
+|-
+|align=left|{{flagicon|GER}} [[Robin Gosens]]
+|align=left|{{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+|-
+|rowspan=3|{{Tooltip|MF|Midfielder}}
+|align=left|{{flagicon|SVN}} [[Svit Sešlar]]
+|align=left|{{fbaicon|SVN}} [[NK Celje|Celje]]
+|-
+|align=left|{{flagicon|ESP}} [[Isco]]
+|align=left|{{fbaicon|ESP}} [[Real Betis]]
+|-
+|align=left|{{flagicon|ARG}} [[Enzo Fernández]]
+|align=left|{{fbaicon|ENG}} [[Chelsea F.C.|Chelsea]]
+|-
+|rowspan=3|{{Tooltip|FW|Forward}}
+|align=left|{{flagicon|ENG}} [[Cole Palmer]]
+|align=left|{{fbaicon|ENG}} [[Chelsea F.C.|Chelsea]]
+|-
+|align=left|{{flagicon|DRC}} [[Afimico Pululu]]
+|align=left|{{fbaicon|POL}} [[Jagiellonia Białystok]]
+|-
+|align=left|{{flagicon|NOR}} [[Tokmac Nguen]]
+|align=left|{{fbaicon|SWE}} [[Djurgårdens IF Fotboll|Djurgårdens IF]]
+|}
+
+===Player of the Season===
+* {{flagicon|ESP}} [[Isco]] ({{fbaicon|ESP}} [[Real Betis]])<ref name="UCL player">{{cite news|date=29 May 2025|title= Isco named 2024/25 UEFA Conference League Player of the Season|url=https://www.uefa.com/uefaconferenceleague/news/0299-1ddf890eafdc-be3746b02448-1000--isco-named-2024-25-uefa-conference-league-player-of-the-s/|access-date=29 May 2025|website=[[UEFA]]|publisher=Union of European Football Associations}}</ref>
+
+===Young Player of the Season===
+* {{flagicon|NOR}} [[Tobias Gulliksen]] ({{fbaicon|SWE}} [[Djurgårdens IF Fotboll|Djurgårdens IF]])<ref name="UCL Young Player">{{cite news|date=29 May 2025|title=Tobias Gulliksen named 2024/25 UEFA Conference League Young Player of the Season|url=https://www.uefa.com/uefaconferenceleague/news/0299-1ddf88ff4ed9-0fa1250e2959-1000--tobias-gulliksen-named-2024-25-uefa-conference-league-young-/|access-date=29 May 2025|website=[[UEFA]]|publisher=Union of European Football Associations}}</ref>
+
+==See also==
+*[[2024–25 UEFA Champions League]]
+*[[2024–25 UEFA Europa League]]
+*[[2025 UEFA Super Cup]]
+*[[2024–25 UEFA Women's Champions League]]
+*[[2024–25 UEFA Youth League]]
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{Reflist}}
+
+==External links==
+{{commons category}}
+*{{Official website|https://www.uefa.com/uefaeuropaconferenceleague/}}
+
+{{UEFA Europa Conference League seasons}}
+{{2024–25 in European football (UEFA)}}
+{{2024–25 European club competitions}}
+
+{{DEFAULTSORT:UEFA Conference League}}
+[[Category:2024–25 UEFA Conference League| ]]
+[[Category:UEFA Conference League seasons|2024–25]]
+[[Category:2024–25 in European men's continental football|3]]

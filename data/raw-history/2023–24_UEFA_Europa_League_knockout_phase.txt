@@ -1,0 +1,1009 @@
+{{Short description|Phase of the 53rd UEFA Europa League}}
+{{use dmy dates|date=December 2023}}
+
+The '''2023–24 UEFA Europa League knockout phase''' began on 15 February with the knockout round play-offs and ended on 22 May 2024 with the [[2024 UEFA Europa League final|final]] at the [[Aviva Stadium]] in [[Dublin]], Republic of Ireland, to decide the champions of the [[2023–24 UEFA Europa League]].<ref name="schedule">{{cite news |url=https://www.uefa.com/uefaeuropaleague/news/027a-1641dbb4e215-91bce93221b1-1000--2023-24-uefa-europa-league-matches-final-key-dates/ |title=2023/24 UEFA Europa League: Matches, draws, final |website=[[UEFA]] |publisher=Union of European Football Associations |date=13 December 2023 |access-date=13 December 2023}}</ref> A total of 24 teams competed in the knockout phase.<ref name="regulations">{{cite web |url=https://documents.uefa.com/r/Regulations-of-the-UEFA-Europa-League-2023/24-Online |title=Regulations of the UEFA Europa League, 2023/24 Season |website=[[UEFA]] |publisher=Union of European Football Associations |location=[[Nyon]] |year=2023 |access-date=13 December 2023}}</ref>
+
+Times are [[Central European Time|CET]]/[[Central European Summer Time|CEST]],{{refn|group=note|[[Central European Time|CET]] ([[UTC+01:00|UTC+1]]) for dates up to 25 March 2023 (round of 16), and [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]]) for dates thereafter (quarter-finals, semi-finals and final).}} as listed by UEFA (local times, if different, are in parentheses).
+
+==Qualified teams==
+The knockout phase involved 24 teams: the 16 teams which qualified as winners and runners-up of each of the eight groups in the [[2023–24 UEFA Europa League group stage|group stage]], and the eight third-placed teams from the [[2023–24 UEFA Champions League group stage|Champions League group stage]].
+
+===Europa League group stage winners and runners-up===
+<section begin=Qualified teams (Europa) />
+{| class="wikitable" style="white-space:nowrap"
+|-
+!Group
+!width=210|Winners<br />(advance to round of 16<br />and seeded in draw)
+!width=210|Runners-up<br />(advance to {{Abbr|KO|knockout round}} play-offs<br />and seeded in draw)
+|-
+![[2023–24 UEFA Europa League group stage#Group A|A]]
+|bgcolor=#BBF3BB|{{fbaicon|ENG}} [[West Ham United F.C.|West Ham United]]
+|bgcolor=#BBF3FF|{{fbaicon|GER}} [[SC Freiburg]]
+|-
+![[2023–24 UEFA Europa League group stage#Group B|B]]
+|bgcolor=#BBF3BB|{{fbaicon|ENG}} [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]
+|bgcolor=#BBF3FF|{{fbaicon|FRA}} [[Olympique de Marseille|Marseille]]
+|-
+![[2023–24 UEFA Europa League group stage#Group C|C]]
+|bgcolor=#BBF3BB|{{fbaicon|SCO}} [[Rangers F.C.|Rangers]]
+|bgcolor=#BBF3FF|{{fbaicon|CZE}} [[AC Sparta Prague|Sparta Prague]]
+|-
+![[2023–24 UEFA Europa League group stage#Group D|D]]
+|bgcolor=#BBF3BB|{{fbaicon|ITA}} [[Atalanta BC|Atalanta]]
+|bgcolor=#BBF3FF|{{fbaicon|POR}} [[Sporting CP]]
+|-
+![[2023–24 UEFA Europa League group stage#Group E|E]]
+|bgcolor=#BBF3BB|{{fbaicon|ENG}} [[Liverpool F.C.|Liverpool]]
+|bgcolor=#BBF3FF|{{fbaicon|FRA}} [[Toulouse FC|Toulouse]]
+|-
+![[2023–24 UEFA Europa League group stage#Group F|F]]
+|bgcolor=#BBF3BB|{{fbaicon|ESP}} [[Villarreal CF|Villarreal]]
+|bgcolor=#BBF3FF|{{fbaicon|FRA}} [[Stade Rennais FC|Rennes]]
+|-
+![[2023–24 UEFA Europa League group stage#Group G|G]]
+|bgcolor=#BBF3BB|{{fbaicon|CZE}} [[SK Slavia Prague|Slavia Prague]]
+|bgcolor=#BBF3FF|{{fbaicon|ITA}} [[AS Roma|Roma]]
+|-
+![[2023–24 UEFA Europa League group stage#Group H|H]]
+|bgcolor=#BBF3BB|{{fbaicon|GER}} [[Bayer 04 Leverkusen|Bayer Leverkusen]]
+|bgcolor=#BBF3FF|{{fbaicon|AZE}} [[Qarabağ FK|Qarabağ]]
+|}<section end=Qualified teams (Europa) />
+
+===Champions League group stage third-placed teams===
+<section begin=Qualified teams (champions) />
+{| class="wikitable"
+|-
+!Group
+!width=210|Third-placed teams<br />(advance to {{Abbr|KO|knockout round}} play-offs<br />and unseeded in draw)
+|-
+![[2023–24 UEFA Champions League group stage#Group A|A]]
+|bgcolor=#BBF3FF|{{fbaicon|TUR}} [[Galatasaray S.K. (football)|Galatasaray]]
+|-
+![[2023–24 UEFA Champions League group stage#Group B|B]]
+|bgcolor=#BBF3FF|{{fbaicon|FRA}} [[RC Lens|Lens]]
+|-
+![[2023–24 UEFA Champions League group stage#Group C|C]]
+|bgcolor=#BBF3FF|{{fbaicon|POR}} [[S.C. Braga|Braga]]
+|-
+![[2023–24 UEFA Champions League group stage#Group D|D]]
+|bgcolor=#BBF3FF|{{fbaicon|POR}} [[S.L. Benfica|Benfica]]
+|-
+![[2023–24 UEFA Champions League group stage#Group E|E]]
+|bgcolor=#BBF3FF|{{fbaicon|NED}} [[Feyenoord]]
+|-
+![[2023–24 UEFA Champions League group stage#Group F|F]]
+|bgcolor=#BBF3FF|{{fbaicon|ITA}} [[AC Milan|Milan]]
+|-
+![[2023–24 UEFA Champions League group stage#Group G|G]]
+|bgcolor=#BBF3FF|{{fbaicon|SUI}} [[BSC Young Boys|Young Boys]]
+|-
+![[2023–24 UEFA Champions League group stage#Group H|H]]
+|bgcolor=#BBF3FF|{{fbaicon|UKR}} [[FC Shakhtar Donetsk|Shakhtar Donetsk]]
+|}<section end=Qualified teams (champions) />
+
+==Format==
+Each tie in the [[Single-elimination tournament|knockout phase]], apart from the final, was played over [[Two-legged tie|two legs]], with each team playing one leg at home. The team that scored more goals on aggregate over the two legs advanced to the next round. If the aggregate score was level, then 30 minutes of [[Overtime (sports)#Association football|extra time]] were played (the [[away goals rule]] was not applied). If the score was still level at the end of extra time, the winners were decided by a [[Penalty shoot-out (association football)|penalty shoot-out]]. In the final, which was played as a single match, if the score was level at the end of normal time, extra time was played, followed by a penalty shoot-out if the score was still level.<ref name="regulations"/>
+<section begin=Format />
+The mechanism of the draws for each round was as follows:
+*In the draw for the knockout round play-offs, the eight group runners-up were seeded, and the eight Champions League group third-placed teams were unseeded. The seeded teams were drawn against the unseeded teams, with the seeded teams hosting the second leg. Teams from the same association could not be drawn against each other.
+*In the draw for the round of 16, the eight group winners were seeded, and the eight winners of the knockout round play-offs were unseeded. Again, the seeded teams were drawn against the unseeded teams, with the seeded teams hosting the second leg. Teams from the same association could not be drawn against each other.
+*In the draws for the quarter-finals onwards, there were no seedings, and teams from the same association could be drawn against each other. As the draws for the quarter-finals and semi-finals were held together before the quarter-finals were played, the identity of the quarter-final winners was not known at the time of the semi-final draw. A draw was also held to determine which semi-final winner would be designated as the "home" team for the final (for administrative purposes as it was played at a neutral venue).<section end=Format />
+
+In the knockout phase, teams from the same or nearby cities ([[S.L. Benfica|Benfica]] and [[Sporting CP]]) were not scheduled to play at home on the same day, due to logistics and crowd control. To avoid such scheduling conflicts, adjustments had to be made by UEFA. For the knockout round play-offs and a round of 16, if the two teams are in the same seeding pot and must play at home for the same leg, the home match of the team that was not domestic cup champions in the qualifying season, or the team with the lower domestic ranking (if neither team were the domestic cup champions, i.e. Sporting CP for this season), was moved from Thursday to Wednesday.<ref name="R16_draw"/> For the quarter-finals and semi-finals, if the two teams were drawn to play at home for the same leg, the order of legs of the tie involving the team with the lowest priority would be reversed from the original draw.<ref>{{Cite web |date=June 28, 2023 |title=Principles set by the UEFA Club Competitions Committee for the 2023/24 season - City and stadium clashes |url=https://editorial.uefa.com/resources/028a-1a3f8ea9d0ea-9b03d9062130-1000/stadium_city_clashes.pdf |access-date=January 14, 2025 |website=[[UEFA]]}}</ref>
+
+==Bracket==
+<section begin=Bracket />{{24TeamBracket-Info
+<!--Bracket settings-->
+|paramstyle=numbered
+|above=y
+|legs=2
+|RD5-legs=1
+|agg-width=40
+|score-width=20
+|aggregate=y
+|nowrap=y
+<!--Headings-->
+|RD1=[[#Knockout round play-offs|Knockout round play-offs]]
+|RD2=[[#Round of 16|Round of 16]]
+|RD3=[[#Quarter-finals|Quarter-finals]]
+|RD4=[[#Semi-finals|Semi-finals]]
+|RD5=[[#Final|Final]]
+<!--Knockout round play-offs-->
+||{{fbaicon|POR}} '''[[S.L. Benfica|Benfica]]'''|2|0|'''2'''|{{fbaicon|FRA}} [[Toulouse FC|Toulouse]]|1|0|'''1'''
+||{{fbaicon|UKR}} [[FC Shakhtar Donetsk|Shakhtar Donetsk]]|2|1|'''3'''|{{fbaicon|FRA}} '''[[Olympique de Marseille|Marseille]]'''|2|3|'''5'''
+||{{fbaicon|TUR}} [[Galatasaray S.K. (football)|Galatasaray]]|3|1|'''4'''|{{fbaicon|CZE}} '''[[AC Sparta Prague|Sparta Prague]]'''|2|4|'''6'''
+||{{fbaicon|SUI}} [[BSC Young Boys|Young Boys]]|1|1|'''2'''|{{fbaicon|POR}} '''[[Sporting CP]]'''|3|1|'''4'''
+||{{fbaicon|ITA}} '''[[AC Milan|Milan]]'''|3|2|'''5'''|{{fbaicon|FRA}} [[Stade Rennais FC|Rennes]]|0|3|'''3'''
+||{{fbaicon|NED}} [[Feyenoord]]|1|1|'''2 (2)'''|{{fbaicon|ITA}} '''[[AS Roma|Roma]]''' {{pso}}|1|1|'''2 (4)'''
+||{{fbaicon|POR}} [[S.C. Braga|Braga]]|2|3|'''5'''|{{fbaicon|AZE}} '''[[Qarabağ FK|Qarabağ]]''' {{aet}}|4|2|'''6'''
+||{{fbaicon|FRA}} [[RC Lens|Lens]]|0|2|'''2'''|{{fbaicon|GER}} '''[[SC Freiburg]]''' {{aet}}|0|3|'''3'''
+<!--Round of 16-->
+||{{fbaicon|POR}} '''[[S.L. Benfica|Benfica]]'''|2|1|'''3'''|{{fbaicon|SCO}} [[Rangers F.C.|Rangers]]|2|0|'''2'''
+||{{fbaicon|FRA}} '''[[Olympique de Marseille|Marseille]]'''|4|1|'''5'''|{{fbaicon|ESP}} [[Villarreal CF|Villarreal]]|0|3|'''3'''
+||{{fbaicon|CZE}} [[AC Sparta Prague|Sparta Prague]]|1|1|'''2'''|{{fbaicon|ENG}} '''[[Liverpool F.C.|Liverpool]]'''|5|6|'''11'''
+||{{fbaicon|POR}} [[Sporting CP]]|1|1|'''2'''|{{fbaicon|ITA}} '''[[Atalanta BC|Atalanta]]'''|1|2|'''3'''
+||{{fbaicon|ITA}} '''[[AC Milan|Milan]]'''|4|3|'''7'''|{{fbaicon|CZE}} [[SK Slavia Prague|Slavia Prague]]|2|1|'''3'''
+||{{fbaicon|ITA}} '''[[AS Roma|Roma]]'''|4|0|'''4'''|{{fbaicon|ENG}} [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]|0|1|'''1'''
+||{{fbaicon|AZE}} [[Qarabağ FK|Qarabağ]]|2|2|'''4'''|{{fbaicon|GER}} '''[[Bayer 04 Leverkusen|Bayer Leverkusen]]'''|2|3|'''5'''
+||{{fbaicon|GER}} [[SC Freiburg]]|1|0|'''1'''|{{fbaicon|ENG}} '''[[West Ham United F.C.|West Ham United]]'''|0|5|'''5'''
+<!--Quarter-finals-->
+||{{fbaicon|POR}} [[S.L. Benfica|Benfica]]|2|0|'''2 (2)'''|{{fbaicon|FRA}} '''[[Olympique de Marseille|Marseille]]''' {{pso}}|1|1|'''2 (4)'''
+||{{fbaicon|ENG}} [[Liverpool F.C.|Liverpool]]|0|1|'''1'''|{{fbaicon|ITA}} '''[[Atalanta BC|Atalanta]]'''|3|0|'''3'''
+||{{fbaicon|ITA}} [[AC Milan|Milan]]|0|1|'''1'''|{{fbaicon|ITA}} '''[[AS Roma|Roma]]'''|1|2|'''3'''
+||{{fbaicon|GER}} '''[[Bayer 04 Leverkusen|Bayer Leverkusen]]'''|2|1|'''3'''|{{fbaicon|ENG}} [[West Ham United F.C.|West Ham United]]|0|1|'''1'''
+<!--Semi-finals-->
+||{{fbaicon|FRA}} [[Olympique de Marseille|Marseille]]|1|0|'''1'''|{{fbaicon|ITA}} '''[[Atalanta BC|Atalanta]]'''|1|3|'''4'''
+||{{fbaicon|ITA}} [[AS Roma|Roma]]|0|2|'''2'''|{{fbaicon|GER}} '''[[Bayer 04 Leverkusen|Bayer Leverkusen]]'''|2|2|'''4'''
+<!--Final-->
+|22 May – [[Aviva Stadium|Dublin]]|{{fbaicon|ITA}} '''[[Atalanta BC|Atalanta]]'''|'''3'''|{{fbaicon|GER}} [[Bayer 04 Leverkusen|Bayer Leverkusen]]|'''0'''
+}}<section end=Bracket />
+
+==Knockout round play-offs==
+<section begin=KRP />
+The draw for the knockout round play-offs was held on 18 December 2023, 13:00 [[Central European Time|CET]].<ref name="KRP_draw">{{Cite web |last=UEFA.com |date=2023-12-18 |title=UEFA Europa League knockout round play-off draw: Feyenoord vs Roma, Milan vs Rennes, Galatasaray vs Sparta Praha |url=https://www.uefa.com/uefaeuropaleague/news/0288-19b931e949ef-7206d9a77758-1000--uefa-europa-league-knockout-round-play-off-draw-feyenoord-v/ |access-date=2024-03-18 |website=[[UEFA]] |language=en}}</ref><section end=KRP />
+
+===Summary===
+<section begin=KRP />
+The first legs were played on 15 February, and the second legs were played on 22 February 2024.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[Feyenoord]]|NED|2–2 (2–4 p)|[[AS Roma|Roma]]|ITA|1–1|1–1 (aet)
+|[[AC Milan|Milan]]|ITA|5–3|[[Stade Rennais FC|Rennes]]|FRA|3–0|2–3
+|[[RC Lens|Lens]]|FRA|2–3|[[SC Freiburg]]|GER|0–0|2–3 (aet)
+|[[BSC Young Boys|Young Boys]]|SUI|2–4|[[Sporting CP]]|POR|1–3|1–1
+|[[S.L. Benfica|Benfica]]|POR|2–1|[[Toulouse FC|Toulouse]]|FRA|2–1|0–0
+|[[S.C. Braga|Braga]]|POR|5–6|[[Qarabağ FK|Qarabağ]]|AZE|2–4|3–2 (aet)
+|[[Galatasaray S.K. (football)|Galatasaray]]|TUR|4–6|[[AC Sparta Prague|Sparta Prague]]|CZE|3–2|1–4
+|[[FC Shakhtar Donetsk|Shakhtar Donetsk]]|UKR|3–5|[[Olympique de Marseille|Marseille]]|FRA|2–2|1–3
+}}<section end=KRP />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2024|2|15|df=y}}
+|time       = 18:45
+|team1      = [[Feyenoord]] {{fbaicon|NED}}
+|score      = 1–1
+|team2      = {{fbaicon|ITA}} [[AS Roma|Roma]]
+|goals1     =
+*[[Igor Paixão|Paixão]] {{goal|45+1}}
+|goals2     =
+*[[Romelu Lukaku|Lukaku]] {{goal|67}}
+|stadium    = [[De Kuip]], [[Rotterdam]]
+|attendance = 43,235<ref>{{UEFA match attendance|2039930|Feyenoord vs. Roma|date=15 February 2024|access-date=15 February 2024}}</ref>
+|referee    = [[Radu Petrescu (referee, born 1982)|Radu Petrescu]] ([[Romanian Football Federation|Romania]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2039930/
+}}
+{{Football box
+|date       = {{Start date|2024|2|22|df=y}}
+|time       = 21:00
+|team1      = Roma {{fbaicon|ITA}}
+|score      = 1–1
+|aet        = yes
+|team2      = {{fbaicon|NED}} Feyenoord
+|goals1     =
+*[[Lorenzo Pellegrini|Pellegrini]] {{goal|15}}
+|goals2     =
+*[[Santiago Giménez|Giménez]] {{goal|5}}
+|stadium    = [[Stadio Olimpico]], [[Rome]]
+|attendance = 67,293<ref>{{UEFA match attendance|2039942|Roma vs. Feyenoord|date=22 February 2024|access-date=22 February 2024}}</ref>
+|referee    = [[Jesús Gil Manzano]] ([[Royal Spanish Football Federation|Spain]])
+|penalties1 =
+*[[Leandro Paredes|Paredes]] {{pengoal}}
+*[[Romelu Lukaku|Lukaku]] {{penmiss}}
+*[[Bryan Cristante|Cristante]] {{pengoal}}
+*[[Houssem Aouar|Aouar]] {{pengoal}}
+*[[Nicola Zalewski|Zalewski]] {{pengoal}}
+|penaltyscore = 4–2
+|penalties2 =
+*{{pengoal}} [[Ayase Ueda|Ueda]]
+*{{penmiss}} [[Dávid Hancko|Hancko]]
+*{{penmiss}} [[Alireza Jahanbakhsh|Jahanbakhsh]]
+*{{pengoal}} [[Quilindschy Hartman|Hartman]]
+|report     = https://www.uefa.com/uefaeuropaleague/match/2039942/
+}}
+''2–2 on aggregate; Roma won 4–2 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2024|2|15|df=y}}
+|time       = 21:00
+|team1      = [[AC Milan|Milan]] {{fbaicon|ITA}}
+|score      = 3–0
+|team2      = {{fbaicon|FRA}} [[Stade Rennais FC|Rennes]]
+|goals1     =
+*[[Ruben Loftus-Cheek|Loftus-Cheek]] {{goal|32||47}}
+*[[Rafael Leão|Leão]] {{goal|53}}
+|goals2     =
+|stadium    = [[San Siro]], [[Milan]]
+|attendance = 69,021<ref>{{UEFA match attendance|2039935|Milan vs. Rennes|date=15 February 2024|access-date=15 February 2024}}</ref>
+|referee    = [[Nikola Dabanović]] ([[Football Association of Montenegro|Montenegro]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2039935/
+}}
+{{Football box
+|date       = {{Start date|2024|2|22|df=y}}
+|time       = 18:45
+|team1      = Rennes {{fbaicon|FRA}}
+|score      = 3–2
+|team2      = {{fbaicon|ITA}} Milan
+|goals1     =
+*[[Benjamin Bourigeaud|Bourigeaud]] {{goal|11||54|pen.|68|pen.}}
+|goals2     =
+*[[Luka Jović|Jović]] {{goal|22}}
+*[[Rafael Leão|Leão]] {{goal|58}}
+|stadium    = [[Roazhon Park]], [[Rennes]]
+|attendance = 28,320<ref>{{UEFA match attendance|2039939|Rennes vs. Milan|date=22 February 2024|access-date=22 February 2024}}</ref>
+|referee    = [[João Pinheiro (referee)|João Pinheiro]] ([[Portuguese Football Federation|Portugal]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2039939/
+}}
+''Milan won 5–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|2|15|df=y}}
+|time       = 21:00
+|team1      = [[RC Lens|Lens]] {{fbaicon|FRA}}
+|score      = 0–0
+|team2      = {{fbaicon|GER}} [[SC Freiburg]]
+|goals1     =
+|goals2     =
+|stadium    = [[Stade Bollaert-Delelis]], [[Lens, Pas-de-Calais|Lens]]
+|attendance = 38,194<ref>{{UEFA match attendance|2039936|Lens vs. SC Freiburg|date=15 February 2024|access-date=15 February 2024}}</ref>
+|referee    = [[Bartosz Frankowski]] ([[Polish Football Association|Poland]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2039936/
+}}
+{{Football box
+|date       = {{Start date|2024|2|22|df=y}}
+|time       = 18:45
+|team1      = SC Freiburg {{fbaicon|GER}}
+|score      = 3–2
+|aet        = yes
+|team2      = {{fbaicon|FRA}} Lens
+|goals1     =
+*[[Roland Sallai|Sallai]] {{goal|67||90+2}}
+*[[Michael Gregoritsch|Gregoritsch]] {{goal|99}}
+|goals2     =
+*[[David Da Costa (footballer, born 2001)|Costa]] {{goal|28}}
+*[[Elye Wahi|Wahi]] {{goal|45+2}}
+|stadium    = [[Europa-Park Stadion]], [[Freiburg im Breisgau]]
+|attendance = 33,911<ref>{{UEFA match attendance|2039940|SC Freiburg vs. Lens|date=22 February 2024|access-date=22 February 2024}}</ref>
+|referee    = [[Rade Obrenović]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2039940/
+}}
+''SC Freiburg won 3–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|2|15|df=y}}
+|time       = 18:45
+|team1      = [[BSC Young Boys|Young Boys]] {{fbaicon|SUI}}
+|score      = 1–3
+|team2      = {{fbaicon|POR}} [[Sporting CP]]
+|goals1     =
+*[[Filip Ugrinic|Ugrinic]] {{goal|42}}
+|goals2     =
+*[[Aurèle Amenda|Amenda]] {{goal|31|o.g.}}
+*[[Viktor Gyökeres|Gyökeres]] {{goal|41|pen.}}
+*[[Gonçalo Inácio|Inácio]] {{goal|48}}
+|stadium    = [[Stadion Wankdorf]], [[Bern]]
+|attendance = 31,500<ref>{{UEFA match attendance|2039933|Young Boys vs. Sporting CP|date=15 February 2024|access-date=15 February 2024}}</ref>
+|referee    = [[Benoît Bastien]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2039933/
+}}
+{{Football box
+|date       = {{Start date|2024|2|22|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = Sporting CP {{fbaicon|POR}}
+|score      = 1–1
+|team2      = {{fbaicon|SUI}} Young Boys
+|goals1     =
+*[[Viktor Gyökeres|Gyökeres]] {{goal|13}}
+|goals2     =
+*[[Silvère Ganvoula|Ganvoula]] {{goal|84|pen.}}
+|stadium    = [[Estádio José Alvalade]], [[Lisbon]]
+|attendance = 29,393<ref>{{UEFA match attendance|2039945|Sporting CP vs. Young Boys|date=22 February 2024|access-date=22 February 2024}}</ref>
+|referee    = [[Ivan Kružliak]] ([[Slovak Football Association|Slovakia]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2039945/
+}}
+''Sporting CP won 4–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|2|15|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[S.L. Benfica|Benfica]] {{fbaicon|POR}}
+|score      = 2–1
+|team2      = {{fbaicon|FRA}} [[Toulouse FC|Toulouse]]
+|goals1     =
+*[[Ángel Di María|Di María]] {{goal|68|pen.|90+8|pen.}}
+|goals2     =
+*[[Mikkel Desler|Desler]] {{goal|75}}
+|stadium    = [[Estádio da Luz]], [[Lisbon]]
+|attendance = 56,553<ref>{{UEFA match attendance|2039934|Benfica vs. Toulouse|date=15 February 2024|access-date=15 February 2024}}</ref>
+|referee    = [[Donatas Rumšas]] ([[Lithuanian Football Federation|Lithuania]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2039934/
+}}
+{{Football box
+|date       = {{Start date|2024|2|22|df=y}}
+|time       = 18:45
+|team1      = Toulouse {{fbaicon|FRA}}
+|score      = 0–0
+|team2      = {{fbaicon|POR}} Benfica
+|goals1     =
+|goals2     =
+|stadium    = [[Stadium de Toulouse]], [[Toulouse]]
+|attendance = 31,810<ref>{{UEFA match attendance|2039938|Toulouse vs. Benfica|date=22 February 2024|access-date=22 February 2024}}</ref>
+|referee    = [[Maurizio Mariani]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2039938/
+}}
+''Benfica won 2–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|2|15|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[S.C. Braga|Braga]] {{fbaicon|POR}}
+|score      = 2–4
+|team2      = {{fbaicon|AZE}} [[Qarabağ FK|Qarabağ]]
+|goals1     =
+*[[Simon Banza|Banza]] {{goal|44}}
+*[[João Moutinho|Moutinho]] {{goal|90+1|pen.}}
+|goals2     =
+*[[Marko Janković (footballer, born 1995)|Janković]] {{goal|21|pen.}}
+*[[Abdellah Zoubir|Zoubir]] {{goal|54||69}}
+*[[Juninho (footballer, born 1996)|Juninho]] {{goal|65}}
+|stadium    = [[Estádio Municipal de Braga|Estádio Municipal]], [[Braga]]
+|attendance = 12,122<ref>{{UEFA match attendance|2039937|Braga vs. Qarabağ|date=15 February 2024|access-date=15 February 2024}}</ref>
+|referee    = [[Morten Krogh (referee)|Morten Krogh]] ([[Danish Football Association|Denmark]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2039937/
+}}
+{{Football box
+|date       = {{Start date|2024|2|22|df=y}}
+|time       = 18:45 {{small|(21:45 [[UTC+04:00|UTC+4]])}}
+|team1      = Qarabağ {{fbaicon|AZE}}
+|score      = 2–3
+|aet        = yes
+|team2      = {{fbaicon|POR}} Braga
+|goals1     =
+*[[Matheus Silva (footballer, born October 1997)|Silva]] {{goal|102}}
+*[[Nariman Akhundzade|Akhundzade]] {{goal|120+2}}
+|goals2     =
+*[[Roger Fernandes|Fernandes]] {{goal|70}}
+*[[Álvaro Djaló|Djaló]] {{goal|83}}
+*[[Simon Banza|Banza]] {{goal|115|pen.}}
+|stadium    = [[Tofiq Bahramov Republican Stadium]], [[Baku]]
+|attendance = 31,200<ref>{{UEFA match attendance|2039941|Qarabağ vs. Braga|date=22 February 2024|access-date=22 February 2024}}</ref>
+|referee    = [[Georgi Kabakov]] ([[Bulgarian Football Union|Bulgaria]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2039941/
+}}
+''Qarabağ won 6–5 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|2|15|df=y}}
+|time       = 18:45 {{small|(20:45 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Galatasaray S.K. (football)|Galatasaray]] {{fbaicon|TUR}}
+|score      = 3–2
+|team2      = {{fbaicon|CZE}} [[AC Sparta Prague|Sparta Prague]]
+|goals1     =
+*[[Kerem Demirbay|Demirbay]] {{goal|19}}
+*[[Dries Mertens|Mertens]] {{goal|61}}
+*[[Mauro Icardi|Icardi]] {{goal|90+1}}
+|goals2     =
+*[[Ángelo Preciado|Preciado]] {{goal|47}}
+*[[Jan Kuchta|Kuchta]] {{goal|65}}
+|stadium    = [[Rams Park]], [[Istanbul]]
+|attendance = 46,583<ref>{{UEFA match attendance|2039931|Galatasaray vs. Sparta Prague|date=15 February 2024|access-date=15 February 2024}}</ref>
+|referee    = [[Alejandro Hernández Hernández]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2039931/
+}}
+{{Football box
+|date       = {{Start date|2024|2|22|df=y}}
+|time       = 21:00
+|team1      = Sparta Prague {{fbaicon|CZE}}
+|score      = 4–1
+|team2      = {{fbaicon|TUR}} Galatasaray
+|goals1     =
+*[[Ángelo Preciado|Preciado]] {{goal|8}}
+*[[Indrit Tuci|Tuci]] {{goal|74}}
+*[[Lukáš Haraslín|Haraslín]] {{goal|80}}
+*[[Jan Kuchta|Kuchta]] {{goal|90+6}}
+|goals2     =
+*[[Abdülkerim Bardakcı|Bardakcı]] {{goal|16}}
+|stadium    = [[Stadion Letná]], [[Prague]]
+|attendance = 18,205<ref>{{UEFA match attendance|2039943|Sparta Prague vs. Galatasaray|date=22 February 2024|access-date=22 February 2024}}</ref>
+|referee    = [[Anthony Taylor (referee)|Anthony Taylor]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2039943/
+}}
+''Sparta Prague won 6–4 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|2|15|df=y}}
+|time       = 18:45
+|team1      = [[FC Shakhtar Donetsk|Shakhtar Donetsk]] {{fbaicon|UKR}}
+|score      = 2–2
+|team2      = {{fbaicon|FRA}} [[Olympique de Marseille|Marseille]]
+|goals1     =
+*[[Mykola Matviyenko|Matviyenko]] {{goal|68}}
+*[[Eguinaldo]] {{goal|90+3}}
+|goals2     =
+*[[Pierre-Emerick Aubameyang|Aubameyang]] {{goal|64}}
+*[[Iliman Ndiaye|Ndiaye]] {{goal|90}}
+|stadium    = [[Volksparkstadion]], [[Hamburg]], Germany{{refn|group=note|name=Ukraine|Due to the [[2022 Russian invasion of Ukraine|Russian invasion of Ukraine]], Ukrainian teams were required to play their home matches at neutral venues until further notice.<ref>{{cite news |url=https://www.uefa.com/news-media/news/0272-148740475a92-1b97baa3e9d7-1000/|title=Decisions from today's extraordinary UEFA Executive Committee meeting |work=[[UEFA]] |publisher=Union of European Football Associations |date=25 February 2022 |access-date=25 February 2022}}</ref><ref>{{cite news |url=https://www.bundesliga.com/en/bundesliga/news/hamburg-volksparkstadion-to-host-shakhtar-donestk-champions-league-matches-2023-24-24408 |title=Hamburg's Volksparkstadion to host Shakhtar Donetsk UEFA Champions League matches in 2023/24 |publisher=Bundesliga |date=18 August 2023 |access-date=8 September 2023}}</ref>}}
+|attendance = 28,790<ref>{{UEFA match attendance|2039932|Shakhtar Donetsk vs. Marseille|date=15 February 2024|access-date=15 February 2024}}</ref>
+|referee    = [[Erik Lambrechts]] ([[Royal Belgian Football Association|Belgium]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2039932/
+}}
+{{Football box
+|date       = {{Start date|2024|2|22|df=y}}
+|time       = 21:00
+|team1      = Marseille {{fbaicon|FRA}}
+|score      = 3–1
+|team2      = {{fbaicon|UKR}} Shakhtar Donetsk
+|goals1     =
+*[[Pierre-Emerick Aubameyang|Aubameyang]] {{goal|23}}
+*[[Ismaïla Sarr|Sarr]] {{goal|74}}
+*[[Geoffrey Kondogbia|Kondogbia]] {{goal|81}}
+|goals2     =
+*[[Heorhiy Sudakov|Sudakov]] {{goal|12|pen.}}
+|stadium    = [[Stade Vélodrome]], [[Marseille]]
+|attendance = 63,182<ref>{{UEFA match attendance|2039944|Marseille vs. Shakhtar Donetsk|date=22 February 2024|access-date=22 February 2024}}</ref>
+|referee    = [[Tobias Stieler]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2039944/
+}}
+''Marseille won 5–3 on aggregate.''
+
+==Round of 16==
+<section begin=R16 />
+The draw for the round of 16 was held on 23 February 2024, 12:00 [[Central European Time|CET]].<ref name="R16_draw">{{Cite web |last=UEFA.com |date=2024-02-23 |title=UEFA Europa League round of 16 draw: Liverpool face Sparta, Brighton meet Roma |url=https://www.uefa.com/uefaeuropaleague/news/028a-1a3fe2c8ba00-afb80b234779-1000--uefa-europa-league-round-of-16-draw-liverpool-face-spart/ |access-date=2024-03-19 |website=[[UEFA]] |language=en}}</ref><section end=R16 />
+
+===Summary===
+<section begin=R16 />
+The first legs were played on 6 and 7 March, and the second legs were played on 14 March 2024.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[AC Sparta Prague|Sparta Prague]]|CZE|2–11|[[Liverpool F.C.|Liverpool]]|ENG|1–5|1–6
+|[[Olympique de Marseille|Marseille]]|FRA|5–3|[[Villarreal CF|Villarreal]]|ESP|4–0|1–3
+|[[AS Roma|Roma]]|ITA|4–1|[[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]|ENG|4–0|0–1
+|[[S.L. Benfica|Benfica]]|POR|3–2|[[Rangers F.C.|Rangers]]|SCO|2–2|1–0
+|[[SC Freiburg]]|GER|1–5|[[West Ham United F.C.|West Ham United]]|ENG|1–0|0–5
+|[[Sporting CP]]|POR|2–3|[[Atalanta BC|Atalanta]]|ITA|1–1|1–2
+|[[AC Milan|Milan]]|ITA|7–3|[[SK Slavia Prague|Slavia Prague]]|CZE|4–2|3–1
+|[[Qarabağ FK|Qarabağ]]|AZE|4–5|[[Bayer 04 Leverkusen|Bayer Leverkusen]]|GER|2–2|2–3
+}}<section end=R16 />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2024|3|7|df=y}}
+|time       = 18:45
+|team1      = [[AC Sparta Prague|Sparta Prague]] {{fbaicon|CZE}}
+|score      = 1–5
+|team2      = {{fbaicon|ENG}} [[Liverpool F.C.|Liverpool]]
+|goals1     =
+*[[Conor Bradley|Bradley]] {{goal|46|o.g.}}
+|goals2     =
+*[[Alexis Mac Allister|Mac Allister]] {{goal|6|pen.}}
+*[[Darwin Núñez|Núñez]] {{goal|25||45+3}}
+*[[Luis Díaz (footballer, born 1997)|Díaz]] {{goal|53}}
+*[[Dominik Szoboszlai|Szoboszlai]] {{goal|90+4}}
+|stadium    = [[Stadion Letná]], [[Prague]]
+|attendance = 18,349<ref>{{UEFA match attendance|2040310|Sparta Prague vs. Liverpool|date=7 March 2024|access-date=7 March 2024}}</ref>
+|referee    = [[José María Sánchez Martínez]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040310/
+}}
+{{Football box
+|date       = {{Start date|2024|3|14|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = Liverpool {{fbaicon|ENG}}
+|score      = 6–1
+|team2      = {{fbaicon|CZE}} Sparta Prague
+|goals1     =
+*[[Darwin Núñez|Núñez]] {{goal|7}}
+*[[Bobby Clark (footballer, born 2005)|Clark]] {{goal|8}}
+*[[Mohamed Salah|Salah]] {{goal|10}}
+*[[Cody Gakpo|Gakpo]] {{goal|14||55}}
+*[[Dominik Szoboszlai|Szoboszlai]] {{goal|48}}
+|goals2     =
+*[[Veljko Birmančević|Birmančević]] {{goal|42}}
+|stadium    = [[Anfield]], [[Liverpool]]
+|attendance = 59,581<ref>{{UEFA match attendance|2040318|Liverpool vs. Sparta Prague|date=14 March 2024|access-date=14 March 2024}}</ref>
+|referee    = [[Artur Soares Dias]] ([[Portuguese Football Federation|Portugal]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040318/
+}}
+''Liverpool won 11–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|3|7|df=y}}
+|time       = 21:00
+|team1      = [[Olympique de Marseille|Marseille]] {{fbaicon|FRA}}
+|score      = 4–0
+|team2      = {{fbaicon|ESP}} [[Villarreal CF|Villarreal]]
+|goals1     =
+*[[Jordan Veretout|Veretout]] {{goal|23}}
+*[[Yerson Mosquera|Mosquera]] {{goal|28|o.g.}}
+*[[Pierre-Emerick Aubameyang|Aubameyang]] {{goal|42|pen.|59}}
+|goals2     =
+|stadium    = [[Stade Vélodrome]], [[Marseille]]
+|attendance = 53,396<ref>{{UEFA match attendance|2040311|Marseille vs. Villarreal|date=7 March 2024|access-date=7 March 2024}}</ref>
+|referee    = [[Serdar Gözübüyük]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040311/
+}}
+{{Football box
+|date       = {{Start date|2024|3|14|df=y}}
+|time       = 18:45
+|team1      = Villarreal {{fbaicon|ESP}}
+|score      = 3–1
+|team2      = {{fbaicon|FRA}} Marseille
+|goals1     =
+*[[Étienne Capoue|Capoue]] {{goal|32}}
+*[[Alexander Sørloth|Sørloth]] {{goal|54}}
+*[[Yerson Mosquera|Mosquera]] {{goal|86}}
+|goals2     =
+*[[Jonathan Clauss|Clauss]] {{goal|90+4}}
+|stadium    = [[Estadio de la Cerámica]], [[Villarreal]]
+|attendance = 15,378<ref>{{UEFA match attendance|2040319|Villarreal vs. Marseille|date=14 March 2024|access-date=14 March 2024}}</ref>
+|referee    = [[István Kovács (referee)|István Kovács]] ([[Romanian Football Federation|Romania]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040319/
+}}
+''Marseille won 5–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|3|7|df=y}}
+|time       = 18:45
+|team1      = [[AS Roma|Roma]] {{fbaicon|ITA}}
+|score      = 4–0
+|team2      = {{fbaicon|ENG}} [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]
+|goals1     =
+*[[Paulo Dybala|Dybala]] {{goal|13}}
+*[[Romelu Lukaku|Lukaku]] {{goal|43}}
+*[[Gianluca Mancini|Mancini]] {{goal|64}}
+*[[Bryan Cristante|Cristante]] {{goal|68}}
+|goals2     =
+|stadium    = [[Stadio Olimpico]], [[Rome]]
+|attendance = 64,877<ref>{{UEFA match attendance|2040312|Roma vs. Brighton & Hove Albion|date=7 March 2024|access-date=7 March 2024}}</ref>
+|referee    = [[François Letexier]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040312/
+}}
+{{Football box
+|date       = {{Start date|2024|3|14|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = Brighton & Hove Albion {{fbaicon|ENG}}
+|score      = 1–0
+|team2      = {{fbaicon|ITA}} Roma
+|goals1     =
+*[[Danny Welbeck|Welbeck]] {{goal|37}}
+|goals2     =
+|stadium    = [[Falmer Stadium]], [[Brighton and Hove]]
+|attendance = 30,380<ref>{{UEFA match attendance|2040320|Brighton & Hove Albion vs. Roma|date=14 March 2024|access-date=14 March 2024}}</ref>
+|referee    = [[Felix Zwayer]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040320/
+}}
+''Roma won 4–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|3|7|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[S.L. Benfica|Benfica]] {{fbaicon|POR}}
+|score      = 2–2
+|team2      = {{fbaicon|SCO}} [[Rangers F.C.|Rangers]]
+|goals1     =
+*[[Ángel Di María|Di María]] {{goal|45+2|pen.}}
+*[[Connor Goldson|Goldson]] {{goal|67|o.g.}}
+|goals2     =
+*[[Tom Lawrence|Lawrence]] {{goal|7}}
+*[[Dujon Sterling|Sterling]] {{goal|45+5}}
+|stadium    = [[Estádio da Luz]], [[Lisbon]]
+|attendance = 48,579<ref>{{UEFA match attendance|2040313|Benfica vs. Rangers|date=7 March 2024|access-date=7 March 2024}}</ref>
+|referee    = [[Tobias Stieler]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040313/
+}}
+{{Football box
+|date       = {{Start date|2024|3|14|df=y}}
+|time       = 18:45 {{small|(17:45 [[UTC+00:00|UTC+0]])}}
+|team1      = Rangers {{fbaicon|SCO}}
+|score      = 0–1
+|team2      = {{fbaicon|POR}} Benfica
+|goals1     =
+|goals2     =
+*[[Rafa Silva|R. Silva]] {{goal|66}}
+|stadium    = [[Ibrox Stadium]], [[Glasgow]]
+|attendance = 49,943<ref>{{UEFA match attendance|2040321|Rangers vs. Benfica|date=14 March 2024|access-date=14 March 2024}}</ref>
+|referee    = [[Ivan Kružliak]] ([[Slovak Football Association|Slovakia]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040321/
+}}
+''Benfica won 3–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|3|7|df=y}}
+|time       = 21:00
+|team1      = [[SC Freiburg]] {{fbaicon|GER}}
+|score      = 1–0
+|team2      = {{fbaicon|ENG}} [[West Ham United F.C.|West Ham United]]
+|goals1     =
+*[[Michael Gregoritsch|Gregoritsch]] {{goal|81}}
+|goals2     =
+|stadium    = [[Europa-Park Stadion]], [[Freiburg im Breisgau]]
+|attendance = 34,700<ref>{{UEFA match attendance|2040314|SC Freiburg vs. West Ham United|date=7 March 2024|access-date=7 March 2024}}</ref>
+|referee    = [[Alejandro Hernández Hernández]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040314/
+}}
+{{Football box
+|date       = {{Start date|2024|3|14|df=y}}
+|time       = 18:45 {{small|(17:45 [[UTC+00:00|UTC+0]])}}
+|team1      = West Ham United {{fbaicon|ENG}}
+|score      = 5–0
+|team2      = {{fbaicon|GER}} SC Freiburg
+|goals1     =
+*[[Lucas Paquetá|Paquetá]] {{goal|9}}
+*[[Jarrod Bowen|Bowen]] {{goal|32}}
+*[[Aaron Cresswell|Cresswell]] {{goal|52}}
+*[[Mohammed Kudus|Kudus]] {{goal|77||85}}
+|goals2     =
+|stadium    = [[London Stadium]], [[London]]
+|attendance = 51,014<ref>{{UEFA match attendance|2040322|West Ham United vs. SC Freiburg|date=14 March 2024|access-date=14 March 2024}}</ref>
+|referee    = [[Marco Guida]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040322/
+}}
+''West Ham United won 5–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|3|6|df=y}}
+|time       = 18:45 {{small|(17:45 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Sporting CP]] {{fbaicon|POR}}
+|score      = 1–1
+|team2      = {{fbaicon|ITA}} [[Atalanta BC|Atalanta]]
+|goals1     =
+*[[Paulinho (footballer, born November 1992)|Paulinho]] {{goal|17}}
+|goals2     =
+*[[Gianluca Scamacca|Scamacca]] {{goal|39}}
+|stadium    = [[Estádio José Alvalade]], [[Lisbon]]
+|attendance = 28,528<ref>{{UEFA match attendance|2040315|Sporting CP vs. Atalanta|date=6 March 2024|access-date=6 March 2024}}</ref>
+|referee    = [[Daniel Siebert (referee)|Daniel Siebert]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040315/
+}}
+{{Football box
+|date       = {{Start date|2024|3|14|df=y}}
+|time       = 21:00
+|team1      = Atalanta {{fbaicon|ITA}}
+|score      = 2–1
+|team2      = {{fbaicon|POR}} Sporting CP
+|goals1     =
+*[[Ademola Lookman|Lookman]] {{goal|46}}
+*[[Gianluca Scamacca|Scamacca]] {{goal|59}}
+|goals2     =
+*[[Pedro Gonçalves|Gonçalves]] {{goal|33}}
+|stadium    = [[Stadio Atleti Azzurri d'Italia]], [[Bergamo]]
+|attendance = 14,649<ref>{{UEFA match attendance|2040323|Atalanta vs. Sporting CP|date=14 March 2024|access-date=14 March 2024}}</ref>
+|referee    = [[Sandro Schärer]] ([[Swiss Football Association|Switzerland]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040323/
+}}
+''Atalanta won 3–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|3|7|df=y}}
+|time       = 21:00
+|team1      = [[AC Milan|Milan]] {{fbaicon|ITA}}
+|score      = 4–2
+|team2      = {{fbaicon|CZE}} [[SK Slavia Prague|Slavia Prague]]
+|goals1     =
+*[[Olivier Giroud|Giroud]] {{goal|34}}
+*[[Tijjani Reijnders|Reijnders]] {{goal|44}}
+*[[Ruben Loftus-Cheek|Loftus-Cheek]] {{goal|45+1}}
+*[[Christian Pulisic|Pulisic]] {{goal|85}}
+|goals2     =
+*[[David Douděra|Douděra]] {{goal|36}}
+*[[Ivan Schranz|Schranz]] {{goal|65}}
+|stadium    = [[San Siro]], [[Milan]]
+|attendance = 59,325<ref>{{UEFA match attendance|2040316|Milan vs. Slavia Prague|date=7 March 2024|access-date=7 March 2024}}</ref>
+|referee    = [[Halil Umut Meler]] ([[Turkish Football Federation|Turkey]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040316/
+}}
+{{Football box
+|date       = {{Start date|2024|3|14|df=y}}
+|time       = 18:45
+|team1      = Slavia Prague {{fbaicon|CZE}}
+|score      = 1–3
+|team2      = {{fbaicon|ITA}} Milan
+|goals1     =
+*[[Matěj Jurásek|Jurásek]] {{goal|84}}
+|goals2     =
+*[[Christian Pulisic|Pulisic]] {{goal|33}}
+*[[Ruben Loftus-Cheek|Loftus-Cheek]] {{goal|36}}
+*[[Rafael Leão|Leão]] {{goal|45+6}}
+|stadium    = [[Fortuna Arena]], [[Prague]]
+|attendance = 19,334<ref>{{UEFA match attendance|2040324|Slavia Prague vs. Milan|date=14 March 2024|access-date=14 March 2024}}</ref>
+|referee    = [[Glenn Nyberg]] ([[Swedish Football Association|Sweden]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040324/
+}}
+''Milan won 7–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|3|7|df=y}}
+|time       = 18:45 {{small|(21:45 [[UTC+04:00|UTC+4]])}}
+|team1      = [[Qarabağ FK|Qarabağ]] {{fbaicon|AZE}}
+|score      = 2–2
+|team2      = {{fbaicon|GER}} [[Bayer 04 Leverkusen|Bayer Leverkusen]]
+|goals1     =
+*[[Yassine Benzia|Benzia]] {{goal|26}}
+*[[Juninho (footballer, born 1996)|Juninho]] {{goal|45+2}}
+|goals2     =
+*[[Florian Wirtz|Wirtz]] {{goal|70}}
+*[[Patrik Schick|Schick]] {{goal|90+2}}
+|stadium    = [[Tofiq Bahramov Republican Stadium]], [[Baku]]
+|attendance = 30,423<ref>{{UEFA match attendance|2040317|Qarabağ vs. Bayer Leverkusen|date=7 March 2024|access-date=7 March 2024}}</ref>
+|referee    = [[Benoît Bastien]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040317/
+}}
+{{Football box
+|date       = {{Start date|2024|3|14|df=y}}
+|time       = 21:00
+|team1      = Bayer Leverkusen {{fbaicon|GER}}
+|score      = 3–2
+|team2      = {{fbaicon|AZE}} Qarabağ
+|goals1     =
+*[[Jeremie Frimpong|Frimpong]] {{goal|72}}
+*[[Patrik Schick|Schick]] {{goal|90+3||90+8}}
+|goals2     =
+*[[Abdellah Zoubir|Zoubir]] {{goal|58}}
+*[[Juninho (footballer, born 1996)|Juninho]] {{goal|67}}
+|stadium    = [[BayArena]], [[Leverkusen]]
+|attendance = 30,210<ref>{{UEFA match attendance|2040325|Bayer Leverkusen vs. Qarabağ|date=14 March 2024|access-date=14 March 2024}}</ref>
+|referee    = [[Anthony Taylor (referee)|Anthony Taylor]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040325/
+}}
+''Bayer Leverkusen won 5–4 on aggregate.''
+
+==Quarter-finals==
+<section begin=QF />
+The draw for the quarter-finals was held on 15 March 2024, 13:00 [[Central European Time|CET]].<ref name="QF_SF_F_draw">{{Cite web |last=UEFA.com |date=2024-03-15 |title=UEFA Europa League quarter-final draw: Liverpool vs Atalanta, Milan vs Roma |url=https://www.uefa.com/uefaeuropaleague/news/028b-1a6a38ba4cd8-2aa845eb3c41-1000--uefa-europa-league-quarter-final-draw-liverpool-vs-atalant/ |access-date=2024-04-01 |website=[[UEFA]] |language=en}}</ref><section end=QF />
+
+===Summary===
+<section begin=QF />
+The first legs were played on 11 April, and the second legs were played on 18 April 2024.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[AC Milan|Milan]]|ITA|1–3|[[AS Roma|Roma]]|ITA|0–1|1–2
+|[[Liverpool F.C.|Liverpool]]|ENG|1–3|[[Atalanta BC|Atalanta]]|ITA|0–3|1–0
+|[[Bayer 04 Leverkusen|Bayer Leverkusen]]|GER|3–1|[[West Ham United F.C.|West Ham United]]|ENG|2–0|1–1
+|[[S.L. Benfica|Benfica]]|POR|2–2 (2–4 p)|[[Olympique de Marseille|Marseille]]|FRA|2–1|0–1 (aet)
+}}<section end=QF />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2024|4|11|df=y}}
+|time       = 21:00
+|team1      = [[AC Milan|Milan]] {{fbaicon|ITA}}
+|score      = 0–1
+|team2      = {{fbaicon|ITA}} [[AS Roma|Roma]]
+|goals1     =
+|goals2     =
+*[[Gianluca Mancini|Mancini]] {{goal|17}}
+|stadium    = [[San Siro]], [[Milan]]
+|attendance = 75,023<ref>{{UEFA match attendance|2040516|Milan vs. Roma|date=11 April 2024|access-date=11 April 2024}}</ref>
+|referee    = [[Clément Turpin]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040516/
+}}
+{{Football box
+|date       = {{Start date|2024|4|18|df=y}}
+|time       = 21:00
+|team1      = Roma {{fbaicon|ITA}}
+|score      = 2–1
+|team2      = {{fbaicon|ITA}} Milan
+|goals1     =
+*[[Gianluca Mancini|Mancini]] {{goal|12}}
+*[[Paulo Dybala|Dybala]] {{goal|22}}
+|goals2     =
+*[[Matteo Gabbia|Gabbia]] {{goal|85}}
+|stadium    = [[Stadio Olimpico]], [[Rome]]
+|attendance = 66,025<ref>{{UEFA match attendance|2040520|Roma vs. Milan|date=18 April 2024|access-date=18 April 2024}}</ref>
+|referee    = [[Szymon Marciniak]] ([[Polish Football Association|Poland]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040520/
+}}
+''Roma won 3–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|4|11|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Liverpool F.C.|Liverpool]] {{fbaicon|ENG}}
+|score      = 0–3
+|team2      = {{fbaicon|ITA}} [[Atalanta BC|Atalanta]]
+|goals1     =
+|goals2     =
+*[[Gianluca Scamacca|Scamacca]] {{goal|38||60}}
+*[[Mario Pašalić|Pašalić]] {{goal|83}}
+|stadium    = [[Anfield]], [[Liverpool]]
+|attendance = 59,004<ref>{{UEFA match attendance|2040517|Liverpool vs. Atalanta|date=11 April 2024|access-date=11 April 2024}}</ref>
+|referee    = [[Halil Umut Meler]] ([[Turkish Football Federation|Turkey]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040517/
+}}
+{{Football box
+|date       = {{Start date|2024|4|18|df=y}}
+|time       = 21:00
+|team1      = Atalanta {{fbaicon|ITA}}
+|score      = 0–1
+|team2      = {{fbaicon|ENG}} Liverpool
+|goals1     =
+|goals2     =
+*[[Mohamed Salah|Salah]] {{goal|7|pen.}}
+|stadium    = [[Stadio Atleti Azzurri d'Italia]], [[Bergamo]]
+|attendance = 14,994<ref>{{UEFA match attendance|2040521|Atalanta vs. Liverpool|date=18 April 2024|access-date=18 April 2024}}</ref>
+|referee    = [[François Letexier]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040521/
+}}
+''Atalanta won 3–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|4|11|df=y}}
+|time       = 21:00
+|team1      = [[Bayer 04 Leverkusen|Bayer Leverkusen]] {{fbaicon|GER}}
+|score      = 2–0
+|team2      = {{fbaicon|ENG}} [[West Ham United F.C.|West Ham United]]
+|goals1     =
+*[[Jonas Hofmann|Hofmann]] {{goal|83}}
+*[[Victor Boniface|Boniface]] {{goal|90+1}}
+|goals2     =
+|stadium    = [[BayArena]], [[Leverkusen]]
+|attendance = 30,210<ref>{{UEFA match attendance|2040518|Bayer Leverkusen vs. West Ham United|date=11 April 2024|access-date=11 April 2024}}</ref>
+|referee    = [[Artur Soares Dias]] ([[Portuguese Football Federation|Portugal]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040518/
+}}
+{{Football box
+|date       = {{Start date|2024|4|18|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = West Ham United {{fbaicon|ENG}}
+|score      = 1–1
+|team2      = {{fbaicon|GER}} Bayer Leverkusen
+|goals1     =
+*[[Michail Antonio|Antonio]] {{goal|13}}
+|goals2     =
+*[[Jeremie Frimpong|Frimpong]] {{goal|89}}
+|stadium    = [[London Stadium]], [[London]]
+|attendance = 62,473<ref>{{UEFA match attendance|2040522|West Ham United vs. Bayer Leverkusen|date=18 April 2024|access-date=18 April 2024}}</ref>
+|referee    = [[José María Sánchez Martínez]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040522/
+}}
+''Bayer Leverkusen won 3–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|4|11|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[S.L. Benfica|Benfica]] {{fbaicon|POR}}
+|score      = 2–1
+|team2      = {{fbaicon|FRA}} [[Olympique de Marseille|Marseille]]
+|goals1     =
+*[[Rafa Silva|R. Silva]] {{goal|16}}
+*[[Ángel Di María|Di María]] {{goal|52}}
+|goals2     =
+*[[Pierre-Emerick Aubameyang|Aubameyang]] {{goal|67}}
+|stadium    = [[Estádio da Luz]], [[Lisbon]]
+|attendance = 53,845<ref>{{UEFA match attendance|2040519|Benfica vs. Marseille|date=11 April 2024|access-date=11 April 2024}}</ref>
+|referee    = [[Michael Oliver (referee)|Michael Oliver]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040519/
+}}
+{{Football box
+|date       = {{Start date|2024|4|18|df=y}}
+|time       = 21:00
+|team1      = Marseille {{fbaicon|FRA}}
+|score      = 1–0
+|aet        = yes
+|team2      = {{fbaicon|POR}} Benfica
+|goals1     =
+*[[Faris Moumbagna|Moumbagna]] {{goal|79}}
+|goals2     =
+|stadium    = [[Stade Vélodrome]], [[Marseille]]
+|attendance = 59,645<ref>{{UEFA match attendance|2040523|Marseille vs. Benfica|date=18 April 2024|access-date=18 April 2024}}</ref>
+|referee    = [[Felix Zwayer]] ([[German Football Association|Germany]])
+|penalties1 =
+*[[Joaquín Correa|Correa]] {{pengoal}}
+*[[Geoffrey Kondogbia|Kondogbia]] {{pengoal}}
+*[[Leonardo Balerdi|Balerdi]] {{pengoal}}
+*[[Luis Henrique (footballer, born 2001)|Luis Henrique]] {{pengoal}}
+|penaltyscore = 4–2
+|penalties2 =
+*{{penmiss}} [[Ángel Di María|Di María]]
+*{{pengoal}} [[Orkun Kökçü|Kökçü]]
+*{{pengoal}} [[Nicolás Otamendi|Otamendi]]
+*{{penmiss}} [[António Silva (footballer)|A. Silva]]
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040523/
+}}
+''2–2 on aggregate; Marseille won 4–2 on penalties.''
+
+==Semi-finals==
+<section begin=SF />
+The draw for the semi-finals was held on 15 March 2024, 13:00 [[Central European Time|CET]], after the quarter-final draw.<ref name="QF_SF_F_draw"/><section end=SF />
+
+===Summary===
+<section begin=SF />
+The first legs were played on 2 May, and the second legs were played on 9 May 2024.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[Olympique de Marseille|Marseille]]|FRA|1–4|[[Atalanta BC|Atalanta]]|ITA|1–1|0–3
+|[[AS Roma|Roma]]|ITA|2–4|[[Bayer 04 Leverkusen|Bayer Leverkusen]]|GER|0–2|2–2
+}}<section end=SF />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2024|5|2|df=y}}
+|time       = 21:00
+|team1      = [[Olympique de Marseille|Marseille]] {{fbaicon|FRA}}
+|score      = 1–1
+|team2      = {{fbaicon|ITA}} [[Atalanta BC|Atalanta]]
+|goals1     =
+*[[Chancel Mbemba|Mbemba]] {{goal|20}}
+|goals2     =
+*[[Gianluca Scamacca|Scamacca]] {{goal|11}}
+|stadium    = [[Stade Vélodrome]], [[Marseille]]
+|attendance = 64,475<ref>{{UEFA match attendance|2040524|Marseille vs. Atalanta|date=2 May 2024|access-date=2 May 2024}}</ref>
+|referee    = [[Daniel Siebert (referee)|Daniel Siebert]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040524/
+}}
+{{Football box
+|date       = {{Start date|2024|5|9|df=y}}
+|time       = 21:00
+|team1      = Atalanta {{fbaicon|ITA}}
+|score      = 3–0
+|team2      = {{fbaicon|FRA}} Marseille
+|goals1     =
+*[[Ademola Lookman|Lookman]] {{goal|30}}
+*[[Matteo Ruggeri|Ruggeri]] {{goal|52}}
+*[[El Bilal Touré|Touré]] {{goal|90+5}}
+|goals2     =
+|stadium    = [[Stadio Atleti Azzurri d'Italia]], [[Bergamo]]
+|attendance = 14,994<ref>{{UEFA match attendance|2040526|Atalanta vs. Marseille|date=9 May 2024|access-date=9 May 2024}}</ref>
+|referee    = [[Jesús Gil Manzano]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040526/
+}}
+''Atalanta won 4–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|5|2|df=y}}
+|time       = 21:00
+|team1      = [[AS Roma|Roma]] {{fbaicon|ITA}}
+|score      = 0–2
+|team2      = {{fbaicon|GER}} [[Bayer 04 Leverkusen|Bayer Leverkusen]]
+|goals1     =
+|goals2     =
+*[[Florian Wirtz|Wirtz]] {{goal|28}}
+*[[Robert Andrich|Andrich]] {{goal|73}}
+|stadium    = [[Stadio Olimpico]], [[Rome]]
+|attendance = 64,073<ref>{{UEFA match attendance|2040525|Roma vs. Bayer Leverkusen|date=2 May 2024|access-date=2 May 2024}}</ref>
+|referee    = [[François Letexier]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040525/
+}}
+{{Football box
+|date       = {{Start date|2024|5|9|df=y}}
+|time       = 21:00
+|team1      = Bayer Leverkusen {{fbaicon|GER}}
+|score      = 2–2
+|team2      = {{fbaicon|ITA}} Roma
+|goals1     =
+*[[Gianluca Mancini|Mancini]] {{goal|82|o.g.}}
+*[[Josip Stanišić|Stanišić]] {{goal|90+7}}
+|goals2     =
+*[[Leandro Paredes|Paredes]] {{goal|43|pen.|66|pen.}}
+|stadium    = [[BayArena]], [[Leverkusen]]
+|attendance = 30,210<ref>{{UEFA match attendance|2040527|Bayer Leverkusen vs. Roma|date=9 May 2024|access-date=9 May 2024}}</ref>
+|referee    = [[Danny Makkelie]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = https://www.uefa.com/uefaeuropaleague/match/2040527/
+}}
+''Bayer Leverkusen won 4–2 on aggregate.''
+
+==Final==
+<section begin=F />
+{{main|2024 UEFA Europa League final}}
+
+The final was played on 22 May 2024 at the [[Aviva Stadium]] in [[Dublin]]. A draw was held on 15 March 2024, after the quarter-final and semi-final draw, to determine the "home" team for administrative purposes.<ref name="QF_SF_F_draw"/>
+{{:2024 UEFA Europa League final}}<section end=F />
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{reflist}}
+
+==External links==
+*{{Official website|https://www.uefa.com/uefaeuropaleague/}}
+
+{{UEFA Europa League phases}}
+{{2023–24 in European football (UEFA)}}
+
+{{DEFAULTSORT:Uefa Europa League Knockout Phase 2023-24}}
+[[Category:2023–24 UEFA Europa League|*3]]
+[[Category:February 2024 sports events in Europe]]
+[[Category:March 2024 sports events in Europe]]
+[[Category:April 2024 sports events in Europe]]
+[[Category:May 2024 sports events in Europe]]
+[[Category:UEFA Europa League knockout phases|2023-24]]

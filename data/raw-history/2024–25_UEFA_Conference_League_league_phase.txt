@@ -1,0 +1,2628 @@
+{{Short description|International football club competition in Europe}}
+{{EngvarB|date=August 2024}}
+{{Use dmy dates|date=May 2024}}
+The '''2024–25 UEFA Conference League league phase''' began on 2 October and ended on 19 December 2024. A total of 36 teams competed in the league phase to decide the 24 places in the [[2024–25 UEFA Conference League knockout phase|knockout phase]] of the [[2024–25 UEFA Conference League]].
+
+[[FK Borac Banja Luka|Borac Banja Luka]], [[NK Celje|Celje]], [[Cercle Brugge K.S.V.|Cercle Brugge]], [[1. FC Heidenheim]], [[Jagiellonia Białystok]], [[Larne F.C.|Larne]], [[FC Noah|Noah]], [[Pafos FC|Pafos]], [[FC Petrocub Hîncești|Petrocub Hîncești]], [[The New Saints F.C.|The New Saints]] and [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]] made their debut appearances in a major UEFA competition group or league phase. Noah became the first club in Conference League history to successfully navigate all four rounds of qualification, while The New Saints and Larne were the first teams from [[Football Association of Wales|Wales]] and [[Irish Football Association|Northern Ireland]] associations, respectively, to play in a major UEFA competition group or league stage.{{refn|group=note|Wales-based [[Swansea City A.F.C.|Swansea City]], who play in the [[English football league system]], had previously qualified for the [[2013–14 UEFA Europa League]] group stage, but only did so by winning the [[EFL Cup|Football League Cup]] to qualify via one of [[The Football Association|England]]'s berths. England-based The New Saints play in the [[Welsh football league system]] and qualified via one of Wales' berths.}} A total of 29 national associations were represented in the league phase.
+
+This was the first season with the [[Swiss-system tournament|single-league format]], which replaced the group format used until the [[2023–24 UEFA Europa Conference League|previous season]].<ref>{{cite web |title=UEFA approves final format and access list for its club competitions as of the 2024/25 season |website=[[UEFA]] |date=10 May 2022 |url=https://www.uefa.com/news-media/news/0275-151c779310c3-b92bbf0d24f9-1000/|access-date=21 April 2023}}</ref> With the format change, the number of matches prior to the knockout phase increased from 96 to 108. [[Vitória S.C.|Vitória de Guimarães]]' [[Samu (footballer, born 1996)|Samu]] was the first-ever goalscorer of the competition's league phase.
+
+==Format==
+Each team played six matches, three at home and three away, against six different opponents, with all 36 teams ranked in a single league table. Teams were separated into six pots based on their [[UEFA coefficient#Men's club coefficient|2024 UEFA club coefficients]], and each team played one team from each of the six pots. The top eight ranked teams received a bye to the round of 16. The teams ranked from 9th to 24th contested the knockout phase play-offs, with the teams ranked from 9th to 16th seeded for the draw. Teams ranked from 25th to 36th were eliminated from the competition.
+
+===Tiebreakers===
+Teams were ranked according to [[Points (association football)|points]] (3 points for a win, 1 point for a draw, 0 points for a loss). If two or more teams were equal on points upon completion of the league phase, the following tiebreaking criteria were applied, in the order given, to determine their rankings:<ref>{{cite web |title=Article 18 Equity of points – league phase |website=[[UEFA]] |url=https://documents.uefa.com/r/Regulations-of-the-UEFA-Conference-League-2024/25/Article-18-Equality-of-points-league-phase-Online |access-date=27 August 2024}}</ref>
+#Goal difference;
+#Goals scored;
+#Away goals scored;
+#Wins;
+#Away wins;
+#Higher number of points obtained collectively by league phase opponents;
+#Superior collective goal difference of league phase opponents;
+#Higher number of goals scored collectively by league phase opponents;
+#Lower disciplinary points total (direct red card = 3 points, yellow card = 1 point, expulsion for two yellow cards in one match = 3 points);
+#[[UEFA coefficient#Men's club coefficient|UEFA club coefficient]].
+
+During the league phase, criteria 1 to 5 were used to rank teams who had equal number of points. If any teams were equal on points and tied on the first five criteria, they were considered equal in position and sorted alphabetically. Criteria 6 to 10 were only used to break ties upon completion of all matches.<ref name="standings">{{cite web |url=https://www.uefa.com/uefaconferenceleague/standings/ |title=Table & Standings |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=8 September 2024}}</ref>
+
+==Teams and seeding==
+The 36 teams were divided into six pots of six teams each, with teams allocated to pots based on their 2024 [[UEFA coefficient#Men's club coefficient|UEFA club coefficients]].<ref>{{cite news |url=https://www.uefa.com/uefaconferenceleague/news/0290-1bbb0f61eb45-aa4866b64913-1000/ |title=Conference League: League phase draw pots confirmed |website=[[UEFA]] |publisher=Union of European Football Associations |date=30 August 2024 |access-date=30 August 2024}}</ref><ref name="club coefficients">{{cite web |url=https://www.uefa.com/nationalassociations/uefarankings/club/?year=2024 |title=Club coefficients |website=[[UEFA]] |publisher=Union of European Football Associations |date=20 April 2024 |access-date=20 April 2024}}</ref> The participants included:
+*24 winners of the [[2024–25 UEFA Conference League qualifying phase and play-off round#Play-off round|play-off round]] (5 from the [[2024–25 UEFA Conference League qualifying phase and play-off round (Champions Path)#Play-off round|Champions Path]], 19 from the [[2024–25 UEFA Conference League qualifying phase and play-off round (Main Path)#Play-off round|Main Path]])
+*12 losers of the [[2024–25 UEFA Europa League qualifying phase and play-off round#Play-off round|Europa League play-off round]]
+
+{| class="wikitable"
+|-
+!Key to colours
+|-style="background-color:#BBF3BB"
+|Teams ranked 1 to 8 advanced to the '''[[2024–25 UEFA Conference League knockout phase#Round of 16|round of 16]]''' as a seeded team
+|-style="background-color:#BBF3FF"
+|Teams ranked 9 to 16 advanced to the '''[[2024–25 UEFA Conference League knockout phase#Knockout phase play-offs|knockout phase play-offs]]''' as a seeded team
+|-style="background-color:#CCF9FF"
+|Teams ranked 17 to 24 advanced to the '''[[2024–25 UEFA Conference League knockout phase#Knockout phase play-offs|knockout phase play-offs]]''' as an unseeded team
+|}
+
+{{Table alignment}}
+{|
+|-style="vertical-align:top"
+|
+{| class="wikitable defaultleft col2center col3right"
+|+Pot 1
+!style="width:180px"|Team
+!Notes
+!{{Tooltip|Coeff.|UEFA Club Coefficient}}
+|-style="background-color:#BBF3BB"
+|{{#invoke:flag|fbaicon|ENG}} [[Chelsea F.C.|Chelsea]] || {{Cref2|ECL-MP}}
+|96.000
+|-style="background-color:#CCF9FF"
+|{{#invoke:flag|fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]] || {{Cref2|ECL-MP}}
+|51.500
+|-style="background-color:#CCF9FF"
+|{{#invoke:flag|fbaicon|BEL}} [[KAA Gent|Gent]] || {{Cref2|ECL-MP}}
+|45.000
+|-style="background-color:#BBF3BB"
+|{{#invoke:flag|fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]] || {{Cref2|ECL-MP}}
+|42.000
+|-
+|{{#invoke:flag|fbaicon|AUT}} [[LASK]] || {{Cref2|EL-PO}}
+|37.000
+|-style="background-color:#BBF3FF"
+|{{#invoke:flag|fbaicon|ESP}} [[Real Betis]] || {{Cref2|ECL-MP}}
+|33.000
+|}
+|
+{| class="wikitable defaultleft col2center col3right"
+|+Pot 2
+!style="width:180px"|Team
+!Notes
+!{{Tooltip|Coeff.|UEFA Club Coefficient}}
+|-
+|{{#invoke:flag|fbaicon|TUR}} [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]] || {{Cref2|ECL-MP}}
+|29.000
+|-style="background-color:#CCF9FF"
+|{{#invoke:flag|fbaicon|NOR}} [[Molde FK|Molde]] || {{Cref2|EL-PO}}
+|28.500
+|-style="background-color:#BBF3BB"
+|{{#invoke:flag|fbaicon|POL}} [[Legia Warsaw]] || {{Cref2|ECL-MP}}
+|18.000
+|-style="background-color:#BBF3FF"
+|{{#invoke:flag|fbaicon|GER}} [[1. FC Heidenheim]] || {{Cref2|ECL-MP}}
+|17.324
+|-style="background-color:#BBF3BB"
+|{{#invoke:flag|fbaicon|SWE}} [[Djurgårdens IF Fotboll|Djurgårdens IF]] || {{Cref2|ECL-MP}}
+|16.500
+|-style="background-color:#BBF3FF"
+|{{#invoke:flag|fbaicon|CYP}} [[APOEL FC|APOEL]] || {{Cref2|EL-PO}}
+|14.500
+|}
+|
+{| class="wikitable defaultleft col2center col3right"
+|+Pot 3
+!style="width:180px"|Team
+!Notes
+!{{Tooltip|Coeff.|UEFA Club Coefficient}}
+|-style="background-color:#BBF3BB"
+|{{#invoke:flag|fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]] || {{Cref2|EL-PO}}
+|14.000
+|-style="background-color:#CCF9FF"
+|{{#invoke:flag|fbaicon|CYP}} [[AC Omonia|Omonia]] || {{Cref2|ECL-MP}}
+|12.000
+|-
+|{{#invoke:flag|fbaicon|FIN}} [[Helsingin Jalkapalloklubi|HJK]] || {{Cref2|ECL-CP}}
+|11.500
+|-style="background-color:#BBF3BB"
+|{{#invoke:flag|fbaicon|POR}} [[Vitória S.C.|Vitória de Guimarães]] || {{Cref2|ECL-MP}}
+|11.263
+|-
+|{{#invoke:flag|fbaicon|KAZ}} [[FC Astana|Astana]] || {{Cref2|ECL-MP}}
+|11.000
+|-style="background-color:#BBF3FF"
+|{{#invoke:flag|fbaicon|SVN}} [[NK Olimpija Ljubljana|Olimpija Ljubljana]] || {{Cref2|ECL-MP}}
+|10.500
+|}
+|-
+|
+{| class="wikitable defaultleft col2center col3right"
+|+Pot 4
+!style="width:180px"|Team
+!Notes
+!{{Tooltip|Coeff.|UEFA Club Coefficient}}
+|-style="background-color:#BBF3BB"
+|{{#invoke:flag|fbaicon|BEL}} [[Cercle Brugge K.S.V.|Cercle Brugge]] || {{Cref2|ECL-MP}}
+|9.760
+|-style="background-color:#BBF3FF"
+|{{#invoke:flag|fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]] || {{Cref2|EL-PO}}
+|9.500
+|-
+|{{#invoke:flag|fbaicon|WAL}} [[The New Saints F.C.|The New Saints]] || {{Cref2|ECL-CP}}
+|8.500
+|-style="background-color:#BBF3BB"
+|{{#invoke:flag|fbaicon|SUI}} [[FC Lugano|Lugano]] || {{Cref2|EL-PO}}
+|8.000
+|-
+|{{#invoke:flag|fbaicon|SCO}} [[Heart of Midlothian F.C.|Heart of Midlothian]] || {{Cref2|EL-PO}}
+|7.210
+|-
+|{{#invoke:flag|fbaicon|CZE}} [[FK Mladá Boleslav|Mladá Boleslav]] || {{Cref2|ECL-MP}}
+|7.210
+|}
+|
+{| class="wikitable defaultleft col2center col3right"
+|+Pot 5
+!style="width:180px"|Team
+!Notes
+!{{Tooltip|Coeff.|UEFA Club Coefficient}}
+|-
+|{{#invoke:flag|fbaicon|MDA}} [[FC Petrocub Hîncești|Petrocub Hîncești]] || {{Cref2|EL-PO}}
+|7.000
+|-
+|{{#invoke:flag|fbaicon|SUI}} [[FC St. Gallen|St. Gallen]] || {{Cref2|ECL-MP}}
+|6.595
+|-style="background-color:#BBF3FF"
+|{{#invoke:flag|fbaicon|GRE}} [[Panathinaikos F.C.|Panathinaikos]] || {{Cref2|ECL-MP}}
+|6.305
+|-style="background-color:#CCF9FF"
+|{{#invoke:flag|fbaicon|SRB}} [[FK TSC|TSC]] || {{Cref2|EL-PO}}
+|5.555
+|-style="background-color:#CCF9FF"
+|{{#invoke:flag|fbaicon|BIH}} [[FK Borac Banja Luka|Borac Banja Luka]] || {{Cref2|EL-PO}}
+|5.500
+|-style="background-color:#BBF3FF"
+|{{#invoke:flag|fbaicon|POL}} [[Jagiellonia Białystok]] || {{Cref2|EL-PO}}
+|5.075
+|}
+|
+{| class="wikitable defaultleft col2center col3right"
+|+Pot 6
+!style="width:180px"|Team
+!Notes
+!{{Tooltip|Coeff.|UEFA Club Coefficient}}
+|-style="background-color:#CCF9FF"
+|{{#invoke:flag|fbaicon|SVN}} [[NK Celje|Celje]] || {{Cref2|ECL-CP}}
+|4.500
+|-
+|{{#invoke:flag|fbaicon|NIR}} [[Larne F.C.|Larne]] || {{Cref2|ECL-CP}}
+|4.500
+|-
+|{{#invoke:flag|fbaicon|BLR}} [[FC Dinamo Minsk|Dinamo Minsk]] || {{Cref2|EL-PO}}
+|4.500
+|-style="background-color:#BBF3FF"
+|{{#invoke:flag|fbaicon|CYP}} [[Pafos FC|Pafos]] || {{Cref2|ECL-MP}}
+|4.420
+|-style="background-color:#CCF9FF"
+|{{#invoke:flag|fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]] || {{Cref2|ECL-CP}}
+|4.000
+|-
+|{{#invoke:flag|fbaicon|ARM}} [[FC Noah|Noah]] || {{Cref2|ECL-MP}}
+|2.125
+|}
+|}
+
+'''Notes'''
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|ECL-CP|n=0|<sup>ECL-CP</sup> Winners of play-off round (Champions Path)}}
+{{Cnote2|ECL-MP|n=0|<sup>ECL-MP</sup> Winners of play-off round (Main Path)}}
+{{Cnote2|EL-PO|n=0|<sup>EL-PO</sup> Losers of Europa League play-off round}}
+{{Cnote2 End}}
+
+==Draw==
+The draw for the league phase pairings was held at the [[Grimaldi Forum]] in [[Monaco]] on 30 August 2024, 14:30 [[Central European Summer Time|CEST]].<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/draws/2025/2001910/ |title=UEFA Conference League: League phase draw |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=26 August 2024}}</ref><ref>{{cite web |url=https://www.grimaldiforum.com/en/events-schedule-monaco/uefa-men-s-club-competition-season-kick-off |title=UEFA: Men's Club Competition Season Kick-Off |publisher=[[Grimaldi Forum]] |access-date=27 August 2024 |url-status=live |archive-url=https://web.archive.org/web/20240827170248/https://www.grimaldiforum.com/en/events-schedule-monaco/uefa-men-s-club-competition-season-kick-off |archive-date=27 August 2024}}</ref> All 36 teams were manually drawn using physical balls. For every team manually drawn, automated software digitally drew their opponents at random, determining which of their matches were at home and which ones were away. Each team faced one opponent from each of the six pots, three of which they faced at home and three away. For the purposes of determining match venues, adjacent pots were paired (Pot 1 with 2, 3 with 4, and 5 with 6) so that, for each pot pairing, teams faced one opponent at home and one away. Teams could not face opponents from their own association, and could only be drawn against a maximum of two sides from the same association. The draw started with Pot 1, assigning opponents to all teams, one after the other, and continued with the other pots in ascending order until all teams were assigned their opponents.<ref name="draw procedures explained">{{cite news |url=https://www.uefa.com/uefachampionsleague/news/028f-1b7f80216368-4c26e95cc15b-1000/ |title=UEFA Club Competitions 2024/25 onwards: new league phase draw procedures explained |website=[[UEFA]] |publisher=Union of European Football Associations |date=31 July 2024 |access-date=26 August 2024}}</ref><ref>{{cite news |url=https://www.uefa.com/uefachampionsleague/news/0290-1bae12b1cac5-290efb63f023-1000/ |title=Champions League, Europa League and Conference League league phase draws: All you need to know about the European Club Football Season Kick-off in Monaco |website=[[UEFA]] |publisher=Union of European Football Associations |date=26 August 2024 |access-date=26 August 2024}}</ref><ref>{{cite web |url=https://editorial.uefa.com/resources/0290-1bbba122f53d-1e0a8123e917-1000/full_uecl_draw_procedure.pdf |title=UEFA Conference League – Draw procedure: League phase |website=[[UEFA]] |publisher=Union of European Football Associations |date=30 August 2024 |access-date=30 August 2024}}</ref>
+
+The switch to a primarily computer-based draw was made due to issues with the complexity and duration required by a manual draw.<ref>{{cite news |url=https://www.uefa.com/uefachampionsleague/news/0290-1b9c211303c8-e419a4471514-1000/ |title=New Champions League format: Getting to grips with the maths |website=[[UEFA]] |publisher=Union of European Football Associations |date=26 August 2024 |access-date=26 August 2024}}</ref> The draw software, developed by AE Live, guaranteed total randomness within the framework of the draw conditions and prevented any deadlock situations. The software was reviewed by external auditor [[Ernst & Young]], which also provided review and control of the manual and digital draw operations on-site.<ref name="draw procedures explained"/>
+
+''The venue for each club's fixtures is shown in brackets below (H: home; A: away).''
+{{sticky header}}{{row hover highlight}}{{table alignment}}
+{| class="wikitable sortable hover-highlight plainrowheaders sticky-header-multi defaultleft col14right"
+|+ League phase opponents by club<ref>{{cite news |url=https://www.uefa.com/uefaconferenceleague/news/0290-1bbc58786450-9f803690829b-1000/ |title=Conference League league phase draw: All 36 teams learn their opponents |website=[[UEFA]] |publisher=Union of European Football Associations |date=30 August 2024 |access-date=30 August 2024}}</ref>
+|-
+! Club
+! class="unsortable" colspan="2" | Pot 1 opponent
+! class="unsortable" colspan="2" | Pot 2 opponent
+! class="unsortable" colspan="2" | Pot 3 opponent
+! class="unsortable" colspan="2" | Pot 4 opponent
+! class="unsortable" colspan="2" | Pot 5 opponent
+! class="unsortable" colspan="2" | Pot 6 opponent
+! {{tooltip|Avg<br>coeff.|Average 2024 UEFA Club Coefficient of the scheduled opponents}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|ENG}} [[Chelsea F.C.|Chelsea]]
+| [[KAA Gent|Gent]] || style="border-left-style:hidden" | (H)
+| [[1. FC Heidenheim]] || style="border-left-style:hidden" | (A)
+| [[FC Astana|Astana]] || style="border-left-style:hidden" | (A)
+| [[Shamrock Rovers F.C.|Shamrock Rovers]] || style="border-left-style:hidden" | (H)
+| [[Panathinaikos F.C.|Panathinaikos]] || style="border-left-style:hidden" | (A)
+| [[FC Noah|Noah]] || style="border-left-style:hidden" | (H)
+| {{average|45|17.324|11|9.5|6.305|2.125|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]]
+| [[Real Betis]] || style="border-left-style:hidden" | (A)
+| [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]] || style="border-left-style:hidden" | (H)
+| [[SK Rapid Wien|Rapid Wien]] || style="border-left-style:hidden" | (A)
+| [[Heart of Midlothian F.C.|Heart of Midlothian]] || style="border-left-style:hidden" | (H)
+| [[Jagiellonia Białystok]] || style="border-left-style:hidden" | (H)
+| [[FC Dinamo Minsk|Dinamo Minsk]] || style="border-left-style:hidden" | (A)
+| {{average|33|29|14|7.21|5.075|4.5|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|BEL}} [[KAA Gent|Gent]]
+| [[Chelsea F.C.|Chelsea]] || style="border-left-style:hidden" | (A)
+| [[Molde FK|Molde]] || style="border-left-style:hidden" | (H)
+| [[AC Omonia|Omonia]] || style="border-left-style:hidden" | (H)
+| [[FC Lugano|Lugano]] || style="border-left-style:hidden" | (A)
+| [[FK TSC|TSC]] || style="border-left-style:hidden" | (H)
+| [[Larne F.C.|Larne]] || style="border-left-style:hidden" | (A)
+| {{average|96|28.5|12|8|5.555|4.5|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+| [[LASK]] || style="border-left-style:hidden" | (H)
+| [[APOEL FC|APOEL]] || style="border-left-style:hidden" | (A)
+| [[Vitória S.C.|Vitória de Guimarães]] || style="border-left-style:hidden" | (A)
+| [[The New Saints F.C.|The New Saints]] || style="border-left-style:hidden" | (H)
+| [[FC St. Gallen|St. Gallen]] || style="border-left-style:hidden" | (A)
+| [[Pafos FC|Pafos]] || style="border-left-style:hidden" | (H)
+| {{average|37|14.5|11.263|8.5|6.595|4.42|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|AUT}} [[LASK]]
+| [[ACF Fiorentina|Fiorentina]] || style="border-left-style:hidden" | (A)
+| [[Djurgårdens IF Fotboll|Djurgårdens IF]] || style="border-left-style:hidden" | (H)
+| [[NK Olimpija Ljubljana|Olimpija Ljubljana]] || style="border-left-style:hidden" | (A)
+| [[Cercle Brugge K.S.V.|Cercle Brugge]] || style="border-left-style:hidden" | (H)
+| [[FK Borac Banja Luka|Borac Banja Luka]] || style="border-left-style:hidden" | (A)
+| [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]] || style="border-left-style:hidden" | (H)
+| {{average|42|16.5|10.5|9.76|5.5|4|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|ESP}} [[Real Betis]]
+| [[F.C. Copenhagen|Copenhagen]] || style="border-left-style:hidden" | (H)
+| [[Legia Warsaw]] || style="border-left-style:hidden" | (A)
+| [[Helsingin Jalkapalloklubi|HJK]] || style="border-left-style:hidden" | (H)
+| [[FK Mladá Boleslav|Mladá Boleslav]] || style="border-left-style:hidden" | (A)
+| [[FC Petrocub Hîncești|Petrocub Hîncești]] || style="border-left-style:hidden" | (A)
+| [[NK Celje|Celje]] || style="border-left-style:hidden" | (H)
+| {{average|51.5|18|11.5|7.21|7|4.5|round=1}}
+|- class="sortbottom"
+| colspan="14" style="background-color:#BBBBBB; line-height:3pt;" |
+|-
+! scope="row" | {{#invoke:flag|fbaicon|TUR}} [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+| [[F.C. Copenhagen|Copenhagen]] || style="border-left-style:hidden" | (A)
+| [[1. FC Heidenheim]] || style="border-left-style:hidden" | (H)
+| [[SK Rapid Wien|Rapid Wien]] || style="border-left-style:hidden" | (H)
+| [[Cercle Brugge K.S.V.|Cercle Brugge]] || style="border-left-style:hidden" | (A)
+| [[FC Petrocub Hîncești|Petrocub Hîncești]] || style="border-left-style:hidden" | (H)
+| [[NK Celje|Celje]] || style="border-left-style:hidden" | (A)
+| {{average|51.5|17.324|14|9.76|7|4.5|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|NOR}} [[Molde FK|Molde]]
+| [[KAA Gent|Gent]] || style="border-left-style:hidden" | (A)
+| [[APOEL FC|APOEL]] || style="border-left-style:hidden" | (H)
+| [[Helsingin Jalkapalloklubi|HJK]] || style="border-left-style:hidden" | (A)
+| [[FK Mladá Boleslav|Mladá Boleslav]] || style="border-left-style:hidden" | (H)
+| [[Jagiellonia Białystok]] || style="border-left-style:hidden" | (A)
+| [[Larne F.C.|Larne]] || style="border-left-style:hidden" | (H)
+| {{average|45|14.5|11.5|7.21|5.075|4.5|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|POL}} [[Legia Warsaw]]
+| [[Real Betis]] || style="border-left-style:hidden" | (H)
+| [[Djurgårdens IF Fotboll|Djurgårdens IF]] || style="border-left-style:hidden" | (A)
+| [[AC Omonia|Omonia]] || style="border-left-style:hidden" | (A)
+| [[FC Lugano|Lugano]] || style="border-left-style:hidden" | (H)
+| [[FK TSC|TSC]] || style="border-left-style:hidden" | (A)
+| [[FC Dinamo Minsk|Dinamo Minsk]] || style="border-left-style:hidden" | (H)
+| {{average|33|16.5|12|8|5.555|4.5|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|GER}} [[1. FC Heidenheim]]
+| [[Chelsea F.C.|Chelsea]] || style="border-left-style:hidden" | (H)
+| [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]] || style="border-left-style:hidden" | (A)
+| [[NK Olimpija Ljubljana|Olimpija Ljubljana]] || style="border-left-style:hidden" | (H)
+| [[Heart of Midlothian F.C.|Heart of Midlothian]] || style="border-left-style:hidden" | (A)
+| [[FC St. Gallen|St. Gallen]] || style="border-left-style:hidden" | (H)
+| [[Pafos FC|Pafos]] || style="border-left-style:hidden" | (A)
+| {{average|96|29|10.5|7.21|6.595|4.42|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|SWE}} [[Djurgårdens IF Fotboll|Djurgårdens IF]]
+| [[LASK]] || style="border-left-style:hidden" | (A)
+| [[Legia Warsaw]] || style="border-left-style:hidden" | (H)
+| [[Vitória S.C.|Vitória de Guimarães]] || style="border-left-style:hidden" | (H)
+| [[The New Saints F.C.|The New Saints]] || style="border-left-style:hidden" | (A)
+| [[Panathinaikos F.C.|Panathinaikos]] || style="border-left-style:hidden" | (H)
+| [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]] || style="border-left-style:hidden" | (A)
+| {{average|37|18|11.263|8.5|6.305|4|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|CYP}} [[APOEL FC|APOEL]]
+| [[ACF Fiorentina|Fiorentina]] || style="border-left-style:hidden" | (H)
+| [[Molde FK|Molde]] || style="border-left-style:hidden" | (A)
+| [[FC Astana|Astana]] || style="border-left-style:hidden" | (H)
+| [[Shamrock Rovers F.C.|Shamrock Rovers]] || style="border-left-style:hidden" | (A)
+| [[FK Borac Banja Luka|Borac Banja Luka]] || style="border-left-style:hidden" | (H)
+| [[FC Noah|Noah]] || style="border-left-style:hidden" | (A)
+| {{average|42|28.5|11|9.5|5.5|2.125|round=1}}
+|- class="sortbottom"
+| colspan="14" style="background-color:#BBBBBB; line-height:3pt;" |
+|-
+! scope="row" | {{#invoke:flag|fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]]
+| [[F.C. Copenhagen|Copenhagen]] || style="border-left-style:hidden" | (H)
+| [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]] || style="border-left-style:hidden" | (A)
+| [[AC Omonia|Omonia]] || style="border-left-style:hidden" | (A)
+| [[Shamrock Rovers F.C.|Shamrock Rovers]] || style="border-left-style:hidden" | (H)
+| [[FC Petrocub Hîncești|Petrocub Hîncești]] || style="border-left-style:hidden" | (A)
+| [[FC Noah|Noah]] || style="border-left-style:hidden" | (H)
+| {{average|51.5|29|12|9.5|7|2.125|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|CYP}} [[AC Omonia|Omonia]]
+| [[KAA Gent|Gent]] || style="border-left-style:hidden" | (A)
+| [[Legia Warsaw]] || style="border-left-style:hidden" | (H)
+| [[SK Rapid Wien|Rapid Wien]] || style="border-left-style:hidden" | (H)
+| [[Heart of Midlothian F.C.|Heart of Midlothian]] || style="border-left-style:hidden" | (A)
+| [[FK Borac Banja Luka|Borac Banja Luka]] || style="border-left-style:hidden" | (A)
+| [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]] || style="border-left-style:hidden" | (H)
+| {{average|45|18|14|7.21|5.5|4|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|FIN}} [[Helsingin Jalkapalloklubi|HJK]]
+| [[Real Betis]] || style="border-left-style:hidden" | (A)
+| [[Molde FK|Molde]] || style="border-left-style:hidden" | (H)
+| [[NK Olimpija Ljubljana|Olimpija Ljubljana]] || style="border-left-style:hidden" | (H)
+| [[FC Lugano|Lugano]] || style="border-left-style:hidden" | (A)
+| [[Panathinaikos F.C.|Panathinaikos]] || style="border-left-style:hidden" | (A)
+| [[FC Dinamo Minsk|Dinamo Minsk]] || style="border-left-style:hidden" | (H)
+| {{average|33|28.5|10.5|8|6.305|4.5|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|POR}} [[Vitória S.C.|Vitória de Guimarães]]
+| [[ACF Fiorentina|Fiorentina]] || style="border-left-style:hidden" | (H)
+| [[Djurgårdens IF Fotboll|Djurgårdens IF]] || style="border-left-style:hidden" | (A)
+| [[FC Astana|Astana]] || style="border-left-style:hidden" | (A)
+| [[FK Mladá Boleslav|Mladá Boleslav]] || style="border-left-style:hidden" | (H)
+| [[FC St. Gallen|St. Gallen]] || style="border-left-style:hidden" | (A)
+| [[NK Celje|Celje]] || style="border-left-style:hidden" | (H)
+| {{average|42|16.5|11|7.21|6.595|4.5|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|KAZ}} [[FC Astana|Astana]]
+| [[Chelsea F.C.|Chelsea]] || style="border-left-style:hidden" | (H)
+| [[APOEL FC|APOEL]] || style="border-left-style:hidden" | (A)
+| [[Vitória S.C.|Vitória de Guimarães]] || style="border-left-style:hidden" | (H)
+| [[The New Saints F.C.|The New Saints]] || style="border-left-style:hidden" | (A)
+| [[FK TSC|TSC]] || style="border-left-style:hidden" | (H)
+| [[Pafos FC|Pafos]] || style="border-left-style:hidden" | (A)
+| {{average|96|14.5|11.263|8.5|5.555|4.42|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|SVN}} [[NK Olimpija Ljubljana|Olimpija Ljubljana]]
+| [[LASK]] || style="border-left-style:hidden" | (H)
+| [[1. FC Heidenheim]] || style="border-left-style:hidden" | (A)
+| [[Helsingin Jalkapalloklubi|HJK]] || style="border-left-style:hidden" | (A)
+| [[Cercle Brugge K.S.V.|Cercle Brugge]] || style="border-left-style:hidden" | (H)
+| [[Jagiellonia Białystok]] || style="border-left-style:hidden" | (A)
+| [[Larne F.C.|Larne]] || style="border-left-style:hidden" | (H)
+| {{average|37|17.324|11.5|9.76|5.075|4.5|round=1}}
+|- class="sortbottom"
+| colspan="14" style="background-color:#BBBBBB; line-height:3pt;" |
+|-
+! scope="row" | {{#invoke:flag|fbaicon|BEL}} [[Cercle Brugge K.S.V.|Cercle Brugge]]
+| [[LASK]] || style="border-left-style:hidden" | (A)
+| [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]] || style="border-left-style:hidden" | (H)
+| [[NK Olimpija Ljubljana|Olimpija Ljubljana]] || style="border-left-style:hidden" | (A)
+| [[Heart of Midlothian F.C.|Heart of Midlothian]] || style="border-left-style:hidden" | (H)
+| [[FC St. Gallen|St. Gallen]] || style="border-left-style:hidden" | (H)
+| [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]] || style="border-left-style:hidden" | (A)
+| {{average|37|29|10.5|7.21|6.595|4|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]]
+| [[Chelsea F.C.|Chelsea]] || style="border-left-style:hidden" | (A)
+| [[APOEL FC|APOEL]] || style="border-left-style:hidden" | (H)
+| [[SK Rapid Wien|Rapid Wien]] || style="border-left-style:hidden" | (A)
+| [[The New Saints F.C.|The New Saints]] || style="border-left-style:hidden" | (H)
+| [[FK Borac Banja Luka|Borac Banja Luka]] || style="border-left-style:hidden" | (H)
+| [[Larne F.C.|Larne]] || style="border-left-style:hidden" | (A)
+| {{average|96|14.5|14|8.5|5.5|4.5|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|WAL}} [[The New Saints F.C.|The New Saints]]
+| [[ACF Fiorentina|Fiorentina]] || style="border-left-style:hidden" | (A)
+| [[Djurgårdens IF Fotboll|Djurgårdens IF]] || style="border-left-style:hidden" | (H)
+| [[FC Astana|Astana]] || style="border-left-style:hidden" | (H)
+| [[Shamrock Rovers F.C.|Shamrock Rovers]] || style="border-left-style:hidden" | (A)
+| [[Panathinaikos F.C.|Panathinaikos]] || style="border-left-style:hidden" | (H)
+| [[NK Celje|Celje]] || style="border-left-style:hidden" | (A)
+| {{average|42|16.5|11|9.5|6.305|4.5|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|SUI}} [[FC Lugano|Lugano]]
+| [[KAA Gent|Gent]] || style="border-left-style:hidden" | (H)
+| [[Legia Warsaw]] || style="border-left-style:hidden" | (A)
+| [[Helsingin Jalkapalloklubi|HJK]] || style="border-left-style:hidden" | (H)
+| [[FK Mladá Boleslav|Mladá Boleslav]] || style="border-left-style:hidden" | (A)
+| [[FK TSC|TSC]] || style="border-left-style:hidden" | (A)
+| [[Pafos FC|Pafos]] || style="border-left-style:hidden" | (H)
+| {{average|45|18|11.5|7.21|5.555|4.42|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|SCO}} [[Heart of Midlothian F.C.|Heart of Midlothian]]
+| [[F.C. Copenhagen|Copenhagen]] || style="border-left-style:hidden" | (A)
+| [[1. FC Heidenheim]] || style="border-left-style:hidden" | (H)
+| [[AC Omonia|Omonia]] || style="border-left-style:hidden" | (H)
+| [[Cercle Brugge K.S.V.|Cercle Brugge]] || style="border-left-style:hidden" | (A)
+| [[FC Petrocub Hîncești|Petrocub Hîncești]] || style="border-left-style:hidden" | (H)
+| [[FC Dinamo Minsk|Dinamo Minsk]] || style="border-left-style:hidden" | (A)
+| {{average|51.5|17.324|12|9.76|7|4.5|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|CZE}} [[FK Mladá Boleslav|Mladá Boleslav]]
+| [[Real Betis]] || style="border-left-style:hidden" | (H)
+| [[Molde FK|Molde]] || style="border-left-style:hidden" | (A)
+| [[Vitória S.C.|Vitória de Guimarães]] || style="border-left-style:hidden" | (A)
+| [[FC Lugano|Lugano]] || style="border-left-style:hidden" | (H)
+| [[Jagiellonia Białystok]] || style="border-left-style:hidden" | (H)
+| [[FC Noah|Noah]] || style="border-left-style:hidden" | (A)
+| {{average|33|28.5|11.263|8|5.075|2.125|round=1}}
+|- class="sortbottom"
+| colspan="14" style="background-color:#BBBBBB; line-height:3pt;" |
+|-
+! scope="row" | {{#invoke:flag|fbaicon|MDA}} [[FC Petrocub Hîncești|Petrocub Hîncești]]
+| [[Real Betis]] || style="border-left-style:hidden" | (H)
+| [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]] || style="border-left-style:hidden" | (A)
+| [[SK Rapid Wien|Rapid Wien]] || style="border-left-style:hidden" | (H)
+| [[Heart of Midlothian F.C.|Heart of Midlothian]] || style="border-left-style:hidden" | (A)
+| [[Jagiellonia Białystok]] || style="border-left-style:hidden" | (A)
+| [[Pafos FC|Pafos]] || style="border-left-style:hidden" | (H)
+| {{average|33|29|14|7.21|5.075|4.42|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|SUI}} [[FC St. Gallen|St. Gallen]]
+| [[ACF Fiorentina|Fiorentina]] || style="border-left-style:hidden" | (H)
+| [[1. FC Heidenheim]] || style="border-left-style:hidden" | (A)
+| [[Vitória S.C.|Vitória de Guimarães]] || style="border-left-style:hidden" | (H)
+| [[Cercle Brugge K.S.V.|Cercle Brugge]] || style="border-left-style:hidden" | (A)
+| [[FK TSC|TSC]] || style="border-left-style:hidden" | (H)
+| [[Larne F.C.|Larne]] || style="border-left-style:hidden" | (A)
+| {{average|42|17.324|11.263|9.76|5.555|4.5|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|GRE}} [[Panathinaikos F.C.|Panathinaikos]]
+| [[Chelsea F.C.|Chelsea]] || style="border-left-style:hidden" | (H)
+| [[Djurgårdens IF Fotboll|Djurgårdens IF]] || style="border-left-style:hidden" | (A)
+| [[Helsingin Jalkapalloklubi|HJK]] || style="border-left-style:hidden" | (H)
+| [[The New Saints F.C.|The New Saints]] || style="border-left-style:hidden" | (A)
+| [[FK Borac Banja Luka|Borac Banja Luka]] || style="border-left-style:hidden" | (A)
+| [[FC Dinamo Minsk|Dinamo Minsk]] || style="border-left-style:hidden" | (H)
+| {{average|96|16.5|11.5|8.5|5.5|4.5|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|SRB}} [[FK TSC|TSC]]
+| [[KAA Gent|Gent]] || style="border-left-style:hidden" | (A)
+| [[Legia Warsaw]] || style="border-left-style:hidden" | (H)
+| [[FC Astana|Astana]] || style="border-left-style:hidden" | (A)
+| [[FC Lugano|Lugano]] || style="border-left-style:hidden" | (H)
+| [[FC St. Gallen|St. Gallen]] || style="border-left-style:hidden" | (A)
+| [[FC Noah|Noah]] || style="border-left-style:hidden" | (H)
+| {{average|45|18|11|8|6.595|2.125|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|BIH}} [[FK Borac Banja Luka|Borac Banja Luka]]
+| [[LASK]] || style="border-left-style:hidden" | (H)
+| [[APOEL FC|APOEL]] || style="border-left-style:hidden" | (A)
+| [[AC Omonia|Omonia]] || style="border-left-style:hidden" | (H)
+| [[Shamrock Rovers F.C.|Shamrock Rovers]] || style="border-left-style:hidden" | (A)
+| [[Panathinaikos F.C.|Panathinaikos]] || style="border-left-style:hidden" | (H)
+| [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]] || style="border-left-style:hidden" | (A)
+| {{average|37|14.5|12|9.5|6.305|4|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|POL}} [[Jagiellonia Białystok]]
+| [[F.C. Copenhagen|Copenhagen]] || style="border-left-style:hidden" | (A)
+| [[Molde FK|Molde]] || style="border-left-style:hidden" | (H)
+| [[NK Olimpija Ljubljana|Olimpija Ljubljana]] || style="border-left-style:hidden" | (H)
+| [[FK Mladá Boleslav|Mladá Boleslav]] || style="border-left-style:hidden" | (A)
+| [[FC Petrocub Hîncești|Petrocub Hîncești]] || style="border-left-style:hidden" | (H)
+| [[NK Celje|Celje]] || style="border-left-style:hidden" | (A)
+| {{average|51.5|28.5|10.5|7.21|7|4.5|round=1}}
+|- class="sortbottom"
+| colspan="14" style="background-color:#BBBBBB; line-height:3pt;" |
+|-
+! scope="row" | {{#invoke:flag|fbaicon|SVN}} [[NK Celje|Celje]]
+| [[Real Betis]] || style="border-left-style:hidden" | (A)
+| [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]] || style="border-left-style:hidden" | (H)
+| [[Vitória S.C.|Vitória de Guimarães]] || style="border-left-style:hidden" | (A)
+| [[The New Saints F.C.|The New Saints]] || style="border-left-style:hidden" | (H)
+| [[Jagiellonia Białystok]] || style="border-left-style:hidden" | (H)
+| [[Pafos FC|Pafos]] || style="border-left-style:hidden" | (A)
+| {{average|33|29|11.263|8.5|5.075|4.42|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|NIR}} [[Larne F.C.|Larne]]
+| [[KAA Gent|Gent]] || style="border-left-style:hidden" | (H)
+| [[Molde FK|Molde]] || style="border-left-style:hidden" | (A)
+| [[NK Olimpija Ljubljana|Olimpija Ljubljana]] || style="border-left-style:hidden" | (A)
+| [[Shamrock Rovers F.C.|Shamrock Rovers]] || style="border-left-style:hidden" | (H)
+| [[FC St. Gallen|St. Gallen]] || style="border-left-style:hidden" | (H)
+| [[FC Dinamo Minsk|Dinamo Minsk]] || style="border-left-style:hidden" | (A)
+| {{average|45|28.5|10.5|9.5|6.595|4.5|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|BLR}} [[FC Dinamo Minsk|Dinamo Minsk]]
+| [[F.C. Copenhagen|Copenhagen]] || style="border-left-style:hidden" | (H)
+| [[Legia Warsaw]] || style="border-left-style:hidden" | (A)
+| [[Helsingin Jalkapalloklubi|HJK]] || style="border-left-style:hidden" | (A)
+| [[Heart of Midlothian F.C.|Heart of Midlothian]] || style="border-left-style:hidden" | (H)
+| [[Panathinaikos F.C.|Panathinaikos]] || style="border-left-style:hidden" | (A)
+| [[Larne F.C.|Larne]] || style="border-left-style:hidden" | (H)
+| {{average|51.5|18|11.5|7.21|6.305|4.5|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|CYP}} [[Pafos FC|Pafos]]
+| [[ACF Fiorentina|Fiorentina]] || style="border-left-style:hidden" | (A)
+| [[1. FC Heidenheim]] || style="border-left-style:hidden" | (H)
+| [[FC Astana|Astana]] || style="border-left-style:hidden" | (H)
+| [[FC Lugano|Lugano]] || style="border-left-style:hidden" | (A)
+| [[FC Petrocub Hîncești|Petrocub Hîncești]] || style="border-left-style:hidden" | (A)
+| [[NK Celje|Celje]] || style="border-left-style:hidden" | (H)
+| {{average|42|17.324|11|8|7|4.5|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]
+| [[LASK]] || style="border-left-style:hidden" | (A)
+| [[Djurgårdens IF Fotboll|Djurgårdens IF]] || style="border-left-style:hidden" | (H)
+| [[AC Omonia|Omonia]] || style="border-left-style:hidden" | (A)
+| [[Cercle Brugge K.S.V.|Cercle Brugge]] || style="border-left-style:hidden" | (H)
+| [[FK Borac Banja Luka|Borac Banja Luka]] || style="border-left-style:hidden" | (H)
+| [[FC Noah|Noah]] || style="border-left-style:hidden" | (A)
+| {{average|37|16.5|12|9.76|5.5|2.125|round=1}}
+|-
+! scope="row" | {{#invoke:flag|fbaicon|ARM}} [[FC Noah|Noah]]
+| [[Chelsea F.C.|Chelsea]] || style="border-left-style:hidden" | (A)
+| [[APOEL FC|APOEL]] || style="border-left-style:hidden" | (H)
+| [[SK Rapid Wien|Rapid Wien]] || style="border-left-style:hidden" | (A)
+| [[FK Mladá Boleslav|Mladá Boleslav]] || style="border-left-style:hidden" | (H)
+| [[FK TSC|TSC]] || style="border-left-style:hidden" | (A)
+| [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]] || style="border-left-style:hidden" | (H)
+| {{average|96|14.5|14|7.21|5.555|4|round=1}}
+|}
+
+==League phase table==
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|section=Table
+|show_limit=5
+|class_rules=[[#Tiebreakers|League phase tiebreakers]]
+|source=UEFA<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/history/seasons/2025/groups/ |title=League phase table |website=UEFA.com |publisher=Union of European Football Associations |access-date=8 September 2024}}</ref>
+
+<!--Update team positions below (check tiebreakers)-->
+|team_order = CHE, VIT, FIO, RWI, DJU, LUG, LEG, CER, JAG, SHR, APO, PAF, PAN, LJU, BET, HEI, GNT, CPH, VIK, BOR, CLJ, OMO, MOL, TSC, HEA, IBS, MLA, AST, STG, HJK, NOA, TNS, DMI, LAR, LASK, PET
+
+<!--Tiebreaks-->
+|hth_DJU=Away goals scored: Djurgårdens IF 5, Lugano 4.
+|hth_LUG=DJU
+
+<!--Update team results below (including date)-->
+|update=complete
+|win_APO=3 |draw_APO=2 |loss_APO=1 |gf_APO=8 |ga_APO=5 |status_APO=<!--APOEL-->
+|win_AST=1 |draw_AST=2 |loss_AST=3 |gf_AST=4 |ga_AST=8 |status_AST=<!--Astana-->
+|win_BOR=2 |draw_BOR=2 |loss_BOR=2 |gf_BOR=4 |ga_BOR=7 |status_BOR=<!--Borac Banja Luka-->
+|win_CLJ=2 |draw_CLJ=1 |loss_CLJ=3 |gf_CLJ=13|ga_CLJ=13|status_CLJ=<!--Celje-->
+|win_CER=3 |draw_CER=2 |loss_CER=1 |gf_CER=14|ga_CER=7 |status_CER=<!--Cercle Brugge-->
+|win_CHE=6 |draw_CHE=0 |loss_CHE=0 |gf_CHE=26|ga_CHE=5 |status_CHE=<!--Chelsea-->
+|win_CPH=2 |draw_CPH=2 |loss_CPH=2 |gf_CPH=8 |ga_CPH=9 |status_CPH=<!--Copenhagen-->
+|win_DMI=1 |draw_DMI=0 |loss_DMI=5 |gf_DMI=4 |ga_DMI=13 |status_DMI=<!--Dinamo Minsk-->
+|win_DJU=4 |draw_DJU=1 |loss_DJU=1 |gf_DJU=11 |ga_DJU=7 |status_DJU=<!--Djurgårdens IF-->
+|win_FIO=4 |draw_FIO=1 |loss_FIO=1 |gf_FIO=18|ga_FIO=7 |status_FIO=<!--Fiorentina-->
+|win_GNT=3 |draw_GNT=0 |loss_GNT=3 |gf_GNT=8 |ga_GNT=8 |status_GNT=<!--Gent-->
+|win_HEA=2 |draw_HEA=1 |loss_HEA=3 |gf_HEA=6 |ga_HEA=9 |status_HEA=<!--Heart of Midlothian-->
+|win_HEI=3 |draw_HEI=1 |loss_HEI=2 |gf_HEI=7 |ga_HEI=7 |status_HEI=<!--1. FC Heidenheim-->
+|win_HJK=1 |draw_HJK=1 |loss_HJK=4 |gf_HJK=3 |ga_HJK=9 |status_HJK=<!--HJK-->
+|win_IBS=1 |draw_IBS=3 |loss_IBS=2 |gf_IBS=9 |ga_IBS=12|status_IBS=<!--İstanbul Başakşehir-->
+|win_JAG=3 |draw_JAG=2 |loss_JAG=1 |gf_JAG=10|ga_JAG=5 |status_JAG=<!--Jagiellonia Białystok-->
+|win_LAR=1 |draw_LAR=0 |loss_LAR=5 |gf_LAR=3 |ga_LAR=12|status_LAR=<!--Larne-->
+|win_LASK=0|draw_LASK=3|loss_LASK=3|gf_LASK=4|ga_LASK=14|status_LASK=<!--LASK-->
+|win_LEG=4 |draw_LEG=0 |loss_LEG=2 |gf_LEG=13|ga_LEG=5 |status_LEG=<!--Legia Warsaw-->
+|win_LUG=4 |draw_LUG=1 |loss_LUG=1 |gf_LUG=11 |ga_LUG=7 |status_LUG=<!--Lugano-->
+|win_MLA=2 |draw_MLA=0 |loss_MLA=4 |gf_MLA=7 |ga_MLA=10 |status_MLA=<!--Mladá Boleslav-->
+|win_MOL=2 |draw_MOL=1 |loss_MOL=3 |gf_MOL=10 |ga_MOL=11 |status_MOL=<!--Molde-->
+|win_NOA=1 |draw_NOA=1 |loss_NOA=4 |gf_NOA=6 |ga_NOA=16|status_NOA=<!--Noah-->
+|win_LJU=3 |draw_LJU=1 |loss_LJU=2 |gf_LJU=7 |ga_LJU=6 |status_LJU=<!--Olimpija Ljubljana-->
+|win_OMO=2 |draw_OMO=1 |loss_OMO=3 |gf_OMO=7 |ga_OMO=7 |status_OMO=<!--Omonia-->
+|win_PAF=3 |draw_PAF=1 |loss_PAF=2 |gf_PAF=11 |ga_PAF=7 |status_PAF=<!--Pafos-->
+|win_PAN=3 |draw_PAN=1 |loss_PAN=2 |gf_PAN=10 |ga_PAN=7 |status_PAN=<!--Panathinaikos-->
+|win_PET=0 |draw_PET=2 |loss_PET=4 |gf_PET=4 |ga_PET=13|status_PET=<!--Petrocub Hîncești-->
+|win_RWI=4 |draw_RWI=1 |loss_RWI=1 |gf_RWI=11 |ga_RWI=5 |status_RWI=<!--Rapid Wien-->
+|win_BET=3 |draw_BET=1 |loss_BET=2 |gf_BET=6 |ga_BET=5 |status_BET=<!--Real Betis-->
+|win_SHR=3 |draw_SHR=2 |loss_SHR=1 |gf_SHR=12|ga_SHR=9 |status_SHR=<!--Shamrock Rovers-->
+|win_STG=1 |draw_STG=2 |loss_STG=3 |gf_STG=10 |ga_STG=18|status_STG=<!--St. Gallen-->
+|win_TNS=1 |draw_TNS=0 |loss_TNS=5 |gf_TNS=5 |ga_TNS=10 |status_TNS=<!--The New Saints-->
+|win_TSC=2 |draw_TSC=1 |loss_TSC=3 |gf_TSC=10 |ga_TSC=13|status_TSC=<!--TSC-->
+|win_VIK=2 |draw_VIK=2 |loss_VIK=2 |gf_VIK=7 |ga_VIK=8 |status_VIK=<!--Víkingur Reykjavík-->
+|win_VIT=4 |draw_VIT=2 |loss_VIT=0 |gf_VIT=13|ga_VIT=6 |status_VIT=<!--Vitória de Guimarães-->
+
+<!--Team definitions-->
+|name_APO={{#invoke:flag|fbaicon|CYP}} [[APOEL FC|APOEL]]
+|name_AST={{#invoke:flag|fbaicon|KAZ}} [[FC Astana|Astana]]
+|name_BOR={{#invoke:flag|fbaicon|BIH}} [[FK Borac Banja Luka|Borac Banja Luka]]
+|name_CLJ={{#invoke:flag|fbaicon|SVN}} [[NK Celje|Celje]]
+|name_CER={{#invoke:flag|fbaicon|BEL}} [[Cercle Brugge K.S.V.|Cercle Brugge]]
+|name_CHE={{#invoke:flag|fbaicon|ENG}} [[Chelsea F.C.|Chelsea]]
+|name_CPH={{#invoke:flag|fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]]
+|name_DMI={{#invoke:flag|fbaicon|BLR}} [[FC Dinamo Minsk|Dinamo Minsk]]
+|name_DJU={{#invoke:flag|fbaicon|SWE}} [[Djurgårdens IF Fotboll|Djurgårdens IF]]
+|name_FIO={{#invoke:flag|fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+|name_GNT={{#invoke:flag|fbaicon|BEL}} [[KAA Gent|Gent]]
+|name_HEA={{#invoke:flag|fbaicon|SCO}} [[Heart of Midlothian F.C.|Heart of Midlothian]]
+|name_HEI={{#invoke:flag|fbaicon|GER}} [[1. FC Heidenheim]]
+|name_HJK={{#invoke:flag|fbaicon|FIN}} [[Helsingin Jalkapalloklubi|HJK]]
+|name_IBS={{#invoke:flag|fbaicon|TUR}} [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|name_JAG={{#invoke:flag|fbaicon|POL}} [[Jagiellonia Białystok]]
+|name_LAR={{#invoke:flag|fbaicon|NIR}} [[Larne F.C.|Larne]]
+|name_LASK={{#invoke:flag|fbaicon|AUT}} [[LASK]]
+|name_LEG={{#invoke:flag|fbaicon|POL}} [[Legia Warsaw]]
+|name_LUG={{#invoke:flag|fbaicon|SUI}} [[FC Lugano|Lugano]]
+|name_MLA={{#invoke:flag|fbaicon|CZE}} [[FK Mladá Boleslav|Mladá Boleslav]]
+|name_MOL={{#invoke:flag|fbaicon|NOR}} [[Molde FK|Molde]]
+|name_NOA={{#invoke:flag|fbaicon|ARM}} [[FC Noah|Noah]]
+|name_LJU={{#invoke:flag|fbaicon|SVN}} [[NK Olimpija Ljubljana|Olimpija Ljubljana]]
+|name_OMO={{#invoke:flag|fbaicon|CYP}} [[AC Omonia|Omonia]]
+|name_PAF={{#invoke:flag|fbaicon|CYP}} [[Pafos FC|Pafos]]
+|name_PAN={{#invoke:flag|fbaicon|GRE}} [[Panathinaikos F.C.|Panathinaikos]]
+|name_PET={{#invoke:flag|fbaicon|MDA}} [[FC Petrocub Hîncești|Petrocub Hîncești]]
+|name_RWI={{#invoke:flag|fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]]
+|name_BET={{#invoke:flag|fbaicon|ESP}} [[Real Betis]]
+|name_SHR={{#invoke:flag|fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]]
+|name_STG={{#invoke:flag|fbaicon|SUI}} [[FC St. Gallen|St. Gallen]]
+|name_TNS={{#invoke:flag|fbaicon|WAL}} [[The New Saints F.C.|The New Saints]]
+|name_TSC={{#invoke:flag|fbaicon|SRB}} [[FK TSC|TSC]]
+|name_VIK={{#invoke:flag|fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]
+|name_VIT={{#invoke:flag|fbaicon|POR}} [[Vitória S.C.|Vitória de Guimarães]]
+
+<!--Qualification column definitions-->
+|res_col_header=Q
+|result1=R16 |result2=R16 |result3=R16 |result4=R16 |result5=R16 |result6=R16 |result7=R16 |result8=R16
+|result9=POS |result10=POS |result11=POS |result12=POS |result13=POS |result14=POS |result15=POS |result16=POS
+|result17=POU |result18=POU |result19=POU |result20=POU |result21=POU |result22=POU |result23=POU |result24=POU
+|col_R16=green1 |text_R16=Advance to [[2024–25 UEFA Conference League knockout phase#Round of 16|round of 16]] (seeded)
+|col_POS=blue1 |text_POS=Advance to [[2024–25 UEFA Conference League knockout phase#Knockout phase play-offs|knockout phase play-offs]] (seeded)
+|col_POU=blue2 |text_POU={{nowrap|Advance to [[2024–25 UEFA Conference League knockout phase#Knockout phase play-offs|knockout phase play-offs]] (unseeded)}}
+}}</onlyinclude>
+
+==Results summary==
+===By matchday===
+<onlyinclude>{{#invoke:transcludable section|main|section=Results summary|text={{columns-start|num=2}}
+{{#invoke:Sports series|main|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 1|Matchday 1]]
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]|TUR|1–2|[[SK Rapid Wien|Rapid Wien]]|AUT
+|[[Vitória S.C.|Vitória de Guimarães]]|POR|3–1|[[NK Celje|Celje]]|SVN
+|[[1. FC Heidenheim]]|GER|2–1|[[NK Olimpija Ljubljana|Olimpija Ljubljana]]|SVN
+|[[Cercle Brugge K.S.V.|Cercle Brugge]]|BEL|6–2|[[FC St. Gallen|St. Gallen]]|SUI
+|[[FC Astana|Astana]]|KAZ|1–0|[[FK TSC|TSC]]|SRB
+|[[FC Dinamo Minsk|Dinamo Minsk]]|BLR|1–2|[[Heart of Midlothian F.C.|Heart of Midlothian]]|SCO
+|[[FC Noah|Noah]]|ARM|2–0|[[FK Mladá Boleslav|Mladá Boleslav]]|CZE
+|[[Legia Warsaw]]|POL|1–0|[[Real Betis]]|ESP
+|[[Molde FK|Molde]]|NOR|3–0|[[Larne F.C.|Larne]]|NIR
+|[[AC Omonia|Omonia]]|CYP|4–0|[[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]|ISL
+|[[ACF Fiorentina|Fiorentina]]|ITA|2–0|[[The New Saints F.C.|The New Saints]]|WAL
+|[[Chelsea F.C.|Chelsea]]|ENG|4–2|[[KAA Gent|Gent]]|BEL
+|[[F.C. Copenhagen|Copenhagen]]|DEN|1–2|[[Jagiellonia Białystok]]|POL
+|[[FC Lugano|Lugano]]|SUI|3–0|[[Helsingin Jalkapalloklubi|HJK]]|FIN
+|[[FC Petrocub Hîncești|Petrocub Hîncești]]|MDA|1–4|[[Pafos FC|Pafos]]|CYP
+|[[FK Borac Banja Luka|Borac Banja Luka]]|BIH|1–1|[[Panathinaikos F.C.|Panathinaikos]]|GRE
+|[[LASK]]|AUT|2–2|[[Djurgårdens IF Fotboll|Djurgårdens IF]]|SWE
+|[[Shamrock Rovers F.C.|Shamrock Rovers]]|IRL|1–1|[[APOEL FC|APOEL]]|CYP
+}}
+{{column}}
+{{#invoke:Sports series|main|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 2|Matchday 2]]
+|[[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]|ISL|3–1|[[Cercle Brugge K.S.V.|Cercle Brugge]]|BEL
+|[[APOEL FC|APOEL]]|CYP|0–1|[[FK Borac Banja Luka|Borac Banja Luka]]|BIH
+|[[Djurgårdens IF Fotboll|Djurgårdens IF]]|SWE|1–2|[[Vitória S.C.|Vitória de Guimarães]]|POR
+|[[FC St. Gallen|St. Gallen]]|SUI|2–4|[[ACF Fiorentina|Fiorentina]]|ITA
+|[[Heart of Midlothian F.C.|Heart of Midlothian]]|SCO|2–0|[[AC Omonia|Omonia]]|CYP
+|[[Jagiellonia Białystok]]|POL|2–0|[[FC Petrocub Hîncești|Petrocub Hîncești]]|MDA
+|[[KAA Gent|Gent]]|BEL|2–1|[[Molde FK|Molde]]|NOR
+|[[Larne F.C.|Larne]]|NIR|1–4|[[Shamrock Rovers F.C.|Shamrock Rovers]]|IRL
+|[[NK Celje|Celje]]|SVN|5–1|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]|TUR
+|[[Panathinaikos F.C.|Panathinaikos]]|GRE|1–4|[[Chelsea F.C.|Chelsea]]|ENG
+|[[SK Rapid Wien|Rapid Wien]]|AUT|1–0|[[FC Noah|Noah]]|ARM
+|[[FK Mladá Boleslav|Mladá Boleslav]]|CZE|0–1|[[FC Lugano|Lugano]]|SUI
+|[[FK TSC|TSC]]|SRB|0–3|[[Legia Warsaw]]|POL
+|[[Helsingin Jalkapalloklubi|HJK]]|FIN|1–0|[[FC Dinamo Minsk|Dinamo Minsk]]|BLR
+|[[NK Olimpija Ljubljana|Olimpija Ljubljana]]|SVN|2–0|[[LASK]]|AUT
+|[[Pafos FC|Pafos]]|CYP|0–1|[[1. FC Heidenheim]]|GER
+|[[Real Betis]]|ESP|1–1|[[F.C. Copenhagen|Copenhagen]]|DEN
+|[[The New Saints F.C.|The New Saints]]|WAL|2–0|[[FC Astana|Astana]]|KAZ
+}}
+{{columns-end}}
+{{columns-start|num=2}}
+{{#invoke:Sports series|main|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 3|Matchday 3]]
+|[[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]|ISL|2–0|[[FK Borac Banja Luka|Borac Banja Luka]]|BIH
+|[[FC Petrocub Hîncești|Petrocub Hîncești]]|MDA|0–3|[[SK Rapid Wien|Rapid Wien]]|AUT
+|[[FK TSC|TSC]]|SRB|4–1|[[FC Lugano|Lugano]]|SUI
+|[[Helsingin Jalkapalloklubi|HJK]]|FIN|0–2|[[NK Olimpija Ljubljana|Olimpija Ljubljana]]|SVN
+|[[KAA Gent|Gent]]|BEL|1–0|[[AC Omonia|Omonia]]|CYP
+|[[Legia Warsaw]]|POL|4–0|[[FC Dinamo Minsk|Dinamo Minsk]]|BLR
+|[[Pafos FC|Pafos]]|CYP|1–0|[[FC Astana|Astana]]|KAZ
+|[[Shamrock Rovers F.C.|Shamrock Rovers]]|IRL|2–1|[[The New Saints F.C.|The New Saints]]|WAL
+|[[APOEL FC|APOEL]]|CYP|2–1|[[ACF Fiorentina|Fiorentina]]|ITA
+|[[Chelsea F.C.|Chelsea]]|ENG|8–0|[[FC Noah|Noah]]|ARM
+|[[Djurgårdens IF Fotboll|Djurgårdens IF]]|SWE|2–1|[[Panathinaikos F.C.|Panathinaikos]]|GRE
+|[[F.C. Copenhagen|Copenhagen]]|DEN|2–2|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]|TUR
+|[[Heart of Midlothian F.C.|Heart of Midlothian]]|SCO|0–2|[[1. FC Heidenheim]]|GER
+|[[Jagiellonia Białystok]]|POL|3–0|[[Molde FK|Molde]]|NOR
+|[[Larne F.C.|Larne]]|NIR|1–2|[[FC St. Gallen|St. Gallen]]|SUI
+|[[LASK]]|AUT|0–0|[[Cercle Brugge K.S.V.|Cercle Brugge]]|BEL
+|[[Real Betis]]|ESP|2–1|[[NK Celje|Celje]]|SVN
+|[[Vitória S.C.|Vitória de Guimarães]]|POR|2–1|[[FK Mladá Boleslav|Mladá Boleslav]]|CZE
+}}
+{{column}}
+{{#invoke:Sports series|main|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 4|Matchday 4]]
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]|TUR|1–1|[[FC Petrocub Hîncești|Petrocub Hîncești]]|MDA
+|[[FC Astana|Astana]]|KAZ|1–1|[[Vitória S.C.|Vitória de Guimarães]]|POR
+|[[1. FC Heidenheim]]|GER|0–2|[[Chelsea F.C.|Chelsea]]|ENG
+|[[Cercle Brugge K.S.V.|Cercle Brugge]]|BEL|2–0|[[Heart of Midlothian F.C.|Heart of Midlothian]]|SCO
+|[[FC Dinamo Minsk|Dinamo Minsk]]|BLR|1–2|[[F.C. Copenhagen|Copenhagen]]|DEN
+|[[FC Noah|Noah]]|ARM|0–0|[[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]|ISL
+|[[FC St. Gallen|St. Gallen]]|SUI|2–2|[[FK TSC|TSC]]|SRB
+|[[FK Borac Banja Luka|Borac Banja Luka]]|BIH|2–1|[[LASK]]|AUT
+|[[Molde FK|Molde]]|NOR|0–1|[[APOEL FC|APOEL]]|CYP
+|[[NK Celje|Celje]]|SVN|3–3|[[Jagiellonia Białystok]]|POL
+|[[Panathinaikos F.C.|Panathinaikos]]|GRE|1–0|[[Helsingin Jalkapalloklubi|HJK]]|FIN
+|[[The New Saints F.C.|The New Saints]]|WAL|0–1|[[Djurgårdens IF Fotboll|Djurgårdens IF]]|SWE
+|[[ACF Fiorentina|Fiorentina]]|ITA|3–2|[[Pafos FC|Pafos]]|CYP
+|[[FC Lugano|Lugano]]|SUI|2–0|[[KAA Gent|Gent]]|BEL
+|[[FK Mladá Boleslav|Mladá Boleslav]]|CZE|2–1|[[Real Betis]]|ESP
+|[[NK Olimpija Ljubljana|Olimpija Ljubljana]]|SVN|1–0|[[Larne F.C.|Larne]]|NIR
+|[[AC Omonia|Omonia]]|CYP|0–3|[[Legia Warsaw]]|POL
+|[[SK Rapid Wien|Rapid Wien]]|AUT|1–1|[[Shamrock Rovers F.C.|Shamrock Rovers]]|IRL
+}}
+{{columns-end}}
+{{columns-start|num=2}}
+{{#invoke:Sports series|main|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 5|Matchday 5]]
+|[[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]|ISL|1–2|[[Djurgårdens IF Fotboll|Djurgårdens IF]]|SWE
+|[[FC Astana|Astana]]|KAZ|1–3|[[Chelsea F.C.|Chelsea]]|ENG
+|[[ACF Fiorentina|Fiorentina]]|ITA|7–0|[[LASK]]|AUT
+|[[F.C. Copenhagen|Copenhagen]]|DEN|2–0|[[Heart of Midlothian F.C.|Heart of Midlothian]]|SCO
+|[[FC Dinamo Minsk|Dinamo Minsk]]|BLR|2–0|[[Larne F.C.|Larne]]|NIR
+|[[FC Noah|Noah]]|ARM|1–3|[[APOEL FC|APOEL]]|CYP
+|[[FC Petrocub Hîncești|Petrocub Hîncești]]|MDA|0–1|[[Real Betis]]|ESP
+|[[Helsingin Jalkapalloklubi|HJK]]|FIN|2–2|[[Molde FK|Molde]]|NOR
+|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]|TUR|3–1|[[1. FC Heidenheim]]|GER
+|[[Legia Warsaw]]|POL|1–2|[[FC Lugano|Lugano]]|SUI
+|[[NK Olimpija Ljubljana|Olimpija Ljubljana]]|SVN|1–4|[[Cercle Brugge K.S.V.|Cercle Brugge]]|BEL
+|[[FC St. Gallen|St. Gallen]]|SUI|1–4|[[Vitória S.C.|Vitória de Guimarães]]|POR
+|[[FK Mladá Boleslav|Mladá Boleslav]]|CZE|1–0|[[Jagiellonia Białystok]]|POL
+|[[KAA Gent|Gent]]|BEL|3–0|[[FK TSC|TSC]]|SRB
+|[[AC Omonia|Omonia]]|CYP|3–1|[[SK Rapid Wien|Rapid Wien]]|AUT
+|[[Pafos FC|Pafos]]|CYP|2–0|[[NK Celje|Celje]]|SVN
+|[[Shamrock Rovers F.C.|Shamrock Rovers]]|IRL|3–0|[[FK Borac Banja Luka|Borac Banja Luka]]|BIH
+|[[The New Saints F.C.|The New Saints]]|WAL|0–2|[[Panathinaikos F.C.|Panathinaikos]]|GRE
+}}
+{{column}}
+{{#invoke:Sports series|main|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 6|Matchday 6]]
+|[[1. FC Heidenheim]]|GER|1–1|[[FC St. Gallen|St. Gallen]]|SUI
+|[[APOEL FC|APOEL]]|CYP|1–1|[[FC Astana|Astana]]|KAZ
+|[[Cercle Brugge K.S.V.|Cercle Brugge]]|BEL|1–1|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]|TUR
+|[[Chelsea F.C.|Chelsea]]|ENG|5–1|[[Shamrock Rovers F.C.|Shamrock Rovers]]|IRL
+|[[Djurgårdens IF Fotboll|Djurgårdens IF]]|SWE|3–1|[[Legia Warsaw]]|POL
+|[[FC Lugano|Lugano]]|SUI|2–2|[[Pafos FC|Pafos]]|CYP
+|[[FK Borac Banja Luka|Borac Banja Luka]]|BIH|0–0|[[AC Omonia|Omonia]]|CYP
+|[[FK TSC|TSC]]|SRB|4–3|[[FC Noah|Noah]]|ARM
+|[[Heart of Midlothian F.C.|Heart of Midlothian]]|SCO|2–2|[[FC Petrocub Hîncești|Petrocub Hîncești]]|MDA
+|[[Jagiellonia Białystok]]|POL|0–0|[[NK Olimpija Ljubljana|Olimpija Ljubljana]]|SVN
+|[[Larne F.C.|Larne]]|NIR|1–0|[[KAA Gent|Gent]]|BEL
+|[[LASK]]|AUT|1–1|[[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]|ISL
+|[[Molde FK|Molde]]|NOR|4–3|[[FK Mladá Boleslav|Mladá Boleslav]]|CZE
+|[[NK Celje|Celje]]|SVN|3–2|[[The New Saints F.C.|The New Saints]]|WAL
+|[[Panathinaikos F.C.|Panathinaikos]]|GRE|4–0|[[FC Dinamo Minsk|Dinamo Minsk]]|BLR
+|[[Real Betis]]|ESP|1–0|[[Helsingin Jalkapalloklubi|HJK]]|FIN
+|[[SK Rapid Wien|Rapid Wien]]|AUT|3–0|[[F.C. Copenhagen|Copenhagen]]|DEN
+|[[Vitória S.C.|Vitória de Guimarães]]|POR|1–1|[[ACF Fiorentina|Fiorentina]]|ITA
+}}
+{{columns-end}}
+}}</onlyinclude>
+
+===By team===
+{{2024–25 UEFA Conference League league phase table|show_matches=only|matches_format=schedule}}
+
+==Matches==
+The fixture list was announced on 31 August 2024, the day after the draw.<ref name="fixtures by matchday">{{cite web |url=https://editorial.uefa.com/resources/0290-1bbe9f809578-8373ac74ccda-1000/draw_results_-_uefa_-_uecl_-_league_phase_draw_fixtures_by_matchday.pdf |title=2024/25 UEFA Conference League: League phase match calendar (by matchday) |website=[[UEFA]] |publisher=Union of European Football Associations |date=31 August 2024 |access-date=31 August 2024}}</ref><ref>{{cite web |url=https://editorial.uefa.com/resources/0290-1bbe9f292e55-be7b71410ef1-1000/draw_results_-_uefa_-_uecl_-_league_phase_draw_fixtures_by_pot.pdf |title=2024/25 UEFA Conference League: League phase match calendar (by pot) |website=[[UEFA]] |publisher=Union of European Football Associations |date=31 August 2024 |access-date=31 August 2024}}</ref><ref>{{cite news |url=https://www.uefa.com/uefaconferenceleague/news/0290-1bbee2bdd4c2-dac8802cf83b-1000/ |title=Conference League: All the fixtures and results |website=[[UEFA]] |publisher=Union of European Football Associations |date=31 August 2024 |access-date=31 August 2024}}</ref> This was to ensure no calendar clashes with teams in [[2024–25 UEFA Champions League league phase|Champions League]] and [[2024–25 UEFA Europa League league phase|Europa League]] playing in the same cities.<ref name="draw procedures explained"/>
+
+In principle, each team did not play more than two home matches or two away matches in a row, and played one home match and one away match across both the first and last two matchdays. The matches were played on 3 October, 24 October, 7 November, 28 November, 12 December and 19 December 2024 (exclusive week).{{refn|group=note|As part of the scheduling for the 2024–25 UEFA men's club season, each competition had an "exclusive week" in the calendar, with no other competitions scheduled during this week. For the Conference League, this took place on matchday 6 (19 December 2024).<ref>{{cite news |url=https://www.bundesliga.com/en/bundesliga/news/how-does-the-new-format-champions-league-work-2024-25-27693 |title=How does the new-format UEFA Champions League work? |website=[[Bundesliga]] |publisher=[[Deutsche Fußball Liga]] |date=3 June 2024 |access-date=27 August 2024}}</ref>}} Matches were generally played on Thursdays. In principle, the scheduled kick-off times were 16:30, 18:45 and 21:00 CET/CEST. All fixtures on the final matchday were played simultaneously at 21:00.<ref>{{cite news |url=https://www.uefa.com/uefachampionsleague/news/0268-12157d69ce2d-9f011c70f6fa-1000/ |title=New format for Champions League post-2024: Everything you need to know |website=[[UEFA]] |publisher=Union of European Football Associations |date=12 June 2024 |access-date=27 August 2024}}</ref><ref>{{cite web |url=https://documents.uefa.com/r/Regulations-of-the-UEFA-Conference-League-2024/25/Article-25-Stadium-announcements-and-kick-off-times-Online |title=Article 25 Stadium announcements and kick-off times |website=[[UEFA]] |publisher=Union of European Football Associations |date=1 May 2024 |access-date=29 August 2024}}</ref>
+
+Times are [[Central European Time|CET]] or [[Central European Summer Time|CEST]],{{refn|group=note|[[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]]) for dates up to 26 October 2024 (matchdays 1–2), and [[Central European Time|CET]] ([[UTC+01:00|UTC+1]]) for dates thereafter (matchdays 3–6).}} as listed by UEFA (local times, if different, are in parentheses).
+
+===Matchday 1===
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|2|df=y}}
+|time       = 16:30 {{small|(17:30 [[UTC+03:00|UTC+3]])}}
+|team1      = [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]] {{#invoke:flag|fbaicon|TUR}}
+|score      = 1–2
+|team2      = {{#invoke:flag|fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]]
+|goals1     =
+*[[Krzysztof Piątek|Piątek]] {{goal|45+2}}
+|goals2     =
+*[[Louis Schaub|Schaub]] {{goal|43||46}}
+|stadium    = [[Başakşehir Fatih Terim Stadium]], [[Istanbul]]
+|attendance = 7,622<ref>{{UEFA match attendance|2042223|İstanbul Başakşehir vs. Rapid Wien|date=2 October 2024|access-date=2 October 2024}}</ref>
+|referee    = [[Adam Ladebäck]] ([[Swedish Football Association|Sweden]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042223/ |title=İstanbul Başakşehir vs. Rapid Wien |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|2|df=y}}
+|time       = 16:30 {{small|(15:30 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Vitória S.C.|Vitória de Guimarães]] {{#invoke:flag|fbaicon|POR}}
+|score      = 3–1
+|team2      = {{#invoke:flag|fbaicon|SVN}} [[NK Celje|Celje]]
+|goals1     =
+*[[Samu (footballer, born 1996)|Samu]] {{goal|7}}
+*[[Gustavo Silva (footballer, born 1999)|G. Silva]] {{goal|36}}
+*[[Tiago Silva (footballer, born 1993)|T. Silva]] {{goal|62}}
+|goals2     =
+*[[Aljoša Matko|Matko]] {{goal|90+1}}
+|stadium    = [[Estádio D. Afonso Henriques]], [[Guimarães]]
+|attendance = 10,263<ref>{{UEFA match attendance|2042224|Vitória de Guimarães vs. Celje|date=2 October 2024|access-date=2 October 2024}}</ref>
+|referee    = [[Lothar D'hondt]] ([[Royal Belgian Football Association|Belgium]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042224/ |title=Vitória de Guimarães vs. Celje |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|3|df=y}}
+|time       = 18:45
+|team1      = [[1. FC Heidenheim]] {{#invoke:flag|fbaicon|GER}}
+|score      = 2–1
+|team2      = {{#invoke:flag|fbaicon|SVN}} [[NK Olimpija Ljubljana|Olimpija Ljubljana]]
+|goals1     =
+*[[Adrian Beck|Beck]] {{goal|6}}
+*[[Paul Wanner|Wanner]] {{goal|83}}
+|goals2     =
+*[[Álex Blanco (footballer, born 1998)|Blanco]] {{goal|77}}
+|stadium    = [[Voith-Arena]], [[Heidenheim an der Brenz]]
+|attendance = 12,887<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042231_FR.pdf |title=Full Time Summary Matchday 1 – 1. FC Heidenheim v Olimpija Ljubljana |work=[[UEFA]] |publisher=Union of European Football Associations |date=3 October 2024 |access-date=3 October 2024}}</ref>
+|referee    = [[Enea Jorgji]] ([[Albanian Football Association|Albania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042231/ |title=1. FC Heidenheim vs. Olimpija Ljubljana |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|3|df=y}}
+|time       = 18:45
+|team1      = [[Cercle Brugge K.S.V.|Cercle Brugge]] {{#invoke:flag|fbaicon|BEL}}
+|score      = 6–2
+|team2      = {{#invoke:flag|fbaicon|SUI}} [[FC St. Gallen|St. Gallen]]
+|goals1     =
+*[[Alan Minda|Minda]] {{goal|3}}
+*[[Kévin Denkey|Denkey]] {{goal|25||43||54|pen.}}
+*[[Gary Magnée|Magnée]] {{goal|63||68}}
+|goals2     =
+*[[Kevin Csoboth|Csoboth]] {{goal|58}}
+*[[Felix Mambimbi|Mambimbi]] {{goal|81}}
+|stadium    = [[Jan Breydel Stadium]], [[Bruges]]
+|attendance = 5,195<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042234_FR.pdf |title=Full Time Summary Matchday 1 – Cercle Brugge v St. Gallen |work=[[UEFA]] |publisher=Union of European Football Associations |date=3 October 2024 |access-date=3 October 2024}}</ref>
+|referee    = [[Arda Kardeşler]] ([[Turkish Football Federation|Turkey]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042234/ |title=Cercle Brugge vs. St. Gallen |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|3|df=y}}
+|time       = 18:45 {{small|(21:45 [[UTC+05:00|UTC+5]])}}
+|team1      = [[FC Astana|Astana]] {{#invoke:flag|fbaicon|KAZ}}
+|score      = 1–0
+|team2      = {{#invoke:flag|fbaicon|SRB}} [[FK TSC|TSC]]
+|goals1     =
+*[[Kipras Kažukolovas|Kažukolovas]] {{goal|15}}
+|goals2     =
+|stadium    = [[Almaty Central Stadium]], [[Almaty]]{{refn|group=note|name=Astana|Astana played their home matches at Almaty Central Stadium, Almaty, instead of their regular stadium, [[Astana Arena]], [[Astana]], due to renovation works.<ref>{{cite web |title=Ресми: "Астана" биылғы маусымды Алматыда өткізеді |url=https://www.facebook.com/photo/?fbid=989735835822727&set=a.576094680520180 |website=facebook.com/FCAstanaOfficial |publisher=FC Astana Facebook |access-date=24 February 2024 |language=Kazakh |date=24 February 2024}}</ref>}}
+|attendance = 6,576<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042233_FR.pdf |title=Full Time Summary Matchday 1 – Astana v TSC |work=[[UEFA]] |publisher=Union of European Football Associations |date=3 October 2024 |access-date=3 October 2024}}</ref>
+|referee    = [[Oliver Reitala]] ([[Football Association of Finland|Finland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042233/ |title=Astana vs. TSC |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|3|df=y}}
+|time       = 18:45 {{small|(20:45 [[UTC+04:00|UTC+4]])}}
+|team1      = [[FC Dinamo Minsk|Dinamo Minsk]] {{#invoke:flag|fbaicon|BLR}}
+|score      = 1–2
+|team2      = {{#invoke:flag|fbaicon|SCO}} [[Heart of Midlothian F.C.|Heart of Midlothian]]
+|goals1     =
+*[[Steven Alfred|Alfred]] {{goal|21}}
+|goals2     =
+*[[Sergey Politevich|Politevich]] {{goal|37|o.g.}}
+*[[Yan Dhanda|Dhanda]] {{goal|90+4}}
+|stadium    = [[Sumgayit City Stadium]], [[Sumgait]], Azerbaijan{{refn|group=note|name=Belarus|Due to [[Belarusian involvement in the Russian invasion of Ukraine|the country's involvement in the Russian invasion of Ukraine]], Belarusian teams were required to play their home matches at neutral venues and [[Behind closed doors (sport)|behind closed doors]].<ref>{{cite news |url=https://www.uefa.com/news-media/news/0273-1493944bb9c8-f5773a44dabd-1000/ |title=Belarus teams to play on neutral ground in UEFA competitions |work=[[UEFA]] |publisher=Union of European Football Associations |date=3 March 2022 |access-date=3 March 2022}}</ref> Therefore, Dinamo Minsk played their home matches at Sumgayit City Stadium, Sumgait, Azerbaijan, instead of their regular stadium, [[Dinamo Stadium (Minsk)|Dinamo Stadium]], [[Minsk]].}}
+|attendance = 0<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042239_FR.pdf |title=Full Time Summary Matchday 1 – Dinamo Minsk v Heart of Midlothian |work=[[UEFA]] |publisher=Union of European Football Associations |date=3 October 2024 |access-date=3 October 2024}}</ref>{{refn|group=note|name=Belarus}}
+|referee    = [[Mohammed Al-Hakim]] ([[Swedish Football Association|Sweden]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042239/ |title=Dinamo Minsk vs. Heart of Midlothian |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|3|df=y}}
+|time       = 18:45 {{small|(20:45 [[UTC+04:00|UTC+4]])}}
+|team1      = [[FC Noah|Noah]] {{#invoke:flag|fbaicon|ARM}}
+|score      = 2–0
+|team2      = {{#invoke:flag|fbaicon|CZE}} [[FK Mladá Boleslav|Mladá Boleslav]]
+|goals1     =
+*[[Matheus Aiás|Aiás]] {{goal|58}}
+*[[Virgile Pinson|Pinson]] {{goal|76}}
+|goals2     =
+|stadium    = [[Vazgen Sargsyan Republican Stadium]], [[Yerevan]]{{refn|group=note|name=Noah|Noah played their home matches at Vazgen Sargsyan Republican Stadium, Yerevan, instead of their regular stadium, [[Armavir City Stadium]], [[Armavir, Armenia|Armavir]], which did not meet UEFA requirements.}}
+|attendance = 8,000<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042240_FR.pdf |title=Full Time Summary Matchday 1 – Noah v Mladá Boleslav |work=[[UEFA]] |publisher=Union of European Football Associations |date=3 October 2024 |access-date=3 October 2024}}</ref>
+|referee    = [[Radoslav Gidzhenov]] ([[Bulgarian Football Union|Bulgaria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042240/ |title=Noah vs. Mladá Boleslav |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|3|df=y}}
+|time       = 18:45
+|team1      = [[Legia Warsaw]] {{#invoke:flag|fbaicon|POL}}
+|score      = 1–0
+|team2      = {{#invoke:flag|fbaicon|ESP}} [[Real Betis]]
+|goals1     =
+*[[Steve Kapuadi|Kapuadi]] {{goal|23}}
+|goals2     =
+|stadium    = [[Polish Army Stadium]], [[Warsaw]]
+|attendance = 25,385<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042230_FR.pdf |title=Full Time Summary Matchday 1 – Legia Warsaw v Real Betis |work=[[UEFA]] |publisher=Union of European Football Associations |date=3 October 2024 |access-date=3 October 2024}}</ref>
+|referee    = [[Luca Pairetto]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042230/ |title=Legia Warsaw vs. Real Betis |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|3|df=y}}
+|time       = 18:45
+|team1      = [[Molde FK|Molde]] {{#invoke:flag|fbaicon|NOR}}
+|score      = 3–0
+|team2      = {{#invoke:flag|fbaicon|NIR}} [[Larne F.C.|Larne]]
+|goals1     =
+*[[Magnus Wolff Eikrem|Eikrem]] {{goal|51}}
+*[[Ola Brynhildsen|Brynhildsen]] {{goal|78}}
+*[[Frederik Ihler|Ihler]] {{goal|90+5}}
+|goals2     =
+|stadium    = [[Aker Stadion]], [[Molde]]
+|attendance = 3,400<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042229_FR.pdf |title=Full Time Summary Matchday 1 – Molde v Larne |work=[[UEFA]] |publisher=Union of European Football Associations |date=3 October 2024 |access-date=3 October 2024}}</ref>
+|referee    = [[Dario Bel]] ([[Croatian Football Federation|Croatia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042229/ |title=Molde vs. Larne |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|3|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+03:00|UTC+3]])}}
+|team1      = [[AC Omonia|Omonia]] {{#invoke:flag|fbaicon|CYP}}
+|score      = 4–0
+|team2      = {{#invoke:flag|fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]
+|goals1     =
+*[[Senou Coulibaly|Coulibaly]] {{goal|51}}
+*[[Andronikos Kakoullis|Kakoullis]] {{goal|81||90}}
+*[[Saidou Alioum|Alioum]] {{goal|86}}
+|goals2     =
+|stadium    = [[GSP Stadium]], [[Nicosia]]
+|attendance = 11,153<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042232_FR.pdf |title=Full Time Summary Matchday 1 – Omonia v Víkingur Reykjavík |work=[[UEFA]] |publisher=Union of European Football Associations |date=3 October 2024 |access-date=3 October 2024}}</ref>
+|referee    = [[Sander van der Eijk]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042232/ |title=Omonia vs. Víkingur Reykjavík |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|3|df=y}}
+|time       = 21:00
+|team1      = [[ACF Fiorentina|Fiorentina]] {{#invoke:flag|fbaicon|ITA}}
+|score      = 2–0
+|team2      = {{#invoke:flag|fbaicon|WAL}} [[The New Saints F.C.|The New Saints]]
+|goals1     =
+*[[Yacine Adli|Adli]] {{goal|65}}
+*[[Moise Kean|Kean]] {{goal|68}}
+|goals2     =
+|stadium    = [[Stadio Artemio Franchi]], [[Florence]]
+|attendance = 10,751<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042227_FR.pdf |title=Full Time Summary Matchday 1 – Fiorentina v The New Saints |work=[[UEFA]] |publisher=Union of European Football Associations |date=3 October 2024 |access-date=3 October 2024}}</ref>
+|referee    = [[Sebastian Gishamer]] ([[Austrian Football Association|Austria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042227/ |title=Fiorentina vs. The New Saints |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|3|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Chelsea F.C.|Chelsea]] {{#invoke:flag|fbaicon|ENG}}
+|score      = 4–2
+|team2      = {{#invoke:flag|fbaicon|BEL}} [[KAA Gent|Gent]]
+|goals1     =
+*[[Renato Veiga|Veiga]] {{goal|12}}
+*[[Pedro Neto|Neto]] {{goal|46}}
+*[[Christopher Nkunku|Nkunku]] {{goal|63}}
+*[[Kiernan Dewsbury-Hall|Dewsbury-Hall]] {{goal|70}}
+|goals2     =
+*[[Tsuyoshi Watanabe|Watanabe]] {{goal|50}}
+*[[Omri Gandelman|Gandelman]] {{goal|90}}
+|stadium    = [[Stamford Bridge (stadium)|Stamford Bridge]], [[London]]
+|attendance = 38,546<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042225_FR.pdf |title=Full Time Summary Matchday 1 – Chelsea v Gent |work=[[UEFA]] |publisher=Union of European Football Associations |date=3 October 2024 |access-date=3 October 2024}}</ref>
+|referee    = [[Daniel Schlager]] ([[German Football Association|Germany]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042225/ |title=Chelsea vs. Gent |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|3|df=y}}
+|time       = 21:00
+|team1      = [[F.C. Copenhagen|Copenhagen]] {{#invoke:flag|fbaicon|DEN}}
+|score      = 1–2
+|team2      = {{#invoke:flag|fbaicon|POL}} [[Jagiellonia Białystok]]
+|goals1     =
+*[[Pantelis Hatzidiakos|Hatzidiakos]] {{goal|12}}
+|goals2     =
+*[[Afimico Pululu|Pululu]] {{goal|51}}
+*[[Darko Churlinov|Churlinov]] {{goal|90+7}}
+|stadium    = [[Parken Stadium]], [[Copenhagen]]
+|attendance = 22,393<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042226_FR.pdf |title=Full Time Summary Matchday 1 – Copenhagen v Jagiellonia Białystok |work=[[UEFA]] |publisher=Union of European Football Associations |date=3 October 2024 |access-date=3 October 2024}}</ref>
+|referee    = [[Rob Harvey (referee)|Rob Harvey]] ([[Football Association of Ireland|Republic of Ireland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042226/ |title=Copenhagen vs. Jagiellonia Białystok |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|3|df=y}}
+|time       = 21:00
+|team1      = [[FC Lugano|Lugano]] {{#invoke:flag|fbaicon|SUI}}
+|score      = 3–0
+|team2      = {{#invoke:flag|fbaicon|FIN}} [[Helsingin Jalkapalloklubi|HJK]]
+|goals1     =
+*[[Antonios Papadopoulos (footballer)|Papadopoulos]] {{goal|34}}
+*[[Martim Marques|Marques]] {{goal|56}}
+*[[Daniel Dos Santos (footballer)|Dos Santos]] {{goal|90+1}}
+|goals2     =
+|stadium    = [[Stockhorn Arena]], [[Thun]]{{refn|group=note|name=Lugano|Lugano played their home matches at Stockhorn Arena, Thun, instead of their regular stadium, [[Cornaredo Stadium]], [[Lugano]], due to renovation work.<ref>{{cite web |url=https://www.fclugano.com/thun-ospitera-lfc-lugano/ |title=L'FC Lugano alla Stockhorn Arena di Thun |trans-title=FC Lugano at the Stockhorn Arena in Thun |publisher=[[FC Lugano]] |date=30 May 2024 |access-date=31 August 2024 |language=it |archive-url=https://web.archive.org/web/20240831185441/https://www.fclugano.com/thun-ospitera-lfc-lugano/ |archive-date=31 August 2024 |url-status=dead}}</ref>}}
+|attendance = 932<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042236_FR.pdf |title=Full Time Summary Matchday 1 – Lugano v HJK |work=[[UEFA]] |publisher=Union of European Football Associations |date=3 October 2024 |access-date=3 October 2024}}</ref>
+|referee    = [[David Dickinson (referee)|David Dickinson]] ([[Scottish Football Association|Scotland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042236/ |title=Lugano vs. HJK |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|3|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FC Petrocub Hîncești|Petrocub Hîncești]] {{#invoke:flag|fbaicon|MDA}}
+|score      = 1–4
+|team2      = {{#invoke:flag|fbaicon|CYP}} [[Pafos FC|Pafos]]
+|goals1     =
+*[[Teodor Lungu|Lungu]] {{goal|26|pen.}}
+|goals2     =
+*[[João Correia (footballer, born 1996)|Correia]] {{goal|33||52}}
+*[[Jajá (footballer, born 2001)|Jajá]] {{goal|37}}
+*[[Moustapha Name|Name]] {{goal|82}}
+|stadium    = [[Zimbru Stadium]], [[Chișinău]]{{refn|group=note|name=Petrocub Hîncești|Petrocub Hîncești played their home matches at Zimbru Stadium, Chișinău, instead of their regular stadium, [[Stadionul Municipal (Hîncești)|Stadionul Municipal]], [[Hîncești]], which did not meet UEFA requirements.}}
+|attendance = 3,148<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042237_FR.pdf |title=Full Time Summary Matchday 1 – Petrocub Hîncești v Pafos |work=[[UEFA]] |publisher=Union of European Football Associations |date=3 October 2024 |access-date=3 October 2024}}</ref>
+|referee    = [[Mikkel Redder]] ([[Danish Football Association|Denmark]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042237/ |title=Petrocub Hîncești vs. Pafos |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|3|df=y}}
+|time       = 21:00
+|team1      = [[FK Borac Banja Luka|Borac Banja Luka]] {{#invoke:flag|fbaicon|BIH}}
+|score      = 1–1
+|team2      = {{#invoke:flag|fbaicon|GRE}} [[Panathinaikos F.C.|Panathinaikos]]
+|goals1     =
+*[[Đorđe Despotović|Despotović]] {{goal|50}}
+|goals2     =
+*[[Anastasios Bakasetas|Bakasetas]] {{goal|11}}
+|stadium    = [[Banja Luka City Stadium]], [[Banja Luka]]
+|attendance = 4,208<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042238_FR.pdf |title=Full Time Summary Matchday 1 – Borac Banja Luka v Panathinaikos |work=[[UEFA]] |publisher=Union of European Football Associations |date=3 October 2024 |access-date=3 October 2024}}</ref>
+|referee    = [[Elchin Masiyev]] ([[Association of Football Federations of Azerbaijan|Azerbaijan]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042238/ |title=Borac Banja Luka vs. Panathinaikos |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|3|df=y}}
+|time       = 21:00
+|team1      = [[LASK]] {{#invoke:flag|fbaicon|AUT}}
+|score      = 2–2
+|team2      = {{#invoke:flag|fbaicon|SWE}} [[Djurgårdens IF Fotboll|Djurgårdens IF]]
+|goals1     =
+*[[Valon Berisha|Berisha]] {{goal|26}}
+*[[Florian Flecker|Flecker]] {{goal|49}}
+|goals2     =
+*[[August Priske|Priske]] {{goal|58}}
+*[[Tokmac Nguen|Nguen]] {{goal|65}}
+|stadium    = [[Raiffeisen Arena (Linz)|Raiffeisen Arena]], [[Linz]]
+|attendance = 8,500<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042228_FR.pdf |title=Full Time Summary Matchday 1 – LASK v Djurgårdens IF |work=[[UEFA]] |publisher=Union of European Football Associations |date=3 October 2024 |access-date=3 October 2024}}</ref>
+|referee    = [[Bulat Sariyev]] ([[Football Federation of Kazakhstan|Kazakhstan]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042228/ |title=LASK vs. Djurgårdens IF |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|3|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Shamrock Rovers F.C.|Shamrock Rovers]] {{#invoke:flag|fbaicon|IRL}}
+|score      = 1–1
+|team2      = {{#invoke:flag|fbaicon|CYP}} [[APOEL FC|APOEL]]
+|goals1     =
+*[[Dylan Watts|Watts]] {{goal|90+2}}
+|goals2     =
+*[[Konstantinos Laifis|Laifis]] {{goal|59}}
+|stadium    = [[Tallaght Stadium]], [[Tallaght]]
+|attendance = 7,111<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042235_FR.pdf |title=Full Time Summary Matchday 1 – Shamrock Rovers v APOEL |work=[[UEFA]] |publisher=Union of European Football Associations |date=3 October 2024 |access-date=3 October 2024}}</ref>
+|referee    = [[Jérémie Pignard]] ([[French Football Federation|France]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042235/ |title=Shamrock Rovers vs. APOEL |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+
+===Matchday 2===
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|24|df=y}}
+|time       = 16:30 {{small|(14:30 [[UTC+00:00|UTC+0]])}}{{refn|group=note|The Víkingur Reykjavík v Cercle Brugge match, originally scheduled for 21:00 (20:00 [[UTC+00:00|UTC+0]]),<ref name="fixtures by matchday"/> was later moved to 16:30 (15:30 [[UTC+00:00|UTC+0]]).}}
+|team1      = [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]] {{#invoke:flag|fbaicon|ISL}}
+|score      = 3–1
+|team2      = {{#invoke:flag|fbaicon|BEL}} [[Cercle Brugge K.S.V.|Cercle Brugge]]
+|goals1     =
+*[[Ari Sigurpálsson|Sigurpálsson]] {{goal|17}}
+*[[Danijel Djuric|Djuric]] {{goal|76}}
+*[[Gunnar Vatnhamar|Vatnhamar]] {{goal|83}}
+|goals2     =
+*[[Kazeem Olaigbe|Olaigbe]] {{goal|16}}
+|stadium    = [[Kópavogsvöllur]], [[Kópavogur]]{{refn|group=note|name=Víkingur Reykjavík|Víkingur Reykjavík played their home matches during the league phase at Kópavogsvöllur, Kópavogur, instead of their regular stadium, [[Víkingsvöllur]], [[Reykjavík]], which did not meet UEFA requirements. While the Kópavogsvöllur did not meet all the requirements due to inadequate floodlights, UEFA granted an exemption to allow matches to be played there, with the condition of an earlier kick-off time.<ref>{{cite web |author=Kristjana Arnarsdóttir |url=https://nyr.ruv.is/frettir/ithrottir/2024-09-20-vikingur-spilar-a-kopavogsvelli-i-sambandsdeildinni-422237 |title=Víkingur spilar á Kópavogsvelli í Sambandsdeildinni |trans-title=Víkingur plays at Kópavogur in the Conference League |work=[[RÚV]] |date=20 September 2024 |access-date=31 January 2025 |language=is}}</ref>}}
+|attendance = 1,200<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042258_FR.pdf |title=Full Time Summary Matchday 2 – Víkingur Reykjavík v Cercle Brugge |work=[[UEFA]] |publisher=Union of European Football Associations |date=24 October 2024 |access-date=24 October 2024}}</ref>
+|referee    = [[Vitālijs Spasjoņņikovs]] ([[Latvian Football Federation|Latvia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042258/ |title=Víkingur Reykjavík vs. Cercle Brugge |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|24|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+03:00|UTC+3]])}}
+|team1      = [[APOEL FC|APOEL]] {{#invoke:flag|fbaicon|CYP}}
+|score      = 0–1
+|team2      = {{#invoke:flag|fbaicon|BIH}} [[FK Borac Banja Luka|Borac Banja Luka]]
+|goals1     =
+|goals2     =
+*[[Stefan Savić (Austrian footballer)|Savić]] {{goal|63}}
+|stadium    = [[GSP Stadium]], [[Nicosia]]
+|attendance = 9,173<ref>{{cite web |url=https://www.bbc.com/sport/football/live/c3dvg35l8p7t |title=APOEL vs Borac Banja Luka: UEFA Conference League |work=[[BBC Sport]] |date=24 October 2024 |access-date=8 November 2024}}</ref>
+|referee    = [[Robert Jones (referee)|Robert Jones]] ([[The Football Association|England]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042244/ |title=APOEL vs. Borac Banja Luka |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|24|df=y}}
+|time       = 18:45
+|team1      = [[Djurgårdens IF Fotboll|Djurgårdens IF]] {{#invoke:flag|fbaicon|SWE}}
+|score      = 1–2
+|team2      = {{#invoke:flag|fbaicon|POR}} [[Vitória S.C.|Vitória de Guimarães]]
+|goals1     =
+*[[Daniel Stensson|Stensson]] {{goal|62}}
+|goals2     =
+*[[Manu Silva|M. Silva]] {{goal|58}}
+*[[Nuno Santos (footballer, born 1999)|Santos]] {{goal|79}}
+|stadium    = [[Tele2 Arena]], [[Stockholm]]
+|attendance = 12,666<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042243_FR.pdf |title=Full Time Summary Matchday 2 – Djurgårdens IF v Vitória de Guimarães |work=[[UEFA]] |publisher=Union of European Football Associations |date=24 October 2024 |access-date=24 October 2024}}</ref>
+|referee    = [[Genc Nuza]] ([[Football Federation of Kosovo|Kosovo]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042243/ |title=Djurgårdens IF vs. Vitória de Guimarães |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|24|df=y}}
+|time       = 18:45
+|team1      = [[FC St. Gallen|St. Gallen]] {{#invoke:flag|fbaicon|SUI}}
+|score      = 2–4
+|team2      = {{#invoke:flag|fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+|goals1     =
+*[[Felix Mambimbi|Mambimbi]] {{goal|23}}
+*[[Lukas Görtler|Görtler]] {{goal|62}}
+|goals2     =
+*[[Lucas Martínez Quarta|Martínez Quarta]] {{goal|50}}
+*[[Jonathan Ikoné|Ikoné]] {{goal|54||69}}
+*[[Robin Gosens|Gosens]] {{goal|90+3}}
+|stadium    = [[Kybunpark]], [[St. Gallen]]
+|attendance = 16,747<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042251_FR.pdf |title=Full Time Summary Matchday 2 – St. Gallen v Fiorentina |work=[[UEFA]] |publisher=Union of European Football Associations |date=24 October 2024 |access-date=24 October 2024}}</ref>
+|referee    = [[Yigal Frid]] ([[Israel Football Association|Israel]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042251/ |title=St. Gallen vs. Fiorentina |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|24|df=y}}
+|time       = 18:45 {{small|(17:45 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Heart of Midlothian F.C.|Heart of Midlothian]] {{#invoke:flag|fbaicon|SCO}}
+|score      = 2–0
+|team2      = {{#invoke:flag|fbaicon|CYP}} [[AC Omonia|Omonia]]
+|goals1     =
+*[[Alan Forrest|Forrest]] {{goal|17}}
+*[[Blair Spittal|Spittal]] {{goal|23}}
+|goals2     =
+|stadium    = [[Tynecastle Park]], [[Edinburgh]]
+|attendance = 17,178<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042249_FR.pdf |title=Full Time Summary Matchday 2 – Heart of Midlothian v Omonia |work=[[UEFA]] |publisher=Union of European Football Associations |date=24 October 2024 |access-date=24 October 2024}}</ref>
+|referee    = [[Michal Očenáš]] ([[Slovak Football Association|Slovakia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042249/ |title=Heart of Midlothian vs. Omonia |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|24|df=y}}
+|time       = 18:45
+|team1      = [[Jagiellonia Białystok]] {{#invoke:flag|fbaicon|POL}}
+|score      = 2–0
+|team2      = {{#invoke:flag|fbaicon|MDA}} [[FC Petrocub Hîncești|Petrocub Hîncești]]
+|goals1     =
+*[[Afimico Pululu|Pululu]] {{goal|69||72}}
+|goals2     =
+|stadium    = [[Białystok Municipal Stadium]], [[Białystok]]
+|attendance = 14,021<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042254_FR.pdf |title=Full Time Summary Matchday 2 – Jagiellonia Białystok v Petrocub Hîncești |work=[[UEFA]] |publisher=Union of European Football Associations |date=24 October 2024 |access-date=24 October 2024}}</ref>
+|referee    = [[Daniyar Sakhi]] ([[Football Federation of Kazakhstan|Kazakhstan]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042254/ |title=Jagiellonia Białystok vs. Petrocub Hîncești |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|24|df=y}}
+|time       = 18:45
+|team1      = [[KAA Gent|Gent]] {{#invoke:flag|fbaicon|BEL}}
+|score      = 2–1
+|team2      = {{#invoke:flag|fbaicon|NOR}} [[Molde FK|Molde]]
+|goals1     =
+*[[Noah Fadiga|Fadiga]] {{goal|24}}
+*[[Archie Brown (footballer)|Brown]] {{goal|90+5}}
+|goals2     =
+*[[Mats Møller Dæhli|Dæhli]] {{goal|78}}
+|stadium    = [[Planet Group Arena]], [[Ghent]]
+|attendance = 8,027<ref>{{UEFA match attendance|2042241|Gent vs. Molde|date=24 October 2024|access-date=24 October 2024}}</ref>
+|referee    = [[Goga Kikacheishvili]] ([[Georgian Football Federation|Georgia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042241/ |title=Gent vs. Molde |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|24|df=y}}
+|time       = 18:45 {{small|(17:45 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Larne F.C.|Larne]] {{#invoke:flag|fbaicon|NIR}}
+|score      = 1–4
+|team2      = {{#invoke:flag|fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]]
+|goals1     =
+*[[Christopher Gallagher|Gallagher]] {{goal|48}}
+|goals2     =
+*[[Josh Honohan|Honohan]] {{goal|3}}
+*[[Johnny Kenny|Kenny]] {{goal|24}}
+*[[Tomas Cosgrove|Cosgrove]] {{goal|30|o.g.}}
+*[[Graham Burke|Burke]] {{goal|54}}
+|stadium    = [[Windsor Park]], [[Belfast]]{{refn|group=note|name=Larne|Larne played their home matches at Windsor Park, Belfast, instead of their regular stadium, [[Inver Park]], [[Larne]], which did not meet UEFA requirements.}}
+|attendance = 5,439<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042256_FR.pdf |title=Full Time Summary Matchday 2 – Larne v Shamrock Rovers |work=[[UEFA]] |publisher=Union of European Football Associations |date=24 October 2024 |access-date=24 October 2024}}</ref>
+|referee    = [[Vassilios Fotias]] ([[Hellenic Football Federation|Greece]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042256/ |title=Larne vs. Shamrock Rovers |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|24|df=y}}
+|time       = 18:45
+|team1      = [[NK Celje|Celje]] {{#invoke:flag|fbaicon|SVN}}
+|score      = 5–1
+|team2      = {{#invoke:flag|fbaicon|TUR}} [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|goals1     =
+*[[Tamar Svetlin|Svetlin]] {{goal|5}}
+*[[Ivan Brnić|Brnić]] {{goal|30}}
+*[[Svit Sešlar|Sešlar]] {{goal|34}}
+*[[Armandas Kučys|Kučys]] {{goal|51||77}}
+|goals2     =
+*[[Dimitrios Pelkas|Pelkas]] {{goal|75}}
+|stadium    = [[Stadion Z'dežele]], [[Celje]]
+|attendance = 2,175<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042255_FR.pdf |title=Full Time Summary Matchday 2 – Celje v İstanbul Başakşehir |work=[[UEFA]] |publisher=Union of European Football Associations |date=24 October 2024 |access-date=24 October 2024}}</ref>
+|referee    = [[Oleksiy Derevinskyi]] ([[Football Federation of Ukraine|Ukraine]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042255/ |title=Celje vs. İstanbul Başakşehir |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|24|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Panathinaikos F.C.|Panathinaikos]] {{#invoke:flag|fbaicon|GRE}}
+|score      = 1–4
+|team2      = {{#invoke:flag|fbaicon|ENG}} [[Chelsea F.C.|Chelsea]]
+|goals1     =
+*[[Facundo Pellistri|Pellistri]] {{goal|69}}
+|goals2     =
+*[[João Félix|Félix]] {{goal|22||55}}
+*[[Mykhailo Mudryk|Mudryk]] {{goal|49}}
+*[[Christopher Nkunku|Nkunku]] {{goal|59|pen.}}
+|stadium    = [[Olympic Stadium (Athens)|Olympic Stadium]], [[Athens]]
+|attendance = 59,742<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042252_FR.pdf |title=Full Time Summary Matchday 2 – Panathinaikos v Chelsea |work=[[UEFA]] |publisher=Union of European Football Associations |date=24 October 2024 |access-date=24 October 2024}}</ref>
+|referee    = [[António Nobre (referee)|António Nobre]] ([[Portuguese Football Federation|Portugal]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042252/ |title=Panathinaikos vs. Chelsea |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|24|df=y}}
+|time       = 18:45
+|team1      = [[SK Rapid Wien|Rapid Wien]] {{#invoke:flag|fbaicon|AUT}}
+|score      = 1–0
+|team2      = {{#invoke:flag|fbaicon|ARM}} [[FC Noah|Noah]]
+|goals1     =
+*[[Dion Drena Beljo|Beljo]] {{goal|31}}
+|goals2     =
+|stadium    = [[Allianz Stadion]], [[Vienna]]
+|attendance = 18,600<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042245_FR.pdf |title=Full Time Summary Matchday 2 – Rapid Wien v Noah |work=[[UEFA]] |publisher=Union of European Football Associations |date=24 October 2024 |access-date=24 October 2024}}</ref>
+|referee    = [[Kristo Tohver]] ([[Estonian Football Association|Estonia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042245/ |title=Rapid Wien vs. Noah |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|24|df=y}}
+|time       = 21:00
+|team1      = [[FK Mladá Boleslav|Mladá Boleslav]] {{#invoke:flag|fbaicon|CZE}}
+|score      = 0–1
+|team2      = {{#invoke:flag|fbaicon|SUI}} [[FC Lugano|Lugano]]
+|goals1     =
+|goals2     =
+*[[Renato Steffen|Steffen]] {{goal|38}}
+|stadium    = [[Lokotrans Aréna]], [[Mladá Boleslav]]
+|attendance = 2,836<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042250_FR.pdf |title=Full Time Summary Matchday 2 – Mladá Boleslav v Lugano |work=[[UEFA]] |publisher=Union of European Football Associations |date=24 October 2024 |access-date=24 October 2024}}</ref>
+|referee    = [[Chrysovalantis Theouli]] ([[Cyprus Football Association|Cyprus]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042250/ |title=Mladá Boleslav vs. Lugano |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|24|df=y}}
+|time       = 21:00
+|team1      = [[FK TSC|TSC]] {{#invoke:flag|fbaicon|SRB}}
+|score      = 0–3
+|team2      = {{#invoke:flag|fbaicon|POL}} [[Legia Warsaw]]
+|goals1     =
+|goals2     =
+*[[Bartosz Kapustka|Kapustka]] {{goal|11}}
+*[[Luquinhas]] {{goal|47}}
+*[[Kacper Chodyna|Chodyna]] {{goal|62}}
+|stadium    = [[TSC Arena]], [[Bačka Topola]]
+|attendance = 3,090<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042253_FR.pdf |title=Full Time Summary Matchday 2 – TSC v Legia Warsaw |work=[[UEFA]] |publisher=Union of European Football Associations |date=24 October 2024 |access-date=24 October 2024}}</ref>
+|referee    = [[Julian Weinberger]] ([[Austrian Football Association|Austria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042253/ |title=TSC vs. Legia Warsaw |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|24|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Helsingin Jalkapalloklubi|HJK]] {{#invoke:flag|fbaicon|FIN}}
+|score      = 1–0
+|team2      = {{#invoke:flag|fbaicon|BLR}} [[FC Dinamo Minsk|Dinamo Minsk]]
+|goals1     =
+*[[Liam Möller|Möller]] {{goal|46}}
+|goals2     =
+|stadium    = [[Bolt Arena]], [[Helsinki]]
+|attendance = 4,211<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042246_FR.pdf |title=Full Time Summary Matchday 2 – HJK v Dinamo Minsk |work=[[UEFA]] |publisher=Union of European Football Associations |date=24 October 2024 |access-date=24 October 2024}}</ref>
+|referee    = [[Henrik Nalbandyan]] ([[Football Federation of Armenia|Armenia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042246/ |title=HJK vs. Dinamo Minsk |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|24|df=y}}
+|time       = 21:00
+|team1      = [[NK Olimpija Ljubljana|Olimpija Ljubljana]] {{#invoke:flag|fbaicon|SVN}}
+|score      = 2–0
+|team2      = {{#invoke:flag|fbaicon|AUT}} [[LASK]]
+|goals1     =
+*[[Álex Blanco (footballer, born 1998)|Blanco]] {{goal|14}}
+*[[Pedro Lucas (footballer, born 1998)|Lucas]] {{goal|80}}
+|goals2     =
+|stadium    = [[Stožice Stadium]], [[Ljubljana]]
+|attendance = 6,558<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042247_FR.pdf |title=Full Time Summary Matchday 2 – Olimpija Ljubljana v LASK |work=[[UEFA]] |publisher=Union of European Football Associations |date=24 October 2024 |access-date=24 October 2024}}</ref>
+|referee    = [[Daniele Chiffi]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042247/ |title=Olimpija Ljubljana vs. LASK |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|24|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Pafos FC|Pafos]] {{#invoke:flag|fbaicon|CYP}}
+|score      = 0–1
+|team2      = {{#invoke:flag|fbaicon|GER}} [[1. FC Heidenheim]]
+|goals1     =
+|goals2     =
+*[[Patrick Mainka|Mainka]] {{goal|25}}
+|stadium    = [[Alphamega Stadium]], [[Limassol]]{{refn|group=note|name=Pafos|Pafos played their home matches at the Alphamega Stadium, Limassol, instead of their regular stadium, [[Stelios Kyriakides Stadium]], [[Paphos]], which did not meet UEFA requirements.}}
+|attendance = 2,511<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042257_FR.pdf |title=Full Time Summary Matchday 2 – Pafos v 1. FC Heidenheim |work=[[UEFA]] |publisher=Union of European Football Associations |date=24 October 2024 |access-date=24 October 2024}}</ref>
+|referee    = [[Jasper Vergoote]] ([[Royal Belgian Football Association|Belgium]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042257/ |title=Pafos vs. 1. FC Heidenheim |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|24|df=y}}
+|time       = 21:00
+|team1      = [[Real Betis]] {{#invoke:flag|fbaicon|ESP}}
+|score      = 1–1
+|team2      = {{#invoke:flag|fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]]
+|goals1     =
+*[[Abde Ezzalzouli|Ezzalzouli]] {{goal|8}}
+|goals2     =
+*[[Kevin Diks|Diks]] {{goal|77|pen.}}
+|stadium    = [[Estadio Benito Villamarín]], [[Seville]]
+|attendance = 45,702<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042242_FR.pdf |title=Full Time Summary Matchday 2 – Real Betis v Copenhagen |work=[[UEFA]] |publisher=Union of European Football Associations |date=24 October 2024 |access-date=24 October 2024}}</ref>
+|referee    = [[Willy Delajod]] ([[French Football Federation|France]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042242/ |title=Real Betis vs. Copenhagen |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|10|24|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[The New Saints F.C.|The New Saints]] {{#invoke:flag|fbaicon|WAL}}
+|score      = 2–0
+|team2      = {{#invoke:flag|fbaicon|KAZ}} [[FC Astana|Astana]]
+|goals1     =
+*[[Rory Holden|Holden]] {{goal|40}}
+*[[Declan McManus|McManus]] {{goal|78|pen.}}
+|goals2     =
+|stadium    = [[New Meadow]], [[Shrewsbury]], England{{refn|group=note|name=The New Saints|The New Saints played their home matches at New Meadow, Shrewsbury, England, instead of their regular stadium, [[Park Hall (Oswestry)|Park Hall]], [[Oswestry]], which did not meet UEFA requirements.<ref>{{cite web |url=https://www.tnsfc.co.uk/2024/09/23/saints-to-host-uefa-conference-league-matches-at-shrewsbury-town/ |title=Saints to host UEFA Conference League matches at Shrewsbury Town |publisher=[[The New Saints F.C.]] |date=23 September 2024 |access-date=26 September 2024}}</ref>}}
+|attendance = 2,202<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042248_FR.pdf |title=Full Time Summary Matchday 2 – The New Saints v Astana |work=[[UEFA]] |publisher=Union of European Football Associations |date=24 October 2024 |access-date=24 October 2024}}</ref>
+|referee    = [[Juri Frischer]] ([[Estonian Football Association|Estonia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042248/ |title=The New Saints vs. Astana |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+
+===Matchday 3===
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|7|df=y}}
+|time       = 15:30 {{small|(14:30 [[UTC+00:00|UTC+0]])}}{{refn|group=note|The Víkingur Reykjavík v Borac Banja Luka, originally scheduled for 18:45 (17:45 [[UTC+00:00|UTC+0]]),<ref name="fixtures by matchday"/> was later moved to 15:30 (14:30 [[UTC+00:00|UTC+0]]).}}
+|team1      = [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]] {{#invoke:flag|fbaicon|ISL}}
+|score      = 2–0
+|team2      = {{#invoke:flag|fbaicon|BIH}} [[FK Borac Banja Luka|Borac Banja Luka]]
+|goals1     =
+*[[Nikolaj Hansen (footballer, born 1993)|Hansen]] {{goal|17}}
+*[[Karl Friðleifur Gunnarsson|Gunnarsson]] {{goal|23}}
+|goals2     =
+|stadium    = [[Kópavogsvöllur]], [[Kópavogur]]{{refn|group=note|name=Víkingur Reykjavík}}
+|attendance = 902<ref>{{UEFA match attendance|2042276|Víkingur Reykjavík vs. Borac Banja Luka|date=7 November 2024|access-date=7 November 2024}}</ref>
+|referee    = [[Jan Petřík]] ([[Football Association of the Czech Republic|Czech Republic]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042276/ |title=Víkingur Reykjavík vs. Borac Banja Luka |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|7|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+02:00|UTC+2]])}}
+|team1      = [[FC Petrocub Hîncești|Petrocub Hîncești]] {{#invoke:flag|fbaicon|MDA}}
+|score      = 0–3
+|team2      = {{#invoke:flag|fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]]
+|goals1     =
+|goals2     =
+*[[Bendegúz Bolla|Bolla]] {{goal|13}}
+*[[Guido Burgstaller|Burgstaller]] {{goal|53||79}}
+|stadium    = [[Zimbru Stadium]], [[Chișinău]]{{refn|group=note|name=Petrocub Hîncești}}
+|attendance = 3,879<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042271_FR.pdf |title=Full Time Summary Matchday 3 – Petrocub Hîncești v Rapid Wien |work=[[UEFA]] |publisher=Union of European Football Associations |date=7 November 2024 |access-date=7 November 2024}}</ref>
+|referee    = [[Antoni Bandić]] ([[Football Federation of Bosnia and Herzegovina|Bosnia and Herzegovina]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042271/ |title=Petrocub Hîncești vs. Rapid Wien |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|7|df=y}}
+|time       = 18:45
+|team1      = [[FK TSC|TSC]] {{#invoke:flag|fbaicon|SRB}}
+|score      = 4–1
+|team2      = {{#invoke:flag|fbaicon|SUI}} [[FC Lugano|Lugano]]
+|goals1     =
+*[[Petar Stanić|Stanić]] {{goal|4||62}}
+*[[Miloš Pantović (footballer, born 2002)|Pantović]] {{goal|59||83}}
+|goals2     =
+*[[Hadj Mahmoud|Mahmoud]] {{goal|61}}
+|stadium    = [[TSC Arena]], [[Bačka Topola]]
+|attendance = 8,584<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042272_FR.pdf |title=Full Time Summary Matchday 3 – TSC v Lugano |work=[[UEFA]] |publisher=Union of European Football Associations |date=7 November 2024 |access-date=7 November 2024}}</ref>
+|referee    = [[Jacob Sundberg]] ([[Danish Football Association|Denmark]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042272/ |title=TSC vs. Lugano |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|7|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+02:00|UTC+2]])}}
+|team1      = [[Helsingin Jalkapalloklubi|HJK]] {{#invoke:flag|fbaicon|FIN}}
+|score      = 0–2
+|team2      = {{#invoke:flag|fbaicon|SVN}} [[NK Olimpija Ljubljana|Olimpija Ljubljana]]
+|goals1     =
+|goals2     =
+*[[Marko Brest|Brest]] {{goal|57}}
+*[[Peter Agba|Agba]] {{goal|68}}
+|stadium    = [[Bolt Arena]], [[Helsinki]]
+|attendance = 6,394<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042267_FR.pdf |title=Full Time Summary Matchday 3 – HJK v Olimpija Ljubljana |work=[[UEFA]] |publisher=Union of European Football Associations |date=7 November 2024 |access-date=7 November 2024}}</ref>
+|referee    = [[Robert Jones (referee)|Robert Jones]] ([[The Football Association|England]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042267/ |title=HJK vs. Olimpija Ljubljana |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|7|df=y}}
+|time       = 18:45
+|team1      = [[KAA Gent|Gent]] {{#invoke:flag|fbaicon|BEL}}
+|score      = 1–0
+|team2      = {{#invoke:flag|fbaicon|CYP}} [[AC Omonia|Omonia]]
+|goals1     =
+*[[Omri Gandelman|Gandelman]] {{goal|31}}
+|goals2     =
+|stadium    = [[Planet Group Arena]], [[Ghent]]
+|attendance = 8,584<ref>{{UEFA match attendance|2042261|Gent vs. Omonia|date=7 November 2024|access-date=7 November 2024}}</ref>
+|referee    = [[Tamás Bognár]] ([[Hungarian Football Federation|Hungary]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042261/ |title=Gent vs. Omonia |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|7|df=y}}
+|time       = 18:45
+|team1      = [[Legia Warsaw]] {{#invoke:flag|fbaicon|POL}}
+|score      = 4–0
+|team2      = {{#invoke:flag|fbaicon|BLR}} [[FC Dinamo Minsk|Dinamo Minsk]]
+|goals1     =
+*[[Luquinhas]] {{goal|10||55}}
+*[[Marc Gual|Gual]] {{goal|51|pen.|59}}
+|goals2     =
+|stadium    = [[Polish Army Stadium]], [[Warsaw]]
+|attendance = 22,723<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042264_FR.pdf |title=Full Time Summary Matchday 3 – Legia Warsaw v Dinamo Minsk |work=[[UEFA]] |publisher=Union of European Football Associations |date=7 November 2024 |access-date=7 November 2024}}</ref>
+|referee    = [[Atilla Karaoğlan]] ([[Turkish Football Federation|Turkey]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042264/ |title=Legia Warsaw vs. Dinamo Minsk |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|7|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+02:00|UTC+2]])}}
+|team1      = [[Pafos FC|Pafos]] {{#invoke:flag|fbaicon|CYP}}
+|score      = 1–0
+|team2      = {{#invoke:flag|fbaicon|KAZ}} [[FC Astana|Astana]]
+|goals1     =
+*[[Anderson Silva (footballer)|Anderson]] {{goal|87}}
+|goals2     =
+|stadium    = [[Alphamega Stadium]], [[Limassol]]{{refn|group=note|name=Pafos}}
+|attendance = 3,062<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042275_FR.pdf |title=Full Time Summary Matchday 3 – Pafos v Astana |work=[[UEFA]] |publisher=Union of European Football Associations |date=7 November 2024 |access-date=7 November 2024}}</ref>
+|referee    = [[Don Robertson (referee)|Don Robertson]] ([[Scottish Football Association|Scotland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042275/ |title=Pafos vs. Astana |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|7|df=y}}
+|time       = 18:45 {{small|(17:45 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Shamrock Rovers F.C.|Shamrock Rovers]] {{#invoke:flag|fbaicon|IRL}}
+|score      = 2–1
+|team2      = {{#invoke:flag|fbaicon|WAL}} [[The New Saints F.C.|The New Saints]]
+|goals1     =
+*[[Johnny Kenny|Kenny]] {{goal|23}}
+*[[Dylan Watts|Watts]] {{goal|38}}
+|goals2     =
+*[[Jordan Williams (footballer, born 1992)|J. Williams]] {{goal|14}}
+|stadium    = [[Tallaght Stadium]], [[Tallaght]]
+|attendance = 6,108<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042269_FR.pdf |title=Full Time Summary Matchday 3 – Shamrock Rovers v The New Saints |work=[[UEFA]] |publisher=Union of European Football Associations |date=7 November 2024 |access-date=7 November 2024}}</ref>
+|referee    = [[Snir Levy]] ([[Israel Football Association|Israel]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042269/ |title=Shamrock Rovers vs. The New Saints |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|7|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+02:00|UTC+2]])}}
+|team1      = [[APOEL FC|APOEL]] {{#invoke:flag|fbaicon|CYP}}
+|score      = 2–1
+|team2      = {{#invoke:flag|fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+|goals1     =
+*[[Anastasios Donis|Donis]] {{goal|37}}
+*[[David Abagna|Abagna]] {{goal|45+1}}
+|goals2     =
+*[[Jonathan Ikoné|Ikoné]] {{goal|74}}
+|stadium    = [[GSP Stadium]], [[Nicosia]]
+|attendance = 9,300<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042266_FR.pdf |title=Full Time Summary Matchday 3 – APOEL v Fiorentina |work=[[UEFA]] |publisher=Union of European Football Associations |date=7 November 2024 |access-date=7 November 2024}}</ref>
+|referee    = [[François Letexier]] ([[French Football Federation|France]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042266/ |title=APOEL vs. Fiorentina |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|7|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Chelsea F.C.|Chelsea]] {{#invoke:flag|fbaicon|ENG}}
+|score      = 8–0
+|team2      = {{#invoke:flag|fbaicon|ARM}} [[FC Noah|Noah]]
+|goals1     =
+*[[Tosin Adarabioyo|Adarabioyo]] {{goal|12}}
+*[[Marc Guiu|Guiu]] {{goal|13}}
+*[[Axel Disasi|Disasi]] {{goal|18}}
+*[[João Félix|Félix]] {{goal|21||41}}
+*[[Mykhailo Mudryk|Mudryk]] {{goal|39}}
+*[[Christopher Nkunku|Nkunku]] {{goal|69||76|pen.}}
+|goals2     =
+|stadium    = [[Stamford Bridge (stadium)|Stamford Bridge]], [[London]]
+|attendance = 38,305<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042259_FR.pdf |title=Full Time Summary Matchday 3 – Chelsea v Noah |work=[[UEFA]] |publisher=Union of European Football Associations |date=7 November 2024 |access-date=7 November 2024}}</ref>
+|referee    = [[Christian-Petru Ciochirca]] ([[Austrian Football Association|Austria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042259/ |title=Chelsea vs. Noah |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|7|df=y}}
+|time       = 21:00
+|team1      = [[Djurgårdens IF Fotboll|Djurgårdens IF]] {{#invoke:flag|fbaicon|SWE}}
+|score      = 2–1
+|team2      = {{#invoke:flag|fbaicon|GRE}} [[Panathinaikos F.C.|Panathinaikos]]
+|goals1     =
+*[[Tobias Gulliksen|Gulliksen]] {{goal|49}}
+*[[Deniz Hümmet|Hümmet]] {{goal|72}}
+|goals2     =
+*[[Filip Đuričić|Đuričić]] {{goal|17}}
+|stadium    = [[Tele2 Arena]], [[Stockholm]]
+|attendance = 17,376<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042265_FR.pdf |title=Full Time Summary Matchday 3 – Djurgårdens IF v Panathinaikos |work=[[UEFA]] |publisher=Union of European Football Associations |date=7 November 2024 |access-date=7 November 2024}}</ref>
+|referee    = [[Igor Pajač]] ([[Croatian Football Federation|Croatia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042265/ |title=Djurgårdens IF vs. Panathinaikos |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|7|df=y}}
+|time       = 21:00
+|team1      = [[F.C. Copenhagen|Copenhagen]] {{#invoke:flag|fbaicon|DEN}}
+|score      = 2–2
+|team2      = {{#invoke:flag|fbaicon|TUR}} [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|goals1     =
+*[[Amin Chiakha|Chiakha]] {{goal|79||83}}
+|goals2     =
+*[[Philippe Kény|Kény]] {{goal|26}}
+*[[Krzysztof Piątek|Piątek]] {{goal|80}}
+|stadium    = [[Parken Stadium]], [[Copenhagen]]
+|attendance = 23,070<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042260_FR.pdf |title=Full Time Summary Matchday 3 – Copenhagen v İstanbul Başakşehir |work=[[UEFA]] |publisher=Union of European Football Associations |date=7 November 2024 |access-date=7 November 2024}}</ref>
+|referee    = [[Joey Kooij]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042260/ |title=Copenhagen vs. İstanbul Başakşehir |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|7|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Heart of Midlothian F.C.|Heart of Midlothian]] {{#invoke:flag|fbaicon|SCO}}
+|score      = 0–2
+|team2      = {{#invoke:flag|fbaicon|GER}} [[1. FC Heidenheim]]
+|goals1     =
+|goals2     =
+*[[Sirlord Conteh|Conteh]] {{goal|57}}
+*[[Jan Schöppner|Schöppner]] {{goal|89}}
+|stadium    = [[Tynecastle Park]], [[Edinburgh]]
+|attendance = 17,692<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042270_FR.pdf |title=Full Time Summary Matchday 3 – Heart of Midlothian v 1. FC Heidenheim |work=[[UEFA]] |publisher=Union of European Football Associations |date=7 November 2024 |access-date=7 November 2024}}</ref>
+|referee    = [[Kristoffer Hagenes]] ([[Norwegian Football Federation|Norway]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042270/ |title=Heart of Midlothian vs. 1. FC Heidenheim |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|7|df=y}}
+|time       = 21:00
+|team1      = [[Jagiellonia Białystok]] {{#invoke:flag|fbaicon|POL}}
+|score      = 3–0
+|team2      = {{#invoke:flag|fbaicon|NOR}} [[Molde FK|Molde]]
+|goals1     =
+*[[Afimico Pululu|Pululu]] {{goal|6}}
+*[[Kristoffer Normann Hansen|Hansen]] {{goal|70||75}}
+|goals2     =
+|stadium    = [[Białystok Municipal Stadium]], [[Białystok]]
+|attendance = 12,478<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042273_FR.pdf |title=Full Time Summary Matchday 3 – Jagiellonia Białystok v Molde |work=[[UEFA]] |publisher=Union of European Football Associations |date=7 November 2024 |access-date=7 November 2024}}</ref>
+|referee    = [[Miloš Milanović (referee)|Miloš Milanović]] ([[Football Association of Serbia|Serbia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042273/ |title=Jagiellonia Białystok vs. Molde |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|7|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Larne F.C.|Larne]] {{#invoke:flag|fbaicon|NIR}}
+|score      = 1–2
+|team2      = {{#invoke:flag|fbaicon|SUI}} [[FC St. Gallen|St. Gallen]]
+|goals1     =
+*[[Abdoulaye Diaby|Diaby]] {{goal|4|o.g.}}
+|goals2     =
+*[[Lukas Görtler|Görtler]] {{goal|29}}
+*[[Hugo Vandermersch|Vandermersch]] {{goal|79}}
+|stadium    = [[Windsor Park]], [[Belfast]]{{refn|group=note|name=Larne}}
+|attendance = 4,448<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042274_FR.pdf |title=Full Time Summary Matchday 3 – Larne v St. Gallen |work=[[UEFA]] |publisher=Union of European Football Associations |date=7 November 2024 |access-date=7 November 2024}}</ref>
+|referee    = [[Ishmael Barbara]] ([[Malta Football Association|Malta]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042274/ |title=Larne vs. St. Gallen |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|7|df=y}}
+|time       = 21:00
+|team1      = [[LASK]] {{#invoke:flag|fbaicon|AUT}}
+|score      = 0–0
+|team2      = {{#invoke:flag|fbaicon|BEL}} [[Cercle Brugge K.S.V.|Cercle Brugge]]
+|goals1     =
+|goals2     =
+|stadium    = [[Raiffeisen Arena (Linz)|Raiffeisen Arena]], [[Linz]]
+|attendance = 8,500<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042262_FR.pdf |title=Full Time Summary Matchday 3 – LASK v Cercle Brugge |work=[[UEFA]] |publisher=Union of European Football Associations |date=7 November 2024 |access-date=7 November 2024}}</ref>
+|referee    = [[Radoslav Gidzhenov]] ([[Bulgarian Football Union|Bulgaria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042262/ |title=LASK vs. Cercle Brugge |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|7|df=y}}
+|time       = 21:00
+|team1      = [[Real Betis]] {{#invoke:flag|fbaicon|ESP}}
+|score      = 2–1
+|team2      = {{#invoke:flag|fbaicon|SVN}} [[NK Celje|Celje]]
+|goals1     =
+*[[Natan (footballer, born 2001)|Natan]] {{goal|75}}
+*[[Juanmi (footballer, born 1993)|Juanmi]] {{goal|90+4}}
+|goals2     =
+*[[Juanjo Nieto|Nieto]] {{goal|81}}
+|stadium    = [[Estadio Benito Villamarín]], [[Seville]]
+|attendance = 37,618<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042263_FR.pdf |title=Full Time Summary Matchday 3 – Real Betis v Celje |work=[[UEFA]] |publisher=Union of European Football Associations |date=7 November 2024 |access-date=7 November 2024}}</ref>
+|referee    = [[Novak Simović]] ([[Football Association of Serbia|Serbia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042263/ |title=Real Betis vs. Celje |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|7|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Vitória S.C.|Vitória de Guimarães]] {{#invoke:flag|fbaicon|POR}}
+|score      = 2–1
+|team2      = {{#invoke:flag|fbaicon|CZE}} [[FK Mladá Boleslav|Mladá Boleslav]]
+|goals1     =
+*[[Tiago Silva (footballer, born 1993)|T. Silva]] {{goal|40|pen.}}
+*[[Óscar Rivas (footballer)|Rivas]] {{goal|59}}
+|goals2     =
+*[[Vasil Kušej|Kušej]] {{goal|72}}
+|stadium    = [[Estádio D. Afonso Henriques]], [[Guimarães]]
+|attendance = 12,941<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042268_FR.pdf |title=Full Time Summary Matchday 3 – Vitória de Guimarães v Mladá Boleslav |work=[[UEFA]] |publisher=Union of European Football Associations |date=7 November 2024 |access-date=7 November 2024}}</ref>
+|referee    = [[Paweł Raczkowski]] ([[Polish Football Association|Poland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042268/ |title=Vitória de Guimarães vs. Mladá Boleslav |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+
+===Matchday 4===
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|27|df=y}}
+|time       = 16:30 {{small|(18:30 [[UTC+03:00|UTC+3]])}}
+|team1      = [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]] {{#invoke:flag|fbaicon|TUR}}
+|score      = 1–1
+|team2      = {{#invoke:flag|fbaicon|MDA}} [[FC Petrocub Hîncești|Petrocub Hîncești]]
+|goals1     =
+*[[Krzysztof Piątek|Piątek]] {{goal|42|pen.}}
+|goals2     =
+*[[Ion Borș|Borș]] {{goal|90+6}}
+|stadium    = [[Başakşehir Fatih Terim Stadium]], [[Istanbul]]
+|attendance = 4,350<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042277_FR.pdf |title=Full Time Summary Matchday 4 – İstanbul Başakşehir v Petrocub Hîncești |work=[[UEFA]] |publisher=Union of European Football Associations |date=27 November 2024 |access-date=27 November 2024}}</ref>
+|referee    = [[Genc Nuza]] ([[Football Federation of Kosovo|Kosovo]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042277/ |title=İstanbul Başakşehir vs. Petrocub Hîncești |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|28|df=y}}
+|time       = 16:30 {{small|(20:30 [[UTC+05:00|UTC+5]])}}
+|team1      = [[FC Astana|Astana]] {{#invoke:flag|fbaicon|KAZ}}
+|score      = 1–1
+|team2      = {{#invoke:flag|fbaicon|POR}} [[Vitória S.C.|Vitória de Guimarães]]
+|goals1     =
+*[[Branimir Kalaica|Kalaica]] {{goal|40}}
+|goals2     =
+*[[Jesús Ramírez (Venezuelan footballer)|Ramírez]] {{goal|89}}
+|stadium    = [[Almaty Central Stadium]], [[Almaty]]{{refn|group=note|name=Astana}}
+|attendance = 3,562<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042283_FR.pdf |title=Full Time Summary Matchday 4 – Astana v Vitória de Guimarães |work=[[UEFA]] |publisher=Union of European Football Associations |date=28 November 2024 |access-date=28 November 2024}}</ref>
+|referee    = [[Nikola Dabanović]] ([[Football Association of Montenegro|Montenegro]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042283/ |title=Astana vs. Vitória de Guimarães |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|28|df=y}}
+|time       = 18:45
+|team1      = [[1. FC Heidenheim]] {{#invoke:flag|fbaicon|GER}}
+|score      = 0–2
+|team2      = {{#invoke:flag|fbaicon|ENG}} [[Chelsea F.C.|Chelsea]]
+|goals1     =
+|goals2     =
+*[[Christopher Nkunku|Nkunku]] {{goal|51}}
+*[[Mykhailo Mudryk|Mudryk]] {{goal|86}}
+|stadium    = [[Voith-Arena]], [[Heidenheim an der Brenz]]
+|attendance = 15,000<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042280_FR.pdf |title=Full Time Summary Matchday 4 – 1. FC Heidenheim vs. Chelsea |work=[[UEFA]] |publisher=Union of European Football Associations |date=28 November 2024 |access-date=28 November 2024}}</ref>
+|referee    = [[Serdar Gözübüyük]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042280/ |title=1. FC Heidenheim vs. Chelsea |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|28|df=y}}
+|time       = 18:45
+|team1      = [[Cercle Brugge K.S.V.|Cercle Brugge]] {{#invoke:flag|fbaicon|BEL}}
+|score      = 2–0
+|team2      = {{#invoke:flag|fbaicon|SCO}} [[Heart of Midlothian F.C.|Heart of Midlothian]]
+|goals1     =
+*[[Malamine Efekele|Efekele]] {{goal|40}}
+*[[Gary Magnée|Magnée]] {{goal|90}}
+|goals2     =
+|stadium    = [[Jan Breydel Stadium]], [[Bruges]]
+|attendance = 7,722<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042285_FR.pdf |title=Full Time Summary Matchday 4 – Cercle Brugge v Heart of Midlothian |work=[[UEFA]] |publisher=Union of European Football Associations |date=28 November 2024 |access-date=28 November 2024}}</ref>
+|referee    = [[Elchin Masiyev]] ([[Association of Football Federations of Azerbaijan|Azerbaijan]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042285/ |title=Cercle Brugge vs. Heart of Midlothian |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|28|df=y}}
+|time       = 18:45 {{small|(21:45 [[UTC+04:00|UTC+4]])}}
+|team1      = [[FC Dinamo Minsk|Dinamo Minsk]] {{#invoke:flag|fbaicon|BLR}}
+|score      = 1–2
+|team2      = {{#invoke:flag|fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]]
+|goals1     =
+*[[Raymond Adeola|Adeola]] {{goal|13}}
+|goals2     =
+*[[Mohamed Elyounoussi|Elyounoussi]] {{goal|6}}
+*[[Kevin Diks|Diks]] {{goal|55|pen.}}
+|stadium    = [[Sumgayit City Stadium]], [[Sumgait]], Azerbaijan{{refn|group=note|name=Belarus}}
+|attendance = 0<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042293_FR.pdf |title=Full Time Summary Matchday 4 – Dinamo Minsk v Copenhagen |work=[[UEFA]] |publisher=Union of European Football Associations |date=28 November 2024 |access-date=28 November 2024}}</ref>{{refn|group=note|name=Belarus}}
+|referee    = [[Michal Očenáš]] ([[Slovak Football Association|Slovakia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042293/ |title=Dinamo Minsk vs. Copenhagen |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|28|df=y}}
+|time       = 18:45 {{small|(21:45 [[UTC+04:00|UTC+4]])}}
+|team1      = [[FC Noah|Noah]] {{#invoke:flag|fbaicon|ARM}}
+|score      = 0–0
+|team2      = {{#invoke:flag|fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]
+|goals1     =
+|goals2     =
+|stadium    = [[Vazgen Sargsyan Republican Stadium]], [[Yerevan]]{{refn|group=note|name=Noah}}
+|attendance = 5,000<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042294_FR.pdf |title=Full Time Summary Matchday 4 – Noah v Víkingur Reykjavík |work=[[UEFA]] |publisher=Union of European Football Associations |date=28 November 2024 |access-date=28 November 2024}}</ref>
+|referee    = [[Menelaos Antoniou]] ([[Cyprus Football Association|Cyprus]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042294/ |title=Noah vs. Víkingur Reykjavík |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|28|df=y}}
+|time       = 18:45
+|team1      = [[FC St. Gallen|St. Gallen]] {{#invoke:flag|fbaicon|SUI}}
+|score      = 2–2
+|team2      = {{#invoke:flag|fbaicon|SRB}} [[FK TSC|TSC]]
+|goals1     =
+*[[Moustapha Cissé|Cissé]] {{goal|31}}
+*[[Corsin Konietzke|Konietzke]] {{goal|65}}
+|goals2     =
+*[[Miloš Pantović (footballer, born 2002)|Pantović]] {{goal|40||53}}
+|stadium    = [[Kybunpark]], [[St. Gallen]]
+|attendance = 15,200<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042289_FR.pdf |title=Full Time Summary Matchday 4 – St. Gallen v TSC |work=[[UEFA]] |publisher=Union of European Football Associations |date=28 November 2024 |access-date=28 November 2024}}</ref>
+|referee    = [[Jérémie Pignard]] ([[French Football Federation|France]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042289/ |title=St. Gallen vs. TSC |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|28|df=y}}
+|time       = 18:45
+|team1      = [[FK Borac Banja Luka|Borac Banja Luka]] {{#invoke:flag|fbaicon|BIH}}
+|score      = 2–1
+|team2      = {{#invoke:flag|fbaicon|AUT}} [[LASK]]
+|goals1     =
+*[[Đorđe Despotović|Despotović]] {{goal|82}}
+*[[Dino Skorup|Skorup]] {{goal|89}}
+|goals2     =
+*[[Valon Berisha|Berisha]] {{goal|51}}
+|stadium    = [[Banja Luka City Stadium]], [[Banja Luka]]
+|attendance = 7,238<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042291_FR.pdf |title=Full Time Summary Matchday 4 – Borac Banja Luka v LASK |work=[[UEFA]] |publisher=Union of European Football Associations |date=28 November 2024 |access-date=28 November 2024}}</ref>
+|referee    = [[Gustavo Correia]] ([[Portuguese Football Federation|Portugal]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042291/ |title=Borac Banja Luka vs. LASK |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|28|df=y}}
+|time       = 18:45
+|team1      = [[Molde FK|Molde]] {{#invoke:flag|fbaicon|NOR}}
+|score      = 0–1
+|team2      = {{#invoke:flag|fbaicon|CYP}} [[APOEL FC|APOEL]]
+|goals1     =
+|goals2     =
+*[[Konstantinos Laifis|Laifis]] {{goal|41}}
+|stadium    = [[Aker Stadion]], [[Molde]]
+|attendance = 2,916<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042279_FR.pdf |title=Full Time Summary Matchday 4 – Molde v APOEL |work=[[UEFA]] |publisher=Union of European Football Associations |date=28 November 2024 |access-date=28 November 2024}}</ref>
+|referee    = [[Damian Sylwestrzak]] ([[Polish Football Association|Poland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042279/ |title=Molde vs. APOEL |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|28|df=y}}
+|time       = 18:45
+|team1      = [[NK Celje|Celje]] {{#invoke:flag|fbaicon|SVN}}
+|score      = 3–3
+|team2      = {{#invoke:flag|fbaicon|POL}} [[Jagiellonia Białystok]]
+|goals1     =
+*[[David Zec|Zec]] {{goal|7}}
+*[[Juanjo Nieto|Nieto]] {{goal|54}}
+*[[Adrián Diéguez|Diéguez]] {{goal|80|o.g.}}
+|goals2     =
+*[[Afimico Pululu|Pululu]] {{goal|34}}
+*[[Jesús Imaz|Imaz]] {{goal|71}}
+*[[Kristoffer Normann Hansen|Hansen]] {{goal|78}}
+|stadium    = [[Stadion Z'dežele]], [[Celje]]
+|attendance = 3,520<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042292_FR.pdf |title=Full Time Summary Matchday 4 – Celje v Jagiellonia Białystok |work=[[UEFA]] |publisher=Union of European Football Associations |date=28 November 2024 |access-date=28 November 2024}}</ref>
+|referee    = [[Allard Lindhout]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042292/ |title=Celje vs. Jagiellonia Białystok |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|28|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+02:00|UTC+2]])}}
+|team1      = [[Panathinaikos F.C.|Panathinaikos]] {{#invoke:flag|fbaicon|GRE}}
+|score      = 1–0
+|team2      = {{#invoke:flag|fbaicon|FIN}} [[Helsingin Jalkapalloklubi|HJK]]
+|goals1     =
+*[[Joona Toivio|Toivio]] {{goal|33|o.g.}}
+|goals2     =
+|stadium    = [[Olympic Stadium (Athens)|Olympic Stadium]], [[Athens]]
+|attendance = 18,822<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042290_FR.pdf |title=Full Time Summary Matchday 4 – Panathinaikos v HJK |work=[[UEFA]] |publisher=Union of European Football Associations |date=28 November 2024 |access-date=28 November 2024}}</ref>
+|referee    = [[Donatas Rumšas]] ([[Lithuanian Football Federation|Lithuania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042290/ |title=Panathinaikos vs. HJK |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|28|df=y}}
+|time       = 18:45 {{small|(17:45 [[UTC+00:00|UTC+0]])}}
+|team1      = [[The New Saints F.C.|The New Saints]] {{#invoke:flag|fbaicon|WAL}}
+|score      = 0–1
+|team2      = {{#invoke:flag|fbaicon|SWE}} [[Djurgårdens IF Fotboll|Djurgårdens IF]]
+|goals1     =
+|goals2     =
+*[[Tobias Gulliksen|Gulliksen]] {{goal|41}}
+|stadium    = [[New Meadow]], [[Shrewsbury]], England{{refn|group=note|name=The New Saints}}
+|attendance = 3,568<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042286_FR.pdf |title=Full Time Summary Matchday 4 – The New Saints v Djurgårdens IF |work=[[UEFA]] |publisher=Union of European Football Associations |date=28 November 2024 |access-date=28 November 2024}}</ref>
+|referee    = [[Philip Farrugia]] ([[Malta Football Association|Malta]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042286/ |title=The New Saints vs. Djurgårdens IF |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|28|df=y}}
+|time       = 21:00
+|team1      = [[ACF Fiorentina|Fiorentina]] {{#invoke:flag|fbaicon|ITA}}
+|score      = 3–2
+|team2      = {{#invoke:flag|fbaicon|CYP}} [[Pafos FC|Pafos]]
+|goals1     =
+*[[Christian Kouamé|Kouamé]] {{goal|38}}
+*[[David Goldar|Goldar]] {{goal|53|o.g.}}
+*[[Lucas Martínez Quarta|Martínez Quarta]] {{goal|72}}
+|goals2     =
+*[[Jairo (footballer, born 1992)|Jairo]] {{goal|68}}
+*[[Jajá (footballer, born 2001)|Jajá]] {{goal|87}}
+|stadium    = [[Stadio Artemio Franchi]], [[Florence]]
+|attendance = 11,145<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042278_FR.pdf |title=Full Time Summary Matchday 4 – Fiorentina v Pafos |work=[[UEFA]] |publisher=Union of European Football Associations |date=28 November 2024 |access-date=28 November 2024}}</ref>
+|referee    = [[Espen Eskås]] ([[Norwegian Football Federation|Norway]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042278/ |title=Fiorentina vs. Pafos |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|28|df=y}}
+|time       = 21:00
+|team1      = [[FC Lugano|Lugano]] {{#invoke:flag|fbaicon|SUI}}
+|score      = 2–0
+|team2      = {{#invoke:flag|fbaicon|BEL}} [[KAA Gent|Gent]]
+|goals1     =
+*[[Hicham Mahou|Mahou]] {{goal|6}}
+*[[Ousmane Doumbia|Doumbia]] {{goal|86}}
+|goals2     =
+|stadium    = [[Stockhorn Arena]], [[Thun]]{{refn|group=note|name=Lugano}}
+|attendance = 2,672<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042287_FR.pdf |title=Full Time Summary Matchday 4 – Lugano v Gent |work=[[UEFA]] |publisher=Union of European Football Associations |date=28 November 2024 |access-date=28 November 2024}}</ref>
+|referee    = [[Enea Jorgji]] ([[Albanian Football Association|Albania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042287/ |title=Lugano vs. Gent |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|28|df=y}}
+|time       = 21:00
+|team1      = [[FK Mladá Boleslav|Mladá Boleslav]] {{#invoke:flag|fbaicon|CZE}}
+|score      = 2–1
+|team2      = {{#invoke:flag|fbaicon|ESP}} [[Real Betis]]
+|goals1     =
+*[[Matyáš Vojta|Vojta]] {{goal|51}}
+*[[Patrik Vydra|Vydra]] {{goal|54}}
+|goals2     =
+*[[Giovani Lo Celso|Lo Celso]] {{goal|17}}
+|stadium    = [[Lokotrans Aréna]], [[Mladá Boleslav]]
+|attendance = 3,960<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042288_FR.pdf |title=Full Time Summary Matchday 4 – Mladá Boleslav v Real Betis |work=[[UEFA]] |publisher=Union of European Football Associations |date=28 November 2024 |access-date=28 November 2024}}</ref>
+|referee    = [[Daniel Schlager]] ([[German Football Association|Germany]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042288/ |title=Mladá Boleslav vs. Real Betis |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|28|df=y}}
+|time       = 21:00
+|team1      = [[NK Olimpija Ljubljana|Olimpija Ljubljana]] {{#invoke:flag|fbaicon|SVN}}
+|score      = 1–0
+|team2      = {{#invoke:flag|fbaicon|NIR}} [[Larne F.C.|Larne]]
+|goals1     =
+*[[Ivan Durdov|Durdov]] {{goal|67}}
+|goals2     =
+|stadium    = [[Stožice Stadium]], [[Ljubljana]]
+|attendance = 4,954<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042284_FR.pdf |title=Full Time Summary Matchday 4 – Olimpija Ljubljana v Larne |work=[[UEFA]] |publisher=Union of European Football Associations |date=28 November 2024 |access-date=28 November 2024}}</ref>
+|referee    = [[Sander van der Eijk]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042284/ |title=Olimpija Ljubljana vs. Larne |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|28|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+02:00|UTC+2]])}}
+|team1      = [[AC Omonia|Omonia]] {{#invoke:flag|fbaicon|CYP}}
+|score      = 0–3
+|team2      = {{#invoke:flag|fbaicon|POL}} [[Legia Warsaw]]
+|goals1     =
+|goals2     =
+*[[Ryōya Morishita|Morishita]] {{goal|17}}
+*[[Mateusz Szczepaniak (footballer, born 2007)|Szczepaniak]] {{goal|77}}
+*[[Paweł Wszołek|Wszołek]] {{goal|86}}
+|stadium    = [[GSP Stadium]], [[Nicosia]]
+|attendance = 8,009<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042282_FR.pdf |title=Full Time Summary Matchday 4 – Omonia v Legia Warsaw |work=[[UEFA]] |publisher=Union of European Football Associations |date=28 November 2024 |access-date=28 November 2024}}</ref>
+|referee    = [[Radoslav Gidzhenov]] ([[Bulgarian Football Union|Bulgaria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042282/ |title=Omonia vs. Legia Warsaw |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|11|28|df=y}}
+|time       = 21:00
+|team1      = [[SK Rapid Wien|Rapid Wien]] {{#invoke:flag|fbaicon|AUT}}
+|score      = 1–1
+|team2      = {{#invoke:flag|fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]]
+|goals1     =
+*[[Nenad N. Cvetković|Cvetković]] {{goal|9}}
+|goals2     =
+*[[Johnny Kenny|Kenny]] {{goal|55}}
+|stadium    = [[Allianz Stadion]], [[Vienna]]
+|attendance = 20,700<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042281_FR.pdf |title=Full Time Summary Matchday 4 – Rapid Wien v Shamrock Rovers |work=[[UEFA]] |publisher=Union of European Football Associations |date=28 November 2024 |access-date=28 November 2024}}</ref>
+|referee    = [[Gergő Bogár]] ([[Hungarian Football Federation|Hungary]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042281/ |title=Rapid Wien vs. Shamrock Rovers |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+
+===Matchday 5===
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|12|df=y}}
+|time       = 14:00 {{small|(13:00 [[UTC+00:00|UTC+0]])}}{{refn|group=note|The Víkingur Reykjavík v Djurgårdens IF match, originally scheduled for 21:00 (20:00 [[UTC+00:00|UTC+0]]),<ref name="fixtures by matchday"/> was later moved to 14:00 (13:00 [[UTC+00:00|UTC+0]]).}}
+|team1      = [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]] {{#invoke:flag|fbaicon|ISL}}
+|score      = 1–2
+|team2      = {{#invoke:flag|fbaicon|SWE}} [[Djurgårdens IF Fotboll|Djurgårdens IF]]
+|goals1     =
+*[[Ari Sigurpálsson|Sigurpálsson]] {{goal|72}}
+|goals2     =
+*[[Keita Kosugi|Kosugi]] {{goal|62}}
+*[[Gustav Wikheim|Wikheim]] {{goal|65}}
+|stadium    = [[Kópavogsvöllur]], [[Kópavogur]]{{refn|group=note|name=Víkingur Reykjavík}}
+|attendance = 1,450<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042311_FR.pdf |title=Full Time Summary Matchday 5 – Víkingur Reykjavík v Djurgårdens IF |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 December 2024 |access-date=12 December 2024}}</ref>
+|referee    = [[Luka Bilbija]] ([[Football Federation of Bosnia and Herzegovina|Bosnia and Herzegovina]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042311/ |title=Víkingur Reykjavík vs. Djurgårdens IF |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|12|df=y}}
+|time       = 16:30 {{small|(20:30 [[UTC+05:00|UTC+5]])}}
+|team1      = [[FC Astana|Astana]] {{#invoke:flag|fbaicon|KAZ}}
+|score      = 1–3
+|team2      = {{#invoke:flag|fbaicon|ENG}} [[Chelsea F.C.|Chelsea]]
+|goals1     =
+*[[Marin Tomasov|Tomasov]] {{goal|45}}
+|goals2     =
+*[[Marc Guiu|Guiu]] {{goal|14||18}}
+*[[Renato Veiga|Veiga]] {{goal|39}}
+|stadium    = [[Almaty Central Stadium]], [[Almaty]]{{refn|group=note|name=Astana}}
+|attendance = 20,982<ref>{{UEFA match attendance|2042302|Astana vs. Chelsea|date=12 December 2024|access-date=12 December 2024}}</ref>
+|referee    = [[Sven Jablonski]] ([[German Football Association|Germany]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042302/ |title=Astana vs. Chelsea |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|12|df=y}}
+|time       = 18:45
+|team1      = [[ACF Fiorentina|Fiorentina]] {{#invoke:flag|fbaicon|ITA}}
+|score      = 7–0
+|team2      = {{#invoke:flag|fbaicon|AUT}} [[LASK]]
+|goals1     =
+*[[Riccardo Sottil|Sottil]] {{goal|10||58}}
+*[[Jonathan Ikoné|Ikoné]] {{goal|22}}
+*[[Amir Richardson|Richardson]] {{goal|39}}
+*[[Rolando Mandragora|Mandragora]] {{goal|69}}
+*[[Filip Stojković|Stojković]] {{goal|82|o.g.}}
+*[[Albert Guðmundsson (footballer, born 1997)|Guðmundsson]] {{goal|85|pen.}}
+|goals2     =
+|stadium    = [[Stadio Artemio Franchi]], [[Florence]]
+|attendance = 9,211<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042297_FR.pdf |title=Full Time Summary Matchday 5 – Fiorentina v LASK |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 December 2024 |access-date=12 December 2024}}</ref>
+|referee    = [[Balázs Berke (referee)|Balázs Berke]] ([[Hungarian Football Federation|Hungary]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042297/ |title=Fiorentina vs. LASK |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|12|df=y}}
+|time       = 18:45
+|team1      = [[F.C. Copenhagen|Copenhagen]] {{#invoke:flag|fbaicon|DEN}}
+|score      = 2–0
+|team2      = {{#invoke:flag|fbaicon|SCO}} [[Heart of Midlothian F.C.|Heart of Midlothian]]
+|goals1     =
+*[[Amin Chiakha|Chiakha]] {{goal|48}}
+*[[Kevin Diks|Diks]] {{goal|78|pen.}}
+|goals2     =
+|stadium    = [[Parken Stadium]], [[Copenhagen]]
+|attendance = 24,207<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042295_FR.pdf |title=Full Time Summary Matchday 5 – Copenhagen v Heart of Midlothian |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 December 2024 |access-date=12 December 2024}}</ref>
+|referee    = [[Andrea Colombo (referee)|Andrea Colombo]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042295/ |title=Copenhagen vs. Heart of Midlothian |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|12|df=y}}
+|time       = 18:45 {{small|(21:45 [[UTC+04:00|UTC+4]])}}
+|team1      = [[FC Dinamo Minsk|Dinamo Minsk]] {{#invoke:flag|fbaicon|BLR}}
+|score      = 2–0
+|team2      = {{#invoke:flag|fbaicon|NIR}} [[Larne F.C.|Larne]]
+|goals1     =
+*[[Alyaksey Hawrylovich|Hawrylovich]] {{goal|67|pen.}}
+*[[Gleb Zherdev|Zherdzyew]] {{goal|73}}
+|goals2     =
+|stadium    = [[Sumgayit City Stadium]], [[Sumgait]], Azerbaijan{{refn|group=note|name=Belarus}}
+|attendance = 0<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042309_FR.pdf |title=Full Time Summary Matchday 5 – Dinamo Minsk v Larne |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 December 2024 |access-date=12 December 2024}}</ref>{{refn|group=note|name=Belarus}}
+|referee    = [[Sayat Karabayev]] ([[Football Federation of Kazakhstan|Kazakhstan]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042309/ |title=Dinamo Minsk vs. Larne |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|12|df=y}}
+|time       = 18:45 {{small|(21:45 [[UTC+04:00|UTC+4]])}}
+|team1      = [[FC Noah|Noah]] {{#invoke:flag|fbaicon|ARM}}
+|score      = 1–3
+|team2      = {{#invoke:flag|fbaicon|CYP}} [[APOEL FC|APOEL]]
+|goals1     =
+*[[Matheus Aiás|Aiás]] {{goal|45+4}}
+|goals2     =
+*[[Issam Chebake|Chebake]] {{goal|23}}
+*[[Georgi Kostadinov (footballer)|Kostadinov]] {{goal|89}}
+*[[David Abagna|Abagna]] {{goal|90+3}}
+|stadium    = [[Vazgen Sargsyan Republican Stadium]], [[Yerevan]]{{refn|group=note|name=Noah}}
+|attendance = 7,500<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042312_FR.pdf |title=Full Time Summary Matchday 5 – Noah v APOEL |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 December 2024 |access-date=12 December 2024}}</ref>
+|referee    = [[Miloš Milanović (referee)|Miloš Milanović]] ([[Football Association of Serbia|Serbia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042312/ |title=Noah vs. APOEL |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|12|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+02:00|UTC+2]])}}
+|team1      = [[FC Petrocub Hîncești|Petrocub Hîncești]] {{#invoke:flag|fbaicon|MDA}}
+|score      = 0–1
+|team2      = {{#invoke:flag|fbaicon|ESP}} [[Real Betis]]
+|goals1     =
+|goals2     =
+*[[Cédric Bakambu|Bakambu]] {{goal|54}}
+|stadium    = [[Zimbru Stadium]], [[Chișinău]]{{refn|group=note|name=Petrocub Hîncești}}
+|attendance = 5,354<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042307_FR.pdf |title=Full Time Summary Matchday 5 – Petrocub Hîncești v Real Betis |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 December 2024 |access-date=12 December 2024}}</ref>
+|referee    = [[Lothar D'hondt]] ([[Royal Belgian Football Association|Belgium]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042307/ |title=Petrocub Hîncești vs. Real Betis |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|12|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+02:00|UTC+2]])}}
+|team1      = [[Helsingin Jalkapalloklubi|HJK]] {{#invoke:flag|fbaicon|FIN}}
+|score      = 2–2
+|team2      = {{#invoke:flag|fbaicon|NOR}} [[Molde FK|Molde]]
+|goals1     =
+*[[Lee Erwin (footballer)|Erwin]] {{goal|32}}
+*[[Kai Meriluoto|Meriluoto]] {{goal|90+2}}
+|goals2     =
+*[[Frederik Ihler|Ihler]] {{goal|14||27}}
+|stadium    = [[Bolt Arena]], [[Helsinki]]
+|attendance = 4,454<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042301_FR.pdf |title=Full Time Summary Matchday 5 – HJK v Molde |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 December 2024 |access-date=12 December 2024}}</ref>
+|referee    = [[Atilla Karaoğlan]] ([[Turkish Football Federation|Turkey]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042301/ |title=HJK vs. Molde |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|12|df=y}}
+|time       = 18:45 {{small|(20:45 [[UTC+03:00|UTC+3]])}}
+|team1      = [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]] {{#invoke:flag|fbaicon|TUR}}
+|score      = 3–1
+|team2      = {{#invoke:flag|fbaicon|GER}} [[1. FC Heidenheim]]
+|goals1     =
+*[[Deniz Türüç|Türüç]] {{goal|6}}
+*[[Miguel Crespo|Crespo]] {{goal|18}}
+*[[Krzysztof Piątek|Piątek]] {{goal|68}}
+|goals2     =
+*[[Mathias Honsak|Honsak]] {{goal|61}}
+|stadium    = [[Başakşehir Fatih Terim Stadium]], [[Istanbul]]
+|attendance = 4,769<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042298_FR.pdf |title=Full Time Summary Matchday 5 – İstanbul Başakşehir v 1. FC Heidenheim |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 December 2024 |access-date=12 December 2024}}</ref>
+|referee    = [[Marco Guida]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042298/ |title=İstanbul Başakşehir vs. 1. FC Heidenheim |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|12|df=y}}
+|time       = 18:45
+|team1      = [[Legia Warsaw]] {{#invoke:flag|fbaicon|POL}}
+|score      = 1–2
+|team2      = {{#invoke:flag|fbaicon|SUI}} [[FC Lugano|Lugano]]
+|goals1     =
+*[[Ryoya Morishita|Morishita]] {{goal|11}}
+|goals2     =
+*[[Mattia Bottani|Bottani]] {{goal|40}}
+*[[Albian Hajdari|Hajdari]] {{goal|74}}
+|stadium    = [[Polish Army Stadium]], [[Warsaw]]
+|attendance = 21,767<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042299_FR.pdf |title=Full Time Summary Matchday 5 – Legia Warsaw v Lugano |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 December 2024 |access-date=12 December 2024}}</ref>
+|referee    = [[Juan Martínez Munuera]] ([[Royal Spanish Football Federation|Spain]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042299/ |title=Legia Warsaw vs. Lugano |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|12|df=y}}
+|time       = 18:45
+|team1      = [[NK Olimpija Ljubljana|Olimpija Ljubljana]] {{#invoke:flag|fbaicon|SVN}}
+|score      = 1–4
+|team2      = {{#invoke:flag|fbaicon|BEL}} [[Cercle Brugge K.S.V.|Cercle Brugge]]
+|goals1     =
+*[[Álex Blanco (footballer, born 1998)|Blanco]] {{goal|5}}
+|goals2     =
+*[[Kazeem Olaigbe|Olaigbe]] {{goal|2||81}}
+*[[Felipe Augusto (footballer, born 2004)|Felipe Augusto]] {{goal|24}}
+*[[Kévin Denkey|Denkey]] {{goal|72}}
+|stadium    = [[Stožice Stadium]], [[Ljubljana]]
+|attendance = 5,646<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042303_FR.pdf |title=Full Time Summary Matchday 5 – Olimpija Ljubljana v Cercle Brugge |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 December 2024 |access-date=12 December 2024}}</ref>
+|referee    = [[Adam Ladebäck]] ([[Swedish Football Association|Sweden]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042303/ |title=Olimpija Ljubljana vs. Cercle Brugge |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|12|df=y}}
+|time       = 21:00
+|team1      = [[FC St. Gallen|St. Gallen]] {{#invoke:flag|fbaicon|SUI}}
+|score      = 1–4
+|team2      = {{#invoke:flag|fbaicon|POR}} [[Vitória S.C.|Vitória de Guimarães]]
+|goals1     =
+*[[Kevin Csoboth|Csoboth]] {{goal|66}}
+|goals2     =
+*[[João Mendes (footballer, born 1994)|Mendes]] {{goal|33}}
+*[[Gustavo Silva (footballer, born 1999)|G. Silva]] {{goal|58}}
+*[[Alberto Baio|Alberto]] {{goal|84}}
+*[[Samu (footballer, born 1996)|Samu]] {{goal|90+4}}
+|stadium    = [[Kybunpark]], [[St. Gallen]]
+|attendance = 16,249<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042308_FR.pdf |title=Full Time Summary Matchday 5 – St. Gallen v Vitória de Guimarães |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 December 2024 |access-date=12 December 2024}}</ref>
+|referee    = [[Nick Walsh (referee)|Nick Walsh]] ([[Scottish Football Association|Scotland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042308/ |title=St. Gallen vs. Vitória de Guimarães |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|12|df=y}}
+|time       = 21:00
+|team1      = [[FK Mladá Boleslav|Mladá Boleslav]] {{#invoke:flag|fbaicon|CZE}}
+|score      = 1–0
+|team2      = {{#invoke:flag|fbaicon|POL}} [[Jagiellonia Białystok]]
+|goals1     =
+*[[Patrik Vydra|Vydra]] {{goal|76}}
+|goals2     =
+|stadium    = [[Lokotrans Aréna]], [[Mladá Boleslav]]
+|attendance = 3,316<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042306_FR.pdf |title=Full Time Summary Matchday 5 – Mladá Boleslav v Jagiellonia Białystok |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 December 2024 |access-date=12 December 2024}}</ref>
+|referee    = [[David Dickinson (referee)|David Dickinson]] ([[Scottish Football Association|Scotland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042306/ |title=Mladá Boleslav vs. Jagiellonia Białystok |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|12|df=y}}
+|time       = 21:00
+|team1      = [[KAA Gent|Gent]] {{#invoke:flag|fbaicon|BEL}}
+|score      = 3–0
+|team2      = {{#invoke:flag|fbaicon|SRB}} [[FK TSC|TSC]]
+|goals1     =
+*[[Max Dean (footballer)|Dean]] {{goal|8|pen.}}
+*[[Omri Gandelman|Gandelman]] {{goal|13}}
+*[[Franck Surdez|Surdez]] {{goal|20}}
+|goals2     =
+|stadium    = [[Planet Group Arena]], [[Ghent]]
+|attendance = 5,423<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042296_FR.pdf |title=Full Time Summary Matchday 5 – Gent v TSC |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 December 2024 |access-date=12 December 2024}}</ref>
+|referee    = [[Ashot Ghaltakhchyan]] ([[Football Federation of Armenia|Armenia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042296/ |title=Gent vs. TSC |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|12|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+02:00|UTC+2]])}}
+|team1      = [[AC Omonia|Omonia]] {{#invoke:flag|fbaicon|CYP}}
+|score      = 3–1
+|team2      = {{#invoke:flag|fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]]
+|goals1     =
+*[[Andronikos Kakoullis|Kakoullis]] {{goal|52}}
+*[[Willy Semedo|Semedo]] {{goal|66}}
+*[[Saidou Alioum|Saidou]] {{goal|90+6}}
+|goals2     =
+*[[Dion Drena Beljo|Beljo]] {{goal|62}}
+|stadium    = [[GSP Stadium]], [[Nicosia]]
+|attendance = 7,801<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042300_FR.pdf |title=Full Time Summary Matchday 5 – Omonia v Rapid Wien |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 December 2024 |access-date=12 December 2024}}</ref>
+|referee    = [[Daniel Stefański]] ([[Polish Football Association|Poland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042300/ |title=Omonia vs. Rapid Wien |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|12|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+02:00|UTC+2]])}}
+|team1      = [[Pafos FC|Pafos]] {{#invoke:flag|fbaicon|CYP}}
+|score      = 2–0
+|team2      = {{#invoke:flag|fbaicon|SVN}} [[NK Celje|Celje]]
+|goals1     =
+*[[Vlad Dragomir|Dragomir]] {{goal|48}}
+*[[João Correia (footballer, born 1996)|Correia]] {{goal|63}}
+|goals2     =
+|stadium    = [[Alphamega Stadium]], [[Limassol]]{{refn|group=note|name=Pafos}}
+|attendance = 2,051<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042310_FR.pdf |title=Full Time Summary Matchday 5 – Pafos v Celje |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 December 2024 |access-date=12 December 2024}}</ref>
+|referee    = [[Paweł Raczkowski]] ([[Polish Football Association|Poland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042310/ |title=Pafos vs. Celje |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|12|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Shamrock Rovers F.C.|Shamrock Rovers]] {{#invoke:flag|fbaicon|IRL}}
+|score      = 3–0
+|team2      = {{#invoke:flag|fbaicon|BIH}} [[FK Borac Banja Luka|Borac Banja Luka]]
+|goals1     =
+*[[Johnny Kenny|Kenny]] {{goal|12||64}}
+*[[Neil Farrugia|Farrugia]] {{goal|56}}
+|goals2     =
+|stadium    = [[Tallaght Stadium]], [[Tallaght]]
+|attendance = 7,442<ref>{{UEFA match attendance|2042304|Shamrock Rovers vs. Borac Banja Luka|date=12 December 2024|access-date=12 December 2024}}</ref>
+|referee    = [[Stefan Ebner]] ([[Austrian Football Association|Austria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042304/ |title=Shamrock Rovers vs. Borac Banja Luka |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|12|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[The New Saints F.C.|The New Saints]] {{#invoke:flag|fbaicon|WAL}}
+|score      = 0–2
+|team2      = {{#invoke:flag|fbaicon|GRE}} [[Panathinaikos F.C.|Panathinaikos]]
+|goals1     =
+|goals2     =
+*[[Filip Đuričić|Đuričić]] {{goal|15}}
+*[[Fotis Ioannidis|Ioannidis]] {{goal|62|pen.}}
+|stadium    = [[New Meadow]], [[Shrewsbury]], England{{refn|group=note|name=The New Saints}}
+|attendance = 5,716<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042305_FR.pdf |title=Full Time Summary Matchday 5 – The New Saints v Panathinaikos |work=[[UEFA]] |publisher=Union of European Football Associations |date=12 December 2024 |access-date=12 December 2024}}</ref>
+|referee    = [[Oliver Reitala]] ([[Football Association of Finland|Finland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042305/ |title=The New Saints vs. Panathinaikos |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+
+===Matchday 6===
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|19|df=y}}
+|time       = 21:00
+|team1      = [[1. FC Heidenheim]] {{#invoke:flag|fbaicon|GER}}
+|score      = 1–1
+|team2      = {{#invoke:flag|fbaicon|SUI}} [[FC St. Gallen|St. Gallen]]
+|goals1     =
+*[[Norman Theuerkauf|Theuerkauf]] {{goal|30}}
+|goals2     =
+*[[Jozo Stanić|Stanić]] {{goal|77}}
+|stadium    = [[Voith-Arena]], [[Heidenheim an der Brenz]]
+|attendance = 12,800<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042317_FR.pdf |title=Full Time Summary Matchday 6 – 1. FC Heidenheim v St. Gallen |work=[[UEFA]] |publisher=Union of European Football Associations |date=19 December 2024 |access-date=19 December 2024}}</ref>
+|referee    = [[Javier Alberola Rojas]] ([[Royal Spanish Football Federation|Spain]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042317/ |title=1. FC Heidenheim vs. St. Gallen |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|19|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+02:00|UTC+2]])}}
+|team1      = [[APOEL FC|APOEL]] {{#invoke:flag|fbaicon|CYP}}
+|score      = 1–1
+|team2      = {{#invoke:flag|fbaicon|KAZ}} [[FC Astana|Astana]]
+|goals1     =
+*[[Anastasios Donis|Donis]] {{goal|56}}
+|goals2     =
+*[[Kipras Kažukolovas|Kažukolovas]] {{goal|64}}
+|stadium    = [[GSP Stadium]], [[Nicosia]]
+|attendance = 11,181<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042319_FR.pdf |title=Full Time Summary Matchday 6 – APOEL v Astana |work=[[UEFA]] |publisher=Union of European Football Associations |date=19 December 2024 |access-date=19 December 2024}}</ref>
+|referee    = [[Sebastian Gishamer]] ([[Austrian Football Association|Austria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042319/ |title=APOEL vs. Astana |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|19|df=y}}
+|time       = 21:00
+|team1      = [[Cercle Brugge K.S.V.|Cercle Brugge]] {{#invoke:flag|fbaicon|BEL}}
+|score      = 1–1
+|team2      = {{#invoke:flag|fbaicon|TUR}} [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|goals1     =
+*[[Paris Brunner|Brunner]] {{goal|82}}
+|goals2     =
+*[[Krzysztof Piątek|Piątek]] {{goal|74}}
+|stadium    = [[Jan Breydel Stadium]], [[Bruges]]
+|attendance = 4,411<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042322_FR.pdf |title=Full Time Summary Matchday 6 – Cercle Brugge v İstanbul Başakşehir |work=[[UEFA]] |publisher=Union of European Football Associations |date=19 December 2024 |access-date=19 December 2024}}</ref>
+|referee    = [[István Vad]] ([[Hungarian Football Federation|Hungary]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042322/ |title=Cercle Brugge vs. İstanbul Başakşehir |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|19|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Chelsea F.C.|Chelsea]] {{#invoke:flag|fbaicon|ENG}}
+|score      = 5–1
+|team2      = {{#invoke:flag|fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]]
+|goals1     =
+*[[Marc Guiu|Guiu]] {{goal|23||34||45+3}}
+*[[Kiernan Dewsbury-Hall|Dewsbury-Hall]] {{goal|40}}
+*[[Marc Cucurella|Cucurella]] {{goal|58}}
+|goals2     =
+*[[Markus Poom|Poom]] {{goal|26}}
+|stadium    = [[Stamford Bridge (stadium)|Stamford Bridge]], [[London]]
+|attendance = 38,467<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042313_FR.pdf |title=Full Time Summary Matchday 6 – Chelsea v Shamrock Rovers |work=[[UEFA]] |publisher=Union of European Football Associations |date=19 December 2024 |access-date=19 December 2024}}</ref>
+|referee    = [[Willy Delajod]] ([[French Football Federation|France]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042313/ |title=Chelsea vs. Shamrock Rovers |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|19|df=y}}
+|time       = 21:00
+|team1      = [[Djurgårdens IF Fotboll|Djurgårdens IF]] {{#invoke:flag|fbaicon|SWE}}
+|score      = 3–1
+|team2      = {{#invoke:flag|fbaicon|POL}} [[Legia Warsaw]]
+|goals1     =
+*[[Tokmac Nguen|Nguen]] {{goal|24}}
+*[[Deniz Hümmet|Hümmet]] {{goal|45+4}}
+*[[Patric Åslund|Åslund]] {{goal|76}}
+|goals2     =
+*[[Paweł Wszołek|Wszołek]] {{goal|56}}
+|stadium    = [[Tele2 Arena]], [[Stockholm]]
+|attendance = 23,270<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042318_FR.pdf |title=Full Time Summary Matchday 6 – Djurgårdens IF v Legia Warsaw |work=[[UEFA]] |publisher=Union of European Football Associations |date=19 December 2024 |access-date=19 December 2024}}</ref>
+|referee    = [[David Šmajc]] ([[Football Association of Slovenia|Slovenia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042318/ |title=Djurgårdens IF vs. Legia Warsaw |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|19|df=y}}
+|time       = 21:00
+|team1      = [[FC Lugano|Lugano]] {{#invoke:flag|fbaicon|SUI}}
+|score      = 2–2
+|team2      = {{#invoke:flag|fbaicon|CYP}} [[Pafos FC|Pafos]]
+|goals1     =
+*[[Hadj Mahmoud|Mahmoud]] {{goal|7}}
+*[[Mattia Bottani|Bottani]] {{goal|33}}
+|goals2     =
+*[[Amir Saipi|Saipi]] {{goal|4|o.g.}}
+*[[David Goldar|Goldar]] {{goal|90+5}}
+|stadium    = [[Stockhorn Arena]], [[Thun]]{{refn|group=note|name=Lugano}}
+|attendance = 1,795<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042323_FR.pdf |title=Full Time Summary Matchday 6 – Lugano v Pafos |work=[[UEFA]] |publisher=Union of European Football Associations |date=19 December 2024 |access-date=19 December 2024}}</ref>
+|referee    = [[Nenad Minaković]] ([[Football Association of Serbia|Serbia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042323/ |title=Lugano vs. Pafos |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|19|df=y}}
+|time       = 21:00
+|team1      = [[FK Borac Banja Luka|Borac Banja Luka]] {{#invoke:flag|fbaicon|BIH}}
+|score      = 0–0
+|team2      = {{#invoke:flag|fbaicon|CYP}} [[AC Omonia|Omonia]]
+|goals1     =
+|goals2     =
+|stadium    = [[Banja Luka City Stadium]], [[Banja Luka]]
+|attendance = 5,034<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042327_FR.pdf |title=Full Time Summary Matchday 6 – Borac Banja Luka v Omonia |work=[[UEFA]] |publisher=Union of European Football Associations |date=19 December 2024 |access-date=19 December 2024}}</ref>
+|referee    = [[Mohammed Al-Hakim]] ([[Swedish Football Association|Sweden]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042327/ |title=Borac Banja Luka vs. Omonia |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|19|df=y}}
+|time       = 21:00
+|team1      = [[FK TSC|TSC]] {{#invoke:flag|fbaicon|SRB}}
+|score      = 4–3
+|team2      = {{#invoke:flag|fbaicon|ARM}} [[FC Noah|Noah]]
+|goals1     =
+*[[Petar Stanić|Stanić]] {{goal|41}}
+*[[Ifet Đakovac|Đakovac]] {{goal|74||76}}
+*[[Miloš Pantović (footballer, born 2002)|Pantović]] {{goal|81}}
+|goals2     =
+*[[Matheus Aiás|Aiás]] {{goal|5||48}}
+*[[Hélder Ferreira (footballer, born 1997)|Ferreira]] {{goal|15}}
+|stadium    = [[TSC Arena]], [[Bačka Topola]]
+|attendance = 1,210<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042326_FR.pdf |title=Full Time Summary Matchday 6 – TSC v Noah |work=[[UEFA]] |publisher=Union of European Football Associations |date=19 December 2024 |access-date=19 December 2024}}</ref>
+|referee    = [[Marian Barbu]] ([[Romanian Football Federation|Romania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042326/ |title=TSC vs. Noah |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|19|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Heart of Midlothian F.C.|Heart of Midlothian]] {{#invoke:flag|fbaicon|SCO}}
+|score      = 2–2
+|team2      = {{#invoke:flag|fbaicon|MDA}} [[FC Petrocub Hîncești|Petrocub Hîncești]]
+|goals1     =
+*[[James Wilson (footballer, born 2007)|Wilson]] {{goal|64}}
+*[[Blair Spittal|Spittal]] {{goal|70}}
+|goals2     =
+*[[Sergiu Plătică|Plătică]] {{goal|21}}
+*[[Victor Mudrac|Mudrac]] {{goal|83|pen.}}
+|stadium    = [[Tynecastle Park]], [[Edinburgh]]
+|attendance = 17,103<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042324_FR.pdf |title=Full Time Summary Matchday 6 – Heart of Midlothian v Petrocub Hîncești |work=[[UEFA]] |publisher=Union of European Football Associations |date=19 December 2024 |access-date=19 December 2024}}</ref>
+|referee    = [[Ondřej Berka]] ([[Football Association of the Czech Republic|Czech Republic]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042324/ |title=Heart of Midlothian vs. Petrocub Hîncești |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|19|df=y}}
+|time       = 21:00
+|team1      = [[Jagiellonia Białystok]] {{#invoke:flag|fbaicon|POL}}
+|score      = 0–0
+|team2      = {{#invoke:flag|fbaicon|SVN}} [[NK Olimpija Ljubljana|Olimpija Ljubljana]]
+|goals1     =
+|goals2     =
+|stadium    = [[Białystok Municipal Stadium]], [[Białystok]]
+|attendance = 14,329<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042328_FR.pdf |title=Full Time Summary Matchday 6 – Jagiellonia Białystok v Olimpija Ljubljana |work=[[UEFA]] |publisher=Union of European Football Associations |date=19 December 2024 |access-date=19 December 2024}}</ref>
+|referee    = [[Luis Godinho]] ([[Portuguese Football Federation|Portugal]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042328/ |title=Jagiellonia Białystok vs. Olimpija Ljubljana |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|19|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Larne F.C.|Larne]] {{#invoke:flag|fbaicon|NIR}}
+|score      = 1–0
+|team2      = {{#invoke:flag|fbaicon|BEL}} [[KAA Gent|Gent]]
+|goals1     =
+*[[Tomás Cosgrove|Cosgrove]] {{goal|74}}
+|goals2     =
+|stadium    = [[Windsor Park]], [[Belfast]]{{refn|group=note|name=Larne}}
+|attendance = 2,393<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042330_FR.pdf |title=Full Time Summary Matchday 6 – Larne v Gent |work=[[UEFA]] |publisher=Union of European Football Associations |date=19 December 2024 |access-date=19 December 2024}}</ref>
+|referee    = [[Sigurd Kringstad]] ([[Norwegian Football Federation|Norway]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042330/ |title=Larne vs. Gent |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|19|df=y}}
+|time       = 21:00
+|team1      = [[LASK]] {{#invoke:flag|fbaicon|AUT}}
+|score      = 1–1
+|team2      = {{#invoke:flag|fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]
+|goals1     =
+*[[Marin Ljubičić (footballer, born 2002)|Ljubičić]] {{goal|26}}
+|goals2     =
+*[[Ari Sigurpálsson|Sigurpálsson]] {{goal|23|pen.}}
+|stadium    = [[Raiffeisen Arena (Linz)|Raiffeisen Arena]], [[Linz]]
+|attendance = 7,900<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042314_FR.pdf |title=Full Time Summary Matchday 6 – LASK v Víkingur Reykjavík |work=[[UEFA]] |publisher=Union of European Football Associations |date=19 December 2024 |access-date=19 December 2024}}</ref>
+|referee    = [[Mohammad Al-Emara]] ([[Football Association of Finland|Finland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042314/ |title=LASK vs. Víkingur Reykjavík |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|19|df=y}}
+|time       = 21:00
+|team1      = [[Molde FK|Molde]] {{#invoke:flag|fbaicon|NOR}}
+|score      = 4–3
+|team2      = {{#invoke:flag|fbaicon|CZE}} [[FK Mladá Boleslav|Mladá Boleslav]]
+|goals1     =
+*[[Frederik Ihler|Ihler]] {{goal|27}}
+*[[Tomáš Král (footballer)|Král]] {{goal|42|o.g.}}
+*[[Markus André Kaasa|Kaasa]] {{goal|64}}
+*[[Halldor Stenevik|Stenevik]] {{goal|90+1}}
+|goals2     =
+*[[Marek Suchý|Suchý]] {{goal|5}}
+*[[Vasil Kušej|Kušej]] {{goal|59}}
+*[[Patrik Vydra|Vydra]] {{goal|61}}
+|stadium    = [[Aker Stadion]], [[Molde]]
+|attendance = 1,750<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042316_FR.pdf |title=Full Time Summary Matchday 6 – Molde v Mladá Boleslav |work=[[UEFA]] |publisher=Union of European Football Associations |date=19 December 2024 |access-date=19 December 2024}}</ref>
+|referee    = [[Visar Kastrati]] ([[Football Federation of Kosovo|Kosovo]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042316/ |title=Molde vs. Mladá Boleslav |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|19|df=y}}
+|time       = 21:00
+|team1      = [[NK Celje|Celje]] {{#invoke:flag|fbaicon|SVN}}
+|score      = 3–2
+|team2      = {{#invoke:flag|fbaicon|WAL}} [[The New Saints F.C.|The New Saints]]
+|goals1     =
+*[[Edmilson (footballer, born 1997)|Edmilson]] {{goal|20||43}}
+*[[David Zec|Zec]] {{goal|79}}
+|goals2     =
+*[[Danny Davies|Davies]] {{goal|19}}
+*[[Rory Holden|Holden]] {{goal|42}}
+|stadium    = [[Stadion Z'dežele]], [[Celje]]
+|attendance = 2,640<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042329_FR.pdf |title=Full Time Summary Matchday 6 – Celje v The New Saints |work=[[UEFA]] |publisher=Union of European Football Associations |date=19 December 2024 |access-date=19 December 2024}}</ref>
+|referee    = [[Lukas Fähndrich]] ([[Swiss Football Association|Switzerland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042329/ |title=Celje vs. The New Saints |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|19|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+02:00|UTC+2]])}}
+|team1      = [[Panathinaikos F.C.|Panathinaikos]] {{#invoke:flag|fbaicon|GRE}}
+|score      = 4–0
+|team2      = {{#invoke:flag|fbaicon|BLR}} [[FC Dinamo Minsk|Dinamo Minsk]]
+|goals1     =
+*[[Alexander Jeremejeff|Jeremejeff]] {{goal|33}}
+*[[Tetê]] {{goal|54||65}}
+*[[Fotis Ioannidis|Ioannidis]] {{goal|84}}
+|goals2     =
+|stadium    = [[Olympic Stadium (Athens)|Olympic Stadium]], [[Athens]]
+|attendance = 19,866<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042325_FR.pdf |title=Full Time Summary Matchday 6 – Panathinaikos v Dinamo Minsk |work=[[UEFA]] |publisher=Union of European Football Associations |date=19 December 2024 |access-date=19 December 2024}}</ref>
+|referee    = [[Rob Hennessy]] ([[Football Association of Ireland|Republic of Ireland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042325/ |title=Panathinaikos vs. Dinamo Minsk |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|19|df=y}}
+|time       = 21:00
+|team1      = [[Real Betis]] {{#invoke:flag|fbaicon|ESP}}
+|score      = 1–0
+|team2      = {{#invoke:flag|fbaicon|FIN}} [[Helsingin Jalkapalloklubi|HJK]]
+|goals1     =
+*[[Johnny Cardoso|Cardoso]] {{goal|27}}
+|goals2     =
+|stadium    = [[Estadio Benito Villamarín]], [[Seville]]
+|attendance = 35,779<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042315_FR.pdf |title=Full Time Summary Matchday 6 – Real Betis v HJK |work=[[UEFA]] |publisher=Union of European Football Associations |date=19 December 2024 |access-date=19 December 2024}}</ref>
+|referee    = [[Patrik Kolarić]] ([[Croatian Football Federation|Croatia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042315/ |title=Real Betis vs. HJK |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|19|df=y}}
+|time       = 21:00
+|team1      = [[SK Rapid Wien|Rapid Wien]] {{#invoke:flag|fbaicon|AUT}}
+|score      = 3–0
+|team2      = {{#invoke:flag|fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]]
+|goals1     =
+*[[Dion Drena Beljo|Beljo]] {{goal|45+2}}
+*[[Nikolaus Wurmbrand|Wurmbrand]] {{goal|51||64}}
+|goals2     =
+|stadium    = [[Allianz Stadion]], [[Vienna]]
+|attendance = 24,465<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042320_FR.pdf |title=Full Time Summary Matchday 6 – Rapid Wien v Copenhagen |work=[[UEFA]] |publisher=Union of European Football Associations |date=19 December 2024 |access-date=19 December 2024}}</ref>
+|referee    = [[John Beaton]] ([[Scottish Football Association|Scotland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042320/ |title=Rapid Wien vs. Copenhagen |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2024|12|19|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Vitória S.C.|Vitória de Guimarães]] {{#invoke:flag|fbaicon|POR}}
+|score      = 1–1
+|team2      = {{#invoke:flag|fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+|goals1     =
+*[[Gustavo Silva (footballer, born 1999)|G. Silva]] {{goal|33}}
+|goals2     =
+*[[Rolando Mandragora|Mandragora]] {{goal|87}}
+|stadium    = [[Estádio D. Afonso Henriques]], [[Guimarães]]
+|attendance = 16,466<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2042321_FR.pdf |title=Full Time Summary Matchday 6 – Vitória de Guimarães v Fiorentina |work=[[UEFA]] |publisher=Union of European Football Associations |date=19 December 2024 |access-date=19 December 2024}}</ref>
+|referee    = [[Juxhin Xhaja]] ([[Albanian Football Association|Albania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2042321/ |title=Vitória de Guimarães vs. Fiorentina |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 August 2024}}</ref>
+}}
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+<references />
+
+==External links==
+*{{Official website|https://www.uefa.com/uefaconferenceleague/}}
+
+{{UEFA Europa Conference League phases}}
+{{2024–25 in European football (UEFA)}}
+
+{{DEFAULTSORT:Uefa Conference League league phase 2024-25}}
+[[Category:2024–25 UEFA Conference League|*2]]
+[[Category:UEFA Conference League league phases|2024-25]]
+[[Category:October 2024 sports events in Europe]]
+[[Category:November 2024 sports events in Europe]]
+[[Category:December 2024 sports events in Europe]]

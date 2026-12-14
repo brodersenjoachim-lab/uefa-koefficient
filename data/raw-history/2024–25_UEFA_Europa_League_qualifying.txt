@@ -1,0 +1,2011 @@
+{{Short description|European football tournament}}
+{{Use dmy dates|date=December 2023}}
+
+The '''[[2024–25 UEFA Europa League]] qualifying phase and play-off round''' began on 11 July and ended on 29 August 2024.<ref name=circular>{{cite magazine |url=https://editorial.uefa.com/resources/0283-1874e7570089-f2d5555be979-1000/20230707_circular_2023_36_en.zip |title=UEFA club competitions cycle 2024–27 ("Post 2024") |number=36/2023 |magazine=UEFA Circular Letter |publisher=[[UEFA|Union of European Football Associations]] |date=7 July 2023 |access-date=14 December 2023}}</ref>
+
+A total of 52 teams competed in the qualifying system, which included the qualifying phase and the play-off round. The 12 winners of the play-off round advanced to the [[2024–25 UEFA Europa League league phase|league phase]], to join the 13 teams that entered in the league stage, along with the seven losers of the [[2024–25 UEFA Champions League qualifying phase and play-off round#Play-off round|Champions League play-off round]] (five from the [[2024–25 UEFA Champions League qualifying phase and play-off round#Champions Path|Champions Path]] and two from the [[2024–25 UEFA Champions League qualifying phase and play-off round#League Path|League Path]]), and the four losers of the [[2024–25 UEFA Champions League qualifying phase and play-off round#Third qualifying round|Champions League third qualifying round]] (League Path).<ref name="New format">{{cite news |date=25 October 2023 |title=New format for Champions League post-2024: Everything you need to know |url=https://www.uefa.com/uefachampionsleague/news/0268-12157d69ce2d-9f011c70f6fa-1000--new-format-for-champions-league-post-2024-everything-you-ne/ |access-date=14 December 2023 |website=[[UEFA]]}}</ref>
+
+Times are [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]]), as listed by UEFA (local times, if different, are in parentheses).
+
+==Format==
+The qualifying phase was split into two paths – the Champions Path and the Main Path. The Champions Path contained teams which were eliminated from the [[2024–25 UEFA Champions League qualifying phase and play-off round#Champions Path|Champions League Champions Path]], and the Main Path contained teams which qualified as the third-placed or the fourth-placed team from their domestic league or as domestic cup winners. The paths were merged in the play-off round.
+
+Each tie was played over [[Two-legged tie|two legs]], with each team playing one leg at home. The team that scored more goals on aggregate over the two legs advanced to the next round. If the aggregate score was level at the end of normal time of the second leg, [[Overtime (sports)#Association football|extra time]] was played, and if the same number of goals was scored by both teams during extra time, the tie was decided by a [[Penalty shoot-out (association football)|penalty shoot-out]].<ref>{{cite news|url=https://www.uefa.com/news-media/news/026a-1298aeb73a7a-5b64cb68d920-1000--abolition-of-the-away-goals-rule-in-all-uefa-club-competitions/|title=Abolition of the away goals rule in all UEFA club competitions|website=[[UEFA]] |publisher=Union of European Football Associations|date=24 June 2021}}</ref>
+
+In the draws for each round, teams were seeded based on their [[UEFA coefficient#Men's Club coefficient|UEFA club coefficients]] at the beginning of the season, with the teams divided into seeded and unseeded pots containing the same number of teams. A seeded team was drawn against an unseeded team, with the order of legs in each tie decided by draw. As the identity of the winners of the previous round may not have been known at the time of the draws, the seeding was carried out under the assumption that the team with the higher coefficient of an undecided tie advanced to the subsequent round. In practice, this meant if the team with the lower coefficient advanced in the Europa League or the team with the higher coefficient was eliminated from the Champions League, it would simply take the seeding of its opponent.
+
+Prior to the draws, UEFA could form "groups" in accordance with the principles set by the Club Competitions Committee, purely for the convenience of the draw and not to resemble any real groupings in the sense of the competition. Teams from associations with political conflicts as decided by UEFA could not be drawn into the same tie. After the draws, the order of legs of a tie could be reversed by UEFA due to scheduling or venue conflicts.
+
+==Schedule==
+The schedule of the competition was as follows. Matches were scheduled for Thursdays, though exceptionally could take place on Tuesdays or Wednesdays due to scheduling conflicts.<ref name=circular/>
+
+{| class="wikitable" style="text-align:center"
+|+Schedule for 2024–25 UEFA Europa League
+|-
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|First qualifying round
+|18 June 2024
+|11 July 2024
+|18 July 2024
+|-
+|Second qualifying round
+|19 June 2024
+|25 July 2024
+|1 August 2024
+|-
+|Third qualifying round
+|22 July 2024
+|8 August 2024
+|15 August 2024
+|-
+|Play-off round
+|5 August 2024
+|22 August 2024
+|29 August 2024
+|}
+
+==Teams==
+In the qualifying stage, the teams were divided into two paths:
+*'''Champions Path (12 teams)''':
+**'''Third qualifying round''': 12 losers of the [[2024–25 UEFA Champions League qualifying phase and play-off round#Second qualifying round|Champions League Champions Path second qualifying round]].
+*'''Main Path''':
+**'''First qualifying round (12 teams)''': 12 teams which entered in this round.
+**'''Second qualifying round (18 teams)''': 12 teams which entered in this round, and 6 winners of the first qualifying round.
+**'''Third qualifying round (14 teams)''': 3 teams which entered in this round, 2 losers of the [[2024–25 UEFA Champions League qualifying phase and play-off round#Second qualifying round|Champions League League Path second qualifying round]], and 9 winners of the second qualifying round.
+
+The winners of the third qualifying round were combined into a single path for the play-off round:
+*'''Play-off round (24 teams)''': 5 teams which entered this round, 6 losers of the [[2024–25 UEFA Champions League qualifying phase and play-off round#Third qualifying round|Champions League Champions Path third qualifying round]], 6 winners of the Champions Path third qualifying round, and 7 winners of the Main Path third qualifying round.
+
+All teams eliminated from the qualifying phase and play-off round entered the [[2024–25 UEFA Conference League|Conference League]]:
+*The 6 losers of the Main Path first qualifying round entered the [[2024–25 UEFA Conference League qualifying phase and play-off round#Second qualifying round|Main Path second qualifying round]].
+*The 9 losers of the Main Path second qualifying round entered the [[2024–25 UEFA Conference League qualifying phase and play-off round#Third qualifying round|Main Path third qualifying round]].
+*The 6 losers of the Champions Path third qualifying round entered the [[2024–25 UEFA Conference League qualifying phase and play-off round#Play-off round|Champions Path play-off round]].
+*The 7 losers of the Main Path third qualifying round entered the [[2024–25 UEFA Conference League qualifying phase and play-off round#Play-off round|Main Path play-off round]].
+*The 12 losers of the play-off round entered the [[2024–25 UEFA Conference League league phase|league phase]].
+
+Below were the participating teams (with their 2024 [[UEFA coefficient#Men's Club coefficient|UEFA club coefficients]], not used as seeding for the Champions Path, however),<ref name="club coefficients"/> grouped by their starting rounds.
+
+{| class="wikitable"
+!Key to colours
+|-bgcolor=#BBF3BB
+|Winners of play-off round advanced to '''[[2024–25 UEFA Europa League league phase|league phase]]'''
+|-bgcolor=#BBF3FF
+|Losers of play-off round entered '''[[2024–25 UEFA Conference League league phase|Conference League league phase]]'''
+|-bgcolor=#FFBBFF
+|Losers of third qualifying round entered '''[[2024–25 UEFA Conference League qualifying phase and play-off round#Play-off round|Conference League play-off round]]'''
+|-bgcolor=#FFFFBB
+|Losers of second qualifying round entered '''[[2024–25 UEFA Conference League qualifying phase and play-off round#Third qualifying round|Conference League third qualifying round]]'''
+|-bgcolor=#DDDDDD
+|Losers of first qualifying round entered '''[[2024–25 UEFA Conference League qualifying phase and play-off round#Second qualifying round|Conference League second qualifying round]]'''
+|}
+
+{|
+|-valign=top
+|
+{| class="wikitable"
+|+[[#Play-off round|Play-off round]]
+|-
+!width=200|Team
+!width=50|{{Tooltip|Coeff.|UEFA Club Coefficient}}<ref name="club coefficients"/>
+|-bgcolor=#BBF3BB
+|{{fbaicon|GRE}} [[PAOK FC|PAOK]] {{Cref2|CH Q3}}
+|align=right|37.000
+|-bgcolor=#BBF3FF
+|{{fbaicon|AUT}} [[LASK]]
+|align=right|37.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|HUN}} [[Ferencvárosi TC|Ferencváros]] {{Cref2|CH Q3}}
+|align=right|35.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|BUL}} [[PFC Ludogorets Razgrad|Ludogorets Razgrad]]{{Cref2|CH Q3}}
+|align=right|26.000
+|-bgcolor=#BBF3FF
+|{{fbaicon|CYP}} [[APOEL FC|APOEL]] {{Cref2|CH Q3}}
+|align=right|14.500
+|-bgcolor=#BBF3BB
+|{{fbaicon|BEL}} [[R.S.C. Anderlecht|Anderlecht]]
+|align=right|14.500
+|-bgcolor=#BBF3BB
+|{{fbaicon|TUR}} [[Beşiktaş J.K.|Beşiktaş]]
+|align=right|12.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|ROU}} [[FCSB]] {{Cref2|CH Q3}}
+|align=right|10.500
+|-bgcolor=#BBF3FF
+|{{fbaicon|SCO}} [[Heart of Midlothian F.C.|Heart of Midlothian]]
+|align=right|7.210
+|-bgcolor=#BBF3FF
+|{{fbaicon|SRB}} [[FK TSC|TSC]]
+|align=right|5.555
+|-bgcolor=#BBF3FF
+|{{fbaicon|POL}} [[Jagiellonia Białystok]] {{Cref2|CH Q3}}
+|align=right|5.075
+|}
+|
+{| class="wikitable"
+|+[[#Third qualifying round|Third qualifying round]] (Champions Path)
+|-
+!width=200|Team
+!width=50|{{Tooltip|Coeff.|UEFA Club Coefficient}}<ref name="club coefficients"/>
+|-bgcolor=#BBF3BB
+|{{fbaicon|ISR}} [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]] {{Cref2|CH Q2}}
+|align=right|35.500
+|-bgcolor=#FFBBFF
+|{{fbaicon|FRO}} [[Klaksvíkar Ítróttarfelag|KÍ]] {{Cref2|CH Q2}}
+|align=right|10.000
+|-bgcolor=#BBF3FF
+|{{fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]] {{Cref2|CH Q2}}
+|align=right|9.500
+|-bgcolor=#FFBBFF
+|{{fbaicon|GIB}} [[Lincoln Red Imps F.C.|Lincoln Red Imps]] {{Cref2|CH Q2}}
+|align=right|9.000
+|-bgcolor=#FFBBFF
+|{{fbaicon|WAL}} [[The New Saints F.C.|The New Saints]] {{Cref2|CH Q2}}
+|align=right|8.500
+|-bgcolor=#BBF3BB
+|{{fbaicon|LVA}} [[FK RFS|RFS]] {{Cref2|CH Q2}}
+|align=right|8.000
+|-bgcolor=#BBF3FF
+|{{fbaicon|MDA}} [[FC Petrocub Hîncești|Petrocub Hîncești]] {{Cref2|CH Q2}}
+|align=right|7.000
+|-bgcolor=#BBF3FF
+|{{fbaicon|BIH}} [[FK Borac Banja Luka|Borac Banja Luka]] {{Cref2|CH Q2}}
+|align=right|5.500
+|-bgcolor=#FFBBFF
+|{{fbaicon|SVN}} [[NK Celje|Celje]] {{Cref2|CH Q2}}
+|align=right|4.500
+|-bgcolor=#BBF3FF
+|{{fbaicon|BLR}} [[FC Dinamo Minsk|Dinamo Minsk]] {{Cref2|CH Q2}}
+|align=right|4.500
+|-bgcolor=#FFBBFF
+|{{fbaicon|LTU}} [[FK Panevėžys|Panevėžys]] {{Cref2|CH Q2}}
+|align=right|4.000
+|-bgcolor=#FFBBFF
+|{{fbaicon|AND}} [[UE Santa Coloma]] {{Cref2|CH Q2}}
+|align=right|1.199
+|}
+{| class="wikitable"
+|+[[#Third qualifying round|Third qualifying round]] (Main Path)
+|-
+!width=200|Team
+!width=50|{{Tooltip|Coeff.|UEFA Club Coefficient}}<ref name="club coefficients"/>
+|-bgcolor=#BBF3BB
+|{{fbaicon|CZE}} [[FC Viktoria Plzeň|Viktoria Plzeň]]
+|align=right|28.000
+|-bgcolor=#FFBBFF
+|{{fbaicon|SRB}} [[FK Partizan|Partizan]] {{Cref2|LP Q2}}
+|align=right|25.500
+|-bgcolor=#FFBBFF
+|{{fbaicon|SUI}} [[Servette FC|Servette]]
+|align=right|9.000
+|-bgcolor=#BBF3FF
+|{{fbaicon|SUI}} [[FC Lugano|Lugano]] {{Cref2|LP Q2}}
+|align=right|8.000
+|-bgcolor=#FFBBFF
+|{{fbaicon|UKR}} [[FC Kryvbas Kryvyi Rih|Kryvbas Kryvyi Rih]]
+|align=right|5.600
+|}
+|
+{| class="wikitable"
+|+[[#Second qualifying round|Second qualifying round]]
+|-
+!width=200|Team
+!width=50|{{Tooltip|Coeff.|UEFA Club Coefficient}}<ref name="club coefficients"/>
+|-bgcolor=#BBF3BB
+|{{fbaicon|NED}} [[AFC Ajax|Ajax]]
+|align=right|67.000
+|-bgcolor=#BBF3BB
+|{{fbaicon|POR}} [[S.C. Braga|Braga]]
+|align=right|49.000
+|-bgcolor=#BBF3FF
+|{{fbaicon|NOR}} [[Molde FK|Molde]]
+|align=right|28.500
+|-bgcolor=#BBF3FF
+|{{fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]]
+|align=right|14.000
+|-bgcolor=#FFBBFF
+|{{fbaicon|CRO}} [[HNK Rijeka|Rijeka]]
+|align=right|12.000
+|-bgcolor=#FFBBFF
+|{{fbaicon|TUR}} [[Trabzonspor]]
+|align=right|11.500
+|-bgcolor=#FFBBFF
+|{{fbaicon|BEL}} [[Cercle Brugge K.S.V.|Cercle Brugge]]
+|align=right|9.760
+|-bgcolor=#FFFFBB
+|{{fbaicon|SCO}} [[Kilmarnock F.C.|Kilmarnock]]
+|align=right|7.210
+|-bgcolor=#FFBBFF
+|{{fbaicon|GRE}} [[Panathinaikos F.C.|Panathinaikos]]
+|align=right|6.305
+|-bgcolor=#FFFFBB
+|{{fbaicon|DEN}} [[Silkeborg IF|Silkeborg]]
+|align=right|6.290
+|-bgcolor=#FFFFBB
+|{{fbaicon|ISR}} [[Maccabi Petah Tikva F.C.|Maccabi Petah Tikva]]
+|align=right|6.225
+|-bgcolor=#FFFFBB
+|{{fbaicon|SRB}} [[FK Vojvodina|Vojvodina]]
+|align=right|5.555
+|}
+|
+{| class="wikitable"
+|+[[#First qualifying round|First qualifying round]]
+|-
+!width=200|Team
+!width=50|{{Tooltip|Coeff.|UEFA Club Coefficient}}<ref name="club coefficients"/>
+|-bgcolor=#FFFFBB
+|{{fbaicon|MDA}} [[FC Sheriff Tiraspol|Sheriff Tiraspol]]
+|align=right|20.000
+|-bgcolor=#DDDDDD
+|{{fbaicon|SVN}} [[NK Maribor|Maribor]]
+|align=right|9.500
+|-bgcolor=#DDDDDD
+|{{fbaicon|KAZ}} [[FC Tobol|Tobol]]
+|align=right|7.500
+|-bgcolor=#FFFFBB
+|{{fbaicon|POL}} [[Wisła Kraków]]
+|align=right|5.075
+|-bgcolor=#DDDDDD
+|{{fbaicon|CYP}} [[Pafos FC|Pafos]]
+|align=right|4.420
+|-bgcolor=#DDDDDD
+|{{fbaicon|HUN}} [[Paksi FC|Paks]]
+|align=right|4.375
+|-bgcolor=#BBF3BB
+|{{fbaicon|SWE}} [[IF Elfsborg]]
+|align=right|4.300
+|-bgcolor=#FFFFBB
+|{{fbaicon|ROU}} [[FC Corvinul Hunedoara|Corvinul Hunedoara]]
+|align=right|4.275
+|-bgcolor=#FFFFBB
+|{{fbaicon|BUL}} [[Botev Plovdiv]]
+|align=right|4.075
+|-bgcolor=#DDDDDD
+|{{fbaicon|AZE}} [[Zira FK|Zira]]
+|align=right|4.025
+|-bgcolor=#FFFFBB
+|{{fbaicon|SVK}} [[MFK Ružomberok|Ružomberok]]
+|align=right|3.925
+|-bgcolor=#DDDDDD
+|{{fbaicon|KOS}} [[KF Llapi|Llapi]]
+|align=right|2.308
+|}
+|}
+;Notes
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|CH Q3|n=0|<sup>CH Q3</sup> Losers of Champions League third qualifying round (Champions Path).}}
+{{Cnote2|CH Q2|n=0|<sup>CH Q2</sup> Losers of Champions League second qualifying round (Champions Path).}}
+{{Cnote2|LP Q2|n=0|<sup>LP Q2</sup> Losers of Champions League second qualifying round (League Path).}}
+{{Cnote2 End}}
+
+==First qualifying round==
+<section begin=Q1 />The draw for the first qualifying round was held on 18 June 2024.<section end=Q1 />
+
+===Seeding===
+A total of 12 teams played in the first qualifying round. Seeding of the teams was based on their [[UEFA coefficient#Men's club coefficient|2024 UEFA club coefficients]].<ref name="club coefficients"/> The first team drawn in each tie was the home team for the first leg.
+
+{| class="wikitable" style="font-size:80%"
+|-
+!width=50%|Seeded
+!width=50%|Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|MDA}} [[FC Sheriff Tiraspol|Sheriff Tiraspol]]
+*{{fbaicon|SVN}} [[NK Maribor|Maribor]]
+*{{fbaicon|KAZ}} [[FC Tobol|Tobol]]
+*{{fbaicon|POL}} [[Wisła Kraków]]
+*{{fbaicon|CYP}} [[Pafos FC|Pafos]]
+*{{fbaicon|HUN}} [[Paksi FC|Paks]]
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|SWE}} [[IF Elfsborg]]
+*{{fbaicon|ROU}} [[FC Corvinul Hunedoara|Corvinul Hunedoara]]
+*{{fbaicon|BUL}} [[Botev Plovdiv]]
+*{{fbaicon|AZE}} [[Zira FK|Zira]]
+*{{fbaicon|SVK}} [[MFK Ružomberok|Ružomberok]]
+*{{fbaicon|KOS}} [[KF Llapi|Llapi]]
+}}
+|}
+
+===Summary===
+<section begin=Q1 />
+The first legs were played on 11 July, and the second legs were played on 18 July 2024.
+
+The winners of the ties advanced to the second qualifying round. The losers were transferred to the [[2024–25 UEFA Conference League qualifying phase and play-off round#Second qualifying round|Conference League Main Path second qualifying round]].
+
+{{#invoke:Sports series|main|caption=First qualifying round|generate_links=y
+|[[Botev Plovdiv]]|BUL|4–3|[[NK Maribor|Maribor]]|SVN|2–1|2–2
+|[[IF Elfsborg]]|SWE|8–2|[[Pafos FC|Pafos]]|CYP|3–0|5–2
+|[[Paksi FC|Paks]]|HUN|2–4|[[FC Corvinul Hunedoara|Corvinul Hunedoara]]|ROU|0–4|2–0
+|[[FC Sheriff Tiraspol|Sheriff Tiraspol]]|MDA|2–2 (5–4 p)|[[Zira FK|Zira]]|AZE|0–1|2–1 (aet)
+|[[Wisła Kraków]]|POL|4–1|[[KF Llapi|Llapi]]|KOS|2–0|2–1
+|[[MFK Ružomberok|Ružomberok]]|SVK|5–3|[[FC Tobol|Tobol]]|KAZ|5–2|0–1
+
+|note_agg_5=Order of legs reversed after original draw.
+}}<section end=Q1 />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2024|7|11|df=y}}
+|time       = 20:00 {{small|(21:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Botev Plovdiv]] {{fbaicon|BUL}}
+|score      = 2–1
+|team2      = {{fbaicon|SVN}} [[NK Maribor|Maribor]]
+|goals1     =
+*[[Anthony Ujah|Ujah]] {{goal|9}}
+*[[Nikola Iliev|Iliev]] {{goal|74}}
+|goals2     =
+*[[Pijus Širvys|Širvys]] {{goal|19}}
+|stadium    = [[Stadion Hristo Botev (Plovdiv)|Stadion Hristo Botev]], [[Plovdiv]]
+|attendance = 16,318<ref>{{UEFA match attendance|2040995|Botev Plovdiv vs. Maribor|date=11 July 2024|access-date=11 July 2024}}</ref>
+|referee    = [[David Dickinson (referee)|David Dickinson]] ([[Scottish Football Association|Scotland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2040995/ |title=Botev Plovdiv vs Maribor |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=11 July 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|7|18|df=y}}
+|time       = 20:15
+|team1      = Maribor {{fbaicon|SVN}}
+|score      = 2–2
+|team2      = {{fbaicon|BUL}} Botev Plovdiv
+|goals1     =
+*[[Jan Repas|J. Repas]] {{goal|13}}
+*[[Etienne Beugre|Beugre]] {{goal|80}}
+|goals2     =
+*[[Christian Nwachukwu|Nwachukwu]] {{goal|47}}
+*[[Anthony Ujah|Ujah]] {{goal|60}}
+|stadium    = [[Ljudski vrt]], [[Maribor]]
+|attendance = 8,124<ref>{{UEFA match attendance|2041001|Maribor vs. Boleh Plovdiv|date=18 July 2024|access-date=18 July 2024}}</ref>
+|referee    = [[Vitaliy Romanov]] ([[Football Federation of Ukraine|Ukraine]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041001/ |title=Maribor vs Botev Plovdiv |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=18 July 2024}}</ref>
+}}
+''Botev Plovdiv won 4–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|7|11|df=y}}
+|time       = 19:00
+|team1      = [[IF Elfsborg]] {{fbaicon|SWE}}
+|score      = 3–0
+|team2      = {{fbaicon|CYP}} [[Pafos FC|Pafos]]
+|goals1     =
+*[[Besfort Zeneli|B. Zeneli]] {{goal|9}}
+*[[Niklas Hult|Hult]] {{goal|59}}
+*[[Per Frick|Frick]] {{goal|82}}
+|goals2     =
+|stadium    = [[Borås Arena]], [[Borås]]
+|attendance = 5,011<ref>{{UEFA match attendance|2040996|IF Elfsborg vs. Pafos|date=11 July 2024|access-date=11 July 2024}}</ref>
+|referee    = [[Dmytro Panchyshyn]] ([[Football Federation of Ukraine|Ukraine]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2040996/ |title=IF Elfsborg vs Pafos |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=11 July 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|7|18|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Pafos {{fbaicon|CYP}}
+|score      = 2–5
+|team2      = {{fbaicon|SWE}} IF Elfsborg
+|goals1     =
+*[[Sebastian Holmén|Holmén]] {{goal|25|o.g.}}
+*[[Vlad Dragomir|Dragomir]] {{goal|43}}
+|goals2     =
+*[[Timothy Ouma|Ouma]] {{goal|23}}
+*[[Michael Baidoo|Baidoo]] {{goal|47}}
+*[[Andri Baldursson|Baldursson]] {{goal|48}}
+*[[Jalal Abdulai|Abdulai]] {{goal|58}}
+*[[Arbër Zeneli|A. Zeneli]] {{goal|85}}
+|stadium    = [[Alphamega Stadium]], [[Limassol]]{{refn|group=note|name=Pafos|Pafos played their home match at the Alphamega Stadium in Limassol, instead of their regular stadium, the [[Stelios Kyriakides Stadium]], in [[Paphos]], which did not meet UEFA requirements.}}
+|attendance = 3,952<ref>{{UEFA match attendance|2041002|Pafos vs. IF Elfsborg|date=18 July 2024|access-date=18 July 2024}}</ref>
+|referee    = [[Gai Leibovitz]] ([[Israel Football Association|Israel]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041002/ |title=Pafos vs IF Elfsborg |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=18 July 2024}}</ref>
+}}
+''IF Elfsborg won 8–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|7|11|df=y}}
+|time       = 19:00
+|team1      = [[Paksi FC|Paks]] {{fbaicon|HUN}}
+|score      = 0–4
+|team2      = {{fbaicon|ROU}} [[FC Corvinul Hunedoara|Corvinul Hunedoara]]
+|goals1     =
+|goals2     =
+*[[Sergiu Buș|Buș]] {{goal|9}}
+*[[Marius Lupu|Lupu]] {{goal|45+2||86||90+3}}
+|stadium    = [[Fehérvári úti Stadion]], [[Paks]]
+|attendance = 4,182<ref>{{UEFA match attendance|2040997|Paks vs. Corvinul Hunedoara|date=11 July 2024|access-date=11 July 2024}}</ref>
+|referee    = [[Mohammad Usman Aslam]] ([[Football Association of Norway|Norway]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2040997/ |title=Paks vs Corvinul |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=11 July 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|7|18|df=y}}
+|time       = 20:00 {{small|(21:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Corvinul Hunedoara {{fbaicon|ROU}}
+|score      = 0–2
+|team2      = {{fbaicon|HUN}} Paks
+|goals1     =
+|goals2     =
+*[[Norbert Könyves|Könyves]] {{goal|79}}
+*[[Dániel Böde|Böde]] {{goal|90}}
+|stadium    = [[Sibiu Municipal Stadium]], [[Sibiu]]{{refn|group=note|name=Corvinul|Corvinul Hunedoara played their home matches at the Sibiu Municipal Stadium in Sibiu, instead of their regular stadium, the [[Michael Klein Stadium (1960)|Michael Klein Stadium]], in [[Hunedoara]], which did not meet UEFA requirements.}}
+|attendance = 8,582<ref>{{UEFA match attendance|2041003|Corvinul Hunedoara vs. Paks|date=18 July 2024|access-date=18 July 2024}}</ref>
+|referee    = [[Peter Kralovič]] ([[Slovak Football Association|Slovakia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041003/ |title=Corvinul vs Paks |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=18 July 2024}}</ref>
+}}
+''Corvinul Hunedoara won 4–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|7|11|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FC Sheriff Tiraspol|Sheriff Tiraspol]] {{fbaicon|MDA}}
+|score      = 0–1
+|team2      = {{fbaicon|AZE}} [[Zira FK|Zira]]
+|goals1     =
+|goals2     =
+*[[Davit Volkovi|Volkovi]] {{goal|88}}
+|stadium    = [[Sheriff Arena]], [[Tiraspol]]
+|attendance = 3,594<ref>{{UEFA match attendance|2040998|Sheriff Tiraspol vs. Zira|date=11 July 2024|access-date=11 July 2024}}</ref>
+|referee    = [[Alessandro Dudic]] ([[Swiss Football Association|Switzerland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2040998/ |title=Sheriff vs Zirä |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=11 July 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|7|18|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+04:00|UTC+4]])}}
+|team1      = Zira {{fbaicon|AZE}}
+|score      = 1–2
+|aet        = yes
+|team2      = {{fbaicon|MDA}} Sheriff Tiraspol
+|goals1     =
+*[[Raphael Utzig|Utzig]] {{goal|5}}
+|goals2     =
+*[[Ayyoub Allach|Allach]] {{goal|54}}
+*[[Pape Ndiaga Yade|Yade]] {{goal|77}}
+|stadium    = [[Dalga Arena]], [[Baku]]{{refn|group=note|name=Zira|Zira played their home match at the Dalga Arena in Baku, instead of their regular stadium, the [[Zira Olympic Sport Complex Stadium]], in [[Zirə]], which did not meet UEFA requirements.}}
+|attendance = 4,700<ref>{{UEFA match attendance|2041004|Zira vs. Sheriff Tiraspol|date=18 July 2024|access-date=18 July 2024}}</ref>
+|referee    = [[Bulat Sariyev]] ([[Football Federation of Kazakhstan|Kazakhstan]])
+|penalties1 =
+*[[Qismət Alıyev|Alıyev]] {{pengoal}}
+*[[Ruan Renato]] {{pengoal}}
+*[[Ceyhun Nuriyev|Nuriyev]] {{pengoal}}
+*[[Ismayil Ibrahimli|Ibrahimli]] {{pengoal}}
+*[[Fuad Bayramov (footballer, born 1998)|F. Bayramov]] {{penmiss}}
+|penaltyscore = 4–5
+|penalties2 =
+*{{pengoal}} [[Cedric Badolo|Badolo]]
+*{{pengoal}} [[Rasheed Akanbi|Akanbi]]
+*{{pengoal}} [[Ilounga Pata|Pata]]
+*{{pengoal}} [[João Paulo Fernandes (footballer)|João Paulo]]
+*{{pengoal}} [[Ayyoub Allach|Allach]]
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041004/ |title=Zirä vs Sheriff |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=18 July 2024}}</ref>
+}}
+''2–2 on aggregate; Sheriff Tiraspol won 5–4 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2024|7|11|df=y}}
+|time       = 20:30
+|team1      = [[Wisła Kraków]] {{fbaicon|POL}}
+|score      = 2–0
+|team2      = {{fbaicon|KOS}} [[KF Llapi|Llapi]]
+|goals1     =
+*[[Igor Sapała|Sapała]] {{goal|2}}
+*[[Ángel Rodado|Rodado]] {{goal|90+5}}
+|goals2     =
+|stadium    = [[Henryk Reyman Stadium]], [[Kraków]]
+|attendance = 24,403<ref>{{UEFA match attendance|2040999|Wisła Kraków vs. Llapi|date=11 July 2024|access-date=11 July 2024}}</ref>
+|referee    = [[Marc Nagtegaal]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2040999/ |title=Wisła Kraków vs Llapi |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=11 July 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|7|18|df=y}}
+|time       = 16:30
+|team1      = Llapi {{fbaicon|KOS}}
+|score      = 1–2
+|team2      = {{fbaicon|POL}} Wisła Kraków
+|goals1     =
+*[[Ardit Tahiri|Tahiri]] {{goal|74}}
+|goals2     =
+*[[Ángel Rodado|Rodado]] {{goal|58}}
+*[[Giannis Kiakos|Kiakos]] {{goal|90}}
+|stadium    = [[Zahir Pajaziti Stadium]], [[Podujevo]]
+|attendance = 0<ref>{{UEFA match attendance|2041005|Llapi vs. Wisła Kraków|date=18 July 2024|access-date=18 July 2024}}</ref>{{refn|group=note|The Llapi v Wisła Kraków match was played [[Behind closed doors (sport)|behind closed doors]] due to a punishment by [[UEFA]] to Llapi for racist behaviour of fans and pitch invasion during a match against [[FK Budućnost Podgorica|Budućnost Podgorica]] in the [[2022–23 UEFA Europa Conference League qualifying phase and play-off round (Main Path)#Q1 11.2|2022–23 UEFA Europa Conference League qualifying phase]].<ref>{{cite news |last1=Kaleta |first1=Mateusz |title=Liga Europy. Rewanż Llapi - Wisła bez kibiców. To efekt kary od UEFA |url=https://sport.lovekrakow.pl/aktualnosci/liga-europy-rewanz-llapi-wisla-bez-kibicow-to-efekt-kary-od-uefa_57413.html |access-date=22 July 2024 |work=LoveKraków |date=16 July 2024}}</ref>}}
+|referee    = [[Trustin Farrugia Cann]] ([[Malta Football Association|Malta]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041005/ |title=Llapi vs Wisła Kraków |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=18 July 2024}}</ref>
+}}
+''Wisła Kraków won 4–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|7|11|df=y}}
+|time       = 19:00
+|team1      = [[MFK Ružomberok|Ružomberok]] {{fbaicon|SVK}}
+|score      = 5–2
+|team2      = {{fbaicon|KAZ}} [[FC Tobol|Tobol]]
+|goals1     =
+*[[Šimon Gabriel|Gabriel]] {{goal|11||88}}
+*[[Alexander Selecký|Selecký]] {{goal|40}}
+*[[Matúš Malý|Malý]] {{goal|45+3}}
+*[[Matej Madleňák|Madleňák]] {{goal|77}}
+|goals2     =
+*[[Igor Ivanović (Serbian footballer)|Ivanović]] {{goal|9}}
+*[[David Henen|Henen]] {{goal|45}}
+|stadium    = [[Štadión pod Čebraťom]], [[Ružomberok]]
+|attendance = 3,025<ref>{{UEFA match attendance|2040999|Ružomberok vs. Tobol|date=11 July 2024|access-date=11 July 2024}}</ref>
+|referee    = [[Kyriakos Athanasiou]] ([[Cyprus Football Association|Cyprus]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041000/ |title=Ružomberok vs Tobol |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=11 July 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|7|18|df=y}}
+|time       = 17:00 {{small|(20:00 [[UTC+05:00|UTC+5]])}}
+|team1      = Tobol {{fbaicon|KAZ}}
+|score      = 1–0
+|team2      = {{fbaicon|SVK}} Ružomberok
+|goals1     =
+*[[Ahmed El Messaoudi|El Messaoudi]] {{goal|8}}
+|goals2     =
+|stadium    = [[Kostanay Central Stadium]], [[Kostanay]]
+|attendance = 6,830<ref>{{UEFA match attendance|2041006|Tobol vs. Ružomberok|date=18 July 2024|access-date=18 July 2024}}</ref>
+|referee    = [[Mikkel Redder]] ([[Danish Football Association|Denmark]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041006/ |title=Tobol vs Ružomberok |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=18 July 2024}}</ref>
+}}
+''Ružomberok won 5–3 on aggregate.''
+
+==Second qualifying round==
+<section begin=Q2 />The draw for the second qualifying round was held on 19 June 2024.<section end=Q2 />
+
+===Seeding===
+A total of 18 teams played in the second qualifying round. Seeding of the teams was based on their [[UEFA coefficient#Men's club coefficient|2024 UEFA club coefficients]].<ref name="club coefficients"/> For the winners of the first qualifying round, whose identity was not known at the time of the draw, the club coefficient of the highest-ranked remaining team in each tie was used. Prior to the draw, UEFA formed groups of seeded and unseeded teams per the principles set by the Club Competitions Committee. The first team drawn in each tie was the home team for the first leg.
+
+{| class="wikitable" style="font-size:80%"
+!colspan=2|Group 1
+!colspan=2|Group 2
+|-
+!width=25%|Seeded
+!width=25%|Unseeded
+!width=25%|Seeded
+!width=25%|Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|NED}} [[AFC Ajax|Ajax]]
+*{{fbaicon|NOR}} [[Molde FK|Molde]]
+*{{fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]]
+*{{fbaicon|TUR}} [[Trabzonspor]]
+*{{fbaicon|BEL}} [[Cercle Brugge K.S.V.|Cercle Brugge]]
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|SVK}} ''[[MFK Ružomberok|Ružomberok]]''{{Cref2|†|group=Q2}}
+*{{fbaicon|SCO}} [[Kilmarnock F.C.|Kilmarnock]]
+*{{fbaicon|DEN}} [[Silkeborg IF|Silkeborg]]
+*{{fbaicon|SRB}} [[FK Vojvodina|Vojvodina]]
+*{{fbaicon|POL}} [[Wisła Kraków]]{{Cref2|†|group=Q2}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|POR}} [[S.C. Braga|Braga]]
+*{{fbaicon|MDA}} [[FC Sheriff Tiraspol|Sheriff Tiraspol]]{{Cref2|†|group=Q2}}
+*{{fbaicon|CRO}} [[HNK Rijeka|Rijeka]]
+*{{fbaicon|BUL}} ''[[Botev Plovdiv]]''{{Cref2|†|group=Q2}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|GRE}} [[Panathinaikos F.C.|Panathinaikos]]
+*{{fbaicon|ISR}} [[Maccabi Petah Tikva F.C.|Maccabi Petah Tikva]]
+*{{fbaicon|SWE}} ''[[IF Elfsborg]]''{{Cref2|†|group=Q2}}
+*{{fbaicon|ROU}} ''[[FC Corvinul Hunedoara|Corvinul Hunedoara]]''{{Cref2|†|group=Q2}}
+}}
+|}
+
+;Notes
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|†|n=0|group=Q2|<sup>†</sup> Winners of the first qualifying round, whose identity was not known at the time of draw. Teams in ''italics'' defeated a team with a higher coefficient, thus effectively taking the coefficient of their opponent in the draw.}}
+{{Cnote2 End}}
+
+===Summary===
+<section begin=Q2 />
+The first legs were played on 25 July, and the second legs were played on 1 August 2024.
+
+The winners of the ties advanced to the Main Path third qualifying round. The losers were transferred to the [[2024–25 UEFA Conference League qualifying phase and play-off round#Third qualifying round|Conference League Main Path third qualifying round]].
+
+{{#invoke:Sports series|main|caption=Second qualifying round|generate_links=y
+|[[AFC Ajax|Ajax]]|NED|4–1|[[FK Vojvodina|Vojvodina]]|SRB|1–0|3–1
+|[[MFK Ružomberok|Ružomberok]]|SVK|0–3|[[Trabzonspor]]|TUR|0–2|0–1
+|[[Wisła Kraków]]|POL|2–8|[[SK Rapid Wien|Rapid Wien]]|AUT|1–2|1–6
+|[[Kilmarnock F.C.|Kilmarnock]]|SCO|1–2|[[Cercle Brugge K.S.V.|Cercle Brugge]]|BEL|1–1|0–1
+|[[Molde FK|Molde]]|NOR|5–4|[[Silkeborg IF|Silkeborg]]|DEN|3–1|2–3
+|[[FC Corvinul Hunedoara|Corvinul Hunedoara]]|ROU|0–1|[[HNK Rijeka|Rijeka]]|CRO|0–0|0–1
+|[[S.C. Braga|Braga]]|POR|7–0|[[Maccabi Petah Tikva F.C.|Maccabi Petah Tikva]]|ISR|2–0|5–0
+|[[Panathinaikos F.C.|Panathinaikos]]|GRE|6–1|[[Botev Plovdiv]]|BUL|2–1|4–0
+|[[FC Sheriff Tiraspol|Sheriff Tiraspol]]|MDA|0–3|[[IF Elfsborg]]|SWE|0–1|0–2
+}}<section end=Q2 />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2024|7|25|df=y}}
+|time       = 20:30
+|team1      = [[AFC Ajax|Ajax]] {{fbaicon|NED}}
+|score      = 1–0
+|team2      = {{fbaicon|SRB}} [[FK Vojvodina|Vojvodina]]
+|goals1     =
+*[[Branco van den Boomen|Van den Boomen]] {{goal|86}}
+|goals2     =
+|stadium    = [[Johan Cruyff Arena]], [[Amsterdam]]
+|attendance = 53,590<ref>{{UEFA match attendance|2041085|Ajax vs. Vojvodina|date=25 July 2024|access-date=25 July 2024}}</ref>
+|referee    = [[César Soto Grado]] ([[Royal Spanish Football Federation|Spain]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041085/ |title=Ajax vs Vojvodina |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=19 July 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|1|df=y}}
+|time       = 20:00
+|team1      = Vojvodina {{fbaicon|SRB}}
+|score      = 1–3
+|team2      = {{fbaicon|NED}} Ajax
+|goals1     =
+*[[Josip Šutalo|Šutalo]] {{goal|59|o.g.}}
+|goals2     =
+*[[Josip Šutalo|Šutalo]] {{goal|53}}
+*[[Jorrel Hato|Hato]] {{goal|85}}
+*[[Bertrand Traoré|Traoré]] {{goal|90+2}}
+|stadium    = [[TSC Arena]], [[Bačka Topola]]{{refn|group=note|name=Vojvodina|Vojvodina played their home match at the TSC Arena, in Bačka Topola, instead of their regular stadium, the [[Karađorđe Stadium]], in [[Novi Sad]], due to new turf being laid.<ref>{{cite news |last1=Subotin |first1=Miloš |title="Karađorđe", Vošina tvrđavo, srećan ti prvi vek postojanja! |url=https://www.fkvojvodina.rs/karadjordje-vosina-tvrdjavo-srecan-ti-prvi-vek-postojanja/?script=lat |access-date=1 August 2024 |work=FK Vojvodina |date=28 June 2024 |language=sr-RS}}</ref>}}
+|attendance = 4,412<ref>{{UEFA match attendance|2041093|Vojvodina vs. Ajax|date=1 August 2024|access-date=1 August 2024}}</ref>
+|referee    = [[Arda Kardeşler]] ([[Turkish Football Federation|Turkey]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041093/ |title=Vojvodina vs Ajax |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=19 July 2024}}</ref>
+}}
+''Ajax won 4–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|7|25|df=y}}
+|time       = 18:30
+|team1      = [[MFK Ružomberok|Ružomberok]] {{fbaicon|SVK}}
+|score      = 0–2
+|team2      = {{fbaicon|TUR}} [[Trabzonspor]]
+|goals1     =
+|goals2     =
+*[[Trézéguet (Egyptian footballer)|Trézéguet]] {{goal|39}}
+*[[Cihan Çanak|Çanak]] {{goal|90+1}}
+|stadium    = [[Štadión pod Čebraťom]], [[Ružomberok]]
+|attendance = 4,544<ref>{{UEFA match attendance|2041086|Ružomberok vs. Trabzonspor|date=25 July 2024|access-date=25 July 2024}}</ref>
+|referee    = [[Bastian Dankert]] ([[German Football Association|Germany]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041086/ |title=Ružomberok vs Trabzonspor |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=19 July 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|1|df=y}}
+|time       = 19:30 {{small|(20:30 [[UTC+03:00|UTC+3]])}}
+|team1      = Trabzonspor {{fbaicon|TUR}}
+|score      = 1–0
+|team2      = {{fbaicon|SVK}} Ružomberok
+|goals1     =
+*[[Denis Drăguș|Drăguș]] {{goal|65}}
+|goals2     =
+|stadium    = [[Şenol Güneş Sports Complex]], [[Trabzon]]
+|attendance = 26,220<ref>{{UEFA match attendance|2041094|Trabzonspor vs. Ružomberok|date=1 August 2024|access-date=1 August 2024}}</ref>
+|referee    = [[Nenad Minaković]] ([[Football Association of Serbia|Serbia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041094/ |title=Trabzonspor vs Ružomberok |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=19 July 2024}}</ref>
+}}
+''Trabzonspor won 3–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|7|25|df=y}}
+|time       = 18:00
+|team1      = [[Wisła Kraków]] {{fbaicon|POL}}
+|score      = 1–2
+|team2      = {{fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]]
+|goals1     =
+*[[Marc Carbó|Carbó]] {{goal|79}}
+|goals2     =
+*[[Isak Jansson|Jansson]] {{goal|37}}
+*[[Matthias Seidl|Seidl]] {{goal|53}}
+|stadium    = [[Henryk Reyman Stadium]], [[Kraków]]
+|attendance = 30,542<ref>{{UEFA match attendance|2041087|Wisła Kraków vs. Rapid Wien|date=25 July 2024|access-date=25 July 2024}}</ref>
+|referee    = [[Mohammed Al-Emara]] ([[Football Association of Finland|Finland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041087/ |title=Wisła Kraków vs Rapid Wien |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=19 July 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|1|df=y}}
+|time       = 20:30
+|team1      = Rapid Wien {{fbaicon|AUT}}
+|score      = 6–1
+|team2      = {{fbaicon|POL}} Wisła Kraków
+|goals1     =
+*[[Guido Burgstaller|Burgstaller]] {{goal|6||30||35}}
+*[[Dion Drena Beljo|Beljo]] {{goal|24}}
+*[[Serge-Philippe Raux-Yao|Raux-Yao]] {{goal|45}}
+*[[Christoph Lang|Lang]] {{goal|79}}
+|goals2     =
+*[[Ángel Rodado|Rodado]] {{goal|80}}
+|stadium    = [[Allianz Stadion]], [[Vienna]]
+|attendance = 19,600<ref>{{UEFA match attendance|2041095|Rapid Wien vs. Wisła Kraków|date=1 August 2024|access-date=1 August 2024}}</ref>
+|referee    = [[Michael Oliver (referee)|Michael Oliver]] ([[The Football Association|England]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041095/ |title=Rapid Wien vs Wisła Kraków |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=19 July 2024}}</ref>
+}}
+''Rapid Wien won 8–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|7|25|df=y}}
+|time       = 20:30 {{small|(19:30 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Kilmarnock F.C.|Kilmarnock]] {{fbaicon|SCO}}
+|score      = 1–1
+|team2      = {{fbaicon|BEL}} [[Cercle Brugge K.S.V.|Cercle Brugge]]
+|goals1     =
+*[[David Watson (footballer, born 2005)|Watson]] {{goal|70}}
+|goals2     =
+*[[Kazeem Olaigbe|Olaigbe]] {{goal|55}}
+|stadium    = [[Rugby Park]], [[Kilmarnock]]
+|attendance = 10,410<ref>{{UEFA match attendance|2041088|Kilmarnock vs. Cercle Brugge|date=25 July 2024|access-date=25 July 2024}}</ref>
+|referee    = [[Martin Dohal]] ([[Slovak Football Association|Slovakia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041088/ |title=Kilmarnock vs Cercle Brugge |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=19 July 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|1|df=y}}
+|time       = 20:00
+|team1      = Cercle Brugge {{fbaicon|BEL}}
+|score      = 1–0
+|team2      = {{fbaicon|SCO}} Kilmarnock
+|goals1     =
+*[[Thibo Somers|Somers]] {{goal|21}}
+|goals2     =
+|stadium    = [[Jan Breydel Stadium]], [[Bruges]]
+|attendance = 10,230<ref>{{UEFA match attendance|2041096|Cercle Brugge vs. Kilmarnock|date=1 August 2024|access-date=1 August 2024}}</ref>
+|referee    = [[Ante Čulina]] ([[Croatian Football Federation|Croatia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041096/ |title=Cercle Brugge vs Kilmarnock |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=19 July 2024}}</ref>
+}}
+''Cercle Brugge won 2–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|7|25|df=y}}
+|time       = 19:00
+|team1      = [[Molde FK|Molde]] {{fbaicon|NOR}}
+|score      = 3–1
+|team2      = {{fbaicon|DEN}} [[Silkeborg IF|Silkeborg]]
+|goals1     =
+*[[Markus André Kaasa|Kaasa]] {{goal|2}}
+*[[Magnus Wolff Eikrem|Eikrem]] {{goal|45+1}}
+*[[Kristian Eriksen|Eriksen]] {{goal|49}}
+|goals2     =
+*[[Alexander Lind (footballer, born 2002)|Lind]] {{goal|35}}
+|stadium    = [[Aker Stadion]], [[Molde]]
+|attendance = 3,900<ref>{{UEFA match attendance|2041089|Molde vs. Silkeborg|date=25 July 2024|access-date=25 July 2024}}</ref>
+|referee    = [[Adam Ladebäck]] ([[Swedish Football Association|Sweden]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041089/ |title=Molde vs Silkeborg |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=19 July 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|1|df=y}}
+|time       = 19:15
+|team1      = Silkeborg {{fbaicon|DEN}}
+|score      = 3–2
+|team2      = {{fbaicon|NOR}} Molde
+|goals1     =
+*[[Tonni Adamsen|Adamsen]] {{goal|3|pen.|57}}
+*[[Younes Bakiz|Bakiz]] {{goal|88}}
+|goals2     =
+*[[Emil Breivik|Breivik]] {{goal|22}}
+*[[Markus André Kaasa|Kaasa]] {{goal|81}}
+|stadium    = [[JYSK Park]], [[Silkeborg]]
+|attendance = 4,731<ref>{{UEFA match attendance|2041097|Silkeborg vs. Molde|date=1 August 2024|access-date=1 August 2024}}</ref>
+|referee    = [[Luka Bilbija]] ([[Football Association of Bosnia and Herzegovina|Bosnia and Herzegovina]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041097/ |title=Silkeborg vs Molde |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=19 July 2024}}</ref>
+}}
+''Molde won 5–4 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|7|25|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FC Corvinul Hunedoara|Corvinul Hunedoara]] {{fbaicon|ROU}}
+|score      = 0–0
+|team2      = {{fbaicon|CRO}} [[HNK Rijeka|Rijeka]]
+|goals1     =
+|goals2     =
+|stadium    = [[Sibiu Municipal Stadium]], [[Sibiu]]{{refn|group=note|name=Corvinul}}
+|attendance = 7,432<ref>{{UEFA match attendance|2041090|Corvinul Hunedoara vs. Rijeka|date=25 July 2024|access-date=25 July 2024}}</ref>
+|referee    = [[Philip Farrugia]] ([[Malta Football Association|Malta]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041090/ |title=Corvinul vs Rijeka |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=19 July 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|1|df=y}}
+|time       = 20:00
+|team1      = Rijeka {{fbaicon|CRO}}
+|score      = 1–0
+|team2      = {{fbaicon|ROU}} Corvinul Hunedoara
+|goals1     =
+*[[Dejan Petrovič|Petrovič]] {{goal|12}}
+|goals2     =
+|stadium    = [[Stadion Rujevica]], [[Rijeka]]
+|attendance = 4,683<ref>{{UEFA match attendance|2041098|Rijeka vs. Corvinul Hunedoara|date=1 August 2024|access-date=1 August 2024}}</ref>
+|referee    = [[Sivert Øksnes Amland]] ([[Norwegian Football Federation|Norway]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041098/ |title=Rijeka vs Corvinul |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=19 July 2024}}</ref>
+}}
+''Rijeka won 1–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|7|25|df=y}}
+|time       = 21:30 {{small|(20:30 [[UTC+01:00|UTC+1]])}}
+|team1      = [[S.C. Braga|Braga]] {{fbaicon|POR}}
+|score      = 2–0
+|team2      = {{fbaicon|ISR}} [[Maccabi Petah Tikva F.C.|Maccabi Petah Tikva]]
+|goals1     =
+*[[Ricardo Horta|R. Horta]] {{goal|56}}
+*[[Rodrigo Zalazar|Zalazar]] {{goal|59|pen.}}
+|goals2     =
+|stadium    = [[Estádio Municipal de Braga|Estádio Municipal]], [[Braga]]
+|attendance = 14,891<ref>{{UEFA match attendance|2041091|Braga vs. Maccabi Petah Tikva|date=25 July 2024|access-date=25 July 2024}}</ref>
+|referee    = [[Luca Pairetto]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041091/ |title=Braga vs M. Petah Tikva |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=19 July 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|1|df=y}}
+|time       = 20:30 {{small|(21:30 [[UTC+03:00|UTC+3]])}}
+|team1      = Maccabi Petah Tikva {{fbaicon|ISR}}
+|score      = 0–5
+|team2      = {{fbaicon|POR}} Braga
+|goals1     =
+|goals2     =
+*[[Adrián Marín (footballer, born 1997)|Marín]] {{goal|29}}
+*[[Roger Fernandes|Fernandes]] {{goal|41}}
+*[[Rodrigo Zalazar|Zalazar]] {{goal|45+4}}
+*[[Plamen Galabov|Galabov]] {{goal|62|o.g.}}
+*[[Amine El Ouazzani|El Ouazzani]] {{goal|90+1|pen.}}
+|stadium    = [[Stadion Georgi Asparuhov]], [[Sofia]], Bulgaria{{refn|group=note|name=Israel|Due to the [[Gaza war]], Israeli teams were required to play their home matches at neutral venues until further notice.<ref>{{cite news |url=https://www.uefa.com/news-media/news/0286-194079070fc0-ee97b2cd5400-1000/ |title=European Qualifier match between Belgium and Sweden declared abandoned with half-time result confirmed as final |website=[[UEFA]] |publisher=Union of European Football Associations |date=19 October 2023 |access-date=23 November 2023}}</ref>}}
+|attendance = 211<ref>{{UEFA match attendance|2041099|Maccabi Petah Tikva vs. Braga|date=1 August 2024|access-date=1 August 2024}}</ref>
+|referee    = [[Evangelos Manouchos]] ([[Hellenic Football Federation|Greece]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041099/ |title=M. Petah Tikva vs Braga |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=19 July 2024}}</ref>
+}}
+''Braga won 7–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|7|25|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Panathinaikos F.C.|Panathinaikos]] {{fbaicon|GRE}}
+|score      = 2–1
+|team2      = {{fbaicon|BUL}} [[Botev Plovdiv]]
+|goals1     =
+*[[Alexander Jeremejeff|Jeremejeff]] {{goal|8}}
+*[[Anastasios Bakasetas|Bakasetas]] {{goal|44|pen.}}
+|goals2     =
+*[[Alen Korošec|Korošec]] {{goal|71}}
+|stadium    = [[Olympic Stadium (Athens)|Olympic Stadium]], [[Athens]]
+|attendance = 11,236<ref>{{UEFA match attendance|2041092|Panathinaikos vs. Botev Plovdiv|date=25 July 2024|access-date=25 July 2024}}</ref>
+|referee    = [[David Fuxman]] ([[Israel Football Association|Israel]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041092/ |title=Panathinaikos vs Botev Plovdiv |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=19 July 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|1|df=y}}
+|time       = 20:00 {{small|(21:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Botev Plovdiv {{fbaicon|BUL}}
+|score      = 0–4
+|team2      = {{fbaicon|GRE}} Panathinaikos
+|goals1     =
+|goals2     =
+*[[Alexander Jeremejeff|Jeremejeff]] {{goal|6||50}}
+*[[Anthony Ujah|Ujah]] {{goal|34|o.g.}}
+*[[Filip Đuričić|Đuričić]] {{goal|45}}
+|stadium    = [[Stadion Hristo Botev (Plovdiv)|Stadion Hristo Botev]], [[Plovdiv]]
+|attendance = 17,076<ref>{{UEFA match attendance|2041100|Botev Plovdiv vs. Panathinaikos|date=1 August 2024|access-date=1 August 2024}}</ref>
+|referee    = [[Daniel Schlager]] ([[German Football Association|Germany]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041100/ |title=Botev Plovdiv vs Panathinaikos |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=19 July 2024}}</ref>
+}}
+''Panathinaikos won 6–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|7|25|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FC Sheriff Tiraspol|Sheriff Tiraspol]] {{fbaicon|MDA}}
+|score      = 0–1
+|team2      = {{fbaicon|SWE}} [[IF Elfsborg]]
+|goals1     =
+|goals2     =
+*[[Simon Hedlund|Hedlund]] {{goal|86|pen.}}
+|stadium    = [[Sheriff Arena]], [[Tiraspol]]
+|attendance = 3,751<ref>{{UEFA match attendance|2041101|Sheriff Tiraspol vs. IF Elfsborg|date=25 July 2024|access-date=25 July 2024}}</ref>
+|referee    = [[Marek Radina]] ([[Football Association of the Czech Republic|Czech Republic]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041101/ |title=Sheriff vs IF Elfsborg |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=19 July 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|1|df=y}}
+|time       = 19:00
+|team1      = IF Elfsborg {{fbaicon|SWE}}
+|score      = 2–0
+|team2      = {{fbaicon|MDA}} Sheriff Tiraspol
+|goals1     =
+*[[Jalal Abdullai|Abdullai]] {{goal|2}}
+*[[Michael Baidoo|Baidoo]] {{goal|73}}
+|goals2     =
+|stadium    = [[Borås Arena]], [[Borås]]
+|attendance = 5,414<ref>{{UEFA match attendance|2041102|IF Elfsborg vs. Sheriff Tiraspol|date=1 August 2024|access-date=1 August 2024}}</ref>
+|referee    = [[Luis Godinho]] ([[Portuguese Football Federation|Portugal]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041102/ |title=IF Elfsborg vs Sheriff |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=19 July 2024}}</ref>
+}}
+''IF Elfsborg won 3–0 on aggregate.''
+
+==Third qualifying round==
+<section begin=Q3 />The draw for the third qualifying round was held on 22 July 2024.<section end=Q3 />
+
+===Seeding===
+A total of 26 teams played in the third qualifying round – 12 in the Champions Path and 14 in the Main Path. Seeding of the teams was based on their [[UEFA coefficient#Men's club coefficient|2024 UEFA club coefficients]].<ref name="club coefficients" /> For the winners of the second qualifying round, whose identity was not known at the time of the draw, the club coefficient of the highest-ranked remaining team in each tie was used. For the losers of the Champions League second qualifying round, the club coefficient of the lower-ranked team in each tie was used. Prior to the draw, UEFA formed groups of seeded and unseeded teams per the principles set by the Club Competitions Committee. The first team drawn in each tie was the home team for the first leg.
+
+{| class="wikitable" style="font-size:80%"
+|+Champions Path
+!colspan=2|Group 1
+!colspan=2|Group 2
+|-
+!width=25%|Seeded
+!width=25%|Unseeded
+!width=25%|Seeded
+!width=25%|Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|FRO}} [[Klaksvíkar Ítróttarfelag|KÍ]]{{Cref2|†|group=Q3}}
+*{{fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]]{{Cref2|†|group=Q3}}
+*{{fbaicon|LVA}} [[FK RFS|RFS]]{{Cref2|†|group=Q3}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|BIH}} [[FK Borac Banja Luka|Borac Banja Luka]]{{Cref2|†|group=Q3}}
+*{{fbaicon|SVN}} [[NK Celje|Celje]]{{Cref2|†|group=Q3}}
+*{{fbaicon|AND}} [[UE Santa Coloma]]{{Cref2|†|group=Q3}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|ISR}} ''[[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]]''{{Cref2|†|group=Q3}}
+*{{fbaicon|GIB}} [[Lincoln Red Imps F.C.|Lincoln Red Imps]]{{Cref2|†|group=Q3}}
+*{{fbaicon|WAL}} [[The New Saints F.C.|The New Saints]]{{Cref2|†|group=Q3}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|MDA}} [[FC Petrocub Hîncești|Petrocub Hîncești]]{{Cref2|†|group=Q3}}
+*{{fbaicon|BLR}} [[FC Dinamo Minsk|Dinamo Minsk]]{{Cref2|†|group=Q3}}
+*{{fbaicon|LTU}} [[FK Panevėžys|Panevėžys]]{{Cref2|†|group=Q3}}
+}}
+|}
+
+{| class="wikitable" style="font-size:80%"
+|+Main Path
+!colspan=2|Group 1
+!colspan=2|Group 2
+|-
+!width=25%|Seeded
+!width=25%|Unseeded
+!width=25%|Seeded
+!width=25%|Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|NED}} [[AFC Ajax|Ajax]]{{Cref2|††|group=Q3}}
+*{{fbaicon|NOR}} [[Molde FK|Molde]]{{Cref2|††|group=Q3}}
+*{{fbaicon|SRB}} [[FK Partizan|Partizan]]{{Cref2|†|group=Q3}}
+*{{fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]]{{Cref2|††|group=Q3}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|TUR}} [[Trabzonspor]]{{Cref2|††|group=Q3}}
+*{{fbaicon|BEL}} [[Cercle Brugge K.S.V.|Cercle Brugge]]{{Cref2|††|group=Q3}}
+*{{fbaicon|SUI}} [[FC Lugano|Lugano]]{{Cref2|†|group=Q3}}
+*{{fbaicon|GRE}} [[Panathinaikos F.C.|Panathinaikos]]{{Cref2|††|group=Q3}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|POR}} [[S.C. Braga|Braga]]{{Cref2|††|group=Q3}}
+*{{fbaicon|CZE}} [[FC Viktoria Plzeň|Viktoria Plzeň]]
+*{{fbaicon|SWE}} ''[[IF Elfsborg]]''{{Cref2|††|group=Q3}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|CRO}} [[HNK Rijeka|Rijeka]]{{Cref2|††|group=Q3}}
+*{{fbaicon|SUI}} [[Servette FC|Servette]]
+*{{fbaicon|UKR}} [[FC Kryvbas Kryvyi Rih|Kryvbas Kryvyi Rih]]}}
+|}
+
+;Notes
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|†|n=0|group=Q3|<sup>†</sup> Losers of the Champions League second qualifying round, whose identity was not known at the time of draw. Teams in ''italics'' lost to a team with a lower coefficient, thus effectively taking the coefficient of their opponent in the draw.}}
+{{Cnote2|††|n=0|group=Q3|<sup>††</sup> Winners of the second qualifying round, whose identity was not known at the time of draw. Teams in ''italics'' defeated a team with a higher coefficient, thus effectively taking the coefficient of their opponent in the draw.}}
+{{Cnote2 End}}<section end=Q3 />
+
+===Summary===
+<section begin=Q3 />
+The first legs were played on 6 and 8 August, and the second legs were played on 13, 14 and 15 August 2024.
+
+The winners of the ties advanced to the play-off round. The Champions Path losers were transferred to the [[2024–25 UEFA Conference League qualifying phase and play-off round#Play-off round|Conference League Champions Path play-off round]], while the Main Path losers were transferred to the [[2024–25 UEFA Conference League qualifying phase and play-off round#Play-off round|Conference League Main Path play-off round]].
+
+{{#invoke:Sports series|main|caption=Third qualifying round|heading1=Champions Path|heading7=Main Path|generate_links=y
+|[[Klaksvíkar Ítróttarfelag|KÍ]]|FRO|3–4|[[FK Borac Banja Luka|Borac Banja Luka]]|BIH|2–1|1–3 (aet)
+|[[UE Santa Coloma]]|AND|0–9|[[FK RFS|RFS]]|LVA|0–2|0–7
+|[[NK Celje|Celje]]|SVN|2–3|[[Shamrock Rovers F.C.|Shamrock Rovers]]|IRL|1–0|1–3 (aet)
+|[[FK Panevėžys|Panevėžys]]|LTU|1–5|[[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]]|ISR|1–2|0–3
+|[[FC Petrocub Hîncești|Petrocub Hîncești]]|MDA|1–0|[[The New Saints F.C.|The New Saints]]|WAL|1–0|0–0
+|[[FC Dinamo Minsk|Dinamo Minsk]]|BLR|3–2|[[Lincoln Red Imps F.C.|Lincoln Red Imps]]|GIB|2–0|1–2
+|[[FK Partizan|Partizan]]|SRB|2–3|[[FC Lugano|Lugano]]|SUI|0–1|2–2 (aet)
+|[[Molde FK|Molde]]|NOR|3–1|[[Cercle Brugge K.S.V.|Cercle Brugge]]|BEL|3–0|0–1
+|[[Panathinaikos F.C.|Panathinaikos]]|GRE|1–1 (12–13 p)|[[AFC Ajax|Ajax]]|NED|0–1|1–0 (aet)
+|[[Trabzonspor]]|TUR|0–3|[[SK Rapid Wien|Rapid Wien]]|AUT|0–1|0–2
+|[[S.C. Braga|Braga]]|POR|2–1|[[Servette FC|Servette]]|SUI|0–0|2–1
+|[[HNK Rijeka|Rijeka]]|CRO|1–3|[[IF Elfsborg]]|SWE|1–1|0–2
+|[[FC Kryvbas Kryvyi Rih|Kryvbas Kryvyi Rih]]|UKR|1–3|[[FC Viktoria Plzeň|Viktoria Plzeň]]|CZE|1–2|0–1
+}}<section end=Q3 />
+
+===Champions Path matches===
+{{Football box
+|date       = {{Start date|2024|8|8|df=y}}
+|time       = 19:00 {{small|(18:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Klaksvíkar Ítróttarfelag|KÍ]] {{fbaicon|FRO}}
+|score      = 2–1
+|team2      = {{fbaicon|BIH}} [[FK Borac Banja Luka|Borac Banja Luka]]
+|goals1     =
+*[[Páll Klettskarð|Klettskarð]] {{goal|10}}
+*[[Kristoffer Ødemarksbakken|Ødemarksbakken]] {{goal|36}}
+|goals2     =
+*[[Mark Fabricius Jensen|Jensen]] {{goal|31|o.g.}}
+|stadium    = [[Tórsvøllur]], [[Tórshavn]]{{refn|group=note|name=KÍ|KÍ played their home match at Tórsvøllur, in Tórshavn, instead of their regular stadium, [[Við Djúpumýrar]], in [[Klaksvík]], which did not meet UEFA requirements.}}
+|attendance = 1,301<ref>{{UEFA match attendance|2041699|KÍ vs. Borac Banja Luka|date=8 August 2024|access-date=8 August 2024}}</ref>
+|referee    = [[Marek Radina]] ([[Football Association of the Czech Republic|Czech Republic]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041699/ |title=KÍ Klaksvík vs Borac |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=1 August 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|15|df=y}}
+|time       = 21:00
+|team1      = Borac Banja Luka {{fbaicon|BIH}}
+|score      = 3–1
+|aet        = yes
+|team2      = {{fbaicon|FRO}} KÍ
+|goals1     =
+*[[Nikola Srećković|Srećković]] {{goal|17}}
+*[[Stefan Savić (Austrian footballer)|Savić]] {{goal|82}}
+*[[Bart Meijers|Meijers]] {{goal|93}}
+|goals2     =
+*[[Deni Pavlović|Pavlović]] {{goal|53}}
+|stadium    = [[Banja Luka City Stadium]], [[Banja Luka]]
+|attendance = 5,800<ref>{{UEFA match attendance|2041712|Borac Banja Luka vs. KÍ|date=15 August 2024|access-date=15 August 2024}}</ref>
+|referee    = [[Georgi Kabakov]] ([[Bulgarian Football Union|Bulgaria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041712/ |title=Borac vs KÍ Klaksvík |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=1 August 2024}}</ref>
+}}
+''Borac Banja Luka won 4–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|8|8|df=y}}
+|time       = 20:00
+|team1      = [[UE Santa Coloma]] {{fbaicon|AND}}
+|score      = 0–2
+|team2      = {{fbaicon|LVA}} [[FK RFS|RFS]]
+|goals1     =
+|goals2     =
+*[[Jānis Ikaunieks (footballer)|Ikaunieks]] {{goal|13}}
+*[[Victor Osuagwu (footballer)|Osuagwu]] {{goal|37}}
+|stadium    = [[Estadi Nacional]], [[Andorra la Vella]]
+|attendance = 369<ref>{{UEFA match attendance|2041700|UE Santa Coloma vs. RFS|date=8 August 2024|access-date=8 August 2024}}</ref>
+|referee    = [[Yigal Frid]] ([[Israel Football Association|Israel]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041700/ |title=UE Santa Coloma vs RFS |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=1 August 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|14|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = RFS {{fbaicon|LVA}}
+|score      = 7–0
+|team2      = {{fbaicon|AND}} UE Santa Coloma
+|goals1     =
+*[[Jānis Ikaunieks (footballer)|Ikaunieks]] {{goal|2||10||22}}
+*[[Žiga Lipušček|Lipušček]] {{goal|17}}
+*[[Victor Osuagwu (footballer)|Osuagwu]] {{goal|44}}
+*[[Mārtiņš Ķigurs|Ķigurs]] {{goal|67}}
+*[[Petr Mareš|Mareš]] {{goal|77|pen.}}
+|goals2     =
+|stadium    = [[LNK Sporta Parks]], [[Riga]]
+|attendance = 1,614<ref>{{UEFA match attendance|2041713|RFS vs. UE Santa Coloma|date=14 August 2024|access-date=14 August 2024}}</ref>
+|referee    = [[Juxhin Xhaja]] ([[Albanian Football Association|Albania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041713/ |title=RFS vs UE Santa Coloma |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=1 August 2024}}</ref>
+}}
+''RFS won 9–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|8|8|df=y}}
+|time       = 20:15
+|team1      = [[NK Celje|Celje]] {{fbaicon|SVN}}
+|score      = 1–0
+|team2      = {{fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]]
+|goals1     =
+*[[Luka Menalo|Menalo]] {{goal|34}}
+|goals2     =
+|stadium    = [[Stadion Z'dežele]], [[Celje]]
+|attendance = 2,478<ref>{{UEFA match attendance|2041701|Celje vs. Shamrock Rovers|date=8 August 2024|access-date=8 August 2024}}</ref>
+|referee    = [[Damian Sylwestrzak]] ([[Polish Football Association|Poland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041701/ |title=Celje vs Shamrock Rovers |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 July 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|15|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = Shamrock Rovers {{fbaicon|IRL}}
+|score      = 3–1
+|aet        = yes
+|team2      = {{fbaicon|SVN}} Celje
+|goals1     =
+*[[Dylan Watts|Watts]] {{goal|37|pen.}}
+*[[Neil Farrugia|Farrugia]] {{goal|41}}
+*[[Graham Burke|Burke]] {{goal|96}}
+|goals2     =
+*[[Žan Karničnik|Karničnik]] {{goal|83}}
+|stadium    = [[Tallaght Stadium]], [[Tallaght]]
+|attendance = 6,153<ref>{{UEFA match attendance|2041714|Shamrock Rovers vs. Celje|date=15 August 2024|access-date=15 August 2024}}</ref>
+|referee    = [[Ovidiu Hațegan]] ([[Romanian Football Federation|Romania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041714/ |title=Shamrock Rovers vs Celje |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 July 2024}}</ref>
+}}
+''Shamrock Rovers won 3–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|8|6|df=y}}
+|time       = 18:30 {{small|(19:30 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FK Panevėžys|Panevėžys]] {{fbaicon|LTU}}
+|score      = 1–2
+|team2      = {{fbaicon|ISR}} [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]]
+|goals1     =
+*[[Sivert Gussiås|Gussiås]] {{goal|70}}
+|goals2     =
+*[[Dor Peretz|Peretz]] {{goal|3}}
+*[[Dor Turgeman|Turgeman]] {{goal|10}}
+|stadium    = [[LFF Stadium]], [[Vilnius]]{{refn|group=note|name=Panevezys|Panevėžys played their home match at the LFF Stadium in Vilnius, instead of their regular stadium, the [[Aukštaitija Stadium]], in [[Panevėžys]], which did not meet UEFA requirements.}}
+|attendance = 1,312<ref>{{UEFA match attendance|2041702|Panevėžys vs. Maccabi Tel Aviv|date=6 August 2024|access-date=6 August 2024}}</ref>
+|referee    = [[Aliyar Aghayev]] ([[Association of Football Federations of Azerbaijan|Azerbaijan]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041702/ |title=Panevėžys vs Maccabi Tel Aviv |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=1 August 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|15|df=y}}
+|time       = 20:30
+|team1      = Maccabi Tel Aviv {{fbaicon|ISR}}
+|score      = 3–0
+|team2      = {{fbaicon|LTU}} Panevėžys
+|goals1     =
+*[[Dor Peretz|Peretz]] {{goal|45+3}}
+*[[Osher Davida|Davida]] {{goal|54}}
+*[[Sagiv Yehezkel|Yehezkel]] {{goal|70}}
+|goals2     =
+|stadium    = [[Haladás Sportkomplexum|Haladás Stadium]], [[Szombathely]], Hungary{{refn|group=note|name=Israel}}
+|attendance = 34<ref>{{UEFA match attendance|2041715|Maccabi Tel Aviv vs. Panevėžys|date=15 August 2024|access-date=15 August 2024}}</ref>
+|referee    = [[Nick Walsh (referee)|Nick Walsh]] ([[Scottish Football Association|Scotland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041715/ |title=Maccabi Tel Aviv vs Panevėžys |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=1 August 2024}}</ref>
+}}
+''Maccabi Tel Aviv won 5–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|8|6|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FC Petrocub Hîncești|Petrocub Hîncești]] {{fbaicon|MDA}}
+|score      = 1–0
+|team2      = {{fbaicon|WAL}} [[The New Saints F.C.|The New Saints]]
+|goals1     =
+*[[Danny Davies|Davies]] {{goal|20|o.g.}}
+|goals2     =
+|stadium    = [[Zimbru Stadium|Stadionul Zimbru]], [[Chișinău]]{{refn|group=note|name=Petrocub|Petrocub Hîncești played their home matches at the Zimbru Stadium in Chișinău, instead of their regular stadium, the [[Stadionul Municipal (Hîncești)|Stadionul Municipal]], in [[Hîncești]], which did not meet UEFA requirements.}}
+|attendance = 6,272<ref>{{UEFA match attendance|2041703|Petrocub Hîncești vs. The New Saints|date=6 August 2024|access-date=6 August 2024}}</ref>
+|referee    = [[Mohammed Al-Hakim]] ([[Swedish Football Association|Sweden]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041703/ |title=Petrocub vs The New Saints |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 July 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|13|df=y}}
+|time       = 19:30 {{small|(18:30 [[UTC+01:00|UTC+1]])}}
+|team1      = The New Saints {{fbaicon|WAL}}
+|score      = 0–0
+|team2      = {{fbaicon|MDA}} Petrocub Hîncești
+|goals1     =
+|goals2     =
+|stadium    = [[Park Hall (Oswestry)|Park Hall]], [[Oswestry]]
+|attendance = 851<ref>{{UEFA match attendance|2041716|The New Saints vs. Petrocub Hîncești|date=13 August 2024|access-date=13 August 2024}}</ref>
+|referee    = [[Robert Jones (referee)|Robert Jones]] ([[The Football Association|England]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041716/ |title=The New Saints vs Petrocub |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 July 2024}}</ref>
+}}
+''Petrocub Hîncești won 1–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|8|8|df=y}}
+|time       = 20:45
+|team1      = [[FC Dinamo Minsk|Dinamo Minsk]] {{fbaicon|BLR}}
+|score      = 2–0
+|team2      = {{fbaicon|GIB}} [[Lincoln Red Imps F.C.|Lincoln Red Imps]]
+|goals1     =
+*[[Alyaksey Hawrylovich|Hawrylovich]] {{goal|36}}
+*[[Pedro Igor]] {{goal|87}}
+|goals2     =
+|stadium    = [[Mezőkövesdi Városi Stadion]], [[Mezőkövesd]], Hungary{{refn|group=note|name=Belarus|Due to the country's involvement in the [[Russian invasion of Ukraine]], Belarusian teams were required to play their home matches at neutral venues and [[Behind closed doors (sport)|behind closed doors]] until further notice.<ref>{{cite news |url=https://www.uefa.com/news-media/news/0273-1493944bb9c8-f5773a44dabd-1000/ |title=Belarus teams to play on neutral ground in UEFA competitions |work=[[UEFA]] |publisher=Union of European Football Associations |date=3 March 2022 |access-date=3 March 2022}}</ref>}}
+|attendance = 20<ref>{{UEFA match attendance|2041704|Dinamo Minsk vs. Lincoln Red Imps|date=8 August 2024|access-date=8 August 2024}}</ref>{{refn|group=note|name=Belarus}}
+|referee    = [[Nenad Minaković]] ([[Football Association of Serbia|Serbia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041704/ |title=Dinamo Minsk vs Lincoln Red Imps |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=1 August 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|15|df=y}}
+|time       = 18:00
+|team1      = Lincoln Red Imps {{fbaicon|GIB}}
+|score      = 2–1
+|team2      = {{fbaicon|BLR}} Dinamo Minsk
+|goals1     =
+*[[Tjay De Barr|De Barr]] {{goal|30}}
+*[[Vadim Pigas|Pigas]] {{goal|78|o.g.}}
+|goals2     =
+*[[Steven Alfred|Alfred]] {{goal|54}}
+|stadium    = [[Europa Sports Park]], [[Gibraltar]]{{refn|group=note|name=Gibraltar|Lincoln Red Imps played their home match at Europa Sports Park, instead of the [[Victoria Stadium, Gibraltar|Victoria Stadium]], due to renovation works.<ref>{{cite news |title=UEFA exceptionally agrees to the Gibraltar FA's request to use the Europa Point Stadium for the 2024 Nations League and European Club Competition qualifying matches |url=https://www.gibraltarfa.com/news/uefa-exceptionally-agrees-to-the-gibraltar-fa-s-request-to-use-the-europa-point-stadium-for-the-2024-nations-league-and-european-club-competition-qualifying-matches-659 |access-date=1 August 2024 |work=Gibraltar Football Association |language=en}}</ref>}}
+|attendance = 587<ref>{{UEFA match attendance|2041717|Lincoln Red Imps vs. Dinamo Minsk|date=15 August 2024|access-date=15 August 2024}}</ref>
+|referee    = [[Anastasios Papapetrou]] ([[Hellenic Football Federation|Greece]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041717/ |title=Lincoln Red Imps vs Dinamo Minsk |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=1 August 2024}}</ref>
+}}
+''Dinamo Minsk won 3–2 on aggregate.''
+
+===Main Path matches===
+{{Football box
+|date       = {{Start date|2024|8|8|df=y}}
+|time       = 20:00
+|team1      = [[FK Partizan|Partizan]] {{fbaicon|SRB}}
+|score      = 0–1
+|team2      = {{fbaicon|SUI}} [[FC Lugano|Lugano]]
+|goals1     =
+|goals2     =
+*[[Mattia Zanotti|Zanotti]] {{goal|73}}
+|stadium    = [[Partizan Stadium]], [[Belgrade]]
+|attendance = 3,163<ref>{{UEFA match attendance|2041705|Partizan vs. Lugano|date=8 August 2024|access-date=8 August 2024}}</ref>
+|referee    = [[Sander van der Eijk]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041705/ |title=Partizan vs Lugano |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=1 August 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|15|df=y}}
+|time       = 20:30
+|team1      = Lugano {{fbaicon|SUI}}
+|score      = 2–2
+|aet        = yes
+|team2      = {{fbaicon|SRB}} Partizan
+|goals1     =
+*[[Renato Steffen|Steffen]] {{goal|47}}
+*[[Hadj Mahmoud|Mahmoud]] {{goal|111}}
+|goals2     =
+*[[Ghayas Zahid|Zahid]] {{goal|44}}
+*[[Svetozar Marković (footballer)|Marković]] {{goal|67}}
+|stadium    = [[Stockhorn Arena]], [[Thun]]{{refn|group=note|name=Lugano|Lugano played their home matches at the Stockhorn Arena, in Thun, instead of their regular stadium, the [[Cornaredo Stadium]], in [[Lugano]], due to renovation works.<ref>{{cite news |title=Beginning of demolition of the old FC Lugano football stadium |url=https://www.cruzyortiz.com/beginning-of-demolition-of-the-old-fc-lugano-football-stadium/ |access-date=31 July 2024 |work=Cruz y Ortiz Arquitectos |date=25 July 2023}}</ref>}}
+|attendance = 2,268<ref>{{UEFA match attendance|2041718|Lugano vs. Partizan|date=15 August 2024|access-date=15 August 2024}}</ref>
+|referee    = [[Ricardo de Burgos Bengoetxea]] ([[Royal Spanish Football Federation|Spain]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041718/ |title=Lugano vs Partizan |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=1 August 2024}}</ref>
+}}
+''Lugano won 3–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|8|8|df=y}}
+|time       = 19:00
+|team1      = [[Molde FK|Molde]] {{fbaicon|NOR}}
+|score      = 3–0
+|team2      = {{fbaicon|BEL}} [[Cercle Brugge K.S.V.|Cercle Brugge]]
+|goals1     =
+*[[Kristian Eriksen|Eriksen]] {{goal|3}}
+*[[Magnus Wolff Eikrem|Eikrem]] {{goal|18}}
+*[[Martin Linnes|Linnes]] {{goal|30}}
+|goals2     =
+|stadium    = [[Aker Stadion]], [[Molde]]
+|attendance = 4,200<ref>{{UEFA match attendance|2041706|Molde vs. Cercle Brugge|date=8 August 2024|access-date=8 August 2024}}</ref>
+|referee    = [[Luis Godinho]] ([[Portuguese Football Federation|Portugal]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041706/ |title=Molde vs Cercle Brugge |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=2 August 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|15|df=y}}
+|time       = 20:00
+|team1      = Cercle Brugge {{fbaicon|BEL}}
+|score      = 1–0
+|team2      = {{fbaicon|NOR}} Molde
+|goals1     =
+*[[Kader Abdoul Ouattara|Ouattara]] {{goal|41}}
+|goals2     =
+|stadium    = [[Jan Breydel Stadium]], [[Bruges]]
+|attendance = 4,504<ref>{{UEFA match attendance|2041719|Cercle Brugge vs. Molde|date=15 August 2024|access-date=15 August 2024}}</ref>
+|referee    = [[Balázs Berke (referee)|Balázs Berke]] ([[Hungarian Football Federation|Hungary]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041719/ |title=Cercle Brugge vs Molde |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=2 August 2024}}</ref>
+}}
+''Molde won 3–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|8|8|df=y}}
+|time       = 20:00 {{small|(21:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Panathinaikos F.C.|Panathinaikos]] {{fbaicon|GRE}}
+|score      = 0–1
+|team2      = {{fbaicon|NED}} [[AFC Ajax|Ajax]]
+|goals1     =
+|goals2     =
+*[[Steven Berghuis|Berghuis]] {{goal|28}}
+|stadium    = [[Olympic Stadium (Athens)|Olympic Stadium]], [[Athens]]
+|attendance = 24,452<ref>{{UEFA match attendance|2041707|Panathinaikos vs. Ajax|date=8 August 2024|access-date=8 August 2024}}</ref>
+|referee    = [[Filip Glova]] ([[Slovak Football Association|Slovakia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041707/ |title=Panathinaikos vs Ajax |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=2 August 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|15|df=y}}
+|time       = 20:15
+|team1      = Ajax {{fbaicon|NED}}
+|score      = 0–1
+|aet        = yes
+|team2      = {{fbaicon|GRE}} Panathinaikos
+|goals1     =
+|goals2     =
+*[[Tetê]] {{goal|89}}
+|stadium    = [[Johan Cruyff Arena]], [[Amsterdam]]
+|attendance = 54,089<ref>{{UEFA match attendance|2041720|Ajax vs. Panathinaikos|date=15 August 2024|access-date=15 August 2024}}</ref>
+|referee    = [[Chris Kavanagh (referee)|Chris Kavanagh]] ([[The Football Association|England]])
+|penalties1 =
+*[[Steven Bergwijn|Bergwijn]] {{pengoal}}
+*[[Branco van den Boomen|Van den Boomen]] {{pengoal}}
+*[[Mika Godts|Godts]] {{pengoal}}
+*[[Kenneth Taylor (footballer, born 2002)|Taylor]] {{pengoal}}
+*[[Brian Brobbey|Brobbey]] {{penmiss}}
+*[[Jordan Henderson|Henderson]] {{pengoal}}
+*[[Bertrand Traoré|Traoré]] {{penmiss}}
+*[[Youri Baas|Baas]] {{penmiss}}
+*[[Anton Gaaei|Gaaei]] {{pengoal}}
+*[[Josip Šutalo|Šutalo]] {{pengoal}}
+*[[Remko Pasveer|Pasveer]] {{pengoal}}
+*[[Steven Bergwijn|Bergwijn]] {{pengoal}}
+*[[Branco van den Boomen|Van den Boomen]] {{pengoal}}
+*[[Mika Godts|Godts]] {{pengoal}}
+*[[Kenneth Taylor (footballer, born 2002)|Taylor]] {{pengoal}}
+*[[Brian Brobbey|Brobbey]] {{penmiss}}
+*[[Anton Gaaei|Gaaei]] {{pengoal}}
+|penaltyscore = 13–12
+|penalties2 =
+*{{penmiss}} [[Daniel Mancini|Mancini]]
+*{{pengoal}} [[Alexander Jeremejeff|Jeremejeff]]
+*{{pengoal}} [[Tetê]]
+*{{pengoal}} [[Tin Jedvaj|Jedvaj]]
+*{{pengoal}} [[Filip Mladenović|Mladenović]]
+*{{pengoal}} [[Tonny Vilhena|Vilhena]]
+*{{penmiss}} [[Nemanja Maksimović|Maksimović]]
+*{{penmiss}} [[Sverrir Ingi Ingason|Ingason]]
+*{{pengoal}} [[Georgios Vagiannidis|Vagiannidis]]
+*{{pengoal}} [[Zeca (footballer, born 1988)|Zeca]]
+*{{pengoal}} [[Bartłomiej Drągowski|Drągowski]]
+*{{pengoal}} [[Daniel Mancini|Mancini]]
+*{{pengoal}} [[Alexander Jeremejeff|Jeremejeff]]
+*{{pengoal}} [[Tetê]]
+*{{pengoal}} [[Tin Jedvaj|Jedvaj]]
+*{{penmiss}} [[Filip Mladenović|Mladenović]]
+*{{penmiss}} [[Tonny Vilhena|Vilhena]]
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041720/ |title=Ajax vs Panathinaikos |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=2 August 2024}}</ref>
+}}
+''1–1 on aggregate; Ajax won 13–12 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2024|8|8|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Trabzonspor]] {{fbaicon|TUR}}
+|score      = 0–1
+|team2      = {{fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]]
+|goals1     =
+|goals2     =
+*[[Lukas Grgić|Grgić]] {{goal|67}}
+|stadium    = [[Şenol Güneş Sports Complex]], [[Trabzon]]
+|attendance = 33,476<ref>{{UEFA match attendance|2041708|Trabzonspor vs. Rapid Wien|date=8 August 2024|access-date=8 August 2024}}</ref>
+|referee    = [[Kristo Tohver]] ([[Estonian Football Association|Estonia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041708/ |title=Trabzonspor vs Rapid Wien |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=2 August 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|15|df=y}}
+|time       = 18:00
+|team1      = Rapid Wien {{fbaicon|AUT}}
+|score      = 2–0
+|team2      = {{fbaicon|TUR}} Trabzonspor
+|goals1     =
+*[[Matthias Seidl|Seidl]] {{goal|77}}
+*[[Christoph Lang|Lang]] {{goal|87}}
+|goals2     =
+|stadium    = [[Allianz Stadion]], [[Vienna]]
+|attendance = 22,500<ref>{{UEFA match attendance|2041721|Rapid Wien vs. Trabzonspor|date=15 August 2024|access-date=15 August 2024}}</ref>
+|referee    = [[Manfredas Lukjančukas]] ([[Lithuanian Football Federation|Lithuania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041721/ |title=Rapid Wien vs Trabzonspor |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=2 August 2024}}</ref>
+}}
+''Rapid Wien won 3–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|8|8|df=y}}
+|time       = 21:30 {{small|(20:30 [[UTC+01:00|UTC+1]])}}
+|team1      = [[S.C. Braga|Braga]] {{fbaicon|POR}}
+|score      = 0–0
+|team2      = {{fbaicon|SUI}} [[Servette FC|Servette]]
+|goals1     =
+|goals2     =
+|stadium    = [[Estádio Municipal de Braga|Estádio Municipal]], [[Braga]]
+|attendance = 16,603<ref>{{UEFA match attendance|2041709|Braga vs. Servette|date=8 August 2024|access-date=8 August 2024}}</ref>
+|referee    = [[Giorgi Kruashvili]] ([[Georgian Football Federation|Georgia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041709/ |title=Braga vs Servette |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=2 August 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|15|df=y}}
+|time       = 20:30
+|team1      = Servette {{fbaicon|SUI}}
+|score      = 1–2
+|team2      = {{fbaicon|POR}} Braga
+|goals1     =
+*[[Dereck Kutesa|Kutesa]] {{goal|90+1}}
+|goals2     =
+*[[Amine El Ouazzani|El Ouazzani]] {{goal|45+1}}
+*[[Roberto Fernández (footballer, born 2002)|Fernández]] {{goal|69}}
+|stadium    = [[Stade de Genève]], [[Geneva]]
+|attendance = 15,179<ref>{{UEFA match attendance|2041722|Servette vs. Braga|date=15 August 2024|access-date=15 August 2024}}</ref>
+|referee    = [[Igor Pajač]] ([[Croatian Football Federation|Croatia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041722/ |title=Servette vs Braga |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=2 August 2024}}</ref>
+}}
+''Braga won 2–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|8|8|df=y}}
+|time       = 20:00
+|team1      = [[HNK Rijeka|Rijeka]] {{fbaicon|CRO}}
+|score      = 1–1
+|team2      = {{fbaicon|SWE}} [[IF Elfsborg]]
+|goals1     =
+*[[Niko Galešić|Galešić]] {{goal|45+2}}
+|goals2     =
+*[[Jalal Abdulai|Abdulai]] {{goal|24}}
+|stadium    = [[Stadion Rujevica]], [[Rijeka]]
+|attendance = 4,867<ref>{{UEFA match attendance|2041710|Rijeka vs. IF Elfsborg|date=8 August 2024|access-date=8 August 2024}}</ref>
+|referee    = [[Anastasios Sidiropoulos]] ([[Hellenic Football Federation|Greece]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041710/ |title=Rijeka vs IF Elfsborg |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=2 August 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|15|df=y}}
+|time       = 19:00
+|team1      = IF Elfsborg {{fbaicon|SWE}}
+|score      = 2–0
+|team2      = {{fbaicon|CRO}} Rijeka
+|goals1     =
+*[[Michael Baidoo|Baidoo]] {{goal|68}}
+*[[Ahmed Qasem|Qasem]] {{goal|83}}
+|goals2     =
+|stadium    = [[Borås Arena]], [[Borås]]
+|attendance = 6,035<ref>{{UEFA match attendance|2041723|IF Elfsborg vs. Rijeka|date=15 August 2024|access-date=15 August 2024}}</ref>
+|referee    = [[Andris Treimanis]] ([[Latvian Football Federation|Latvia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041723/ |title=IF Elfsborg vs Rijeka |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=2 August 2024}}</ref>
+}}
+''IF Elfsborg won 3–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|8|8|df=y}}
+|time       = 20:00
+|team1      = [[FC Kryvbas Kryvyi Rih|Kryvbas Kryvyi Rih]] {{fbaicon|UKR}}
+|score      = 1–2
+|team2      = {{fbaicon|CZE}} [[FC Viktoria Plzeň|Viktoria Plzeň]]
+|goals1     =
+*[[Prince Kwabena Adu|Adu]] {{goal|20}}
+|goals2     =
+*[[Jiří Panoš|Panoš]] {{goal|49}}
+*[[Daniel Vašulín|Vašulín]] {{goal|69}}
+|stadium    = [[Košická futbalová aréna]], [[Košice]], Slovakia{{refn|group=note|name=Ukraine|Due to the [[2022 Russian invasion of Ukraine|Russian invasion of Ukraine]], Ukrainian teams were required to play their home matches at neutral venues until further notice.<ref>{{cite news |url=https://www.uefa.com/news-media/news/0272-148740475a92-1b97baa3e9d7-1000/ |title=Decisions from today's extraordinary UEFA Executive Committee meeting |work=[[UEFA]] |publisher=Union of European Football Associations |date=25 February 2022 |access-date=25 February 2022}}</ref>}}
+|attendance = 1,800<ref>{{UEFA match attendance|2041711|Kryvbas Kryvyi Rih vs. Viktoria Plzeň|date=8 August 2024|access-date=8 August 2024}}</ref>
+|referee    = [[Sebastian Gishamer]] ([[Austrian Football Association|Austria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041711/ |title=Kryvbas vs Viktoria Plzeň |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 July 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|15|df=y}}
+|time       = 19:00
+|team1      = Viktoria Plzeň {{fbaicon|CZE}}
+|score      = 1–0
+|team2      = {{fbaicon|UKR}} Kryvbas Kryvyi Rih
+|goals1     =
+*[[Daniel Vašulín|Vašulín]] {{goal|52}}
+|goals2     =
+|stadium    = [[Doosan Arena]], [[Plzeň]]
+|attendance = 10,657<ref>{{UEFA match attendance|2041724|Viktoria Plzeň vs. Kryvbas Kryvyi Rih|date=15 August 2024|access-date=15 August 2024}}</ref>
+|referee    = [[Horațiu Feșnic]] ([[Romanian Football Federation|Romania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041724/ |title=Viktoria Plzeň vs Kryvbas |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=31 July 2024}}</ref>
+}}
+''Viktoria Plzeň won 3–1 on aggregate.''
+
+==Play-off round==
+<section begin=PO />The draw for the play-off round was held on 5 August 2024.<section end=PO />
+
+===Seeding===
+A total of 24 teams played in the play-off round. Seeding of the teams was based on their [[UEFA coefficient#Men's club coefficient|2024 UEFA club coefficients]].<ref name="club coefficients">{{cite web |url=https://www.uefa.com/nationalassociations/uefarankings/club/#/yr/2024 |title=Club coefficients |website=[[UEFA]] |publisher=Union of European Football Associations |date=25 May 2024 |access-date=25 May 2024}}</ref> For the winners of the third qualifying round, whose identity was not known at the time of the draw, the club coefficient of the highest-ranked remaining team in each tie was used. For the losers of the Champions League third qualifying round, the club coefficient of the lower-ranked team in each tie was used. Before the draw, UEFA formed groups of seeded and unseeded teams per the principles set by the Club Competitions Committee. The first team drawn in each tie was the home team for the first leg.
+
+{| class="wikitable" style="font-size:80%"
+|+
+!colspan="2"|Group 1
+!colspan="2"|Group 2
+!colspan="2"|Group 3
+|-
+!width=16.7%|Seeded
+!width=16.7%|Unseeded
+!width=16.7%|Seeded
+!width=16.7%|Unseeded
+!width=16.6%|Seeded
+!width=16.6%|Unseeded
+|-
+|valign=top|{{plainlist|
+*{{fbaicon|NED}} [[AFC Ajax|Ajax]]{{Cref2|††|group=PO}}
+*{{fbaicon|BUL}} [[PFC Ludogorets Razgrad|Ludogorets Razgrad]]{{Cref2|†|group=PO}}
+*{{fbaicon|SUI}} ''[[FC Lugano|Lugano]]''{{Cref2|††|group=PO}}
+*{{fbaicon|BEL}} [[R.S.C. Anderlecht|Anderlecht]]
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|TUR}} [[Beşiktaş J.K.|Beşiktaş]]
+*{{fbaicon|BLR}} ''[[FC Dinamo Minsk|Dinamo Minsk]]''{{Cref2|††|group=PO}}
+*{{fbaicon|MDA}} ''[[FC Petrocub Hîncești|Petrocub Hîncești]]''{{Cref2|††|group=PO}}
+*{{fbaicon|POL}} [[Jagiellonia Białystok]]{{Cref2|†|group=PO}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|AUT}} [[LASK]]
+*{{fbaicon|ISR}} [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]]{{Cref2|††|group=PO}}
+*{{fbaicon|GRE}} ''[[PAOK FC|PAOK]]''{{Cref2|†|group=PO}}
+*{{fbaicon|CYP}} [[APOEL FC|APOEL]]{{Cref2|†|group=PO}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|ROU}} [[FCSB]]{{Cref2|†|group=PO}}
+*{{fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]]{{Cref2|††|group=PO}}
+*{{fbaicon|LVA}} [[FK RFS|RFS]]{{Cref2|††|group=PO}}
+*{{fbaicon|SRB}} [[FK TSC|TSC]]
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|POR}} [[S.C. Braga|Braga]]{{Cref2|††|group=PO}}
+*{{fbaicon|NOR}} [[Molde FK|Molde]]{{Cref2|††|group=PO}}
+*{{fbaicon|CZE}} [[FC Viktoria Plzeň|Viktoria Plzeň]]{{Cref2|††|group=PO}}
+*{{fbaicon|HUN}} ''[[Ferencvárosi TC|Ferencváros]]''{{Cref2|†|group=PO}}
+}}
+|valign=top|{{plainlist|
+*{{fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]]{{Cref2|††|group=PO}}
+*{{fbaicon|SWE}} ''[[IF Elfsborg]]''{{Cref2|††|group=PO}}
+*{{fbaicon|BIH}} ''[[FK Borac Banja Luka|Borac Banja Luka]]''{{Cref2|††|group=PO}}
+*{{fbaicon|SCO}} [[Heart of Midlothian F.C.|Heart of Midlothian]]
+}}
+|}
+
+;Notes
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|†|n=0|group=PO|<sup>†</sup> Losers of the Champions League third qualifying round, whose identity was not known at the time of draw. Teams in ''italics'' lost to a team with a lower coefficient, thus effectively taking the coefficient of their opponent in the draw.}}
+{{Cnote2|††|n=0|group=PO|<sup>††</sup> Winners of the third qualifying round, whose identity was not known at the time of draw. Teams in ''italics'' defeated a team with a higher coefficient, thus effectively taking the coefficient of their opponent in the draw.}}
+{{Cnote2 End}}<section end=PO />
+
+===Summary===
+<section begin=PO />
+The first legs were played on 22 August, and the second legs were played on 29 August 2024.
+
+The winners of the ties advanced to the [[2024–25 UEFA Europa League league phase|league phase]]. The losers were transferred to the [[2024–25 UEFA Conference League league phase|Conference League league phase]].
+
+{{#invoke:Sports series|main|caption=Play-off round|generate_links=y
+|[[FC Dinamo Minsk|Dinamo Minsk]]|BLR|0–2|[[R.S.C. Anderlecht|Anderlecht]]|BEL|0–1|0–1
+|[[Jagiellonia Białystok]]|POL|1–7|[[AFC Ajax|Ajax]]|NED|1–4|0–3
+|[[PFC Ludogorets Razgrad|Ludogorets Razgrad]]|BUL|6–1|[[FC Petrocub Hîncești|Petrocub Hîncești]]|MDA|4–0|2–1
+|[[FC Lugano|Lugano]]|SUI|4–8|[[Beşiktaş J.K.|Beşiktaş]]|TUR|3–3|1–5
+|[[LASK]]|AUT|1–2|[[FCSB]]|ROU|1–1|0–1
+|[[FK RFS|RFS]]|LVA|3–3 (4–2 p)|[[APOEL FC|APOEL]]|CYP|2–1|1–2 (aet)
+|[[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]]|ISR|8–1|[[FK TSC|TSC]]|SRB|3–0|5–1
+|[[PAOK FC|PAOK]]|GRE|6–0|[[Shamrock Rovers F.C.|Shamrock Rovers]]|IRL|4–0|2–0
+|[[Ferencvárosi TC|Ferencváros]]|HUN|1–1 (3–2 p)|[[FK Borac Banja Luka|Borac Banja Luka]]|BIH|0–0|1–1 (aet)
+|[[Molde FK|Molde]]|NOR|1–1 (2–4 p)|[[IF Elfsborg]]|SWE|0–1|1–0 (aet)
+|[[S.C. Braga|Braga]]|POR|4–3|[[SK Rapid Wien|Rapid Wien]]|AUT|2–1|2–2
+|[[FC Viktoria Plzeň|Viktoria Plzeň]]|CZE|2–0|[[Heart of Midlothian F.C.|Heart of Midlothian]]|SCO|1–0|1–0
+}}<section end=PO />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2024|8|22|df=y}}
+|time       = 20:45
+|team1      = [[FC Dinamo Minsk|Dinamo Minsk]] {{fbaicon|BLR}}
+|score      = 0–1
+|team2      = {{fbaicon|BEL}} [[R.S.C. Anderlecht|Anderlecht]]
+|goals1     =
+|goals2     =
+*[[Ludwig Augustinsson|Augustinsson]] {{goal|9}}
+|stadium    = [[Mezőkövesdi Városi Stadion]], [[Mezőkövesd]], Hungary{{refn|group=note|name=Belarus}}
+|attendance = 0<ref>{{UEFA match attendance|2041844|Dinamo Minsk vs. Anderlecht|date=22 August 2024|access-date=22 August 2024}}</ref>{{refn|group=note|name=Belarus}}
+|referee    = [[Rohit Saggi]] ([[Football Association of Norway|Norway]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041844/ |title=Dinamo Minsk vs Anderlecht |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|29|df=y}}
+|time       = 20:00
+|team1      = Anderlecht {{fbaicon|BEL}}
+|score      = 1–0
+|team2      = {{fbaicon|BLR}} Dinamo Minsk
+|goals1     =
+*[[Francis Amuzu|Amuzu]] {{goal|84}}
+|goals2     =
+|stadium    = [[Constant Vanden Stock Stadium]], [[Brussels]]
+|attendance = 17,102<ref>{{UEFA match attendance|2041856|Anderlecht vs. Dinamo Minsk|date=29 August 2024|access-date=29 August 2024}}</ref>
+|referee    = [[Nikola Dabanović]] ([[Football Association of Montenegro|Montenegro]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041856/ |title=Anderlecht vs Dinamo Minsk |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+''Anderlecht won 2–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|8|22|df=y}}
+|time       = 20:45
+|team1      = [[Jagiellonia Białystok]] {{fbaicon|POL}}
+|score      = 1–4
+|team2      = {{fbaicon|NED}} [[AFC Ajax|Ajax]]
+|goals1     =
+*[[Adrián Diéguez|Diéguez]] {{goal|5}}
+|goals2     =
+*[[Chuba Akpom|Akpom]] {{goal|9||61||69|pen.}}
+*[[Mika Godts|Godts]] {{goal|27}}
+|stadium    = [[Białystok Stadium|Jagiellonia Stadium]], [[Białystok]]
+|attendance = 19,553<ref>{{UEFA match attendance|2041845|Jagiellonia Białystok vs. Ajax|date=22 August 2024|access-date=22 August 2024}}</ref>
+|referee    = [[Rade Obrenovič]] ([[Football Association of Slovenia|Slovenia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041845/ |title=Jagiellonia vs Ajax |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|29|df=y}}
+|time       = 20:00
+|team1      = Ajax {{fbaicon|NED}}
+|score      = 3–0
+|team2      = {{fbaicon|POL}} Jagiellonia Białystok
+|goals1     =
+*[[Kian Fitz-Jim|Fitz-Jim]] {{goal|43}}
+*[[Kenneth Taylor (footballer, born 2002)|Taylor]] {{goal|64}}
+*[[Brian Brobbey|Brobbey]] {{goal|71}}
+|goals2     =
+|stadium    = [[Johan Cruyff Arena]], [[Amsterdam]]
+|attendance = 54,010<ref>{{UEFA match attendance|2041857|Ajax vs. Jagiellonia Białystok|date=29 August 2024|access-date=29 August 2024}}</ref>
+|referee    = [[Maurizio Mariani]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041857/ |title=Ajax vs Jagiellonia |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+''Ajax won 7–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|8|22|df=y}}
+|time       = 20:00 {{small|(21:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[PFC Ludogorets Razgrad|Ludogorets Razgrad]] {{fbaicon|BUL}}
+|score      = 4–0
+|team2      = {{fbaicon|MDA}} [[FC Petrocub Hîncești|Petrocub Hîncești]]
+|goals1     =
+*[[Kwadwo Duah|Duah]] {{goal|23}}
+*[[Rwan Cruz|Rwan]] {{goal|59}}
+*[[Dinis Almeida|Almeida]] {{goal|90+1||90+4}}
+|goals2     =
+|stadium    = [[Huvepharma Arena]], [[Razgrad]]
+|attendance = 3,965<ref>{{UEFA match attendance|2041846|Ludogorets Razgrad vs. Petrocub Hîncești|date=22 August 2024|access-date=22 August 2024}}</ref>
+|referee    = [[Anastasios Papapetrou]] ([[Hellenic Football Federation|Greece]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041846/ |title=Ludogorets vs Petrocub |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|29|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Petrocub Hîncești {{fbaicon|MDA}}
+|score      = 1–2
+|team2      = {{fbaicon|BUL}} Ludogorets Razgrad
+|goals1     =
+*[[Vladimir Ambros|Ambros]] {{goal|28}}
+|goals2     =
+*[[Spas Delev|Delev]] {{goal|75}}
+*[[Rick (footballer, born 1999)|Rick]] {{goal|90+3}}
+|stadium    = [[Zimbru Stadium|Stadionul Zimbru]], [[Chișinău]]{{refn|group=note|name=Petrocub}}
+|attendance = 4,576<ref>{{UEFA match attendance|2041858|Petrocub Hîncești vs. Ludogorets Razgrad|date=29 August 2024|access-date=29 August 2024}}</ref>
+|referee    = [[Sascha Stegemann]] ([[German Football Association|Germany]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041858/ |title=Petrocub vs Ludogorets |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+''Ludogorets Razgrad won 6–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|8|22|df=y}}
+|time       = 20:30
+|team1      = [[FC Lugano|Lugano]] {{fbaicon|SUI}}
+|score      = 3–3
+|team2      = {{fbaicon|TUR}} [[Beşiktaş J.K.|Beşiktaş]]
+|goals1     =
+*[[Uran Bislimi|Bislimi]] {{goal|34}}
+*[[Renato Steffen|Steffen]] {{goal|56}}
+*[[Gabriel Paulista|Gabriel]] {{goal|63|o.g.}}
+|goals2     =
+*[[Gedson Fernandes|Fernandes]] {{goal|21||52}}
+*[[Al-Musrati]] {{goal|55}}
+|stadium    = [[Stockhorn Arena]], [[Thun]]{{refn|group=note|name=Lugano}}
+|attendance = 5,270<ref>{{UEFA match attendance|2041847|Lugano vs. Beşiktaş|date=22 August 2024|access-date=22 August 2024}}</ref>
+|referee    = [[Morten Krogh (referee)|Morten Krogh]] ([[Danish Football Association|Denmark]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041847/ |title=Lugano vs Beşiktaş |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|29|df=y}}
+|time       = 20:00 {{small|(21:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Beşiktaş {{fbaicon|TUR}}
+|score      = 5–1
+|team2      = {{fbaicon|SUI}} Lugano
+|goals1     =
+*[[Ciro Immobile|Immobile]] {{goal|7||71}}
+*[[Gedson Fernandes|Fernandes]] {{goal|65}}
+*[[Rafa Silva|Silva]] {{goal|69}}
+*[[Salih Uçan|Uçan]] {{goal|90+2}}
+|goals2     =
+*[[Shkelqim Vladi|Vladi]] {{goal|59}}
+|stadium    = [[Beşiktaş Stadium]], [[Istanbul]]
+|attendance = 35,370<ref>{{UEFA match attendance|2041859|Beşiktaş vs. Lugano|date=29 August 2024|access-date=29 August 2024}}</ref>
+|referee    = [[Radu Petrescu (referee, born 1982)|Radu Petrescu]] ([[Romanian Football Federation|Romania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041859/ |title=Beşiktaş vs Lugano |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+''Beşiktaş won 8–4 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|8|22|df=y}}
+|time       = 19:00
+|team1      = [[LASK]] {{fbaicon|AUT}}
+|score      = 1–1
+|team2      = {{fbaicon|ROU}} [[FCSB]]
+|goals1     =
+*[[Adil Taoui|Taoui]] {{goal|34}}
+|goals2     =
+*[[David Miculescu|Miculescu]] {{goal|45+2}}
+|stadium    = [[Raiffeisen Arena (Linz)|Raiffeisen Arena]], [[Linz]]
+|attendance = 10,650<ref>{{UEFA match attendance|2041848|LASK vs. FCSB|date=22 August 2024|access-date=22 August 2024}}</ref>
+|referee    = [[Allard Lindhout]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041848/ |title=LASK vs FCSB |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|29|df=y}}
+|time       = 20:30 {{small|(21:30 [[UTC+03:00|UTC+3]])}}
+|team1      = FCSB {{fbaicon|ROU}}
+|score      = 1–0
+|team2      = {{fbaicon|AUT}} LASK
+|goals1     =
+*[[Darius Olaru|Olaru]] {{goal|90+3}}
+|goals2     =
+|stadium    = [[Steaua Stadium (2021)|Steaua Stadium]], [[Bucharest]]{{refn|group=note|name=FCSB|FCSB played their home match at the Steaua Stadium, instead of their regular stadium, the [[Arena Națională]], as it was being used for a series of concerts including [[Ed Sheeran]].<ref>{{cite news |last1=Grigorescu |first1=Gigi |title=FCSB nu mai are voie să joace pe Arena Națională! "Templul" din Ghencea devine casa stabilă a roș-albaștrilor în Europa |url=https://www.prosport.ro/fotbal-extern/liga-campionilor/fcsb-nu-mai-are-voie-sa-joace-pe-arena-nationala-templul-din-ghencea-devine-casa-stabila-a-ros-albastrilor-in-europa-19936235 |access-date=1 August 2024 |work=Prosport |date=9 July 2024 |language=ro}}</ref>}}
+|attendance = 21,523<ref>{{UEFA match attendance|2041860|FCSB vs. LASK|date=29 August 2024|access-date=29 August 2024}}</ref>
+|referee    = [[Felix Zwayer]] ([[German Football Association|Germany]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041860/ |title=FCSB vs LASK |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+''FCSB won 2–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|8|22|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FK RFS|RFS]] {{fbaicon|LVA}}
+|score      = 2–1
+|team2      = {{fbaicon|CYP}} [[APOEL FC|APOEL]]
+|goals1     =
+*[[Cedric Kouadio|Kouadio]] {{goal|31}}
+*[[Jānis Ikaunieks (footballer)|Ikaunieks]] {{goal|45+1|pen.}}
+|goals2     =
+*[[Youssef El-Arabi|El-Arabi]] {{goal|52}}
+|stadium    = [[LNK Sporta Parks]], [[Riga]]
+|attendance = 1,678<ref>{{UEFA match attendance|2041849|RFS vs. APOEL|date=22 August 2024|access-date=22 August 2024}}</ref>
+|referee    = [[Aliyar Aghayev]] ([[Association of Football Federations of Azerbaijan|Azerbaijan]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041849/ |title=RFS vs APOEL |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|29|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = APOEL {{fbaicon|CYP}}
+|score      = 2–1
+|aet        = yes
+|team2      = {{fbaicon|LVA}} RFS
+|goals1     =
+*[[Mateo Sušić|Sušić]] {{goal|75}}
+*[[Anastasios Donis|Donis]] {{goal|90+5}}
+|goals2     =
+*[[Jānis Ikaunieks (footballer)|Ikaunieks]] {{goal|40}}
+|stadium    = [[GSP Stadium]], [[Nicosia]]
+|attendance = 12,998<ref>{{UEFA match attendance|2041861|APOEL vs. RFS|date=29 August 2024|access-date=29 August 2024}}</ref>
+|referee    = [[Matej Jug]] ([[Slovenian Football Association|Slovenia]])
+|penalties1 =
+*[[Youssef El-Arabi|El-Arabi]] {{pengoal}}
+*[[Kingsley Sarfo|Sarfo]] {{penmiss}}
+*[[Xavi Quintillà|Quintillà]] {{pengoal}}
+*[[Lasha Dvali|Dvali]] {{penmiss}}
+|penaltyscore = 2–4
+|penalties2 =
+*{{pengoal}} [[Jānis Ikaunieks (footballer)|Ikaunieks]]
+*{{pengoal}} [[Žiga Lipušček|Lipušček]]
+*{{pengoal}} [[Herdi Prenga|Prenga]]
+*{{pengoal}} [[Stefan Panić|Panić]]
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041861/ |title=APOEL vs RFS |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+''3–3 on aggregate; RFS won 4–2 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2024|8|22|df=y}}
+|time       = 20:00
+|team1      = [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]] {{fbaicon|ISR}}
+|score      = 3–0
+|team2      = {{fbaicon|SRB}} [[FK TSC|TSC]]
+|goals1     =
+*[[Dor Turgeman|Turgeman]] {{goal|27}}
+*[[Dor Peretz|Peretz]] {{goal|63}}
+*[[Elad Madmon|Madmon]] {{goal|83}}
+|goals2     =
+|stadium    = [[Haladás Sportkomplexum|Haladás Stadium]], [[Szombathely]], Hungary{{refn|group=note|name=Israel}}
+|attendance = 270<ref>{{UEFA match attendance|2041850|Maccabi Tel Aviv vs. TSC|date=22 August 2024|access-date=22 August 2024}}</ref>
+|referee    = [[Sebastian Gishamer]] ([[Austrian Football Association|Austria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041850/ |title=Maccabi Tel Aviv vs TSC |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|29|df=y}}
+|time       = 21:00
+|team1      = TSC {{fbaicon|SRB}}
+|score      = 1–5
+|team2      = {{fbaicon|ISR}} Maccabi Tel Aviv
+|goals1     =
+*[[Prestige Mboungou|Mboungou]] {{goal|90+2}}
+|goals2     =
+*[[Henry Addo|Addo]] {{goal|2||6}}
+*[[Tyrese Asante|Asante]] {{goal|12}}
+*[[Dor Turgeman|Turgeman]] {{goal|56}}
+*[[Ido Shahar|Shahar]] {{goal|89}}
+|stadium    = [[TSC Arena]], [[Bačka Topola]]
+|attendance = 2,016<ref>{{UEFA match attendance|2041862|TSC vs. Maccabi Tel Aviv|date=29 August 2024|access-date=29 August 2024}}</ref>
+|referee    = [[João Pinheiro (referee)|João Pinheiro]] ([[Portuguese Football Federation|Portugal]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041862/ |title=TSC vs Maccabi Tel Aviv |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+''Maccabi Tel Aviv won 8–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|8|22|df=y}}
+|time       = 19:30 {{small|(20:30 [[UTC+03:00|UTC+3]])}}
+|team1      = [[PAOK FC|PAOK]] {{fbaicon|GRE}}
+|score      = 4–0
+|team2      = {{fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]]
+|goals1     =
+*[[Daniel Cleary (footballer)|Cleary]] {{goal|45+5|o.g.}}
+*[[Taison]] {{goal|47}}
+*[[Giannis Konstantelias|Konstantelias]] {{goal|67}}
+*[[Baba Rahman|Rahman]] {{goal|90+5}}
+|goals2     =
+|stadium    = [[Toumba Stadium]], [[Thessaloniki]]
+|attendance = 13,871<ref>{{UEFA match attendance|2041851|PAOK vs. Shamrock Rovers|date=22 August 2024|access-date=22 August 2024}}</ref>
+|referee    = [[Enea Jorgji]] ([[Albanian Football Association|Albania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041851/ |title=PAOK vs Shamrock Rovers |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|29|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = Shamrock Rovers {{fbaicon|IRL}}
+|score      = 0–2
+|team2      = {{fbaicon|GRE}} PAOK
+|goals1     =
+|goals2     =
+*[[Magomed Ozdoyev|Ozdoyev]] {{goal|64}}
+*[[Kiril Despodov|Despodov]] {{goal|75}}
+|stadium    = [[Tallaght Stadium]], [[Tallaght]]
+|attendance = 5,079<ref>{{UEFA match attendance|2041863|Shamrock Rovers vs. PAOK|date=29 August 2024|access-date=29 August 2024}}</ref>
+|referee    = [[Donatas Rumšas]] ([[Lithuanian Football Federation|Lithuania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041863/ |title=Shamrock Rovers vs PAOK |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+''PAOK won 6–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|8|22|df=y}}
+|time       = 21:00
+|team1      = [[Ferencvárosi TC|Ferencváros]] {{fbaicon|HUN}}
+|score      = 0–0
+|team2      = {{fbaicon|BIH}} [[FK Borac Banja Luka|Borac Banja Luka]]
+|goals1     =
+|goals2     =
+|stadium    = [[Ferencváros Stadion]], [[Budapest]]
+|attendance = 13,167<ref>{{UEFA match attendance|2041852|Ferencváros vs. Borac Banja Luka|date=22 August 2024|access-date=22 August 2024}}</ref>
+|referee    = [[Nick Walsh (referee)|Nick Walsh]] ([[Scottish Football Association|Scotland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041852/ |title=Ferencváros vs Borac |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|29|df=y}}
+|time       = 21:00
+|team1      = Borac Banja Luka {{fbaicon|BIH}}
+|score      = 1–1
+|aet        = yes
+|team2      = {{fbaicon|HUN}} Ferencváros
+|goals1     =
+*[[Bart Meijers|Meijers]] {{goal|104}}
+|goals2     =
+*[[Barnabás Varga|B. Varga]] {{goal|111|pen.}}
+|stadium    = [[Banja Luka City Stadium]], [[Banja Luka]]
+|attendance = 7,833<ref>{{UEFA match attendance|2041864|Borac Banja Luka vs. Ferencváros|date=29 August 2024|access-date=29 August 2024}}</ref>
+|referee    = [[Erik Lambrechts]] ([[Royal Belgian Football Association|Belgium]])
+|penalties1 =
+*[[Sebastián Herrera (footballer, born 1995)|Herrera]] {{penmiss}}
+*[[Zoran Kvržić|Kvržić]] {{pengoal}}
+*[[Stefan Savić (Austrian footballer)|Savić]] {{pengoal}}
+*[[David Čavić|Čavić]] {{penmiss}}
+*[[Srđan Grahovac|Grahovac]] {{penmiss}}
+|penaltyscore = 2–3
+|penalties2 =
+*{{penmiss}} [[Philippe Rommens|Rommens]]
+*{{pengoal}} [[Mohamed Ali Ben Romdhane|Ben Romdhane]]
+*{{pengoal}} [[Mohammad Abu Fani|Abu Fani]]
+*{{pengoal}} [[Kady Borges|Kady]]
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041864/ |title=Borac vs Ferencváros |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+''1–1 on aggregate; Ferencváros won 3–2 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2024|8|22|df=y}}
+|time       = 19:00
+|team1      = [[Molde FK|Molde]] {{fbaicon|NOR}}
+|score      = 0–1
+|team2      = {{fbaicon|SWE}} [[IF Elfsborg]]
+|goals1     =
+|goals2     =
+*[[Ahmed Qasem|Qasem]] {{goal|15}}
+|stadium    = [[Aker Stadion]], [[Molde]]
+|attendance = 4,115<ref>{{UEFA match attendance|2041853|Molde vs. IF Elfsborg|date=22 August 2024|access-date=22 August 2024}}</ref>
+|referee    = [[István Kovács (referee)|István Kovács]] ([[Romanian Football Federation|Romania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041853/ |title=Molde vs IF Elfsborg |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|29|df=y}}
+|time       = 19:00
+|team1      = IF Elfsborg {{fbaicon|SWE}}
+|score      = 0–1
+|aet        = yes
+|team2      = {{fbaicon|NOR}} Molde
+|goals1     =
+|goals2     =
+*[[Veton Berisha|Berisha]] {{goal|62}}
+|stadium    = [[Borås Arena]], [[Borås]]
+|attendance = 7,619<ref>{{UEFA match attendance|2041865|IF Elfsborg vs. Molde|date=29 August 2024|access-date=29 August 2024}}</ref>
+|referee    = [[Harm Osmers]] ([[German Football Association|Germany]])
+|penalties1 =
+*[[Michael Baidoo|Baidoo]] {{pengoal}}
+*[[Simon Hedlund|Hedlund]] {{pengoal}}
+*[[Besfort Zeneli|B. Zeneli]] {{pengoal}}
+*[[Niklas Hult|Hult]] {{pengoal}}
+|penaltyscore = 4–2
+|penalties2 =
+*{{penmiss}} [[Markus André Kaasa|Kaasa]]
+*{{pengoal}} [[Frederik Ihler|Ihler]]
+*{{penmiss}} [[Eirik Hestad|Hestad]]
+*{{pengoal}} [[Mathias Fjørtoft Løvik|Løvik]]
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041865/ |title=IF Elfsborg vs Molde |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+''1–1 on aggregate; IF Elfsborg won 4–2 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2024|8|22|df=y}}
+|time       = 21:30 {{small|(20:30 [[UTC+01:00|UTC+1]])}}
+|team1      = [[S.C. Braga|Braga]] {{fbaicon|POR}}
+|score      = 2–1
+|team2      = {{fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]]
+|goals1     =
+*[[Vitor Carvalho|Carvalho]] {{goal|33}}
+*[[Rodrigo Zalazar|Zalazar]] {{goal|71}}
+|goals2     =
+*[[Guido Burgstaller|Burgstaller]] {{goal|25}}
+|stadium    = [[Estádio Municipal de Braga|Estádio Municipal]], [[Braga]]
+|attendance = 15,868<ref>{{UEFA match attendance|2041854|Braga vs. Rapid Wien|date=22 August 2024|access-date=22 August 2024}}</ref>
+|referee    = [[Mykola Balakin]] ([[Football Federation of Ukraine|Ukraine]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041854/ |title=Braga vs Rapid Wien |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|29|df=y}}
+|time       = 21:00
+|team1      = Rapid Wien {{fbaicon|AUT}}
+|score      = 2–2
+|team2      = {{fbaicon|POR}} Braga
+|goals1     =
+*[[Bright Arrey-Mbi|Arrey-Mbi]] {{goal|9|o.g.}}
+*[[Isak Jansson|Jansson]] {{goal|47}}
+|goals2     =
+*[[Amine El Ouazzani|El Ouazzani]] {{goal|68|pen.}}
+*[[Ricardo Horta|R. Horta]] {{goal|70}}
+|stadium    = [[Allianz Stadion]], [[Vienna]]
+|attendance = 21,400<ref>{{UEFA match attendance|2041866|Rapid Wien vs. Braga|date=29 August 2024|access-date=29 August 2024}}</ref>
+|referee    = [[Anthony Taylor (referee)|Anthony Taylor]] ([[The Football Association|England]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041866/ |title=Rapid Wien vs Braga |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+''Braga won 4–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2024|8|22|df=y}}
+|time       = 19:00
+|team1      = [[FC Viktoria Plzeň|Viktoria Plzeň]] {{fbaicon|CZE}}
+|score      = 1–0
+|team2      = {{fbaicon|SCO}} [[Heart of Midlothian F.C.|Heart of Midlothian]]
+|goals1     =
+*[[Daniel Oyegoke|Oyegoke]] {{goal|90+6|o.g.}}
+|goals2     =
+|stadium    = [[Doosan Arena]], [[Plzeň]]
+|attendance = 10,506<ref>{{UEFA match attendance|2041855|Viktoria Plzeň vs. Hearts|date=22 August 2024|access-date=22 August 2024}}</ref>
+|referee    = [[Sven Jablonski]] ([[German Football Association|Germany]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041855/ |title=Viktoria Plzeň vs Hearts |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+{{Football box
+|date       = {{Start date|2024|8|29|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = Heart of Midlothian {{fbaicon|SCO}}
+|score      = 0–1
+|team2      = {{fbaicon|CZE}} Viktoria Plzeň
+|goals1     =
+|goals2     =
+*[[Lukáš Červ|Červ]] {{goal|76}}
+|stadium    = [[Tynecastle Park]], [[Edinburgh]]
+|attendance = 18,164<ref>{{UEFA match attendance|2041867|Hearts vs. Viktoria Plzeň|date=29 August 2024|access-date=29 August 2024}}</ref>
+|referee    = [[Georgi Kabakov]] ([[Football Association of Bulgaria|Bulgaria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaeuropaleague/match/2041867/ |title=Hearts vs Viktoria Plzeň |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=16 August 2024}}</ref>
+}}
+''Viktoria Plzeň won 2–0 on aggregate.''
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{reflist}}
+
+==External links==
+*{{Official website|https://www.uefa.com/uefaeuropaleague/}}
+
+{{UEFA Europa League phases}}
+{{2024–25 in European football (UEFA)}}
+
+{{DEFAULTSORT:Uefa Europa League qualifying phase and play-off round 2024-25}}
+[[Category:2024–25 UEFA Europa League|*1]]
+[[Category:July 2024 sports events in Europe]]
+[[Category:August 2024 sports events in Europe]]
+[[Category:UEFA Europa League qualifying rounds|2024-25]]

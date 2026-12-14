@@ -1,0 +1,1196 @@
+{{Short description|Europe premier club football tournament}}
+{{Use dmy dates|date=December 2024}}
+The '''2024–25 UEFA Conference League knockout phase''' began on 13 February with the knockout phase play-offs and ended on 28 May 2025 with the [[2025 UEFA Conference League final|final]] at the [[Wrocław Stadium]] in [[Wrocław]], Poland, to decide the champions of the [[2024–25 UEFA Conference League]].<ref name="schedule">{{cite news |url=https://www.uefa.com/uefaconferenceleague/news/0290-1bae118124f0-2a9660de6583-1000/ |title=2024/25 Conference League: Teams, format, dates, draws, final |website=[[UEFA]] |publisher=Union of European Football Associations |date=10 December 2024 |access-date=10 December 2024}}</ref> A total of 24 teams competed in the knockout phase, with 16 entering in the play-offs and 8 receiving a [[Bye (sports)|bye]] to the round of 16.<ref name="regulations">{{cite web |url=https://documents.uefa.com/r/Regulations-of-the-UEFA-Conference-League-2024/25-Online |title=Regulations of the UEFA Conference League (2024–27 Cycle): 2024/25 Season |publisher=[[UEFA]] |location=[[Nyon]] |date=2 September 2024 |access-date=10 December 2024 |url-status=live |archive-url=https://web.archive.org/web/20241211032827/https://documents.uefa.com/api/khub/maps/L5TQ8FFFtf~jShFpThokOg/attachments/K3CRsAVlZtu4K5JfyBsF7Q-L5TQ8FFFtf~jShFpThokOg/content |archive-date=11 December 2024}}</ref>
+
+Times are [[Central European Time|CET]]/[[Central European Summer Time|CEST]],{{refn|group=note|[[Central European Time|CET]] ([[UTC+01:00|UTC+1]]) for dates up to 29 March 2025 (knockout phase play-offs and round of 16), and [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]]) for dates thereafter (quarter-finals, semi-finals and final).}} as listed by UEFA (local times, if different, are in parentheses).
+
+==Qualified teams==
+The knockout phase involved the top 24 teams that qualified from the [[2024–25 UEFA Conference League league phase|league phase]]. The top 8 teams received a [[Bye (sports)|bye]] to the round of 16, while teams finishing in positions 9 to 24 entered the knockout phase play-offs.
+<div style="display: inline-table; vertical-align: top;">
+{| class="wikitable" style="white-space:nowrap; background-color:#BBF3BB"
+|+ Entering the round of 16 (seeded)
+|-
+! {{Abbr|Pos|Position}}
+! style="width:210px" | Team
+|-
+! 1
+| {{fbaicon|ENG}} [[Chelsea F.C.|Chelsea]]
+|-
+! 2
+| {{fbaicon|POR}} [[Vitória S.C.|Vitória de Guimarães]]
+|-
+! 3
+| {{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+|-
+! 4
+| {{fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]]
+|-
+! 5
+| {{fbaicon|SWE}} [[Djurgårdens IF Fotboll|Djurgårdens IF]]
+|-
+! 6
+| {{fbaicon|SUI}} [[FC Lugano|Lugano]]
+|-
+! 7
+| {{fbaicon|POL}} [[Legia Warsaw]]
+|-
+! 8
+| {{fbaicon|BEL}} [[Cercle Brugge K.S.V.|Cercle Brugge]]
+|}
+</div>
+<div style="display: inline-table; vertical-align: top;">
+{| class="wikitable" style="white-space:nowrap; background-color:#BBF3FF"
+|+ Entering the play-offs (seeded)
+|-
+! {{Abbr|Pos|Position}}
+! style="width:210px" | Team
+|-
+! 9
+| {{fbaicon|POL}} [[Jagiellonia Białystok]]
+|-
+! 10
+| {{fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]]
+|-
+! 11
+| {{fbaicon|CYP}} [[APOEL FC|APOEL]]
+|-
+! 12
+| {{fbaicon|CYP}} [[Pafos FC|Pafos]]
+|-
+! 13
+| {{fbaicon|GRE}} [[Panathinaikos F.C.|Panathinaikos]]
+|-
+! 14
+| {{fbaicon|SVN}} [[NK Olimpija Ljubljana|Olimpija Ljubljana]]
+|-
+! 15
+| {{fbaicon|ESP}} [[Real Betis]]
+|-
+! 16
+| {{fbaicon|GER}} [[1. FC Heidenheim]]
+|}
+</div>
+<div style="display: inline-table; vertical-align: top;">
+{| class="wikitable" style="white-space:nowrap; background-color:#CCF9FF"
+|+ Entering the play-offs (unseeded)
+|-
+! {{Abbr|Pos|Position}}
+! style="width:210px" | Team
+|-
+! 17
+| {{fbaicon|BEL}} [[KAA Gent|Gent]]
+|-
+! 18
+| {{fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]]
+|-
+! 19
+| {{fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]
+|-
+! 20
+| {{fbaicon|BIH}} [[FK Borac Banja Luka|Borac Banja Luka]]
+|-
+! 21
+| {{fbaicon|SVN}} [[NK Celje|Celje]]
+|-
+! 22
+| {{fbaicon|CYP}} [[AC Omonia|Omonia]]
+|-
+! 23
+| {{fbaicon|NOR}} [[Molde FK|Molde]]
+|-
+! 24
+| {{fbaicon|SRB}} [[FK TSC|TSC]]
+|}
+</div>
+
+==Format==
+Each tie in the [[Single-elimination tournament|knockout phase]], apart from the final, is played over [[Two-legged tie|two legs]], with each team playing one leg at home. The team that scores more goals on aggregate over the two legs advances to the next round. If the aggregate score is level, then 30 minutes of [[Overtime (sports)#Association football|extra time]] is played (the [[away goals rule]] is not applied). If the score is still level at the end of extra time, the winners are decided by a [[Penalty shoot-out (association football)|penalty shoot-out]]. In the final, which is played as a single match, if the score is level at the end of normal time, extra time is played, followed by a penalty shoot-out if the score is still level.<ref name="regulations"/>
+
+===Draw procedure===
+<section begin=Format />
+In the knockout phase, there is no country protection, with teams from the same association able to face each other in any round. Teams can also face opponents they played during the league phase.
+
+The mechanism of the draws for each round was as follows:<ref name="regulations"/>
+*In the draw for the knockout phase play-offs, the eight teams finishing the league phase in positions 9–16 were seeded, and the eight teams finishing the league phase in positions 17–24 were unseeded. The draw was split into four sections based on the predetermined bracket, with the seeded teams in each section drawn against one of their two possible unseeded opponents. The seeded teams hosted the second leg.
+*In the draw for the round of 16, the eight teams finishing the league phase in positions 1–8 were seeded, and the eight winners of the knockout phase play-offs were unseeded. Again, the draw was split into four sections based on the predetermined bracket, with the seeded teams in each section drawn against one of their two possible unseeded opponents. The seeded teams hosted the second leg.
+*In the quarter-finals and semi-finals, the exact match pairings were predetermined based on the tournament bracket. A draw was conducted only to determine which team played the first leg at home. The winner of semi-final 1 will be designated as the "home" team for the final (for administrative purposes as it is played at a neutral venue).<section end=Format />
+
+In the knockout phase, teams from the same or nearby cities are not scheduled to play at home on the same day or on consecutive days, due to logistics and crowd control.<ref name="regulations"/>{{rp|at=Art. 24.02}} To avoid such scheduling conflict, several adjustments have been made: For the knockout phase play-offs and the round of 16, if the two teams were drawn to play at home for the same leg, the home match of the team that had the lower league phase ranking (if in the same competition) or the team playing in lower tier competition (Conference League) was moved from Thursday from a regularly scheduled time to an earlier time slot, to a different day, and/or at an alternative venue without clashing any other competition. For the quarter-finals and semi-finals, the order of legs of the tie involving the team with the lowest priority is reversed from the original draw.<ref>{{cite web |title=Principles set by the UEFA Club Competitions Committee for the 2024/25 season – Stadium and City Clashes |url=https://editorial.uefa.com/resources/0294-1c89aa627783-dd4ede8ac398-1000/club_competitions_committee_-_principles_for_stadium_city_clashes_2024-25_updated_for_ko_phase.pdf}}</ref>
+
+===Predetermined pairings===
+The bracket structure for the knockout phase was partially fixed in advance using [[Seeding (sports)|seeding]], with a symmetrical pattern on both sides.<ref name="regulations"/> Teams' positions in the bracket were determined by their final standings in the league phase, ensuring that higher-ranked teams face lower-ranked opponents in earlier rounds. As a result, certain sets of teams, such as the top two from the league phase, cannot meet until the final.
+
+The structure of each side of the bracket can be summarised as follows, with the exact pairings of the play-offs and round of 16 determined by a draw:{{refn|group=note|The draws determined the exact play-off and round of 16 pairings for each side of the bracket, which mirrored each other. For example, if the team in 9th was drawn against 23rd in the play-offs, the team in 10th would be drawn against 24th on the other side of the bracket.}}
+*Knockout phase play-offs
+**Pairing I: 9/10 vs 23/24
+**Pairing II: 11/12 vs 21/22
+**Pairing III: 13/14 vs 19/20
+**Pairing IV: 15/16 vs 17/18
+*Round of 16
+**Pairing A: 1/2 vs Winner IV
+**Pairing B: 3/4 vs Winner III
+**Pairing C: 5/6 vs Winner II
+**Pairing D: 7/8 vs Winner I
+*Quarter-finals
+**Pairing 1: Winner A vs Winner D
+**Pairing 2: Winner B vs Winner C
+*Semi-finals: Winner 1 vs Winner 2
+
+==Schedule==
+The schedule was as follows (all draws were held at the UEFA headquarters in [[Nyon]], Switzerland).<ref name="schedule"/>
+
+{| class="wikitable" style="text-align:center"
+|-
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|Knockout phase play-offs
+|20 December 2024, 13:00 [[Central European Time|CET]]
+|13 February 2025
+|20 February 2025
+|-
+|Round of 16
+|rowspan="3"|21 February 2025, 14:00 [[Central European Time|CET]]
+|6 March 2025
+|13 March 2025
+|-
+|Quarter-finals
+|10 April 2025
+|17 April 2025
+|-
+|Semi-finals
+|1 May 2025
+|8 May 2025
+|-
+|Final
+|{{N/a}}
+|colspan="2"|28 May 2025 at [[Wrocław Stadium]], [[Wrocław]]
+|}
+
+==Bracket==
+<section begin=Bracket />{{24TeamBracket-Info
+<!--Bracket settings-->
+|paramstyle=numbered
+|above=y
+|seeds=y
+|legs=2
+|RD5-legs=1
+|agg-width=40
+|score-width=20
+|aggregate=y
+|nowrap=y
+<!--Headings-->
+|RD1=[[#Knockout phase play-offs|Knockout phase play-offs]]
+|RD2=[[#Round of 16|Round of 16]]
+|RD3=[[#Quarter-finals|Quarter-finals]]
+|RD4=[[#Semi-finals|Semi-finals]]
+|RD5=[[#Final|Final]]
+<!--Knockout phase play-offs-->
+||17|{{fbaicon|BEL}} [[KAA Gent|Gent]]|0|1|'''1'''|15|{{fbaicon|ESP}} '''[[Real Betis]]'''|3|0|'''3'''
+||24|{{fbaicon|SRB}} [[FK TSC|TSC]]|1|1|'''2'''|9|{{fbaicon|POL}} '''[[Jagiellonia Białystok]]'''|3|3|'''6'''
+||21|{{fbaicon|SVN}} '''[[NK Celje|Celje]]'''|2|2|'''4'''|11|{{fbaicon|CYP}} [[APOEL FC|APOEL]]|2|0|'''2'''
+||19|{{fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]|2|0|'''2'''|13|{{fbaicon|GRE}} '''[[Panathinaikos F.C.|Panathinaikos]]'''|1|2|'''3'''
+||22|{{fbaicon|CYP}} [[AC Omonia|Omonia]]|1|1|'''2'''|12|{{fbaicon|CYP}} '''[[Pafos FC|Pafos]]'''|1|2|'''3'''
+||20|{{fbaicon|BIH}} '''[[FK Borac Banja Luka|Borac Banja Luka]]'''|1|0|'''1'''|14|{{fbaicon|SVN}} [[NK Olimpija Ljubljana|Olimpija Ljubljana]]|0|0|'''0'''
+||23|{{fbaicon|NOR}} '''[[Molde FK|Molde]]''' {{pen}}|0|1|'''1 (5)'''|10|{{fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]]|1|0|'''1 (4)'''
+||18|{{fbaicon|DEN}} '''[[F.C. Copenhagen|Copenhagen]]''' {{aet}}|1|3|'''4'''|16|{{fbaicon|GER}} [[1. FC Heidenheim]]|2|1|'''3'''
+<!--Round of 16-->
+||15|{{fbaicon|ESP}} '''[[Real Betis]]'''|2|4|'''6'''|2|{{fbaicon|POR}} [[Vitória S.C.|Vitória de Guimarães]]|2|0|'''2'''
+||9 |{{fbaicon|POL}} '''[[Jagiellonia Białystok]]'''|3|0|'''3'''|8|{{fbaicon|BEL}} [[Cercle Brugge K.S.V.|Cercle Brugge]]|0|2|'''2'''
+||21|{{fbaicon|SVN}} '''[[NK Celje|Celje]]''' {{pen}}|1|4|'''5 (3)'''|6|{{fbaicon|SUI}} [[FC Lugano|Lugano]]|0|5|'''5 (1)'''
+||13|{{fbaicon|GRE}} [[Panathinaikos F.C.|Panathinaikos]]|3|1|'''4'''|3|{{fbaicon|ITA}} '''[[ACF Fiorentina|Fiorentina]]'''|2|3|'''5'''
+||12|{{fbaicon|CYP}} [[Pafos FC|Pafos]]|1|0|'''1'''|5|{{fbaicon|SWE}} '''[[Djurgårdens IF Fotboll|Djurgårdens IF]]'''|0|3|'''3'''
+||20|{{fbaicon|BIH}} [[FK Borac Banja Luka|Borac Banja Luka]]|1|1|'''2'''|4|{{fbaicon|AUT}} '''[[SK Rapid Wien|Rapid Wien]]''' {{aet}}|1|2|'''3'''
+||23|{{fbaicon|NOR}} [[Molde FK|Molde]]|3|0|'''3'''|7|{{fbaicon|POL}} '''[[Legia Warsaw]]''' {{aet}}|2|2|'''4'''
+||18|{{fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]]|1|0|'''1'''|1|{{fbaicon|ENG}} '''[[Chelsea F.C.|Chelsea]]'''|2|1|'''3'''
+<!--Quarter-finals-->
+||15|{{fbaicon|ESP}} '''[[Real Betis]]'''|2|1|'''3'''|9|{{fbaicon|POL}} [[Jagiellonia Białystok]]|0|1|'''1'''
+||21|{{fbaicon|SVN}} [[NK Celje|Celje]]|1|2|'''3'''|3|{{fbaicon|ITA}} '''[[ACF Fiorentina|Fiorentina]]'''|2|2|'''4'''
+||5 |{{fbaicon|SWE}} '''[[Djurgårdens IF Fotboll|Djurgårdens IF]]''' {{aet}}|0|4|'''4'''|4|{{fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]]|1|1|'''2'''
+||7 |{{fbaicon|POL}} [[Legia Warsaw]]|0|2|'''2'''|1|{{fbaicon|ENG}} '''[[Chelsea F.C.|Chelsea]]'''|3|1|'''4'''
+<!--Semi-finals-->
+||15|{{fbaicon|ESP}} '''[[Real Betis]]''' {{aet}}|2|2|'''4'''|3|{{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]|1|2|'''3'''
+||5 |{{fbaicon|SWE}} [[Djurgårdens IF Fotboll|Djurgårdens IF]]|1|0|'''1'''|1|{{fbaicon|ENG}} '''[[Chelsea F.C.|Chelsea]]'''|4|1|'''5'''
+<!--Final-->
+|28 May – [[Wrocław Stadium|Wrocław]]|15|{{fbaicon|ESP}} [[Real Betis]]|'''1'''|1|{{fbaicon|ENG}} '''[[Chelsea F.C.|Chelsea]]'''|'''4'''
+}}<section end=Bracket />
+
+==Knockout phase play-offs==
+<section begin=KPP />
+The draw for the knockout phase play-offs was held on 20 December 2024, 13:00 [[Central European Time|CET]].<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/draws/2025/2001911/ |title=UEFA Conference League knockout round play-off draw |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=14 December 2024}}</ref><ref>{{cite web |url=https://editorial.uefa.com/resources/0295-1cf26d250be0-bcb940d792a6-1000/uefa_-_conference_league_-_2024-25_-_kopo_-_draw_results_with_calendar.pdf |title=2024/25 UEFA Conference League knockout phase play-off draw results |publisher=Union of European Football Associations |date=20 December 2024 |access-date=31 January 2025}}</ref><section end=KPP />
+
+===Seeding===
+The draw was split into four seeded and four unseeded pots, based on the predetermined pairings for the knockout phase. Teams were allocated based on their final position in the [[2024–25 UEFA Conference League league phase|league phase]]. Teams in positions 9 to 16 were seeded (playing the second legs at home), while teams in positions 17 to 24 were unseeded. The draw began with the unseeded teams, allocating them all to a tie. Once completed, all the seeded teams were drawn into a tie as their opponents.<ref>{{cite web |url=https://editorial.uefa.com/resources/0294-1c9d131014c2-0cb152c4d5aa-1000/uecl_ko_po_draw_procedure.pdf |title=Draw procedure: Knockout phase play-offs |website=[[UEFA]] |publisher=Union of European Football Associations |date=20 December 2024 |access-date=20 December 2024}}</ref>
+
+{| class="wikitable" style="font-size:85%; white-space:nowrap;"
+|-
+! colspan="2" | 9/10 vs 23/24
+! colspan="2" | 11/12 vs 21/22
+|-
+! style="width:25%" | Seeded
+! style="width:25%" | Unseeded
+! style="width:25%" | Seeded
+! style="width:25%" | Unseeded
+|-
+| {{plainlist|
+*{{fbaicon|POL}} [[Jagiellonia Białystok]]
+*{{fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]]
+}}
+| {{plainlist|
+*{{fbaicon|NOR}} [[Molde FK|Molde]]
+*{{fbaicon|SRB}} [[FK TSC|TSC]]
+}}
+| {{plainlist|
+*{{fbaicon|CYP}} [[APOEL FC|APOEL]]
+*{{fbaicon|CYP}} [[Pafos FC|Pafos]]
+}}
+| {{plainlist|
+*{{fbaicon|SVN}} [[NK Celje|Celje]]
+*{{fbaicon|CYP}} [[AC Omonia|Omonia]]
+}}
+|}
+{| class="wikitable" style="font-size:85%; white-space:nowrap;"
+! colspan="2" | 13/14 vs 19/20
+! colspan="2" | 15/16 vs 17/18
+|-
+! style="width:25%" | Seeded
+! style="width:25%" | Unseeded
+! style="width:25%" | Seeded
+! style="width:25%" | Unseeded
+|-
+| {{plainlist|
+*{{fbaicon|GRE}} [[Panathinaikos F.C.|Panathinaikos]]
+*{{fbaicon|SVN}} [[NK Olimpija Ljubljana|Olimpija Ljubljana]]
+}}
+| {{plainlist|
+*{{fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]
+*{{fbaicon|BIH}} [[FK Borac Banja Luka|Borac Banja Luka]]
+}}
+| {{plainlist|
+*{{fbaicon|ESP}} [[Real Betis]]
+*{{fbaicon|GER}} [[1. FC Heidenheim]]
+}}
+| {{plainlist|
+*{{fbaicon|BEL}} [[KAA Gent|Gent]]
+*{{fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]]
+}}
+|}
+
+===Summary===
+<section begin=KPP />
+The first legs were played on 13 February, and the second legs were played on 20 February 2025.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[KAA Gent|Gent]]|BEL|1–3|[[Real Betis]]|ESP|0–3|1–0
+|[[FK TSC|TSC]]|SRB|2–6|[[Jagiellonia Białystok]]|POL|1–3|1–3
+|[[NK Celje|Celje]]|SVN|4–2|[[APOEL FC|APOEL]]|CYP|2–2|2–0
+|[[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]|ISL|2–3|[[Panathinaikos F.C.|Panathinaikos]]|GRE|2–1|0–2
+|[[F.C. Copenhagen|Copenhagen]]|DEN|4–3|[[1. FC Heidenheim]]|GER|1–2|3–1 (aet)
+|[[Molde FK|Molde]]|NOR|1–1 (5–4 p)|[[Shamrock Rovers F.C.|Shamrock Rovers]]|IRL|0–1|1–0 (aet)
+|[[AC Omonia|Omonia]]|CYP|2–3|[[Pafos FC|Pafos]]|CYP|1–1|1–2
+|[[FK Borac Banja Luka|Borac Banja Luka]]|BIH|1–0|[[NK Olimpija Ljubljana|Olimpija Ljubljana]]|SVN|1–0|0–0
+}}<section end=KPP />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2025|2|13|df=y}}
+|time       = 21:00
+|team1      = [[KAA Gent|Gent]] {{fbaicon|BEL}}
+|score      = 0–3
+|team2      = {{fbaicon|ESP}} [[Real Betis]]
+|goals1     =
+|goals2     =
+*[[Antony (footballer, born 2000)|Antony]] {{goal|47}}
+*[[Cédric Bakambu|Bakambu]] {{goal|72}}
+*[[Sergi Altimira|Altimira]] {{goal|84}}
+|stadium    = [[Planet Group Arena]], [[Ghent]]
+|attendance = 11,051<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044400_FR.pdf |title=Full Time Summary Knockout phase play-offs 1st Leg – Gent v Real Betis |work=[[UEFA]] |publisher=Union of European Football Associations |date=13 February 2025 |access-date=13 February 2025}}</ref>
+|referee    = [[Horațiu Feșnic]] ([[Romanian Football Federation|Romania]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044400/
+}}
+{{Football box
+|date       = {{Start date|2025|2|20|df=y}}
+|time       = 18:45
+|team1      = Real Betis {{fbaicon|ESP}}
+|score      = 0–1
+|team2      = {{fbaicon|BEL}} Gent
+|goals1     =
+|goals2     =
+*[[Archie Brown (footballer)|Brown]] {{goal|87}}
+|stadium    = [[Estadio Benito Villamarín|Benito Villamarín]], [[Seville]]
+|attendance = 51,510<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044408_FR.pdf |title=Full Time Summary Knockout phase play-offs 2nd Leg – Real Betis v Gent |work=[[UEFA]] |publisher=Union of European Football Associations |date=20 February 2025 |access-date=20 February 2025}}</ref>
+|referee    = [[Damian Sylwestrzak]] ([[Polish Football Association|Poland]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044408/
+}}
+''Real Betis won 3–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|2|13|df=y}}
+|time       = 18:45
+|team1      = [[FK TSC|TSC]] {{fbaicon|SRB}}
+|score      = 1–3
+|team2      = {{fbaicon|POL}} [[Jagiellonia Białystok]]
+|goals1     =
+*[[Prestige Mboungou|Mboungou]] {{goal|28}}
+|goals2     =
+*[[Jesús Imaz|Imaz]] {{goal|31||89}}
+*[[Afimico Pululu|Pululu]] {{goal|81}}
+|stadium    = [[TSC Arena]], [[Bačka Topola]]
+|attendance = 2,550<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044401_FR.pdf |title=Full Time Summary Knockout phase play-offs 1st Leg – TSC v Jagiellonia Białystok |work=[[UEFA]] |publisher=Union of European Football Associations |date=13 February 2025 |access-date=13 February 2025}}</ref>
+|referee    = [[António Nobre (referee)|António Nobre]] ([[Portuguese Football Federation|Portugal]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044401/
+}}
+{{Football box
+|date       = {{Start date|2025|2|20|df=y}}
+|time       = 21:00
+|team1      = Jagiellonia Białystok {{fbaicon|POL}}
+|score      = 3–1
+|team2      = {{fbaicon|SRB}} TSC
+|goals1     =
+*[[Kristoffer Normann Hansen|Hansen]] {{goal|8}}
+*[[Jesús Imaz|Imaz]] {{goal|70}}
+*[[Viktor Radojević|Radojević]] {{goal|76|o.g.}}
+|goals2     =
+*[[Marko Lazetić|Lazetić]] {{goal|17}}
+|stadium    = [[Białystok City Stadium]], [[Białystok]]
+|attendance = 10,243<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044409_FR.pdf |title=Full Time Summary Knockout phase play-offs 2nd Leg – Jagiellonia Białystok v TSC |work=[[UEFA]] |publisher=Union of European Football Associations |date=20 February 2025 |access-date=20 February 2025}}</ref>
+|referee    = [[Allard Lindhout]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044409/
+}}
+''Jagiellonia Białystok won 6–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|2|13|df=y}}
+|time       = 18:45
+|team1      = [[NK Celje|Celje]] {{fbaicon|SVN}}
+|score      = 2–2
+|team2      = {{fbaicon|CYP}} [[APOEL FC|APOEL]]
+|goals1     =
+*[[Armandas Kučys|Kučys]] {{goal|2||59}}
+|goals2     =
+*[[David Abagna|Abagna]] {{goal|32}}
+*[[Konstantinos Laifis|Laifis]] {{goal|70}}
+|stadium    = [[Stadion Z'dežele]], [[Celje]]
+|attendance = 4,050<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044402_FR.pdf |title=Full Time Summary Knockout phase play-offs 1st Leg – Celje v APOEL |work=[[UEFA]] |publisher=Union of European Football Associations |date=13 February 2025 |access-date=13 February 2025}}</ref>
+|referee    = [[Mykola Balakin]] ([[Football Federation of Ukraine|Ukraine]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044402/
+}}
+{{Football box
+|date       = {{Start date|2025|2|20|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+02:00|UTC+2]])}}
+|team1      = APOEL {{fbaicon|CYP}}
+|score      = 0–2
+|team2      = {{fbaicon|SVN}} Celje
+|goals1     =
+|goals2     =
+*[[Armandas Kučys|Kučys]] {{goal|45+4}}
+*[[Tamar Svetlin|Svetlin]] {{goal|51}}
+|stadium    = [[GSP Stadium]], [[Nicosia]]
+|attendance = 9,108<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044410_FR.pdf |title=Full Time Summary Knockout phase play-offs 2nd Leg – APOEL v Celje |work=[[UEFA]] |publisher=Union of European Football Associations |date=20 February 2025 |access-date=20 February 2025}}</ref>
+|referee    = [[John Beaton]] ([[Scottish Football Association|Scotland]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044410/
+}}
+''Celje won 4–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|2|13|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+02:00|UTC+2]])}}
+|team1      = [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]] {{fbaicon|ISL}}
+|score      = 2–1
+|team2      = {{fbaicon|GRE}} [[Panathinaikos F.C.|Panathinaikos]]
+|goals1     =
+*[[Davíð Örn Atlason|Atlason]] {{goal|13}}
+*[[Matthías Vilhjálmsson|Vilhjálmsson]] {{goal|56}}
+|goals2     =
+*[[Fotis Ioannidis|Ioannidis]] {{goal|90+1|pen.}}
+|stadium    = [[Bolt Arena]], [[Helsinki]], Finland{{refn|group=note|Víkingur Reykjavík played their home match at Bolt Arena, Helsinki, Finland, instead of their regular stadium, [[Víkingsvöllur]], [[Reykjavík]], which did not meet UEFA requirements.<ref>{{cite web |url=https://vikingur.is/eurovikes-eru-a-leid-til-finnlands/ |title=Víkingar í Helsinki – uppfært |trans-title=Vikings in Helsinki – updated |publisher=[[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]] |date=21 January 2025 |access-date=31 January 2025 |language=is}}</ref>}}
+|attendance = 811<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044403_FR.pdf |title=Full Time Summary Knockout phase play-offs 1st Leg – Víkingur Reykjavík v Panathinaikos |work=[[UEFA]] |publisher=Union of European Football Associations |date=13 February 2025 |access-date=13 February 2025}}</ref>
+|referee    = [[Rohit Saggi]] ([[Norwegian Football Federation|Norway]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044403/
+}}
+{{Football box
+|date       = {{Start date|2025|2|20|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+02:00|UTC+2]])}}
+|team1      = Panathinaikos {{fbaicon|GRE}}
+|score      = 2–0
+|team2      = {{fbaicon|ISL}} Víkingur Reykjavík
+|goals1     =
+*[[Filip Mladenović|Mladenović]] {{goal|70}}
+*[[Tetê]] {{goal|90+5}}
+|goals2     =
+|stadium    = [[Olympic Stadium (Athens)|Olympic Stadium]], [[Athens]]
+|attendance = 8,931<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044411_FR.pdf |title=Full Time Summary Knockout phase play-offs 2nd Leg – Panathinaikos v Víkingur Reykjavík |work=[[UEFA]] |publisher=Union of European Football Associations |date=20 February 2025 |access-date=20 February 2025}}</ref>
+|referee    = [[Rade Obrenović]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044411/
+}}
+''Panathinaikos won 3–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|2|13|df=y}}
+|time       = 21:00
+|team1      = [[F.C. Copenhagen|Copenhagen]] {{fbaicon|DEN}}
+|score      = 1–2
+|team2      = {{fbaicon|GER}} [[1. FC Heidenheim]]
+|goals1     =
+*[[Jordan Larsson|Larsson]] {{goal|45+1}}
+|goals2     =
+*[[Thomas Keller (footballer)|Keller]] {{goal|59}}
+*[[Tim Siersleben|Siersleben]] {{goal|85}}
+|stadium    = [[Parken Stadium]], [[Copenhagen]]
+|attendance = 22,789<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044407_FR.pdf |title=Full Time Summary Knockout phase play-offs 1st Leg – Copenhagen v 1. FC Heidenheim |work=[[UEFA]] |publisher=Union of European Football Associations |date=13 February 2025 |access-date=13 February 2025}}</ref>
+|referee    = [[Alexandros Tsakalidis]] ([[Hellenic Football Federation|Greece]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044407/
+}}
+{{Football box
+|date       = {{Start date|2025|2|20|df=y}}
+|time       = 18:45
+|team1      = 1. FC Heidenheim {{fbaicon|GER}}
+|score      = 1–3
+|aet        = yes
+|team2      = {{fbaicon|DEN}} Copenhagen
+|goals1     =
+*[[Léo Scienza|Scienza]] {{goal|74}}
+|goals2     =
+*[[Amin Chiakha|Chiakha]] {{goal|37}}
+*[[Kevin Diks|Diks]] {{goal|53|pen.}}
+*[[Rodrigo Huescas|Huescas]] {{goal|114}}
+|stadium    = [[Voith-Arena]], [[Heidenheim an der Brenz]]
+|attendance = 12,336<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044415_FR.pdf |title=Full Time Summary Knockout phase play-offs 2nd Leg – 1. FC Heidenheim v Copenhagen |work=[[UEFA]] |publisher=Union of European Football Associations |date=20 February 2025 |access-date=20 February 2025}}</ref>
+|referee    = [[Nikola Dabanović]] ([[Football Association of Montenegro|Montenegro]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044415/
+}}
+''Copenhagen won 4–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|2|13|df=y}}
+|time       = 18:45
+|team1      = [[Molde FK|Molde]] {{fbaicon|NOR}}
+|score      = 0–1
+|team2      = {{fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]]
+|goals1     =
+|goals2     =
+*[[Michael Noonan (footballer)|M. Noonan]] {{goal|57}}
+|stadium    = [[Aker Stadion]], [[Molde]]
+|attendance = 3,051<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044406_FR.pdf |title=Full Time Summary Knockout phase play-offs 1st Leg – Molde v Shamrock Rovers |work=[[UEFA]] |publisher=Union of European Football Associations |date=13 February 2025 |access-date=13 February 2025}}</ref>
+|referee    = [[Andris Treimanis]] ([[Latvian Football Federation|Latvia]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044406/
+}}
+{{Football box
+|date       = {{Start date|2025|2|20|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = Shamrock Rovers {{fbaicon|IRL}}
+|score      = 0–1
+|aet        = yes
+|team2      = {{fbaicon|NOR}} Molde
+|goals1     =
+|goals2     =
+*[[Magnus Wolff Eikrem|Eikrem]] {{goal|10}}
+|stadium    = [[Tallaght Stadium]], [[Tallaght]]
+|attendance = 9,533<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044414_FR.pdf |title=Full Time Summary Knockout phase play-offs 2nd Leg – Shamrock Rovers v Molde |work=[[UEFA]] |publisher=Union of European Football Associations |date=20 February 2025 |access-date=20 February 2025}}</ref>
+|referee    = [[Anastasios Sidiropoulos]] ([[Hellenic Football Federation|Greece]])
+|penalties1 =
+*[[Matt Healy (footballer)|Healy]] {{pengoal}}
+*[[Michael Noonan (footballer)|M. Noonan]] {{pengoal}}
+*[[Aaron Greene|Greene]] {{penmiss}}
+*[[John O'Sullivan (footballer, born 2006)|J. O'Sullivan]] {{pengoal}}
+*[[Aaron McEneff|McEneff]] {{pengoal}}
+|penaltyscore = 4–5
+|penalties2 =
+*{{pengoal}} [[Frederik Ihler|Ihler]]
+*{{pengoal}} [[Halldor Stenevik|Stenevik]]
+*{{pengoal}} [[Mads Enggård|Enggård]]
+*{{pengoal}} [[Daniel Daga|Daga]]
+*{{pengoal}} [[Eirik Hestad|Hestad]]
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044414/
+}}
+''1–1 on aggregate; Molde won 5–4 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2025|2|13|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+02:00|UTC+2]])}}
+|team1      = [[AC Omonia|Omonia]] {{fbaicon|CYP}}
+|score      = 1–1
+|team2      = {{fbaicon|CYP}} [[Pafos FC|Pafos]]
+|goals1     =
+*[[Willy Semedo|Semedo]] {{goal|51|pen.}}
+|goals2     =
+*[[Mislav Oršić|Oršić]] {{goal|84}}
+|stadium    = [[GSP Stadium]], [[Nicosia]]
+|attendance = 13,787<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044405_FR.pdf |title=Full Time Summary Knockout phase play-offs 1st Leg – Omonia v Pafos |work=[[UEFA]] |publisher=Union of European Football Associations |date=13 February 2025 |access-date=13 February 2025}}</ref>
+|referee    = [[Simone Sozza]] ([[Italian Football Federation|Italy]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044405/
+}}
+{{Football box
+|date       = {{Start date|2025|2|20|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+02:00|UTC+2]])}}
+|team1      = Pafos {{fbaicon|CYP}}
+|score      = 2–1
+|team2      = {{fbaicon|CYP}} Omonia
+|goals1     =
+*[[Bruno Felipe (footballer)|Bruno]] {{goal|28}}
+*[[Jonathan Silva (footballer)|Silva]] {{goal|65}}
+|goals2     =
+*[[Stevan Jovetić|Jovetić]] {{goal|60}}
+|stadium    = [[Alphamega Stadium]], [[Limassol]]{{refn|group=note|name=Pafos|Pafos played their home matches at the Alphamega Stadium, Limassol, instead of their regular stadium, [[Stelios Kyriakides Stadium]], [[Paphos]], which did not meet UEFA requirements.}}
+|attendance = 5,350<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044413_FR.pdf |title=Full Time Summary Knockout phase play-offs 2nd Leg – Pafos v Omonia |work=[[UEFA]] |publisher=Union of European Football Associations |date=20 February 2025 |access-date=20 February 2025}}</ref>
+|referee    = [[Clément Turpin]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044413/
+}}
+''Pafos won 3–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|2|13|df=y}}
+|time       = 21:00
+|team1      = [[FK Borac Banja Luka|Borac Banja Luka]] {{fbaicon|BIH}}
+|score      = 1–0
+|team2      = {{fbaicon|SVN}} [[NK Olimpija Ljubljana|Olimpija Ljubljana]]
+|goals1     =
+*[[Sandi Ogrinec|Ogrinec]] {{goal|90+1}}
+|goals2     =
+|stadium    = [[Banja Luka City Stadium]], [[Banja Luka]]
+|attendance = 8,406<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044404_FR.pdf |title=Full Time Summary Knockout phase play-offs 1st Leg – Borac Banja Luka v Olimpija Ljubljana |work=[[UEFA]] |publisher=Union of European Football Associations |date=13 February 2025 |access-date=13 February 2025}}</ref>
+|referee    = [[Radu Petrescu (referee, born 1982)|Radu Petrescu]] ([[Romanian Football Federation|Romania]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044404/
+}}
+{{Football box
+|date       = {{Start date|2025|2|20|df=y}}
+|time       = 18:45
+|team1      = Olimpija Ljubljana {{fbaicon|SVN}}
+|score      = 0–0
+|team2      = {{fbaicon|BIH}} Borac Banja Luka
+|goals1     =
+|goals2     =
+|stadium    = [[Stožice Stadium]], [[Ljubljana]]
+|attendance = 12,169<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044412_FR.pdf |title=Full Time Summary Knockout phase play-offs 2nd Leg – Olimpija Ljubljana v Borac Banja Luka |work=[[UEFA]] |publisher=Union of European Football Associations |date=20 February 2025 |access-date=20 February 2025}}</ref>
+|referee    = [[Manfredas Lukjančukas]] ([[Lithuanian Football Federation|Lithuania]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044412/
+}}
+''Borac Banja Luka won 1–0 on aggregate.''
+
+==Round of 16==
+<section begin=R16 />
+The draw for the round of 16 was held on 21 February 2025, 14:00 [[Central European Time|CET]].<ref name="draw">{{cite web |url=https://www.uefa.com/uefaconferenceleague/draws/2025/2001912/ |title=UEFA Conference League round of 16, quarter-final and semi-final draws: Where is it, when is it, who is involved? |website=[[UEFA]] |publisher=Union of European Football Associations |access-date=13 February 2025}}</ref><section end=R16 />
+
+===Seeding===
+As the bracket was fixed, the draw contained only four seeded pots, based on the predetermined pairings for the knockout phase, with the top-eight teams allocated based on their final position in the [[2024–25 UEFA Conference League league phase|league phase]]. Teams in positions 1 to 8 were seeded (playing the second legs at home), while the bracket positions of the winners of the knockout phase play-offs (unseeded) were predetermined. The top-eight teams were drawn into the bracket against one of their two possible opponents.<ref>{{cite web |url=https://editorial.uefa.com/resources/0296-1d1bcc2d0269-dee9145ada12-1000/uecl.pdf |title=Draw procedure: Round of 16 / Quarter-finals / Semi-finals |website=[[UEFA]] |publisher=Union of European Football Associations |date=21 February 2025 |access-date=21 February 2025}}</ref>
+
+{| class="wikitable" style="font-size:85%; white-space:nowrap;"
+|-
+! colspan="2" | 1/2 vs 15/16/17/18
+! colspan="2" | 3/4 vs 13/14/19/20
+|-
+! style="width:25%" | Seeded
+! style="width:25%" | Predetermined
+! style="width:25%" | Seeded
+! style="width:25%" | Predetermined
+|-
+| {{plainlist|
+*{{fbaicon|ENG}} [[Chelsea F.C.|Chelsea]]
+*{{fbaicon|POR}} [[Vitória S.C.|Vitória de Guimarães]]
+}}
+| {{plainlist|
+*{{fbaicon|ESP}} [[Real Betis]]
+*{{fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]]
+}}
+| {{plainlist|
+*{{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+*{{fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]]
+}}
+| {{plainlist|
+*{{fbaicon|GRE}} [[Panathinaikos F.C.|Panathinaikos]]
+*{{fbaicon|BIH}} [[FK Borac Banja Luka|Borac Banja Luka]]
+}}
+|}
+{| class="wikitable" style="font-size:85%; white-space:nowrap;"
+! colspan="2" | 5/6 vs 11/12/21/22
+! colspan="2" | 7/8 vs 9/10/23/24
+|-
+! style="width:25%" | Seeded
+! style="width:25%" | Predetermined
+! style="width:25%" | Seeded
+! style="width:25%" | Predetermined
+|-
+| {{plainlist|
+*{{fbaicon|SWE}} [[Djurgårdens IF Fotboll|Djurgårdens IF]]
+*{{fbaicon|SUI}} [[FC Lugano|Lugano]]
+}}
+| {{plainlist|
+*{{fbaicon|SVN}} [[NK Celje|Celje]]
+*{{fbaicon|CYP}} [[Pafos FC|Pafos]]
+}}
+| {{plainlist|
+*{{fbaicon|POL}} [[Legia Warsaw]]
+*{{fbaicon|BEL}} [[Cercle Brugge K.S.V.|Cercle Brugge]]
+}}
+| {{plainlist|
+*{{fbaicon|POL}} [[Jagiellonia Białystok]]
+*{{fbaicon|NOR}} [[Molde FK|Molde]]
+}}
+|}
+
+===Summary===
+<section begin=R16 />
+The first legs were played on 6 March, and the second legs were played on 13 March 2025.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[Real Betis]]|ESP|6–2|[[Vitória S.C.|Vitória de Guimarães]]|POR|2–2|4–0
+|[[Jagiellonia Białystok]]|POL|3–2|[[Cercle Brugge K.S.V.|Cercle Brugge]]|BEL|3–0|0–2
+|[[NK Celje|Celje]]|SVN|5–5 (3–1 p)|[[FC Lugano|Lugano]]|SUI|1–0|4–5 (aet)
+|[[Panathinaikos F.C.|Panathinaikos]]|GRE|4–5|[[ACF Fiorentina|Fiorentina]]|ITA|3–2|1–3
+|[[F.C. Copenhagen|Copenhagen]]|DEN|1–3|[[Chelsea F.C.|Chelsea]]|ENG|1–2|0–1
+|[[Molde FK|Molde]]|NOR|3–4|[[Legia Warsaw]]|POL|3–2|0–2 (aet)
+|[[Pafos FC|Pafos]]|CYP|1–3|[[Djurgårdens IF Fotboll|Djurgårdens IF]]|SWE|1–0|0–3
+|[[FK Borac Banja Luka|Borac Banja Luka]]|BIH|2–3|[[SK Rapid Wien|Rapid Wien]]|AUT|1–1|1–2 (aet)
+}}<section end=R16 />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2025|3|6|df=y}}
+|time       = 18:45
+|team1      = [[Real Betis]] {{fbaicon|ESP}}
+|score      = 2–2
+|team2      = {{fbaicon|POR}} [[Vitória S.C.|Vitória de Guimarães]]
+|goals1     =
+*[[Cédric Bakambu|Bakambu]] {{goal|48}}
+*[[Isco]] {{goal|75}}
+|goals2     =
+*[[João Mendes (footballer, born 1994)|Mendes]] {{goal|51}}
+*[[Nélson Oliveira|Oliveira]] {{goal|81}}
+|stadium    = [[Estadio Benito Villamarín|Benito Villamarín]], [[Seville]]
+|attendance = 44,366<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044800_FR.pdf |title=Full Time Summary Round of 16 1st Leg – Real Betis v Vitória de Guimarães |work=[[UEFA]] |publisher=Union of European Football Associations |date=6 March 2025 |access-date=6 March 2025}}</ref>
+|referee    = [[Nikola Dabanović]] ([[Football Association of Montenegro|Montenegro]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044800/
+}}
+{{Football box
+|date       = {{Start date|2025|3|13|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = Vitória de Guimarães {{fbaicon|POR}}
+|score      = 0–4
+|team2      = {{fbaicon|ESP}} Real Betis
+|goals1     =
+|goals2     =
+*[[Cédric Bakambu|Bakambu]] {{goal|5||20}}
+*[[Antony (footballer, born 2000)|Antony]] {{goal|58}}
+*[[Isco]] {{goal|80}}
+|stadium    = [[Estádio D. Afonso Henriques]], [[Guimarães]]
+|attendance = 28,994<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044808_FR.pdf |title=Full Time Summary Round of 16 2nd Leg – Vitória de Guimarães v Real Betis |work=[[UEFA]] |publisher=Union of European Football Associations |date=13 March 2025 |access-date=13 March 2025}}</ref>
+|referee    = [[Serdar Gözübüyük]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044808/
+}}
+''Real Betis won 6–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|3|6|df=y}}
+|time       = 21:00
+|team1      = [[Jagiellonia Białystok]] {{fbaicon|POL}}
+|score      = 3–0
+|team2      = {{fbaicon|BEL}} [[Cercle Brugge K.S.V.|Cercle Brugge]]
+|goals1     =
+*[[Afimico Pululu|Pululu]] {{goal|69|pen.|78}}
+*[[Taras Romanczuk|Romanczuk]] {{goal|75}}
+|goals2     =
+|stadium    = [[Białystok City Stadium]], [[Białystok]]
+|attendance = 17,221<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044801_FR.pdf |title=Full Time Summary Round of 16 1st Leg – Jagiellonia Białystok v Cercle Brugge |work=[[UEFA]] |publisher=Union of European Football Associations |date=6 March 2025 |access-date=6 March 2025}}</ref>
+|referee    = [[Anastasios Sidiropoulos]] ([[Hellenic Football Federation|Greece]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044801/
+}}
+{{Football box
+|date       = {{Start date|2025|3|13|df=y}}
+|time       = 18:45
+|team1      = Cercle Brugge {{fbaicon|BEL}}
+|score      = 2–0
+|team2      = {{fbaicon|POL}} Jagiellonia Białystok
+|goals1     =
+*[[Hannes Van der Bruggen|Van der Bruggen]] {{goal|8}}
+*[[Felipe Augusto (footballer, born 2004)|Felipe Augusto]] {{goal|50}}
+|goals2     =
+|stadium    = [[Jan Breydel Stadium]], [[Bruges]]
+|attendance = 4,646<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044809_FR.pdf |title=Full Time Summary Round of 16 2nd Leg – Cercle Brugge v Jagiellonia Białystok |work=[[UEFA]] |publisher=Union of European Football Associations |date=13 March 2025 |access-date=13 March 2025}}</ref>
+|referee    = [[Morten Krogh (referee)|Morten Krogh]] ([[Danish Football Association|Denmark]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044809/
+}}
+''Jagiellonia Białystok won 3–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|3|6|df=y}}
+|time       = 21:00
+|team1      = [[NK Celje|Celje]] {{fbaicon|SVN}}
+|score      = 1–0
+|team2      = {{fbaicon|SUI}} [[FC Lugano|Lugano]]
+|goals1     =
+*[[Tamar Svetlin|Svetlin]] {{goal|23}}
+|goals2     =
+|stadium    = [[Stadion Z'dežele]], [[Celje]]
+|attendance = 5,712<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044802_FR.pdf |title=Full Time Summary Round of 16 1st Leg – Celje v Lugano |work=[[UEFA]] |publisher=Union of European Football Associations |date=6 March 2025 |access-date=6 March 2025}}</ref>
+|referee    = [[António Nobre (referee)|António Nobre]] ([[Portuguese Football Federation|Portugal]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044802/
+}}
+{{Football box
+|date       = {{Start date|2025|3|13|df=y}}
+|time       = 18:45
+|team1      = Lugano {{fbaicon|SUI}}
+|score      = 5–4
+|aet        = yes
+|team2      = {{fbaicon|SVN}} Celje
+|goals1     =
+*[[Hadj Mahmoud|Mahmoud]] {{goal|21}}
+*[[Georgios Koutsias|Koutsias]] {{goal|42||80}}
+*[[Daniel Dos Santos (footballer)|Dos Santos]] {{goal|44}}
+*[[Ousmane Doumbia|Doumbia]] {{goal|118}}
+|goals2     =
+*[[Svit Sešlar|Sešlar]] {{goal|40}}
+*[[Tamar Svetlin|Svetlin]] {{goal|68}}
+*[[Armandas Kučys|Kučys]] {{goal|90+5|pen.}}
+*[[Juanjo Nieto|Nieto]] {{goal|97}}
+|stadium    = [[Stockhorn Arena]], [[Thun]]{{refn|group=note|name=Lugano|Lugano played their home matches at Stockhorn Arena, Thun, instead of their regular stadium, [[Cornaredo Stadium]], [[Lugano]], due to renovation work.<ref>{{cite web |url=https://www.fclugano.com/thun-ospitera-lfc-lugano/ |title=L'FC Lugano alla Stockhorn Arena di Thun |trans-title=FC Lugano at the Stockhorn Arena in Thun |publisher=[[FC Lugano]] |date=30 May 2024 |access-date=31 August 2024 |language=it |archive-url=https://web.archive.org/web/20240831185441/https://www.fclugano.com/thun-ospitera-lfc-lugano/ |archive-date=31 August 2024 |url-status=dead}}</ref>}}
+|attendance = 1,853<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044810_FR.pdf |title=Full Time Summary Round of 16 2nd Leg – Lugano v Celje |work=[[UEFA]] |publisher=Union of European Football Associations |date=13 March 2025 |access-date=13 March 2025}}</ref>
+|referee    = [[Andris Treimanis]] ([[Latvian Football Federation|Latvia]])
+|penalties1 =
+*[[Kacper Przybyłko|Przybyłko]] {{penmiss}}
+*[[Renato Steffen|Steffen]] {{penmiss}}
+*[[Lars Lukas Mai|Mai]] {{pengoal}}
+*[[Yanis Cimignani|Cimignani]] {{penmiss}}
+|penaltyscore = 1–3
+|penalties2 =
+*{{pengoal}} [[Edmilson (footballer, born 1997)|Edmilson]]
+*{{pengoal}} [[Svit Sešlar|Sešlar]]
+*{{pengoal}} [[Žan Karničnik|Karničnik]]
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044810/
+}}
+''5–5 on aggregate; Celje won 3–1 on penalties.''
+----
+{{Football box
+|date       = {{Start date|2025|3|6|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+02:00|UTC+2]])}}
+|team1      = [[Panathinaikos F.C.|Panathinaikos]] {{fbaicon|GRE}}
+|score      = 3–2
+|team2      = {{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+|goals1     =
+*[[Karol Świderski|Świderski]] {{goal|5}}
+*[[Nemanja Maksimović|Maksimović]] {{goal|19}}
+*[[Tetê]] {{goal|55}}
+|goals2     =
+*[[Lucas Beltrán|Beltrán]] {{goal|20}}
+*[[Nicolò Fagioli|Fagioli]] {{goal|23}}
+|stadium    = [[Olympic Stadium (Athens)|Olympic Stadium]], [[Athens]]
+|attendance = 26,849<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044803_FR.pdf |title=Full Time Summary Round of 16 1st Leg – Panathinaikos v Fiorentina |work=[[UEFA]] |publisher=Union of European Football Associations |date=6 March 2025 |access-date=6 March 2025}}</ref>
+|referee    = [[Erik Lambrechts]] ([[Royal Belgian Football Association|Belgium]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044803/
+}}
+{{Football box
+|date       = {{Start date|2025|3|13|df=y}}
+|time       = 21:00
+|team1      = Fiorentina {{fbaicon|ITA}}
+|score      = 3–1
+|team2      = {{fbaicon|GRE}} Panathinaikos
+|goals1     =
+*[[Rolando Mandragora|Mandragora]] {{goal|12}}
+*[[Albert Guðmundsson (footballer, born 1997)|Guðmundsson]] {{goal|24}}
+*[[Moise Kean|Kean]] {{goal|75}}
+|goals2     =
+*[[Fotis Ioannidis|Ioannidis]] {{goal|81|pen.}}
+|stadium    = [[Stadio Artemio Franchi]], [[Florence]]
+|attendance = 15,101<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044811_FR.pdf |title=Full Time Summary Round of 16 2nd Leg – Fiorentina v Panathinaikos |work=[[UEFA]] |publisher=Union of European Football Associations |date=13 March 2025 |access-date=13 March 2025}}</ref>
+|referee    = [[John Beaton]] ([[Scottish Football Association|Scotland]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044811/
+}}
+''Fiorentina won 5–4 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|3|6|df=y}}
+|time       = 18:45
+|team1      = [[F.C. Copenhagen|Copenhagen]] {{fbaicon|DEN}}
+|score      = 1–2
+|team2      = {{fbaicon|ENG}} [[Chelsea F.C.|Chelsea]]
+|goals1     =
+*[[Gabriel Pereira (footballer, born 2000)|Pereira]] {{goal|79}}
+|goals2     =
+*[[Reece James (footballer, born 1999)|James]] {{goal|46}}
+*[[Enzo Fernández|Fernández]] {{goal|65}}
+|stadium    = [[Parken Stadium]], [[Copenhagen]]
+|attendance = 35,859<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044807_FR.pdf |title=Full Time Summary Round of 16 1st Leg – Copenhagen v Chelsea |work=[[UEFA]] |publisher=Union of European Football Associations |date=6 March 2025 |access-date=6 March 2025}}</ref>
+|referee    = [[Georgi Kabakov]] ([[Bulgarian Football Union|Bulgaria]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044807/
+}}
+{{Football box
+|date       = {{Start date|2025|3|13|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = Chelsea {{fbaicon|ENG}}
+|score      = 1–0
+|team2      = {{fbaicon|DEN}} Copenhagen
+|goals1     =
+*[[Kiernan Dewsbury-Hall|Dewsbury-Hall]] {{goal|55}}
+|goals2     =
+|stadium    = [[Stamford Bridge (stadium)|Stamford Bridge]], [[London]]
+|attendance = 35,280<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044815_FR.pdf |title=Full Time Summary Round of 16 2nd Leg – Chelsea v Copenhagen |work=[[UEFA]] |publisher=Union of European Football Associations |date=13 March 2025 |access-date=13 March 2025}}</ref>
+|referee    = [[Radu Petrescu (referee, born 1982)|Radu Petrescu]] ([[Romanian Football Federation|Romania]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044815/
+}}
+''Chelsea won 3–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|3|6|df=y}}
+|time       = 18:45
+|team1      = [[Molde FK|Molde]] {{fbaicon|NOR}}
+|score      = 3–2
+|team2      = {{fbaicon|POL}} [[Legia Warsaw]]
+|goals1     =
+*[[Eirik Hestad|Hestad]] {{goal|11}}
+*[[Kristian Eriksen|Eriksen]] {{goal|17}}
+*[[Fredrik Gulbrandsen|Gulbrandsen]] {{goal|43}}
+|goals2     =
+*[[Kacper Chodyna|Chodyna]] {{goal|64}}
+*[[Luquinhas]] {{goal|67}}
+|stadium    = [[Aker Stadion]], [[Molde]]
+|attendance = 4,098<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044806_FR.pdf |title=Full Time Summary Round of 16 1st Leg – Molde v Legia Warsaw |work=[[UEFA]] |publisher=Union of European Football Associations |date=6 March 2025 |access-date=6 March 2025}}</ref>
+|referee    = [[Horațiu Feșnic]] ([[Romanian Football Federation|Romania]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044806/
+}}
+{{Football box
+|date       = {{Start date|2025|3|13|df=y}}
+|time       = 21:00
+|team1      = Legia Warsaw {{fbaicon|POL}}
+|score      = 2–0
+|aet        = yes
+|team2      = {{fbaicon|NOR}} Molde
+|goals1     =
+*[[Ryōya Morishita|Morishita]] {{goal|34}}
+*[[Marc Gual|Gual]] {{goal|108}}
+|goals2     =
+|stadium    = [[Polish Army Stadium]], [[Warsaw]]
+|attendance = 26,153<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044814_FR.pdf |title=Full Time Summary Round of 16 2nd Leg – Legia Warsaw v Molde |work=[[UEFA]] |publisher=Union of European Football Associations |date=13 March 2025 |access-date=13 March 2025}}</ref>
+|referee    = [[Matej Jug]] ([[Football Association of Slovenia|Slovenia]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044814/
+}}
+''Legia Warsaw won 4–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|3|6|df=y}}
+|time       = 21:00 {{small|(22:00 [[UTC+02:00|UTC+2]])}}
+|team1      = [[Pafos FC|Pafos]] {{fbaicon|CYP}}
+|score      = 1–0
+|team2      = {{fbaicon|SWE}} [[Djurgårdens IF Fotboll|Djurgårdens IF]]
+|goals1     =
+*[[Muamer Tanković|Tanković]] {{goal|65}}
+|goals2     =
+|stadium    = [[Alphamega Stadium]], [[Limassol]]{{refn|group=note|name=Pafos}}
+|attendance = 3,809<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044805_FR.pdf |title=Full Time Summary Round of 16 1st Leg – Pafos v Djurgårdens IF |work=[[UEFA]] |publisher=Union of European Football Associations |date=6 March 2025 |access-date=6 March 2025}}</ref>
+|referee    = [[Giorgi Kruashvili]] ([[Georgian Football Federation|Georgia]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044805/
+}}
+{{Football box
+|date       = {{Start date|2025|3|13|df=y}}
+|time       = 18:45
+|team1      = Djurgårdens IF {{fbaicon|SWE}}
+|score      = 3–0
+|team2      = {{fbaicon|CYP}} Pafos
+|goals1     =
+*[[Oskar Fallenius|Fallenius]] {{goal|35}}
+*[[Daniel Stensson|Stensson]] {{goal|69}}
+*[[Tokmac Nguen|Nguen]] {{goal|86}}
+|goals2     =
+|stadium    = [[3Arena (Stockholm)|3Arena]], [[Stockholm]]
+|attendance = 17,653<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044813_FR.pdf |title=Full Time Summary Round of 16 2nd Leg – Djurgårdens IF v Pafos |work=[[UEFA]] |publisher=Union of European Football Associations |date=13 March 2025 |access-date=13 March 2025}}</ref>
+|referee    = [[Sebastian Gishamer]] ([[Austrian Football Association|Austria]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044813/
+}}
+''Djurgårdens IF won 3–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|3|6|df=y}}
+|time       = 21:00
+|team1      = [[FK Borac Banja Luka|Borac Banja Luka]] {{fbaicon|BIH}}
+|score      = 1–1
+|team2      = {{fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]]
+|goals1     =
+*[[David Vuković|Vuković]] {{goal|90+2|pen.}}
+|goals2     =
+*[[Dion Drena Beljo|Beljo]] {{goal|34}}
+|stadium    = [[Banja Luka City Stadium]], [[Banja Luka]]
+|attendance = 9,652<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044804_FR.pdf |title=Full Time Summary Round of 16 1st Leg – Borac Banja Luka v Rapid Wien |work=[[UEFA]] |publisher=Union of European Football Associations |date=6 March 2025 |access-date=6 March 2025}}</ref>
+|referee    = [[Jérôme Brisard]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044804/
+}}
+{{Football box
+|date       = {{Start date|2025|3|13|df=y}}
+|time       = 18:45
+|team1      = Rapid Wien {{fbaicon|AUT}}
+|score      = 2–1
+|aet        = yes
+|team2      = {{fbaicon|BIH}} Borac Banja Luka
+|goals1     =
+*[[Dion Drena Beljo|Beljo]] {{goal|70}}
+*[[Louis Schaub|Schaub]] {{goal|96}}
+|goals2     =
+*[[Sandi Ogrinec|Ogrinec]] {{goal|66}}
+|stadium    = [[Allianz Stadion]], [[Vienna]]
+|attendance = 23,000<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044812_FR.pdf |title=Full Time Summary Round of 16 2nd Leg – Rapid Wien v Borac Banja Luka |work=[[UEFA]] |publisher=Union of European Football Associations |date=13 March 2025 |access-date=13 March 2025}}</ref>
+|referee    = [[Allard Lindhout]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044812/
+}}
+''Rapid Wien won 3–2 on aggregate.''
+
+==Quarter-finals==
+<section begin=QF />
+The draw for the order of the quarter-final legs was held on 21 February 2025, 14:00 [[Central European Time|CET]], after the round of 16 draw.<ref name="draw"/><section end=QF />
+
+===Summary===
+<section begin=QF />
+The first legs were played on 10 April, and the second legs were played on 17 April 2025.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[Real Betis]]|ESP|3–1|[[Jagiellonia Białystok]]|POL|2–0|1–1
+|[[NK Celje|Celje]]|SVN|3–4|[[ACF Fiorentina|Fiorentina]]|ITA|1–2|2–2
+|[[Legia Warsaw]]|POL|2–4|[[Chelsea F.C.|Chelsea]]|ENG|0–3|2–1
+|[[Djurgårdens IF Fotboll|Djurgårdens IF]]|SWE|4–2|[[SK Rapid Wien|Rapid Wien]]|AUT|0–1|4–1 (aet)
+
+|note_agg_3=Order of legs reversed in order to avoid a scheduling conflict with the Europa League's [[2024–25 UEFA Europa League knockout phase#Tottenham Hotspur v Eintracht Frankfurt|Tottenham Hotspur v Eintracht Frankfurt match]] in the same city.<ref name="Chelsea">{{cite news |url=https://www.chelseafc.com/en/news/article/uefa-conference-league-fixture-update |title=UEFA Conference League fixture update |publisher=Chelsea F.C. |date=24 February 2025 |access-date=17 April 2025}}</ref>
+}}<section end=QF />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2025|4|10|df=y}}
+|time       = 21:00
+|team1      = [[Real Betis]] {{fbaicon|ESP}}
+|score      = 2–0
+|team2      = {{fbaicon|POL}} [[Jagiellonia Białystok]]
+|goals1     =
+*[[Cédric Bakambu|Bakambu]] {{goal|24}}
+*[[Jesús Rodríguez (footballer, born 2005)|J. Rodríguez]] {{goal|45+2}}
+|goals2     =
+|stadium    = [[Estadio Benito Villamarín|Benito Villamarín]], [[Seville]]
+|attendance = 56,442<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044836_FR.pdf |title=Full Time Summary Quarter-finals 1st Leg – Real Betis v Jagiellonia Białystok |work=[[UEFA]] |publisher=Union of European Football Associations |date=10 April 2025 |access-date=10 April 2025}}</ref>
+|referee    = [[Anthony Taylor (referee)|Anthony Taylor]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044836/
+}}
+{{Football box
+|date       = {{Start date|2025|4|17|df=y}}
+|time       = 18:45
+|team1      = Jagiellonia Białystok {{fbaicon|POL}}
+|score      = 1–1
+|team2      = {{fbaicon|ESP}} Real Betis
+|goals1     =
+*[[Darko Churlinov|Churlinov]] {{goal|81}}
+|goals2     =
+*[[Cédric Bakambu|Bakambu]] {{goal|78}}
+|stadium    = [[Stadion Miejski (Białystok)|Białystok City Stadium]], [[Białystok]]
+|attendance = 20,003<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044840_FR.pdf |title=Full Time Summary Quarter-finals 2nd Leg – Jagiellonia Białystok v Real Betis |work=[[UEFA]] |publisher=Union of European Football Associations |date=17 April 2025 |access-date=17 April 2025}}</ref>
+|referee    = [[Clément Turpin]] ([[French Football Federation|France]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044840/
+}}
+''Real Betis won 3–1 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|4|10|df=y}}
+|time       = 21:00
+|team1      = [[NK Celje|Celje]] {{fbaicon|SVN}}
+|score      = 1–2
+|team2      = {{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+|goals1     =
+*[[Logan Delaurier-Chaubet|Delaurier-Chaubet]] {{goal|68|pen.}}
+|goals2     =
+*[[Luca Ranieri|Ranieri]] {{goal|27}}
+*[[Rolando Mandragora|Mandragora]] {{goal|62|pen.}}
+|stadium    = [[Stadion Z'dežele]], [[Celje]]
+|attendance = 12,512<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044837_FR.pdf |title=Full Time Summary Quarter-finals 1st Leg – Celje v Fiorentina |work=[[UEFA]] |publisher=Union of European Football Associations |date=10 April 2025 |access-date=10 April 2025}}</ref>
+|referee    = [[Felix Zwayer]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044837/
+}}
+{{Football box
+|date       = {{Start date|2025|4|17|df=y}}
+|time       = 18:45
+|team1      = Fiorentina {{fbaicon|ITA}}
+|score      = 2–2
+|team2      = {{fbaicon|SVN}} Celje
+|goals1     =
+*[[Rolando Mandragora|Mandragora]] {{goal|37}}
+*[[Moise Kean|Kean]] {{goal|67}}
+|goals2     =
+*[[Aljoša Matko|Matko]] {{goal|54}}
+*[[Klemen Nemanič|Nemanič]] {{goal|65}}
+|stadium    = [[Stadio Artemio Franchi]], [[Florence]]
+|attendance = 13,195<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044841_FR.pdf |title=Full Time Summary Quarter-finals 2nd Leg – Fiorentina v Celje |work=[[UEFA]] |publisher=Union of European Football Associations |date=17 April 2025 |access-date=17 April 2025}}</ref>
+|referee    = [[João Pinheiro (referee)|João Pinheiro]] ([[Portuguese Football Federation|Portugal]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044841/
+}}
+''Fiorentina won 4–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|4|10|df=y}}
+|time       = 18:45
+|team1      = [[Legia Warsaw]] {{fbaicon|POL}}
+|score      = 0–3
+|team2      = {{fbaicon|ENG}} [[Chelsea F.C.|Chelsea]]
+|goals1     =
+|goals2     =
+*[[Tyrique George|George]] {{goal|49}}
+*[[Noni Madueke|Madueke]] {{goal|57||74}}
+|stadium    = [[Polish Army Stadium]], [[Warsaw]]
+|attendance = 29,055<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044839_FR.pdf |title=Full Time Summary Quarter-finals 1st Leg – Legia Warsaw v Chelsea |work=[[UEFA]] |publisher=Union of European Football Associations |date=10 April 2025 |access-date=10 April 2025}}</ref>
+|referee    = [[Serdar Gözübüyük]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044839/
+}}
+{{Football box
+|date       = {{Start date|2025|4|17|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = Chelsea {{fbaicon|ENG}}
+|score      = 1–2
+|team2      = {{fbaicon|POL}} Legia Warsaw
+|goals1     =
+*[[Marc Cucurella|Cucurella]] {{goal|33}}
+|goals2     =
+*[[Tomáš Pekhart|Pekhart]] {{goal|10|pen.}}
+*[[Steve Kapuadi|Kapuadi]] {{goal|53}}
+|stadium    = [[Stamford Bridge (stadium)|Stamford Bridge]], [[London]]
+|attendance = 32,549<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044843_FR.pdf |title=Full Time Summary Quarter-finals 2nd Leg – Chelsea v Legia Warsaw |work=[[UEFA]] |publisher=Union of European Football Associations |date=17 April 2025 |access-date=17 April 2025}}</ref>
+|referee    = [[Alejandro Hernández Hernández]] ([[Royal Spanish Football Federation|Spain]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044843/
+}}
+''Chelsea won 4–2 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|4|10|df=y}}
+|time       = 21:00
+|team1      = [[Djurgårdens IF Fotboll|Djurgårdens IF]] {{fbaicon|SWE}}
+|score      = 0–1
+|team2      = {{fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]]
+|goals1     =
+|goals2     =
+*[[Hampus Finndell|Finndell]] {{goal|62|o.g.}}
+|stadium    = [[3Arena (Stockholm)|3Arena]], [[Stockholm]]
+|attendance = 23,531<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044838_FR.pdf |title=Full Time Summary Quarter-finals 1st Leg – Djurgårdens IF v Rapid Wien |work=[[UEFA]] |publisher=Union of European Football Associations |date=10 April 2025 |access-date=10 April 2025}}</ref>
+|referee    = [[Tobias Stieler]] ([[German Football Association|Germany]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044838/
+}}
+{{Football box
+|date       = {{Start date|2025|4|17|df=y}}
+|time       = 21:00
+|team1      = Rapid Wien {{fbaicon|AUT}}
+|score      = 1–4
+|aet        = yes
+|team2      = {{fbaicon|SWE}} Djurgårdens IF
+|goals1     =
+*[[Jacob Une|Une]] {{goal|45+1|o.g.}}
+|goals2     =
+*[[Marcus Danielson|Danielson]] {{goal|42|pen.}}
+*[[Keita Kosugi|Kosugi]] {{goal|77}}
+*[[Tobias Gulliksen|Gulliksen]] {{goal|93||105}}
+|stadium    = [[Allianz Stadion]], [[Vienna]]
+|attendance = 25,600<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044842_FR.pdf |title=Full Time Summary Quarter-finals 2nd Leg – Rapid Wien v Djurgårdens IF |work=[[UEFA]] |publisher=Union of European Football Associations |date=17 April 2025 |access-date=17 April 2025}}</ref>
+|referee    = [[Anthony Taylor (referee)|Anthony Taylor]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044842/
+}}
+''Djurgårdens IF won 4–2 on aggregate.''
+
+==Semi-finals==
+<section begin=SF />
+The draw for the order of the semi-final legs was held on 21 February 2025, 14:00 [[Central European Time|CET]], after the round of 16 and quarter-final draws.<ref name="draw"/><section end=SF />
+
+===Summary===
+<section begin=SF />
+The first legs were played on 1 May, and the second legs were played on 8 May 2025.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[Real Betis]]|ESP|4–3|[[ACF Fiorentina|Fiorentina]]|ITA|2–1|2–2 (aet)
+|[[Djurgårdens IF Fotboll|Djurgårdens IF]]|SWE|1–5|[[Chelsea F.C.|Chelsea]]|ENG|1–4|0–1
+
+|note_agg_2=Order of legs reversed in order to avoid a scheduling conflict with the Europa League's [[2024–25 UEFA Europa League knockout phase#Tottenham Hotspur v Bodø/Glimt|Tottenham Hotspur v Bodø/Glimt match]] in the same city.<ref name="Chelsea"/>
+}}<section end=SF />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2025|5|1|df=y}}
+|time       = 21:00
+|team1      = [[Real Betis]] {{fbaicon|ESP}}
+|score      = 2–1
+|team2      = {{fbaicon|ITA}} [[ACF Fiorentina|Fiorentina]]
+|goals1     =
+*[[Abde Ezzalzouli|Ezzalzouli]] {{goal|6}}
+*[[Antony (footballer, born 2000)|Antony]] {{goal|64}}
+|goals2     =
+*[[Luca Ranieri|Ranieri]] {{goal|73}}
+|stadium    = [[Estadio Benito Villamarín|Benito Villamarín]], [[Seville]]
+|attendance = 56,417<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044844_FR.pdf |title=Full Time Summary Semi-finals 1st Leg – Real Betis v Fiorentina |work=[[UEFA]] |publisher=Union of European Football Associations |date=1 May 2025 |access-date=1 May 2025}}</ref>
+|referee    = [[Michael Oliver (referee)|Michael Oliver]] ([[The Football Association|England]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044844/
+}}
+{{Football box
+|date       = {{Start date|2025|5|8|df=y}}
+|time       = 21:00
+|team1      = Fiorentina {{fbaicon|ITA}}
+|score      = 2–2
+|aet        = yes
+|team2      = {{fbaicon|ESP}} Real Betis
+|goals1     =
+*[[Robin Gosens|Gosens]] {{goal|34||42}}
+|goals2     =
+*[[Antony (footballer, born 2000)|Antony]] {{goal|30}}
+*[[Abde Ezzalzouli|Ezzalzouli]] {{goal|97}}
+|stadium    = [[Stadio Artemio Franchi]], [[Florence]]
+|attendance = 21,252<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044846_FR.pdf |title=Full Time Summary Semi-finals 2nd Leg – Fiorentina v Real Betis |work=[[UEFA]] |publisher=Union of European Football Associations |date=8 May 2025 |access-date=8 May 2025}}</ref>
+|referee    = [[Glenn Nyberg]] ([[Swedish Football Association|Sweden]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044846/
+}}
+''Real Betis won 4–3 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|5|1|df=y}}
+|time       = 21:00
+|team1      = [[Djurgårdens IF Fotboll|Djurgårdens IF]] {{fbaicon|SWE}}
+|score      = 1–4
+|team2      = {{fbaicon|ENG}} [[Chelsea F.C.|Chelsea]]
+|goals1     =
+*[[Isak Alemayehu|Alemayehu]] {{goal|68}}
+|goals2     =
+*[[Jadon Sancho|Sancho]] {{goal|13}}
+*[[Noni Madueke|Madueke]] {{goal|43}}
+*[[Nicolas Jackson|Jackson]] {{goal|59||65}}
+|stadium    = [[3Arena (Stockholm)|3Arena]], [[Stockholm]]
+|attendance = 26,703<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044845_FR.pdf |title=Full Time Summary Semi-finals 1st Leg – Djurgårdens IF v Chelsea |work=[[UEFA]] |publisher=Union of European Football Associations |date=1 May 2025 |access-date=1 May 2025}}</ref>
+|referee    = [[Sandro Schärer]] ([[Swiss Football Association|Switzerland]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044845/
+}}
+{{Football box
+|date       = {{Start date|2025|5|8|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = Chelsea {{fbaicon|ENG}}
+|score      = 1–0
+|team2      = {{fbaicon|SWE}} Djurgårdens IF
+|goals1     =
+*[[Kiernan Dewsbury-Hall|Dewsbury-Hall]] {{goal|38}}
+|goals2     =
+|stadium    = [[Stamford Bridge (stadium)|Stamford Bridge]], [[London]]
+|attendance = 32,464<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2025/2044847_FR.pdf |title=Full Time Summary Semi-finals 2nd Leg – Chelsea v Djurgårdens IF |work=[[UEFA]] |publisher=Union of European Football Associations |date=8 May 2025 |access-date=8 May 2025}}</ref>
+|referee    = [[João Pinheiro (referee)|João Pinheiro]] ([[Portuguese Football Federation|Portugal]])
+|report     = https://www.uefa.com/uefaconferenceleague/match/2044847/
+}}
+''Chelsea won 5–1 on aggregate.''
+
+==Final==
+<section begin=F />
+{{main|2025 UEFA Conference League final}}
+
+The final was played on 28 May 2025 at the [[Wrocław Stadium]] in [[Wrocław]]. The winner of semi-final 1 was designated as the "home" team for administrative purposes.
+{{:2025 UEFA Conference League final}}<section end=F />
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{reflist}}
+
+==External links==
+*{{Official website|https://www.uefa.com/uefaconferenceleague/}}
+
+{{UEFA Conference League phases}}
+{{2024–25 in European football (UEFA)}}
+
+{{DEFAULTSORT:Uefa Conference League Knockout Phase 2024-25}}
+[[Category:2024–25 UEFA Conference League|*3]]
+[[Category:February 2025 sports events in Europe]]
+[[Category:March 2025 sports events in Europe]]
+[[Category:April 2025 sports events in Europe]]
+[[Category:May 2025 sports events in Europe]]
+[[Category:UEFA Conference League knockout phases|2024-25]]

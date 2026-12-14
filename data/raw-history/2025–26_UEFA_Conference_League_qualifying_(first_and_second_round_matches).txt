@@ -1,0 +1,2648 @@
+{{Short description|European football competition}}
+{{main|2025–26 UEFA Conference League|2025–26 UEFA Conference League qualifying}}
+{{see also|2025–26 UEFA Conference League qualifying (third and play-off round matches)}}
+{{Use dmy dates|date=July 2025}}
+This page summarises the matches of the '''first and second qualifying rounds''' of '''2025–26 UEFA Conference League qualifying'''.<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/news/029b-1e43ed1cf056-ea20f3f23ef3-1000/ |title=Conference League qualifying: Fixtures, dates, how it works |website=UEFA.com |publisher=Union of European Football Associations |date=21 July 2025 |access-date=22 July 2025}}</ref>
+
+Times are [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]]), as listed by UEFA (local times, if different, are in parentheses).
+
+==First qualifying round==
+
+===Summary===
+<section begin=Q1 />
+The first legs were played on 8 and 10 July, and the second legs were played on 16 and 17 July 2025.
+
+The winners of the ties advanced to the second qualifying round.
+
+{{#invoke:Sports series|main|caption=First qualifying round|generate_links=y
+|[[NSÍ Runavík|NSÍ]]|FRO|4–5|[[Helsingin Jalkapalloklubi|HJK]]|FIN|4–0|0–5 {{aet}}
+|[[FC Torpedo Kutaisi|Torpedo Kutaisi]]|GEO|5–4|[[FC Ordabasy|Ordabasy]]|KAZ|4–3|1–1
+|[[FK Željezničar Sarajevo|Željezničar]]|BIH|2–4|[[FC Koper|Koper]]|SVN|1–1|1–3
+|[[Seinäjoen Jalkapallokerho|SJK]]|FIN|1–4|[[Klaksvíkar Ítróttarfelag|KÍ]]|FRO|1–2|0–2
+|[[Nõmme Kalju FC|Nõmme Kalju]]|EST|2–1|[[FK Partizani Tirana|Partizani]]|ALB|1–1|1–0 {{aet}}
+|[[Tre Fiori FC|Tre Fiori]]|SMR|1–5|[[FC Pyunik|Pyunik]]|ARM|1–0|0–5
+|[[St Patrick's Athletic F.C.|St Patrick's Athletic]]|IRL|3–0|[[FC Hegelmann|Hegelmann]]|LTU|1–0|2–0
+|[[FK Dečić|Dečić]]|MNE|3–2|[[FK Sileks|Sileks]]|MKD|2–0|1–2
+|[[FK Sutjeska Nikšić|Sutjeska]]|MNE|3–2|[[FC Dynamo Brest|Dynamo Brest]]|BLR|1–2|2–0
+|[[Larne F.C.|Larne]]|NIR|2–2 (4–2 p)|[[FK Auda|Auda]]|LVA|0–0|2–2 {{aet}}
+|[[Floriana F.C.|Floriana]]|MLT|5–3|[[Haverfordwest County A.F.C.|Haverfordwest County]]|WAL|2–1|3–2
+|[[FC Torpedo-BelAZ Zhodino|Torpedo-BelAZ Zhodino]]|BLR|4–0|[[FK Rabotnichki|Rabotnicki]]|MKD|3–0|1–0
+|[[F.C. Magpies|Magpies]]|GIB|3–7|[[Paide Linnameeskond]]|EST|2–3|1–4
+|[[Birkirkara F.C.|Birkirkara]]|MLT|1–3|[[FC Petrocub Hîncești|Petrocub Hîncești]]|MDA|1–0|0–3
+|[[Atlètic Club d'Escaldes]]|AND|5–2|[[F91 Dudelange]]|LUX|2–0|3–2
+|[[Valur (men's football)|Valur]]|ISL|5–1|[[FC Flora|Flora]]|EST|3–0|2–1
+|[[KF Malisheva|Malisheva]]|KOS|0–9|[[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]|ISL|0–1|0–8
+|[[Racing FC Union Luxembourg|Racing Union]]|LUX|1–3|[[FC Dila Gori|Dila Gori]]|GEO|1–2|0–1
+|[[KF Vllaznia Shkodër|Vllaznia]]|ALB|4–3|[[BFC Daugavpils|Daugavpils]]|LVA|0–1|4–2
+|[[FC Urartu|Urartu]]|ARM|1–6|[[FC Neman Grodno|Neman Grodno]]|BLR|1–2|0–4
+|[[FK Vardar|Vardar]]|MKD|5–2|[[SP La Fiorita|La Fiorita]]|SMR|3–0|2–2
+|[[FK Kauno Žalgiris|Kauno Žalgiris]]|LTU|4–1|[[Penybont F.C.|Penybont]]|WAL|3–0|1–1
+|[[St Joseph's F.C.|St Joseph's]]|GIB|5–4|[[Cliftonville F.C.|Cliftonville]]|NIR|2–2|3–2 {{aet}}
+|[[FK Borac Banja Luka|Borac Banja Luka]]|BIH|3–4|[[FC Santa Coloma]]|AND|1–4|2–0
+
+|note_agg_21=Order of legs reversed after original draw.
+}}<section end=Q1 />
+
+===Matches===
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|10|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = [[NSÍ Runavík|NSÍ]] {{fbaicon|FRO}}
+|score      = 4–0
+|team2      = {{fbaicon|FIN}} [[Helsingin Jalkapalloklubi|HJK]]
+|goals1     =
+*[[Emil Joensen|E. Joensen]] {{goal|12}}
+*[[Fabian Østigård Ness|Ness]] {{goal|35}}
+*[[Daniel Obbekjær|Obbekjær]] {{goal|76}}
+*[[Klæmint Andrasson Olsen|K. Olsen]] {{goal|83}}
+|goals2     =
+|stadium    = [[Við Djúpumýrar]], [[Klaksvík]]{{refn|group=note|name=NSÍ Runavík|NSÍ Runavík played their home match at Við Djúpumýrar in Klaksvík, instead of their regular stadium, [[Við Løkin]], in [[Runavík]], which did not meet UEFA requirements.}}
+|attendance = 531<ref>{{UEFA match attendance|2045319|NSÍ vs. HJK|date=10 July 2025|access-date=10 July 2025}}</ref>
+|referee    = [[Karl Koppel]] ([[Estonian Football Association|Estonia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045319/ |title=Runavík vs HJK |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = HJK {{fbaicon|FIN}}
+|score      = 5–0
+|aet        = yes
+|team2      = {{fbaicon|FRO}} NSÍ
+|goals1     =
+*[[Lucas Lingman|Lingman]] {{goal|18}}
+*[[Alexander Ring|Ring]] {{goal|53}}
+*[[Santeri Hostikka|Hostikka]] {{goal|79||93}}
+*[[Georgios Antzoulas|Antzoulas]] {{goal|90+4}}
+|goals2     =
+|stadium    = [[Töölö Football Stadium]], [[Helsinki]]
+|attendance = 3,175<ref>{{UEFA match attendance|2045343|HJK vs. NSÍ|date=17 July 2025|access-date=17 July 2025}}</ref>
+|referee    = [[Helgi Mikael Jónasson]] ([[Football Association of Iceland|Iceland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045343/ |title=HJK vs Runavík |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''HJK won 5–4 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|10|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+04:00|UTC+4]])}}
+|team1      = [[FC Torpedo Kutaisi|Torpedo Kutaisi]] {{fbaicon|GEO}}
+|score      = 4–3
+|team2      = {{fbaicon|KAZ}} [[FC Ordabasy|Ordabasy]]
+|goals1     =
+*[[Bjørn Maars Johnsen|Johnsen]] {{goal|30||78}}
+*[[Matej Šimić|Šimić]] {{goal|45+2||90+4}}
+|goals2     =
+*[[Mihai Căpățînă|Căpățînă]] {{goal|32}}
+*{{ill|Luka Imnadze|lt=Imnadze|it|Luk'a Imnadze|kk|Лука Имнадзе|ru|Имнадзе, Лука}} {{goal|35}}
+*{{ill|Sagadat Tursynbay|lt=Tursynbay|kk|Сағадат Досболұлы Тұрсынбай|ru|Турсынбай, Сагадат Досболулы}} {{goal|69}}
+|stadium    = [[Ramaz Shengelia Stadium]], [[Kutaisi]]
+|attendance = 5,672<ref>{{UEFA match attendance|2045320|Torpedo Kutaisi vs. Ordabasy|date=10 July 2025|access-date=10 July 2025}}</ref>
+|referee    = [[Anton Lashuk]] ([[Football Federation of Belarus|Belarus]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045320/ |title=Torpedo Kutaisi vs Ordabasy |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 18:00 {{small|(21:00 [[UTC+05:00|UTC+5]])}}
+|team1      = Ordabasy {{fbaicon|KAZ}}
+|score      = 1–1
+|team2      = {{fbaicon|GEO}} Torpedo Kutaisi
+|goals1     =
+*{{ill|Abilayhan Zhumabek|lt=Zhumabek|es|Abylaikhan Zhumabek|it|Abylaihan Jūmabek|kk|Абылайхан Мұратбекұлы Жұмабек|ru|Жумабек, Абылайхан Муратбекулы}} {{goal|90+6}}
+|goals2     =
+*[[Irakli Bidzinashvili|Bidzinashvili]] {{goal|13}}
+|stadium    = [[Kazhymukan Munaitpasov Stadium, Shymkent|Kazhymukan Munaitpasov Stadium]], [[Shymkent]]
+|attendance = 17,200<ref>{{UEFA match attendance|2045344|Ordabasy vs. Torpedo Kutaisi|date=17 July 2025|access-date=17 July 2025}}</ref>
+|referee    = [[Nikola Popov]] ([[Bulgarian Football Union|Bulgaria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045344/ |title=Ordabasy vs Torpedo Kutaisi |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''Torpedo Kutaisi won 5–4 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|10|df=y}}
+|time       = 20:30
+|team1      = [[FK Željezničar Sarajevo|Željezničar]] {{fbaicon|BIH}}
+|score      = 1–1
+|team2      = {{fbaicon|SVN}} [[FC Koper|Koper]]
+|goals1     =
+*[[Aleksandar Boljević|Boljević]] {{goal|90+6}}
+|goals2     =
+*[[Isaac Matondo|Matondo]] {{goal|7}}
+|stadium    = [[Stadion Grbavica]], [[Sarajevo]]
+|attendance = 12,847<ref>{{UEFA match attendance|2045321|Željezničar vs. Koper|date=10 July 2025|access-date=10 July 2025}}</ref>
+|referee    = [[Artem Gasparyan]] ([[Football Federation of Armenia|Armenia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045321/ |title=Željezničar vs Koper |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 19:30
+|team1      = Koper {{fbaicon|SVN}}
+|score      = 3–1
+|team2      = {{fbaicon|BIH}} Željezničar
+|goals1     =
+*[[Veljko Mijailović|Mijailović]] {{goal|44}}
+*[[Kamil Manseri|Manseri]] {{goal|45+1}}
+*[[Jean-Pierre Longonda|Longonda]] {{goal|45+8}}
+|goals2     =
+*[[Sulejman Krpić|Krpić]] {{goal|26|pen.}}
+|stadium    = [[Bonifika Stadium]], [[Koper]]
+|attendance = 4,009<ref>{{UEFA match attendance|2045345|Koper vs. Željezničar|date=17 July 2025|access-date=17 July 2025}}</ref>
+|referee    = [[Menelaos Antoniou]] ([[Cyprus Football Association|Cyprus]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045345/ |title=Koper vs Željezničar |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''Koper won 4–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|10|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Seinäjoen Jalkapallokerho|SJK]] {{fbaicon|FIN}}
+|score      = 1–2
+|team2      = {{fbaicon|FRO}} [[Klaksvíkar Ítróttarfelag|KÍ]]
+|goals1     =
+*[[Markus Arsalo|Arsalo]] {{goal|47}}
+|goals2     =
+*[[Jákup Andreasen|Andreasen]] {{goal|39}}
+*[[Gastón Tellechea|Tellechea]] {{goal|86}}
+|stadium    = [[OmaSP Stadion]], [[Seinäjoki]]
+|attendance = 2,781<ref>{{UEFA match attendance|2045322|SJK vs. KÍ|date=10 July 2025|access-date=10 July 2025}}</ref>
+|referee    = [[Johann Ingi Jonsson]] ([[Football Association of Iceland|Iceland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045322/ |title=SJK vs Klaksvík |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = KÍ {{fbaicon|FRO}}
+|score      = 2–0
+|team2      = {{fbaicon|FIN}} SJK
+|goals1     =
+*[[Árni Frederiksberg|Frederiksberg]] {{goal|61}}
+*[[Páll Klettskarð|Klettskarð]] {{goal|73}}
+|goals2     =
+|stadium    = [[Við Djúpumýrar]], [[Klaksvík]]
+|attendance = 1,300<ref>{{UEFA match attendance|2045346|KÍ vs. SJK|date=17 July 2025|access-date=17 July 2025}}</ref>
+|referee    = [[Wojciech Myc]] ([[Polish Football Association|Poland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045346/ |title=Klaksvík vs SJK |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''KÍ won 4–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|10|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Nõmme Kalju FC|Nõmme Kalju]] {{fbaicon|EST}}
+|score      = 1–1
+|team2      = {{fbaicon|ALB}} [[FK Partizani Tirana|Partizani]]
+|goals1     =
+*[[Mattias Männilaan|Männilaan]] {{goal|47}}
+|goals2     =
+*[[Xhuliano Skuka|Skuka]] {{goal|51}}
+|stadium    = [[Kadriorg Stadium]], [[Tallinn]]{{refn|group=note|name=Kalju1|Nõmme Kalju played their First Round home match at Kadriorg Stadium, instead of their regular stadium, [[Hiiu Stadium]], which did not meet UEFA requirements.}}
+|attendance = 1,121<ref>{{UEFA match attendance|2045323|Nõmme Kalju vs. Partizani|date=10 July 2025|access-date=10 July 2025}}</ref>
+|referee    = [[Ross Hardie]] ([[Scottish Football Association|Scotland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045323/ |title=Kalju vs Partizani |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 20:00
+|team1      = Partizani {{fbaicon|ALB}}
+|score      = 0–1
+|aet        = yes
+|team2      = {{fbaicon|EST}} Nõmme Kalju
+|goals1     =
+|goals2     =
+*[[Nikita Ivanov (footballer)|Ivanov]] {{goal|104}}
+|stadium    = [[Arena Kombëtare]], [[Tirana]]{{refn|group=note|name=Partizani|Partizani played their home match at the Arena Kombëtare, instead of their regular stadium, the [[Arena e Demave]], which did not meet UEFA requirements.<ref>{{cite news |last1=J |first1=Lorik |title="Arena e Demave" nuk plotëson kushtet e UEFA-s, Partizani do të luajë në Air Albania |url=https://gazetablic.com/arena-e-demave-nuk-ploteson-kushtet-e-uefa-s-partizani-do-te-luaje-ne-air-albania/ |access-date=4 July 2025 |work=GazetaBlic |date=19 June 2025}}</ref>}}
+|attendance = 3,669<ref>{{UEFA match attendance|2045347|Partizani vs. Nõmme Kalju|date=17 July 2025|access-date=17 July 2025}}</ref>
+|referee    = [[Trustin Farrugia Cann]] ([[Malta Football Association|Malta]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045347/ |title=Partizani vs Kalju |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''Nõmme Kalju won 2–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|10|df=y}}
+|time       = 21:00
+|team1      = [[Tre Fiori FC|Tre Fiori]] {{fbaicon|SMR}}
+|score      = 1–0
+|team2      = {{fbaicon|ARM}} [[FC Pyunik|Pyunik]]
+|goals1     =
+*[[Matteo Manfroni|Manfroni]] {{goal|63}}
+|goals2     =
+|stadium    = [[San Marino Stadium]], [[Serravalle, San Marino|Serravalle]]
+|attendance = 305<ref>{{UEFA match attendance|2045324|Tre Fiori vs. Pyunik|date=10 July 2025|access-date=10 July 2025}}</ref>
+|referee    = [[Igor Bosca]] ([[Moldovan Football Federation|Moldova]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045324/ |title=Tre Fiori vs Pyunik |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+04:00|UTC+4]])}}
+|team1      = Pyunik {{fbaicon|ARM}}
+|score      = 5–0
+|team2      = {{fbaicon|SMR}} Tre Fiori
+|goals1     =
+*[[Yusuf Otubanjo|Otubanjo]] {{goal|14|pen.|85}}
+*[[Alemão (footballer, born 1992)|Alemão]] {{goal|24}}
+*[[Marius Noubissi|Noubissi]] {{goal|40|pen.}}
+*[[Diego Moretti|Moretti]] {{goal|89|o.g.}}
+|goals2     =
+|stadium    = [[Vazgen Sargsyan Republican Stadium]], [[Yerevan]]
+|attendance = 5,650<ref>{{UEFA match attendance|2045348|Pyunik vs. Tre Fiori|date=17 July 2025|access-date=17 July 2025}}</ref>
+|referee    = [[Florian Lata]] ([[Albanian Football Federation|Albania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045348/ |title=Pyunik vs Tre Fiori |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''Pyunik won 5–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|10|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = [[St Patrick's Athletic F.C.|St Patrick's Athletic]] {{fbaicon|IRL}}
+|score      = 1–0
+|team2      = {{fbaicon|LTU}} [[FC Hegelmann|Hegelmann]]
+|goals1     =
+*[[Aidan Keena|Keena]] {{goal|79|pen.}}
+|goals2     =
+|stadium    = [[Richmond Park (football ground)|Richmond Park]], [[Dublin]]
+|attendance = 2,184<ref>{{UEFA match attendance|2045325|St Patrick's Athletic vs. Hegelmann|date=10 July 2025|access-date=10 July 2025}}</ref>
+|referee    = [[Simon Bourdeaud'hui]] ([[Royal Belgian Football Association|Belgium]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045325/ |title=St. Patrick's vs Hegelmann |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Hegelmann {{fbaicon|LTU}}
+|score      = 0–2
+|team2      = {{fbaicon|IRL}} St Patrick's Athletic
+|goals1     =
+|goals2     =
+*[[Mason Melia|Melia]] {{goal|6}}
+*[[Kian Leavy|Leavy]] {{goal|56}}
+|stadium    = [[Raudondvario stadionas]], [[Raudondvaris]]
+|attendance = 1,550<ref>{{UEFA match attendance|2045349|Hegelmann vs. St Patrick's Athletic|date=17 July 2025|access-date=17 July 2025}}</ref>
+|referee    = [[Mads Kristoffersen]] ([[Danish Football Association|Denmark]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045349/ |title=Hegelmann vs St. Patrick's |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''St Patrick's Athletic won 3–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|10|df=y}}
+|time       = 20:00
+|team1      = [[FK Dečić|Dečić]] {{fbaicon|MNE}}
+|score      = 2–0
+|team2      = {{fbaicon|MKD}} [[FK Sileks|Sileks]]
+|goals1     =
+*[[Andrej Bajović|Bajović]] {{goal|39}}
+*[[Ibrahima Mame N'Diaye|N'Diaye]] {{goal|71}}
+|goals2     =
+|stadium    = [[Stadion Tuško Polje]], [[Tuzi]]
+|attendance = 995<ref>{{UEFA match attendance|2045326|Dečić vs. Sileks|date=10 July 2025|access-date=10 July 2025}}</ref>
+|referee    = [[Zaven Hovhannisyan]] ([[Football Federation of Armenia|Armenia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045326/ |title=Dečić vs Sileks |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 19:00
+|team1      = Sileks {{fbaicon|MKD}}
+|score      = 2–1
+|team2      = {{fbaicon|MNE}} Dečić
+|goals1     =
+*[[Adi Alić|Alić]] {{goal|28}}
+*[[Aldin Hrvanović|Hrvanović]] {{goal|80}}
+|goals2     =
+*[[Vuk Striković|Striković]] {{goal|3}}
+|stadium    = [[Petar Miloševski Training Centre]], [[Skopje]]{{refn|group=note|name=Sileks|Sileks played their home match at Petar Miloševski Training Centre in Skopje, instead of their regular stadium, [[Gradski Stadion Kratovo]], in [[Kratovo, North Macedonia|Kratovo]], which did not meet UEFA requirements.}}
+|attendance = 859<ref>{{UEFA match attendance|2045350|Sileks vs. Dečić|date=17 July 2025|access-date=17 July 2025}}</ref>
+|referee    = [[Viktor Shimusik]] ([[Football Federation of Belarus|Belarus]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045350/ |title=Sileks vs Dečić |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''Dečić won 3–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|10|df=y}}
+|time       = 20:30
+|team1      = [[FK Sutjeska Nikšić|Sutjeska]] {{fbaicon|MNE}}
+|score      = 1–2
+|team2      = {{fbaicon|BLR}} [[FC Dynamo Brest|Dynamo Brest]]
+|goals1     =
+*[[Vasko Kalezić|Kalezić]] {{goal|90|pen.}}
+|goals2     =
+*[[Artyom Bykov|Bykov]] {{goal|25}}
+*[[Medo Juković|Juković]] {{goal|90+4|o.g.}}
+|stadium    = [[Gradski stadion (Nikšić)|Gradski stadion]], [[Nikšić]]
+|attendance = 3,478<ref>{{UEFA match attendance|2045327|Sutjeska vs. Dynamo Brest|date=10 July 2025|access-date=10 July 2025}}</ref>
+|referee    = [[Jakob Semler]] ([[Austrian Football Association|Austria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045327/ |title=Sutjeska vs Dynamo Brest |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 20:30
+|team1      = Dynamo Brest {{fbaicon|BLR}}
+|score      = 0–2
+|team2      = {{fbaicon|MNE}} Sutjeska
+|goals1     =
+|goals2     =
+*[[Ivan Vukčević|Vukčević]] {{goal|74}}
+*[[Vasilije Čavor|Ćavor]] {{goal|89}}
+|stadium    = [[ZTE Arena]], [[Zalaegerszeg]], Hungary{{refn|group=note|name=Belarus|Due to the country's involvement in the [[Russian invasion of Ukraine]], Belarusian teams were required to play their home matches at neutral venues and [[Behind closed doors (sport)|behind closed doors]] until further notice.<ref>{{cite news |url=https://www.uefa.com/news-media/news/0273-1493944bb9c8-f5773a44dabd-1000/ |title=Belarus teams to play on neutral ground in UEFA competitions |work=[[UEFA]] |publisher=Union of European Football Associations |date=3 March 2022 |access-date=3 March 2022}}</ref>}}
+|attendance = 0<ref>{{UEFA match attendance|2045351|Dynamo Brest vs. Sutjeska|date=17 July 2025|access-date=17 July 2025}}</ref>{{refn|group=note|name=Belarus}}
+|referee    = [[Mehmet Türkmen]] ([[Turkish Football Federation|Turkey]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045351/ |title=Dynamo Brest vs Sutjeska |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''Sutjeska won 3–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|10|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Larne F.C.|Larne]] {{fbaicon|NIR}}
+|score      = 0–0
+|team2      = {{fbaicon|LVA}} [[FK Auda|Auda]]
+|goals1     =
+|goals2     =
+|stadium    = [[Ballymena Showgrounds]], [[Ballymena]]{{refn|group=note|name=Larne|Larne played their home matches at Ballymena Showgrounds in Ballymena, as their own stadium, [[Inver Park]], failed a UEFA pitch inspection.<ref>{{cite web | url=https://www.bbc.co.uk/sport/articles/cr4n15d4wwqo | title=Inver Park: Larne's home ground unable to host European games in 2025–26 | date=25 April 2025 }}</ref>}}
+|attendance = 1,140<ref>{{UEFA match attendance|2045328|Larne vs. Auda|date=10 July 2025|access-date=10 July 2025}}</ref>
+|referee    = [[Heini Ziskason Viðoy]] ([[Faroe Islands Football Association|Faroe Islands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045328/ |title=Larne vs Auda |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|16|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Auda {{fbaicon|LVA}}
+|score      = 2–2
+|aet        = yes
+|team2      = {{fbaicon|NIR}} Larne
+|goals1     =
+*[[Abdoul Kader Traore|Traore]] {{goal|28}}
+*[[Enzo Monteiro|Monteiro]] {{goal|53}}
+|goals2     =
+*[[Conor McKendry|McKendry]] {{goal|50}}
+*[[Paul O'Neill (footballer, born 2000)|O'Neill]] {{goal|66}}
+|stadium    = [[Skonto Stadium]], [[Riga]]
+|attendance = 1,386<ref>{{UEFA match attendance|2045352|Auda vs. Larne|date=16 July 2025|access-date=16 July 2025}}</ref>
+|referee    = [[Dmytro Kubiak]] ([[Ukrainian Association of Football|Ukraine]])
+|penalties1 =
+*[[Kemelho Nguena|Nguena]] {{penmiss}}
+*[[Stevenson Jeudi|Jeudi]] {{pengoal}}
+*[[Renārs Varslavāns|Varslavāns]] {{pengoal}}
+*[[Ousmane Camara (footballer, born 2006)|Camara]] {{penmiss}}
+|penaltyscore = 2–4
+|penalties2 =
+*{{pengoal}} [[Chris Gallagher (footballer)|Gallagher]]
+*{{pengoal}} [[Paul O'Neill (footballer, born 2000)|O'Neill]]
+*{{pengoal}} [[Dan Bent|Bent]]
+*{{pengoal}} [[Tiarnan O'Connor|O'Connor]]
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045352/ |title=Auda vs Larne |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''2–2 on aggregate; Larne won 4–2 on penalties.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|8|df=y}}
+|time       = 19:30
+|team1      = [[Floriana F.C.|Floriana]] {{fbaicon|MLT}}
+|score      = 2–1
+|team2      = {{fbaicon|WAL}} [[Haverfordwest County A.F.C.|Haverfordwest County]]
+|goals1     =
+*[[Gonzalo Gamarra|Gamarra]] {{goal|42}}
+*[[Jake Grech|Grech]] {{goal|59|pen.}}
+|goals2     =
+*[[Ben Ahmun|Ahmun]] {{goal|27}}
+|stadium    = [[Centenary Stadium]], [[Ta' Qali]]
+|attendance = 732<ref>{{UEFA match attendance|2045329|Floriana vs. Haverfordwest County|date=8 July 2025|access-date=8 July 2025}}</ref>
+|referee    = [[Szabolcs Kovacs]] ([[Romanian Football Federation|Romania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045329/ |title=Floriana vs Haverfordwest County |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 17:00 {{small|(16:00 [[UTC+01:00|UTC+1]])}}
+|team1      = Haverfordwest County {{fbaicon|WAL}}
+|score      = 2–3
+|team2      = {{fbaicon|MLT}} Floriana
+|goals1     =
+*[[Greg Walters (footballer)|Walters]] {{goal|11}}
+*[[Ben Ahmun|Ahmun]] {{goal|17}}
+|goals2     =
+*[[Carlo Zammit Lonardelli|Lonardelli]] {{goal|19}}
+*[[Jake Grech|Grech]] {{goal|45+1|pen.}}
+*[[Charles M'Mombwa|M'Mombwa]] {{goal|67}}
+|stadium    = [[Parc y Scarlets]], [[Llanelli]]{{refn|group=note|name=Haverfordwest|Haverfordwest County played their home match at the Parc y Scarlets in Llanelli, instead of their regular stadium, the [[Bridge Meadow Stadium]] in [[Haverfordwest]], which did not meet UEFA requirements.}}
+|attendance = 1,793<ref>{{UEFA match attendance|2045353|Haverfordwest County vs. Floriana|date=17 July 2025|access-date=17 July 2025}}</ref>
+|referee    = [[João Gonçalves (referee)|João Gonçalves]] ([[Portuguese Football Federation|Portugal]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045353/ |title=Haverfordwest Country vs Floriana |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''Floriana won 5–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|10|df=y}}
+|time       = 20:00
+|team1      = [[FC Torpedo-BelAZ Zhodino|Torpedo-BelAZ Zhodino]] {{fbaicon|BLR}}
+|score      = 3–0
+|team2      = {{fbaicon|MKD}} [[FK Rabotnichki|Rabotnicki]]
+|goals1     =
+*[[Pavel Sedko|Sedko]] {{goal|12}}
+*[[Vadim Pobudey|Pobudey]] {{goal|64}}
+*[[Steven Alfred|Alfred]] {{goal|90+2}}
+|goals2     =
+|stadium    = [[Haladás Sportkomplexum]], [[Szombathely]], Hungary{{refn|group=note|name=Belarus}}
+|attendance = 0<ref>{{UEFA match attendance|2045330|Torpedo-BelAZ Zhodino vs. Rabotnički|date=10 July 2025|access-date=10 July 2025}}</ref>{{refn|group=note|name=Belarus}}
+|referee    = [[Aleko Aptsiauri]] ([[Georgian Football Federation|Georgia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045330/ |title=Torpedo-Belaz vs Rabotnicki |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 18:00
+|team1      = Rabotnicki {{fbaicon|MKD}}
+|score      = 0–1
+|team2      = {{fbaicon|BLR}} Torpedo-BelAZ Zhodino
+|goals1     =
+|goals2     =
+*[[Steven Alfred|Alfred]] {{goal|14}}
+|stadium    = [[Toše Proeski Arena]], [[Skopje]]
+|attendance = 700<ref>{{UEFA match attendance|2045354|Rabotnički vs. Torpedo-BelAZ Zhodino|date=17 July 2025|access-date=17 July 2025}}</ref>
+|referee    = [[Ion Orlic]] ([[Moldovan Football Federation|Moldova]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045354/ |title=Rabotnicki vs Torpedo-Belaz |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''Torpedo-BelAZ Zhodino won 4–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|10|df=y}}
+|time       = 17:00
+|team1      = [[F.C. Magpies|Magpies]] {{fbaicon|GIB}}
+|score      = 2–3
+|team2      = {{fbaicon|EST}} [[Paide Linnameeskond]]
+|goals1     =
+*[[Julian Britto|Britto]] {{goal|38}}
+*[[Julian Del Rio|Del Rio]] {{goal|54}}
+|goals2     =
+*[[Robi Saarma|Saarma]] {{goal|8||90+8|pen.}}
+*[[Martin Miller (footballer)|Miller]] {{goal|43}}
+|stadium    = [[Europa Sports Park]], [[Gibraltar]]{{refn|group=note|name=Gibraltar|Teams from Gibraltar played their home matches at Europa Sports Park, instead of the [[Victoria Stadium, Gibraltar|Victoria Stadium]], due to renovation works.<ref>{{cite news |title=UEFA exceptionally agrees to the Gibraltar FA's request to use the Europa Point Stadium for the 2024 Nations League and European Club Competition qualifying matches |url=https://www.gibraltarfa.com/news/uefa-exceptionally-agrees-to-the-gibraltar-fa-s-request-to-use-the-europa-point-stadium-for-the-2024-nations-league-and-european-club-competition-qualifying-matches-659 |access-date=1 August 2024 |work=Gibraltar Football Association |language=en}}</ref>}}
+|attendance = 425<ref>{{UEFA match attendance|2045331|Magpies vs. Paide Linnameeskond|date=10 July 2025|access-date=10 July 2025}}</ref>
+|referee    = [[Paul Mclaughlin]] ([[Football Association of Ireland|Republic of Ireland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045331/ |title=Magpies vs Paide |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 18:30 {{small|(19:30 [[UTC+03:00|UTC+3]])}}
+|team1      = Paide Linnameeskond {{fbaicon|EST}}
+|score      = 4–1
+|team2      = {{fbaicon|GIB}} Magpies
+|goals1     =
+*[[Martin Miller (footballer)|Miller]] {{goal|36}}
+*[[Pa Corr|Corr]] {{goal|66||71}}
+*[[Pa Cham|Cham]] {{goal|89}}
+|goals2     =
+*[[Julian del Rio|Del Rio]] {{goal|76}}
+|stadium    = [[Pärnu Rannastaadion]], [[Pärnu]]{{refn|group=note|name=Paide|Paide played their home matches at the Pärnu Rannastaadion in Pärnu and Kadriorg Stadium in Tallinn, instead of their regular stadium, [[Paide linnastaadion]], in [[Paide]], which did not meet UEFA requirements.}}
+|attendance = 1,223<ref>{{UEFA match attendance|2045355|Paide Linnameeskond vs. Magpies|date=17 July 2025|access-date=17 July 2025}}</ref>
+|referee    = [[Klym Zabroda]] ([[Ukrainian Association of Football|Ukraine]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045355/ |title=Paide vs Magpies |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''Paide Linnameeskond won 7–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|10|df=y}}
+|time       = 20:00
+|team1      = [[Birkirkara F.C.|Birkirkara]] {{fbaicon|MLT}}
+|score      = 1–0
+|team2      = {{fbaicon|MDA}} [[FC Petrocub Hîncești|Petrocub Hîncești]]
+|goals1     =
+*[[Geoffrey Acheampong|Acheampong]] {{goal|54}}
+|goals2     =
+|stadium    = [[Centenary Stadium]], [[Ta' Qali]]
+|attendance = 843<ref>{{UEFA match attendance|2045332|Birkirkara vs. Petrocub Hîncești|date=10 July 2025|access-date=10 July 2025}}</ref>
+|referee    = [[Vlatko Ilioski]] ([[Football Federation of Macedonia|North Macedonia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045332/ |title=Birkirkara vs Petrocub |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Petrocub Hîncești {{fbaicon|MDA}}
+|score      = 3–0
+|team2      = {{fbaicon|MLT}} Birkirkara
+|goals1     =
+*[[Mihai Lupan|Lupan]] {{goal|39||55}}
+*[[Nicolae Rotaru (footballer)|Rotaru]] {{goal|77}}
+|goals2     =
+|stadium    = [[Zimbru Stadium]], [[Chișinău]]{{refn|group=note|name=Petrocub|Petrocub Hîncești played their home matches at the Zimbru Stadium in Chișinău, instead of their regular stadium, the [[Stadionul Municipal (Hîncești)|Stadionul Municipal]], in [[Hîncești]], which did not meet UEFA requirements.}}
+|attendance = 5,034<ref>{{UEFA match attendance|2045356|Petrocub Hîncești vs. Birkirkara|date=17 July 2025|access-date=17 July 2025}}</ref>
+|referee    = [[Oguzhan Çakir]] ([[Turkish Football Federation|Turkey]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045356/ |title=Petrocub vs Birkirkara |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''Petrocub Hîncești won 3–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|10|df=y}}
+|time       = 16:00
+|team1      = [[Atlètic Club d'Escaldes]] {{fbaicon|AND}}
+|score      = 2–0
+|team2      = {{fbaicon|LUX}} [[F91 Dudelange]]
+|goals1     =
+*[[Gemelson Vieira|Gemelson]] {{goal|9}}
+*{{ill|Yeray Carpio|lt=Carpio|es}} {{goal|15}}
+|goals2     =
+|stadium    = [[Estadi de la FAF]], [[Encamp]]
+|attendance = 188<ref>{{UEFA match attendance|2045333|Atlètic Club d'Escaldes vs. F91 Dudelange|date=10 July 2025|access-date=10 July 2025}}</ref>
+|referee    = [[Konstantinos Fellas]] ([[Cyprus Football Association|Cyprus]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045333/ |title=Atlètic Escaldes vs Diddeleng |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 19:00
+|team1      = F91 Dudelange {{fbaicon|LUX}}
+|score      = 2–3
+|team2      = {{fbaicon|AND}} Atlètic Club d'Escaldes
+|goals1     =
+*[[Agostinho (footballer, born 2000|Agostinho]] {{goal|41}}
+*[[Evan Rotundo|Rotundo]] {{goal|71}}
+|goals2     =
+*[[David Segura Garcia|Garcia]] {{goal|34}}
+*[[Emanoel]] {{goal|74}}
+*[[David Valero (footballer)|Valero]] {{goal|89}}
+|stadium    = [[Stade Jos Nosbaum]], [[Dudelange]]
+|attendance = 804<ref>{{UEFA match attendance|2045357|F91 Dudelange vs. Atlètic Club d'Escaldes|date=17 July 2025|access-date=17 July 2025}}</ref>
+|referee    = [[Rares Vidican]] ([[Romanian Football Federation|Romania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045357/ |title=Diddeleng vs Atlètic Escaldes |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''Atlètic Club d'Escaldes won 5–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|10|df=y}}
+|time       = 22:00 {{small|(20:00 [[UTC+00:00|UTC+0]])}}
+|team1      = [[Valur (men's football)|Valur]] {{fbaicon|ISL}}
+|score      = 3–0
+|team2      = {{fbaicon|EST}} [[FC Flora|Flora]]
+|goals1     =
+*[[Tómas Bent Magnússon|Magnússon]] {{goal|12||40}}
+*[[Jónatan Ingi Jónsson|J. Jónsson]] {{goal|45}}
+|goals2     =
+|stadium    = [[Hlíðarendi (stadium)|Hlíðarendi]], [[Reykjavík]]
+|attendance = 981<ref>{{UEFA match attendance|2045334|Valur vs. Flora|date=10 July 2025|access-date=10 July 2025}}</ref>
+|referee    = [[Marius Hansen Grøtta]] ([[Norwegian Football Federation|Norway]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045334/ |title=Valur vs Flora Tallinn |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Flora {{fbaicon|EST}}
+|score      = 1–2
+|team2      = {{fbaicon|ISL}} Valur
+|goals1     =
+*[[Rauno Sappinen|Sappinen]] {{goal|41}}
+|goals2     =
+*[[Tryggvi Hrafn Haraldsson|Haraldsson]] {{goal|29}}
+*[[Jónatan Ingi Jónsson|J. Jónsson]] {{goal|90+3}}
+|stadium    = [[Lilleküla Stadium]], [[Tallinn]]
+|attendance = 1,002<ref>{{UEFA match attendance|2045358|Flora vs. Valur|date=17 July 2025|access-date=17 July 2025}}</ref>
+|referee    = [[Oscar Johnson (referee)|Oscar Johnson]] ([[Swedish Football Association|Sweden]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045358/ |title=Flora Tallinn vs Valur |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''Valur won 5–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|10|df=y}}
+|time       = 17:00
+|team1      = [[KF Malisheva|Malisheva]] {{fbaicon|KOS}}
+|score      = 0–1
+|team2      = {{fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]
+|goals1     =
+|goals2     =
+*[[Nikolaj Hansen (footballer, born 1993)|Hansen]] {{goal|45+2}}
+|stadium    = [[Fadil Vokrri Stadium]], [[Pristina]]{{refn|group=note|name=Malisheva|Malisheva played their home match at the Fadil Vokrri Stadium in Pristina, instead of their regular stadium, the [[Liman Gegaj Stadium]], in [[Malisheva]], which did not meet UEFA requirements.}}
+|attendance = 1,480<ref>{{UEFA match attendance|2045335|Malisheva vs. Víkingur Reykjavík|date=10 July 2025|access-date=10 July 2025}}</ref>
+|referee    = [[Patryk Gryckiewicz]] ([[Polish Football Association|Poland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045335/ |title=Malisheva vs Víkingur R. |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 20:45 {{small|(18:45 [[UTC+00:00|UTC+0]])}}
+|team1      = Víkingur Reykjavík {{fbaicon|ISL}}
+|score      = 8–0
+|team2      = {{fbaicon|KOS}} Malisheva
+|goals1     =
+*[[Nikolaj Hansen (footballer, born 1993)|Hansen]] {{goal|11||21||36}}
+*[[Oliver Ekroth|Ekroth]] {{goal|29}}
+*[[Daniel Hafsteinsson|Hafsteinsson]] {{goal|42}}
+*[[Valdimar Þór Ingimundarson|Ingimundarson]] {{goal|68}}
+*[[Atli Þór Jónasson|Jónasson]] {{goal|72|pen.}}
+*[[Sveinn Gísli Þorkelsson|S. Þorkelsson]] {{goal|82}}
+|goals2     =
+|stadium    = [[Víkingsvöllur]], [[Reykjavík]]
+|attendance = 896<ref>{{UEFA match attendance|2045359|Víkingur Reykjavík vs. Malisheva|date=17 July 2025|access-date=17 July 2025}}</ref>
+|referee    = [[Robertas Valikonis]] ([[Lithuanian Football Federation|Lithuania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045359/ |title=Víkingur R. vs Malisheva |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''Víkingur Reykjavík won 9–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|10|df=y}}
+|time       = 18:30
+|team1      = [[Racing FC Union Luxembourg|Racing Union]] {{fbaicon|LUX}}
+|score      = 1–2
+|team2      = {{fbaicon|GEO}} [[FC Dila Gori|Dila Gori]]
+|goals1     =
+*[[Dominik Stolz|Stolz]] {{goal|52}}
+|goals2     =
+*[[Aleko Andronikashvili|Andronikashvili]] {{goal|60}}
+*[[Cyril Edudzi|Edudzi]] {{goal|78}}
+|stadium    = [[Stade Achille Hammerel]], [[Luxembourg City]]
+|attendance = 1,187<ref>{{UEFA match attendance|2045336|Racing Union vs. Dila Gori|date=10 July 2025|access-date=10 July 2025}}</ref>
+|referee    = [[Seth Galia]] ([[Gibraltar Football Association|Gibraltar]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045336/ |title=Racing Union vs Dila |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+04:00|UTC+4]])}}
+|team1      = Dila Gori {{fbaicon|GEO}}
+|score      = 1–0
+|team2      = {{fbaicon|LUX}} Racing Union
+|goals1     =
+*[[Ibrahima Dramé|Dramé]] {{goal|90+1}}
+|goals2     =
+|stadium    = [[Tengiz Burjanadze Stadium]], [[Gori, Georgia|Gori]]
+|attendance = 4,050<ref>{{UEFA match attendance|2045360|Dila Gori vs. Racing Union|date=17 July 2025|access-date=17 July 2025}}</ref>
+|referee    = [[Miloš Gigovic]] ([[Football Association of Bosnia and Herzegovina|Bosnia and Herzegovina]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045360/ |title=Dila vs Racing Union |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''Dila Gori won 3–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|10|df=y}}
+|time       = 20:00
+|team1      = [[KF Vllaznia Shkodër|Vllaznia]] {{fbaicon|ALB}}
+|score      = 0–1
+|team2      = {{fbaicon|LVA}} [[BFC Daugavpils|Daugavpils]]
+|goals1     =
+|goals2     =
+*{{ill|Valerijs Lizunovs|lt=Lizunovs|lv}} {{goal|85}}
+|stadium    = [[Elbasan Arena]], [[Elbasan]]{{refn|group=note|name=Vllaznia|Vllaznia played their first qualifying round home match at the Elbasan Arena in Elbasan, instead of their regular stadium, the [[Loro Boriçi Stadium]], in [[Shkodër]], due to a scheduling conflict caused by a concert.<ref>{{cite web |location=Shkodër |url=https://shqiptarja.com/lajm/vllaznia-zhvendoset-ne-elbasan-arena-bashkia-sposton-koncertin-nga-stadiumi-klubi-ceshtja-eshte-adresuar-ne-uefa |title=Vllaznia zhvendoset në 'Elbasan Arena', bashkia sposton koncertin nga stadiumi! Klubi: Çështja është adresuar në UEFA |trans-title=Vllaznia moves to 'Elbasan Arena', the municipality moves the concert from the stadium! Club: The issue has been addressed to UEFA |website=Shqiptarja.com |date=19 June 2025 |access-date=25 July 2025 |language=sq}}</ref>}}
+|attendance = 500<ref>{{UEFA match attendance|2045337|Vllaznia vs. Daugavpils|date=10 July 2025|access-date=10 July 2025}}</ref>
+|referee    = [[Ashot Ghaltakhchyan]] ([[Football Federation of Armenia|Armenia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045337/ |title=Vllaznia vs Daugavpils |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 17:00 {{small|(18:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Daugavpils {{fbaicon|LVA}}
+|score      = 2–4
+|team2      = {{fbaicon|ALB}} Vllaznia
+|goals1     =
+*[[Wasiri Williams|Williams]] {{goal|33}}
+*[[Boubou Diallo|Diallo]] {{goal|35}}
+|goals2     =
+*[[Alfred Mensah|Mensah]] {{goal|22}}
+*[[Andrey Yago|Yago]] {{goal|45+1}}
+*[[Kevin Dodaj|Dodaj]] {{goal|74}}
+*[[Esat Mala|Mala]] {{goal|87}}
+|stadium    = [[LNK Sporta Parks]], [[Riga]]{{refn|group=note|name=Daugavpils|Daugavpils played their home match at LNK Sporta Parks in Riga, instead of their regular stadium, [[Stadions Esplanāde]], in [[Daugavpils]], which did not meet UEFA requirements.<ref>{{cite news |title=BFC "Daugavpils" debitēs UEFA Konferences līgā pret Albānijas vicečempioniem KF "Vllaznia" |url=https://www.daugavpils.lv/sports/daugavpils-pilsetas-sporta-parvalde/zinas/bfc-daugavpils-debites-uefa-konferences-liga-pret-albanijas-vicecempioniem-kf-vllaznia |access-date=5 July 2025 |work=Daugavpils.lv |language=lv}}</ref>}}
+|attendance = 864<ref>{{UEFA match attendance|2045361|Daugavpils vs. Vllaznia|date=17 July 2025|access-date=17 July 2025}}</ref>
+|referee    = [[Karel Rouček]] ([[Football Association of the Czech Republic|Czech Republic]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045361/ |title=Daugavpils vs Vllaznia |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''Vllaznia won 4–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|10|df=y}}
+|time       = 18:30 {{small|(20:30 [[UTC+04:00|UTC+4]])}}
+|team1      = [[FC Urartu|Urartu]] {{fbaicon|ARM}}
+|score      = 1–2
+|team2      = {{fbaicon|BLR}} [[FC Neman Grodno|Neman Grodno]]
+|goals1     =
+*[[Nicholas Kaloukian|Kaloukian]] {{goal|68}}
+|goals2     =
+*[[Anton Suchkow|Suchkow]] {{goal|49}}
+*[[Pavel Savitsky|Savitski]] {{goal|54}}
+|stadium    = [[Urartu Stadium]], [[Yerevan]]
+|attendance = 2,700<ref>{{UEFA match attendance|2045338|Urartu vs. Neman Grodno|date=10 July 2025|access-date=10 July 2025}}</ref>
+|referee    = [[Mateo Erceg]] ([[Croatian Football Federation|Croatia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045338/ |title=Urartu vs Neman |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 20:00
+|team1      = Neman Grodno {{fbaicon|BLR}}
+|score      = 4–0
+|team2      = {{fbaicon|ARM}} Urartu
+|goals1     =
+*[[Pavel Savitsky|Savitski]] {{goal|42}}
+*[[Egor Zubovich|Zubovich]] {{goal|58}}
+*[[Sergey Pushnyakov|Pushnyakov]] {{goal|82}}
+*[[Maksim Kravtsov|Kravtsov]] {{goal|88}}
+|goals2     =
+|stadium    = [[Ménfői úti Stadion]], [[Győr]], Hungary{{refn|group=note|name=Belarus}}
+|attendance = 0<ref>{{UEFA match attendance|2045362|Neman Grodno vs. Urartu|date=17 July 2025|access-date=17 July 2025}}</ref>{{refn|group=note|name=Belarus}}
+|referee    = [[Miloš Bošković (referee)|Miloš Bošković]] ([[Football Association of Montenegro|Montenegro]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045362/ |title=Neman vs Urartu |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''Neman Grodno won 6–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|10|df=y}}
+|time       = 20:30
+|team1      = [[FK Vardar|Vardar]] {{fbaicon|MKD}}
+|score      = 3–0
+|team2      = {{fbaicon|SMR}} [[SP La Fiorita|La Fiorita]]
+|goals1     =
+*[[Azer Omeragić|Omeragić]] {{goal|47}}
+*[[Mirko Drudi|Drudi]] {{goal|66|o.g.}}
+*[[Rogers Mato|Mato]] {{goal|68}}
+|goals2     =
+|stadium    = [[Toše Proeski Arena]], [[Skopje]]
+|attendance = 3,500<ref>{{UEFA match attendance|2045339|Vardar vs. La Fiorita|date=10 July 2025|access-date=10 July 2025}}</ref>
+|referee    = [[Antoine Chiaramonti]] ([[Andorran Football Federation|Andorra]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045339/ |title=Vardar vs La Fiorita |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 21:00
+|team1      = La Fiorita {{fbaicon|SMR}}
+|score      = 2–2
+|team2      = {{fbaicon|MKD}} Vardar
+|goals1     =
+*[[João Felipe (footballer, born 2003)|Felipe]] {{goal|10|pen.}}
+*[[Georgije Jankulov|Jankulov]] {{goal|90+3|o.g.}}
+|goals2     =
+*[[Rogers Mato|Mato]] {{goal|59|pen.}}
+*[[Andrea Grandoni|Grandoni]] {{goal|84|o.g.}}
+|stadium    = [[San Marino Stadium]], [[Serravalle, San Marino|Serravalle]]
+|attendance = 430<ref>{{UEFA match attendance|2045363|La Fiorita vs. Vardar|date=17 July 2025|access-date=17 July 2025}}</ref>
+|referee    = [[Aaron Wyn Jones]] ([[Football Association of Wales|Wales]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045363/ |title=La Fiorita vs Vardar |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''Vardar won 5–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|10|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FK Kauno Žalgiris|Kauno Žalgiris]] {{fbaicon|LTU}}
+|score      = 3–0
+|team2      = {{fbaicon|WAL}} [[Penybont F.C.|Penybont]]
+|goals1     =
+*[[Gabriel Kircough|Kircough]] {{goal|18|o.g.}}
+*[[Gratas Sirgėdas|Sirgėdas]] {{goal|24}}
+*[[Damjan Pavlović|Pavlović]] {{goal|46}}
+|goals2     =
+|stadium    = [[Central Stadium of Jonava]], [[Jonava]]{{refn|group=note|name=KŽ|The match was moved from Kauno Žalgiris' home ground, [[Darius and Girėnas Stadium]], [[Kaunas]] to Jonava Stadium, Jonava due to scheduling conflict with a [[Because What You Want & What You Get Are Two Completely Different Things Tour|Guns N' Roses concert]].<ref>{{cite news |title=Koncertai ir toliau veja futbolą iš Kauno – žalgiriečių Europos Konferencijų lygos rungtynės perkeltos į Jonavą |work=Lrytas |date=20 June 2025 |url=https://www.lrytas.lt/sportas/futbolas/2025/06/20/news/koncertai-ir-toliau-veja-futbola-is-kauno-zalgirieciu-europos-konferenciju-lygos-rungtynes-perkeltos-i-jonava-38374526 |language=lt |access-date=20 June 2025}}</ref>}}
+|attendance = 1,372<ref>{{UEFA match attendance|2045340|Kauno Žalgiris vs. Penybont|date=10 July 2025|access-date=10 July 2025}}</ref>
+|referee    = [[Peiman Simani]] ([[Football Association of Finland|Finland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045340/ |title=Kauno Žalgiris vs Penybont |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 19:00 {{small|(18:00 [[UTC+01:00|UTC+1]])}}
+|team1      = Penybont {{fbaicon|WAL}}
+|score      = 1–1
+|team2      = {{fbaicon|LTU}} Kauno Žalgiris
+|goals1     =
+*[[Nathan Wood (footballer, born 1997)|Wood]] {{goal|17}}
+|goals2     =
+*[[Aldayr Hernández|Hernández]] {{goal|13}}
+|stadium    = [[Cardiff International Sports Campus]], [[Cardiff]]{{refn|group=note|name=Penybont|Penybont played their home match at Cardiff International Sports Campus in Cardiff, instead of their regular stadium, [[Bryntirion Park]], in [[Bridgend]], which did not meet UEFA requirements.}}
+|attendance = 1,412<ref>{{UEFA match attendance|2045364|Penybont vs. Kauno Žalgiris|date=17 July 2025|access-date=17 July 2025}}</ref>
+|referee    = [[Márton Rúsz]] ([[Hungarian Football Federation|Hungary]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045364/ |title=Penybont vs Kauno Žalgiris |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''Kauno Žalgiris won 4–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|8|df=y}}
+|time       = 18:00
+|team1      = [[St Joseph's F.C.|St Joseph's]] {{fbaicon|GIB}}
+|score      = 2–2
+|team2      = {{fbaicon|NIR}} [[Cliftonville F.C.|Cliftonville]]
+|goals1     =
+*[[Álvaro Rey|Rey]] {{goal|55|pen.|83}}
+|goals2     =
+*[[Ryan Curran|Curran]] {{goal|39}}
+*[[Jonny Addis|Addis]] {{goal|78|pen.}}
+|stadium    = [[Europa Sports Park]], [[Gibraltar]]{{refn|group=note|name=Gibraltar}}
+|attendance = 758<ref>{{UEFA match attendance|2045341|St Joseph's vs. Cliftonville|date=8 July 2025|access-date=8 July 2025}}</ref>
+|referee    = [[Daniel Higraff]] ([[Norwegian Football Federation|Norway]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045341/ |title=St Joseph's vs Cliftonville |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = Cliftonville {{fbaicon|NIR}}
+|score      = 2–3
+|aet        = yes
+|team2      = {{fbaicon|GIB}} St Joseph's
+|goals1     =
+*[[Michael Glynn|Glynn]] {{goal|32}}
+*[[Joe Gormley (footballer)|Gormley]] {{goal|65}}
+|goals2     =
+*[[Pablo Rodríguez (footballer, born 1997)|Rodríguez]] {{goal|1}}
+*[[Juanma González|González]] {{goal|68}}
+*[[Hugo Jesslén|Jesslén]] {{goal|92}}
+|stadium    = [[Solitude (football ground)|Solitude]], [[Belfast]]
+|attendance = 2,386<ref>{{UEFA match attendance|2045365|Cliftonville vs. St Joseph's|date=17 July 2025|access-date=17 July 2025}}</ref>
+|referee    = [[Sven Wolfensberger]] ([[Swiss Football Association|Switzerland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045365/ |title=Cliftonville vs St Joseph's |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''St Joseph's won 5–4 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|10|df=y}}
+|time       = 21:00
+|team1      = [[FK Borac Banja Luka|Borac Banja Luka]] {{fbaicon|BIH}}
+|score      = 1–4
+|team2      = {{fbaicon|AND}} [[FC Santa Coloma]]
+|goals1     =
+*[[Enver Kulašin|Kulašin]] {{goal|71}}
+|goals2     =
+*{{ill|Mario Mourelo|lt=Mourelo|es}} {{goal|29}}
+*[[Aleix Cisteró|Cisteró]] {{goal|34|pen.}}
+*[[David Virgili|Virgili]] {{goal|40}}
+*[[Armando León|León]] {{goal|66}}
+|stadium    = [[Banja Luka City Stadium]], [[Banja Luka]]
+|attendance = 8,152<ref>{{UEFA match attendance|2045342|Borac Banja Luka vs. FC Santa Coloma|date=10 July 2025|access-date=10 July 2025}}</ref>
+|referee    = [[Giorgi Avazashvili]] ([[Georgian Football Federation|Georgia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045342/ |title=Borac vs FC Santa Coloma |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|17|df=y}}
+|time       = 18:00
+|team1      = FC Santa Coloma {{fbaicon|AND}}
+|score      = 0–2
+|team2      = {{fbaicon|BIH}} Borac Banja Luka
+|goals1     =
+|goals2     =
+*[[Sebastián Herrera (footballer, born 1995)|Herrera]] {{goal|71}}
+*[[Karlo Perić|Perić]] {{goal|88}}
+|stadium    = [[Estadi de la FAF]], [[Encamp]]
+|attendance = 573<ref>{{UEFA match attendance|2045366|FC Santa Coloma vs. Borac Banja Luka|date=17 July 2025|access-date=17 July 2025}}</ref>
+|referee    = [[Jérémy Muller]] ([[Luxembourg Football Federation|Luxembourg]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045366/ |title=FC Santa Coloma vs Borac |website=UEFA.com |publisher=Union of European Football Associations |access-date=23 June 2025}}</ref>
+}}
+''FC Santa Coloma won 4–3 on aggregate.''
+
+==Second qualifying round==
+===Summary===
+<section begin=Q2 />
+The first legs were played on 22, 23 and 24 July, and the second legs were played on 29 and 31 July 2025.
+
+The winners of the ties advanced to the third qualifying round.
+
+{{#invoke:Sports series|main|caption=Second qualifying round|heading1=Champions Path|heading9=Main Path|generate_links=y
+|'''[[Víkingur Gøta]]'''|FRO|[[Bye (sports)|Bye]]|N/A||null|null
+|'''[[AC Virtus|Virtus]]'''|SMR|Bye|N/A||null|null
+|[[FCI Levadia Tallinn|FCI Levadia]]|EST|3–2|[[FC Iberia 1999|Iberia 1999]]|GEO|1–0|2–2 {{aet}}
+|[[FK Žalgiris|Žalgiris]]|LTU|0–2|[[Linfield F.C.|Linfield]]|NIR|0–0|0–2
+|[[The New Saints F.C.|The New Saints]]|WAL|0–2|[[FC Differdange 03|Differdange 03]]|LUX|0–1|0–1
+|[[NK Olimpija Ljubljana|Olimpija Ljubljana]]|SVN|5–3|[[Inter Club d'Escaldes]]|AND|4–2|1–1
+|[[FK Budućnost Podgorica|Budućnost Podgorica]]|MNE|1–2|[[FC Milsami Orhei|Milsami Orhei]]|MDA|0–0|1–2
+|[[FC Dinamo Minsk|Dinamo Minsk]]|BLR|0–3|[[KF Egnatia Rrogozhinë|Egnatia]]|ALB|0–2|0–1
+|[[Dundee United F.C.|Dundee United]]|SCO|2–0|[[FC UNA Strassen|UNA Strassen]]|LUX|1–0|1–0
+|[[Larne F.C.|Larne]]|NIR|1–1 {{pso|5–4}}|[[FC Prishtina|Prishtina]]|KOS|0–0|1–1 {{aet}}
+|[[FC Košice (2018)|Košice]]|SVK|3–4|[[FC Neman Grodno|Neman Grodno]]|BLR|2–3|1–1
+|[[FC Vaduz|Vaduz]]|LIE|3–1|[[Dungannon Swifts F.C.|Dungannon Swifts]]|NIR|0–1|3–0 {{aet}}
+|[[Silkeborg IF|Silkeborg]]|DEN|4–3|[[Knattspyrnufélag Akureyrar|KA]]|ISL|1–1|3–2 {{aet}}
+|[[Rosenborg BK|Rosenborg]]|NOR|7–0|[[FK Banga Gargždai|Banga]]|LTU|5–0|2–0
+|[[Atlètic Club d'Escaldes]]|AND|2–3|[[FC Dinamo City|Dinamo City]]|ALB|1–2|1–1
+|[[FK Austria Wien|Austria Wien]]|AUT|7–0|[[FC Spaeri|Spaeri]]|GEO|2–0|5–0
+|[[FC Ballkani|Ballkani]]|KOS|5–3|[[Floriana F.C.|Floriana]]|MLT|4–2|1–1
+|[[Viking FK|Viking]]|NOR|12–3|[[FC Koper|Koper]]|SVN|7–0|5–3
+|[[AEK Athens F.C.|AEK Athens]]|GRE|1–0|[[Hapoel Be'er Sheva F.C.|Hapoel Be'er Sheva]]|ISR|1–0|0–0
+|[[FC Pyunik|Pyunik]]|ARM|3–4|[[Győri ETO FC|Győri ETO]]|HUN|2–1|1–3
+|[[Riga FC|Riga]]|LVA|5–4|[[FC Dila Gori|Dila Gori]]|GEO|2–1|3–3
+|[[Raków Częstochowa]]|POL|6–1|[[MŠK Žilina|Žilina]]|SVK|3–0|3–1
+|[[FC Petrocub Hîncești|Petrocub Hîncești]]|MDA|1–6|[[Sabah FC (Azerbaijan)|Sabah]]|AZE|0–2|1–4
+|[[FC Ararat-Armenia|Ararat-Armenia]]|ARM|2–1|[[FC Universitatea Cluj|Universitatea Cluj]]|ROU|0–0|2–1 {{aet}}
+|[[NK Varaždin (2012)|Varaždin]]|CRO|2–3|[[C.D. Santa Clara|Santa Clara]]|POR|2–1|0–2
+|[[FK Kauno Žalgiris|Kauno Žalgiris]]|LTU|3–2|[[Valur (men's football)|Valur]]|ISL|1–1|2–1
+|[[Paksi FC|Paks]]|HUN|2–1|[[NK Maribor|Maribor]]|SVN|1–0|1–1
+|[[KF Vllaznia Shkodër|Vllaznia]]|ALB|4–5|[[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]|ISL|2–1|2–4 {{aet}}
+|[[Hammarby Fotboll|Hammarby IF]]|SWE|2–1|[[Royal Charleroi S.C.|Charleroi]]|BEL|0–0|2–1 {{aet}}
+|[[FK Radnički 1923|Radnički 1923]]|SRB|0–1|[[Klaksvíkar Ítróttarfelag|KÍ]]|FRO|0–0|0–1
+|[[FK Novi Pazar|Novi Pazar]]|SRB|2–5|[[Jagiellonia Białystok]]|POL|1–2|1–3
+|[[FC Polissya Zhytomyr|Polissya Zhytomyr]]|UKR|5–3|[[FC Santa Coloma]]|AND|1–2|4–1
+|[[FK Vardar|Vardar]]|MKD|2–6|[[FC Lausanne-Sport|Lausanne-Sport]]|SUI|2–1|0–5
+|[[Havnar Bóltfelag|HB]]|FRO|1–2|[[Brøndby IF|Brøndby]]|DEN|1–1|0–1
+|[[FC Oleksandriya|Oleksandriya]]|UKR|0–6|[[FK Partizan|Partizan]]|SRB|0–2|0–4
+|[[Hibernians F.C.|Hibernians]]|MLT|2–7|[[FC Spartak Trnava|Spartak Trnava]]|SVK|1–2|1–5
+|[[St Patrick's Athletic F.C.|St Patrick's Athletic]]|IRL|3–2|[[Nõmme Kalju FC|Nõmme Kalju]]|EST|1–0|2–2 {{aet}}
+|[[Paide Linnameeskond]]|EST|0–8|[[AIK Fotboll|AIK]]|SWE|0–2|0–6
+|[[FK Sarajevo|Sarajevo]]|BIH|2–5|[[CS Universitatea Craiova|Universitatea Craiova]]|ROU|2–1|0–4
+|[[Aris Limassol FC|Aris Limassol]]|CYP|5–2|[[Puskás Akadémia FC|Puskás Akadémia]]|HUN|3–2|2–0
+|[[St Joseph's F.C.|St Joseph's]]|GIB|0–4|[[Shamrock Rovers F.C.|Shamrock Rovers]]|IRL|0–4|0–0
+|[[Ilves (football)|Ilves]]|FIN|4–8|[[AZ Alkmaar|AZ]]|NED|4–3|0–5
+|[[Zira FK|Zira]]|AZE|2–3|[[HNK Hajduk Split|Hajduk Split]]|CRO|1–1|1–2 {{aet}}
+|[[FC Arda Kardzhali|Arda]]|BUL|2–2 {{pso|4–3}}|[[Helsingin Jalkapalloklubi|HJK]]|FIN|0–0|2–2 {{aet}}
+|[[FC Aktobe|Aktobe]]|KAZ|2–5|[[AC Sparta Prague|Sparta Prague]]|CZE|2–1|0–4
+|[[FC Astana|Astana]]|KAZ|3–1|[[FC Zimbru Chișinău|Zimbru Chișinău]]|MDA|1–1|2–0
+|[[FK Dečić|Dečić]]|MNE|2–6|[[SK Rapid Wien|Rapid Wien]]|AUT|0–2|2–4
+|[[FC Torpedo-BelAZ Zhodino|Torpedo-BelAZ Zhodino]]|BLR|1–4|[[Maccabi Haifa F.C.|Maccabi Haifa]]|ISR|1–1|0–3
+|[[Araz-Naxçıvan PFK|Araz-Naxçıvan]]|AZE|4–3|[[Aris Thessaloniki F.C.|Aris]]|GRE|2–1|2–2
+|[[AC Omonia|Omonia]]|CYP|5–0|[[FC Torpedo Kutaisi|Torpedo Kutaisi]]|GEO|1–0|4–0
+|[[PFC Cherno More Varna|Cherno More]]|BUL|0–5|[[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]|TUR|0–1|0–4
+|[[FK Sutjeska Nikšić|Sutjeska]]|MNE|3–7|[[Beitar Jerusalem F.C.|Beitar Jerusalem]]|ISR|1–2|2–5
+
+|note_agg_38=Order of legs reversed after original draw.
+|note_agg_46=agg_38
+}}<section end=Q2 />
+
+===Champions Path matches===
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|23|df=y}}
+|time       = 18:30 {{small|(19:30 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FCI Levadia Tallinn|FCI Levadia]] {{fbaicon|EST}}
+|score      = 1–0
+|team2      = {{fbaicon|GEO}} [[FC Iberia 1999|Iberia 1999]]
+|goals1     =
+*[[Ernest Agyiri|Agyiri]] {{goal|80}}
+|goals2     =
+|stadium    = [[Lilleküla Stadium]], [[Tallinn]]
+|attendance = 1,837<ref>{{UEFA match attendance|2045413|FCI Levadia vs. Iberia 1999|date=23 July 2025|access-date=23 July 2025}}</ref>
+|referee    = [[Jóhan Hendrik Ellefsen]] ([[Faroe Islands Football Association|Faroe Islands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045413/ |title=FCI Levadia vs Iberia 1999 |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|29|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+04:00|UTC+4]])}}
+|team1      = Iberia 1999 {{fbaicon|GEO}}
+|score      = 2–2
+|aet        = yes
+|team2      = {{fbaicon|EST}} FCI Levadia
+|goals1     =
+*[[Guram Goshteliani|Goshteliani]] {{goal|40}}
+*[[Derek Agyakwa|Agyakwa]] {{goal|87}}
+|goals2     =
+*[[Carlos Torres (footballer, born 2006)|Torres]] {{goal|48}}
+*[[Robert Kirss|Kirss]] {{goal|109}}
+|stadium    = [[Mikheil Meskhi Stadium]], [[Tbilisi]]
+|attendance = 2,503<ref>{{UEFA match attendance|2045463|Iberia 1999 vs. FCI Levadia|date=29 July 2025|access-date=29 July 2025}}</ref>
+|referee    = [[Kamal Umudlu]] ([[Association of Football Federations of Azerbaijan|Azerbaijan]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045463/ |title=Iberia 1999 vs FCI Levadia |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''FCI Levadia won 3–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FK Žalgiris|Žalgiris]] {{fbaicon|LTU}}
+|score      = 0–0
+|team2      = {{fbaicon|NIR}} [[Linfield F.C.|Linfield]]
+|goals1     =
+|goals2     =
+|stadium    = [[LFF Stadium]], [[Vilnius]]
+|attendance = 2,387<ref>{{UEFA match attendance|2045414|Žalgiris vs. Linfield|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Dumitri Muntean]] ([[Moldovan Football Federation|Moldova]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045414/ |title=Žalgiris vs Linfield |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = Linfield {{fbaicon|NIR}}
+|score      = 2–0
+|team2      = {{fbaicon|LTU}} Žalgiris
+|goals1     =
+*[[Matthew Fitzpatrick (footballer)|Fitzpatrick]] {{goal|6}}
+*[[Kieran Offord|Offord]] {{goal|33}}
+|goals2     =
+|stadium    = [[Windsor Park]], [[Belfast]]
+|attendance = 4,300<ref>{{UEFA match attendance|2045464|Linfield vs. Žalgiris|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Edgars Maļcevs]] ([[Latvian Football Federation|Latvia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045464/ |title=Linfield vs Žalgiris |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Linfield won 2–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|23|df=y}}
+|time       = 20:00 {{small|(19:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[The New Saints F.C.|The New Saints]] {{fbaicon|WAL}}
+|score      = 0–1
+|team2      = {{fbaicon|LUX}} [[FC Differdange 03|Differdange 03]]
+|goals1     =
+|goals2     =
+*[[Artur Abreu|Abreu]] {{goal|37}}
+|stadium    = [[Park Hall (Oswestry)|Park Hall]], [[Oswestry]]
+|attendance = 756<ref>{{UEFA match attendance|2045415|The New Saints vs. Differdange 03|date=23 July 2025|access-date=23 July 2025}}</ref>
+|referee    = [[Sandi Putros]] ([[Danish Football Association|Denmark]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045415/ |title=The New Saints vs Differdange 03 |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|29|df=y}}
+|time       = 20:00
+|team1      = Differdange 03 {{fbaicon|LUX}}
+|score      = 1–0
+|team2      = {{fbaicon|WAL}} The New Saints
+|goals1     =
+*[[Samir Hadji|Hadji]] {{goal|68|pen.}}
+|goals2     =
+|stadium    = [[Stade Municipal de la Ville de Differdange]], [[Differdange]]
+|attendance = 1,622<ref>{{UEFA match attendance|2045465|Differdange 03 vs. The New Saints|date=29 July 2025|access-date=29 July 2025}}</ref>
+|referee    = [[Sigurd Kringstad]] ([[Norwegian Football Federation|Norway]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045465/ |title=Differdange 03 vs The New Saints] |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Differdange 03 won 2–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|23|df=y}}
+|time       = 20:00
+|team1      = [[NK Olimpija Ljubljana|Olimpija Ljubljana]] {{fbaicon|SVN}}
+|score      = 4–2
+|team2      = {{fbaicon|AND}} [[Inter Club d'Escaldes]]
+|goals1     =
+*[[Diogo Pinto (footballer, born 1999)|Diogo Pinto]] {{goal|55||61||65}}
+*[[Ahmet Muhamedbegović|Muhamedbegović]] {{goal|80}}
+|goals2     =
+*[[David Bollo|Bollo]] {{goal|13}}
+*[[Rafael Baldrés Hermann|Rafinha]] {{goal|50}}
+|stadium    = [[Stožice Stadium]], [[Ljubljana]]
+|attendance = 2,651<ref>{{UEFA match attendance|2045416|Olimpija Ljubljana vs. Inter Club d'Escaldes|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Marek Radina]] ([[Football Association of the Czech Republic|Czech Republic]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045416/ |title=Olimpija Ljubljana vs Inter Club d'Escaldes |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|29|df=y}}
+|time       = 20:30
+|team1      = Inter Club d'Escaldes {{fbaicon|AND}}
+|score      = 1–1
+|team2      = {{fbaicon|SVN}} Olimpija Ljubljana
+|goals1     =
+*[[Martín Calderón (footballer, born 1999)|Martín]] {{goal|55}}
+|goals2     =
+*[[Diogo Pinto (footballer, born 1999)|Diogo Pinto]] {{goal|42}}
+|stadium    = [[Estadi de la FAF]], [[Encamp]]
+|attendance = 242<ref>{{UEFA match attendance|2045466|Inter Club d'Escaldes vs. Olimpija Ljubljana|date=29 July 2025|access-date=29 July 2025}}</ref>
+|referee    = [[Lukasz Kuzma]] ([[Polish Football Association|Poland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045466/ |title=Inter Club d'Escaldes vs Olimpija Ljubljana |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Olimpija Ljubljana won 5–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|23|df=y}}
+|time       = 21:00
+|team1      = [[FK Budućnost Podgorica|Budućnost Podgorica]] {{fbaicon|MNE}}
+|score      = 0–0
+|team2      = {{fbaicon|MDA}} [[FC Milsami Orhei|Milsami Orhei]]
+|goals1     =
+|goals2     =
+|stadium    = [[Podgorica City Stadium]], [[Podgorica]]
+|attendance = 4,234<ref>{{UEFA match attendance|2045417|Budućnost Podgorica vs. Milsami Orhei|date=23 July 2025|access-date=23 July 2025}}</ref>
+|referee    = [[Denys Shurman]] ([[Ukrainian Association of Football|Ukraine]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045417/ |title=Budućnost Podgorica vs Milsami Orhei |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Milsami Orhei {{fbaicon|MDA}}
+|score      = 2–1
+|team2      = {{fbaicon|MNE}} Budućnost Podgorica
+|goals1     =
+*[[Vasile Jardan|Jardan]] {{goal|65}}
+*[[Radu Gînsari|Gînsari]] {{goal|90+1}}
+|goals2     =
+*[[Ivan Bojović (footballer, born 2001)|Bojović]] {{goal|55}}
+|stadium    = [[CSR Orhei]], [[Orhei]]
+|attendance = 2,853<ref>{{UEFA match attendance|2045467|Milsami Orhei vs. Budućnost Podgorica|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Alessandro Dudic]] ([[Swiss Football Association|Switzerland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045467/ |title=Milsami Orhei vs Budućnost Podgorica |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Milsami Orhei won 2–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 20:45
+|team1      = [[FC Dinamo Minsk|Dinamo Minsk]] {{fbaicon|BLR}}
+|score      = 0–2
+|team2      = {{fbaicon|ALB}} [[KF Egnatia Rrogozhinë|Egnatia]]
+|goals1     =
+|goals2     =
+*[[Regi Lushkja|Lushkja]] {{goal|28}}
+*[[Soumaila Bakayoko (footballer)|Bakayoko]] {{goal|88}}
+|stadium    = [[Mezőkövesdi Városi Stadion]], [[Mezőkövesd]], Hungary{{refn|group=note|name=Belarus}}
+|attendance = 0<ref>{{UEFA match attendance|2045418|Dinamo Minsk vs. Egnatia|date=24 July 2025|access-date=24 July 2025}}</ref>{{refn|group=note|name=Belarus}}
+|referee    = [[Ioannis Papadopoulos (referee)|Ioannis Papadopoulos]] ([[Hellenic Football Federation|Greece]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045418/ |title=Dinamo Minsk vs Egnatia |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 21:00
+|team1      = Egnatia {{fbaicon|ALB}}
+|score      = 1–0
+|team2      = {{fbaicon|BLR}} Dinamo Minsk
+|goals1     =
+*[[Kastriot Selmani|Selmani]] {{goal|77}}
+|goals2     =
+|stadium    = [[Egnatia Arena]], [[Rrogozhinë]]
+|attendance = 3,321<ref>{{UEFA match attendance|2045468|Egnatia vs. Dinamo Minsk|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Kevin O'Sullivan (referee)|Kevin O'Sullivan]] ([[Football Association of Ireland|Republic of Ireland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045468/ |title=Egnatia vs Dinamo Minsk |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Egnatia won 3–0 on aggregate.''
+
+===Main Path matches===
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Dundee United F.C.|Dundee United]] {{fbaicon|SCO}}
+|score      = 1–0
+|team2      = {{fbaicon|LUX}} [[FC UNA Strassen|UNA Strassen]]
+|goals1     =
+*[[Zac Sapsford|Sapsford]] {{goal|47}}
+|goals2     =
+|stadium    = [[Tannadice Park]], [[Dundee]]
+|attendance = 11,370<ref>{{UEFA match attendance|2045419|Dundee United vs. UNA Strassen|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Marc Nagtegaal]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045419/ |title=Dundee United vs UNA Strassen |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 19:00
+|team1      = UNA Strassen {{fbaicon|LUX}}
+|score      = 0–1
+|team2      = {{fbaicon|SCO}} Dundee United
+|goals1     =
+|goals2     =
+*[[Iurie Iovu|Iovu]] {{goal|64}}
+|stadium    = [[Stade Municipal de la Ville de Differdange]], [[Differdange]]{{refn|group=note|name=UNA|UNA Strassen played their home match at the Stade Municipal in Differdange, as their own stadium, [[Complexe Sportif Jean Wirtz]], in [[Strassen, Luxembourg|Strassen]], does not meet UEFA requirements.}}
+|attendance = 1,957<ref>{{UEFA match attendance|2045469|UNA Strassen vs. Dundee United|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Vilhjalmur Thorarinsson]] ([[Football Association of Iceland|Iceland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045469/ |title=UNA Strassen vs Dundee United |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+''Dundee United won 2–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Larne F.C.|Larne]] {{fbaicon|NIR}}
+|score      = 0–0
+|team2      = {{fbaicon|KOS}} [[FC Prishtina|Prishtina]]
+|goals1     =
+|goals2     =
+|stadium    = [[Ballymena Showgrounds]], [[Ballymena]]{{refn|group=note|name=Larne}}
+|attendance = 1,089<ref>{{UEFA match attendance|2045420|Larne vs. Prishtina|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Iwan Arwel Griffith]] ([[Football Association of Wales|Wales]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045420/ |title=Larne vs Prishtina |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:00
+|team1      = Prishtina {{fbaicon|KOS}}
+|score      = 1–1
+|aet        = yes
+|team2      = {{fbaicon|NIR}} Larne
+|goals1     =
+*[[Gjelbrim Taipi|Taipi]] {{goal|10}}
+|goals2     =
+*[[Dan Bent|Bent]] {{goal|56}}
+|stadium    = [[Fadil Vokrri Stadium]], [[Pristina]]
+|attendance = 2,463<ref>{{UEFA match attendance|2045470|Prishtina vs. Larne|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Kyriakos Athanasiou]] ([[Cyprus Football Association|Cyprus]])
+|penalties1 =
+*[[Rin Ahmeti|Ahmeti]] {{pengoal}}
+*[[Đorđe Šaletić|Šaletić]] {{penmiss}}
+*[[Mario Ilievski|Ilievski]] {{pengoal}}
+*[[Blendi Baftiu|Baftiu]] {{pengoal}}
+*[[Gentrit Salihu|Salihu]] {{pengoal}}
+*[[Ramiz Bytyqi|Bytyqi]] {{penmiss}}
+|penaltyscore = 4–5
+|penalties2 =
+*{{penmiss}} [[Chris Gallagher (footballer)|Gallagher]]
+*{{pengoal}} [[Tiarnan O'Connor|O'Connor]]
+*{{pengoal}} [[Dan Bent|Bent]]
+*{{pengoal}} [[Sean Graham (footballer)|S. Graham]]
+*{{pengoal}} [[Rohan Ferguson|Ferguson]]
+*{{pengoal}} [[Aaron Donnelly (footballer, born 2000)|Donnelly]]
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045470/ |title=Prishtina vs Larne |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''1–1 on aggregate; Larne won 5–4 on penalties.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 20:00
+|team1      = [[FC Košice (2018)|Košice]] {{fbaicon|SVK}}
+|score      = 2–3
+|team2      = {{fbaicon|BLR}} [[FC Neman Grodno|Neman Grodno]]
+|goals1     =
+*[[Karlo Miljanić|Miljanić]] {{goal|8}}
+*[[Roman Čerepkai|Čerepkai]] {{goal|16}}
+|goals2     =
+*[[Pavel Savitsky|Savitsky]] {{goal|55||66}}
+*[[Maksim Kravtsov|Kravtsov]] {{goal|79|pen.}}
+|stadium    = [[Košická futbalová aréna]], [[Košice]]
+|attendance = 10,102<ref>{{UEFA match attendance|2045421|Košice vs. Neman Grodno|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Lionel Tschudi]] ([[Swiss Football Association|Switzerland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045421/ |title=Košice vs Neman Grodno |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:00
+|team1      = Neman Grodno {{fbaicon|BLR}}
+|score      = 1–1
+|team2      = {{fbaicon|SVK}} Košice
+|goals1     =
+*[[Oleg Yevdokimov|Yevdokimov]] {{goal|90+1}}
+|goals2     =
+*[[Michal Domik|Domik]] {{goal|90+3}}
+|stadium    = [[Szent Gellért Fórum]], [[Szeged]], Hungary{{refn|group=note|name=Belarus}}
+|attendance = 0<ref>{{UEFA match attendance|2045471|Neman Grodno vs. Košice|date=31 July 2025|access-date=31 July 2025}}</ref>{{refn|group=note|name=Belarus}}
+|referee    = [[Walter Altmann]] ([[Austrian Football Association|Austria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045471/ |title=Neman Grodno vs Košice |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Neman Grodno won 4–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 19:30
+|team1      = [[FC Vaduz|Vaduz]] {{fbaicon|LIE}}
+|score      = 0–1
+|team2      = {{fbaicon|NIR}} [[Dungannon Swifts F.C.|Dungannon Swifts]]
+|goals1     =
+|goals2     =
+*[[Sean McAllister (footballer, born 2002)|McAllister]] {{goal|54}}
+|stadium    = [[Rheinpark Stadion]], [[Vaduz]]
+|attendance = 1,138<ref>{{UEFA match attendance|2045422|Vaduz vs. Dungannon Swifts|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Peter Kralović]] ([[Slovak Football Association|Slovakia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045422/ |title=Vaduz vs Dungannon Swifts |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = Dungannon Swifts {{fbaicon|NIR}}
+|score      = 0–3
+|aet        = yes
+|team2      = {{fbaicon|LIE}} Vaduz
+|goals1     =
+|goals2     =
+*[[Mats Hammerich|Hammerich]] {{goal|79}}
+*[[Mischa Eberhard|Eberhard]] {{goal|105+3}}
+*[[Nicolas Hasler|N. Hasler]] {{goal|120+2}}
+|stadium    = [[Solitude (football ground)|Solitude]], [[Belfast]]{{refn|group=note|name=DUN|Dungannon Swifts played their home match at Solitude in Belfast, as their own stadium, [[Stangmore Park]], in [[Dungannon]], does not meet UEFA requirements.}}
+|attendance = 1,189<ref>{{UEFA match attendance|2045472|Dungannon Swifts vs. Vaduz|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Kristoffer Karlsson]] ([[Swedish Football Association|Sweden]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045472/ |title=Dungannon Swifts vs Vaduz |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+''Vaduz won 3–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|23|df=y}}
+|time       = 19:00
+|team1      = [[Silkeborg IF|Silkeborg]] {{fbaicon|DEN}}
+|score      = 1–1
+|team2      = {{fbaicon|ISL}} [[Knattspyrnufélag Akureyrar|KA]]
+|goals1     =
+*[[Callum McCowatt|McCowatt]] {{goal|39}}
+|goals2     =
+*[[Hallgrímur Mar Steingrímsson|Ha. Steingrímsson]] {{goal|90+1}}
+|stadium    = [[JYSK Park]], [[Silkeborg]]
+|attendance = 3,514<ref>{{UEFA match attendance|2045423|Silkeborg vs. KA|date=23 July 2025|access-date=23 July 2025}}</ref>
+|referee    = [[Bram Van Driessche]] ([[Royal Belgian Football Association|Belgium]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045423/ |title=Silkeborg vs KA |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:00 {{small|(18:00 [[UTC+00:00|UTC+0]])}}
+|team1      = KA {{fbaicon|ISL}}
+|score      = 2–3
+|aet        = yes
+|team2      = {{fbaicon|DEN}} Silkeborg
+|goals1     =
+*[[Hallgrímur Mar Steingrímsson|Ha. Steingrímsson]] {{goal|34|pen.}}
+*[[Viðar Örn Kjartansson|Kjartansson]] {{goal|86}}
+|goals2     =
+*[[Tonni Adamsen|Adamsen]] {{goal|54||62||114}}
+|stadium    = [[Akureyrarvöllur]], [[Akureyri]]
+|attendance = 495<ref>{{UEFA match attendance|2045473|KA vs. Silkeborg|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Peiman Simani]] ([[Football Association of Finland|Finland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045473/ |title=KA vs Silkeborg |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+''Silkeborg won 4–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 18:00
+|team1      = [[Rosenborg BK|Rosenborg]] {{fbaicon|NOR}}
+|score      = 5–0
+|team2      = {{fbaicon|LTU}} [[FK Banga Gargždai|Banga]]
+|goals1     =
+*[[Dino Islamović|Islamović]] {{goal|22||61||82}}
+*[[Simen Bolkan Nordli|Nordli]] {{goal|64}}
+*[[Mikkel Konradsen Ceïde|M. Ceïde]] {{goal|86}}
+|goals2     =
+|stadium    = [[Lerkendal Stadion]], [[Trondheim]]
+|attendance = 11,822<ref>{{UEFA match attendance|2045424|Rosenborg vs. Banga|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Ian McNabb (referee)|Ian McNabb]] ([[Irish Football Association|Northern Ireland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045424/ |title=Rosenborg vs Banga |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Banga {{fbaicon|LTU}}
+|score      = 0–2
+|team2      = {{fbaicon|NOR}} Rosenborg
+|goals1     =
+|goals2     =
+*[[Simen Bolkan Nordli|Nordli]] {{goal|61}}
+*[[Noah Holm|Holm]] {{goal|64}}
+|stadium    = [[Gargždai Stadium]], [[Gargždai]]
+|attendance = 1,932<ref>{{UEFA match attendance|2045474|Banga vs. Roserborg|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Jovan Kacevski]] ([[Football Federation of Macedonia|North Macedonia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045474/ |title=Banga vs Rosenborg |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+''Rosenborg won 7–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 16:00
+|team1      = [[Atlètic Club d'Escaldes]] {{fbaicon|AND}}
+|score      = 1–2
+|team2      = {{fbaicon|ALB}} [[FC Dinamo City|Dinamo City]]
+|goals1     =
+*[[Gemelson Vieira|Gemelson]] {{goal|43}}
+|goals2     =
+*[[Baton Zabërgja|Zabërgja]] {{goal|65}}
+*[[Eridon Qardaku|Qardaku]] {{goal|86}}
+|stadium    = [[Estadi de la FAF]], [[Encamp]]
+|attendance = 150<ref>{{UEFA match attendance|2045425|Atlètic Club d'Escaldes vs. Dinamo City|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Tim Marshall (referee)|Tim Marshall]] ([[Irish Football Association|Northern Ireland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045425/ |title=Atlètic Club d'Escaldes vs Dinamo City |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:45
+|team1      = Dinamo City {{fbaicon|ALB}}
+|score      = 1–1
+|team2      = {{fbaicon|AND}} Atlètic Club d'Escaldes
+|goals1     =
+*[[Baton Zabërgja|Zabërgja]] {{goal|18}}
+|goals2     =
+*[[Domi Berlanga|Berlanga]] {{goal|49}}
+|stadium    = [[Elbasan Arena]], [[Elbasan]]
+|attendance = 420<ref>{{UEFA match attendance|2045475|Dinamo City vs. Atlètic Club d'Escaldes|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Jasmin Sabotic]] ([[Luxembourg Football Federation|Luxembourg]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045475/ |title=Dinamo City vs Atlètic Club d'Escaldes |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Dinamo City won 3–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 20:30
+|team1      = [[FK Austria Wien|Austria Wien]] {{fbaicon|AUT}}
+|score      = 2–0
+|team2      = {{fbaicon|GEO}} [[FC Spaeri|Spaeri]]
+|goals1     =
+*[[Manfred Fischer|Fischer]] {{goal|8}}
+*[[Dominik Fitz|Fitz]] {{goal|90+1|pen.}}
+|goals2     =
+|stadium    = [[Franz Horr Stadium]], [[Vienna]]
+|attendance = 8,951<ref>{{UEFA match attendance|2045426|Austria Wien vs. Spaeri|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Martin Dohal]] ([[Slovak Football Association|Slovakia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045426/ |title=Austria Wien vs Spaeri |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+04:00|UTC+4]])}}
+|team1      = Spaeri {{fbaicon|GEO}}
+|score      = 0–5
+|team2      = {{fbaicon|AUT}} Austria Wien
+|goals1     =
+|goals2     =
+*[[Tin Plavotić|Plavotić]] {{goal|40}}
+*[[Dominik Fitz|Fitz]] {{goal|43}}
+*[[Maurice Malone|Malone]] {{goal|45+2|pen.|55}}
+*[[Johannes Eggestein|Eggestein]] {{goal|72}}
+|stadium    = [[Mikheil Meskhi Stadium]], [[Tbilisi]]{{refn|group=note|name=Spaeri|Spaeri played their home match at Mikheil Meskhi Stadium, instead of their regular stadium, [[Spaeri Stadium]], which did not meet UEFA requirements.}}
+|attendance = 916<ref>{{UEFA match attendance|2045476|Spaeri vs. Austria Wien|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Ashot Ghaltakhchyan]] ([[Football Federation of Armenia|Armenia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045476/ |title=Spaeri vs Austria Wien |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+''Austria Wien won 7–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|22|df=y}}
+|time       = 20:30
+|team1      = [[FC Ballkani|Ballkani]] {{fbaicon|KOS}}
+|score      = 4–2
+|team2      = {{fbaicon|MLT}} [[Floriana F.C.|Floriana]]
+|goals1     =
+*[[Bleart Tolaj|Tolaj]] {{goal|13||32}}
+*[[Sunday Adetunji|Adetunji]] {{goal|27||76}}
+|goals2     =
+*[[Jake Grech|Grech]] {{goal|8|pen.}}
+*[[Mustapha Jah|Jah]] {{goal|25}}
+|stadium    = [[Fadil Vokrri Stadium]], [[Pristina]]{{refn|group=note|name=Ballkani|Ballkani played their home match at the Fadil Vokrri Stadium in Pristina, instead of their regular stadium, the [[Suva Reka City Stadium]], in [[Suva Reka]], which did not meet UEFA requirements.}}
+|attendance = 2,700<ref>{{UEFA match attendance|2045427|Ballkani vs. Floriana|date=22 July 2025|access-date=22 July 2025}}</ref>
+|referee    = [[Gergo Bogár]] ([[Hungarian Football Federation|Hungary]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045427/ |title=Ballkani vs Floriana |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:45
+|team1      = Floriana {{fbaicon|MLT}}
+|score      = 1–1
+|team2      = {{fbaicon|KOS}} Ballkani
+|goals1     =
+*[[Dunstan Vella|Vella]] {{goal|38}}
+|goals2     =
+*[[Sunday Adetunji|Adetunji]] {{goal|45+1}}
+|stadium    = [[Centenary Stadium]], [[Ta' Qali]]
+|attendance = 685<ref>{{UEFA match attendance|2045477|Floriana vs. Ballkani|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Dario Bel]] ([[Croatian Football Federation|Croatia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045477/ |title=Floriana vs Ballkani |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Ballkani won 5–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 19:00
+|team1      = [[Viking FK|Viking]] {{fbaicon|NOR}}
+|score      = 7–0
+|team2      = {{fbaicon|SVN}} [[FC Koper|Koper]]
+|goals1     =
+*[[Sander Svendsen|Svendsen]] {{goal|6||59}}
+*[[Anders Bærtelsen|Bærtelsen]] {{goal|57}}
+*[[Zlatko Tripić|Tripić]] {{goal|68}}
+*[[Hilmir Rafn Mikaelsson|Mikaelsson]] {{goal|78|pen.|85}}
+*[[Sondre Bjørshol|Bjørshol]] {{goal|90+3}}
+|goals2     =
+|stadium    = [[Viking Stadion]], [[Stavanger]]
+|attendance = 7,744<ref>{{UEFA match attendance|2045428|Viking vs. Koper|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Sam Barrott]] ([[The Football Association|England]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045428/ |title=Viking vs Koper |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:00
+|team1      = Koper {{fbaicon|SVN}}
+|score      = 3–5
+|team2      = {{fbaicon|NOR}} Viking
+|goals1     =
+*[[Deni Jurić|D. Jurić]] {{goal|3|pen.|45}}
+*[[Kamil Manseri|Manseri]] {{goal|56}}
+|goals2     =
+*[[Sander Svendsen|Svendsen]] {{goal|19||52||90}}
+*[[Edvin Austbø|Austbø]] {{goal|76||89}}
+|stadium    = [[Bonifika Stadium]], [[Koper]]
+|attendance = 1,016<ref>{{UEFA match attendance|2045478|Koper vs. Viking|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Cláudio Filipe Ruivo Pereira]] ([[Portuguese Football Federation|Portugal]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045478/ |title=Koper vs Viking |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Viking won 12–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 20:00 {{small|(21:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[AEK Athens F.C.|AEK Athens]] {{fbaicon|GRE}}
+|score      = 1–0
+|team2      = {{fbaicon|ISR}} [[Hapoel Be'er Sheva F.C.|Hapoel Be'er Sheva]]
+|goals1     =
+*[[Filipe Relvas|Relvas]] {{goal|50}}
+|goals2     =
+|stadium    = [[Agia Sophia Stadium]], [[Athens]]
+|attendance = 21,123<ref>{{UEFA match attendance|2045429|AEK Athens vs. Hapoel Be'er Sheva|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Luca Pairetto]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045429/ |title=AEK Athens vs Hapoel Be'er Sheva |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:00
+|team1      = Hapoel Be'er Sheva {{fbaicon|ISR}}
+|score      = 0–0
+|team2      = {{fbaicon|GRE}} AEK Athens
+|goals1     =
+|goals2     =
+|stadium    = [[Nagyerdei Stadion]], [[Debrecen]], Hungary{{refn|group=note|name=Israel}}
+|attendance = 431<ref>{{UEFA match attendance|2045479|Hapoel Be'er Sheva vs. AEK Athens|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Urs Schnyder]] ([[Swiss Football Association|Switzerland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045479/ |title=Hapoel Be'er Sheva vs AEK Athens |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''AEK Athens won 1–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+04:00|UTC+4]])}}
+|team1      = [[FC Pyunik|Pyunik]] {{fbaicon|ARM}}
+|score      = 2–1
+|team2      = {{fbaicon|HUN}} [[Győri ETO FC|Győri ETO]]
+|goals1     =
+*[[Marius Noubissi|Noubissi]] {{goal|22|pen.}}
+*[[Daniil Kulikov|Kulikov]] {{goal|66}}
+|goals2     =
+*[[Aleksandar Miljković (footballer, born 1990)|Miljković]] {{goal|78|o.g.}}
+|stadium    = [[Vazgen Sargsyan Republican Stadium]], [[Yerevan]]
+|attendance = 7,150<ref>{{UEFA match attendance|2045430|Pyunik vs. Győri ETO|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Jasmin Sabotic]] ([[Luxembourg Football Federation|Luxembourg]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045430/ |title=Pyunik vs Győri ETO |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 18:00
+|team1      = Győri ETO {{fbaicon|HUN}}
+|score      = 3–1
+|team2      = {{fbaicon|ARM}} Pyunik
+|goals1     =
+*[[Ahmed Nadhir Benbouali|Benbouali]] {{goal|16||69}}
+*[[Daniel Štefulj|Štefulj]] {{goal|90}}
+|goals2     =
+*[[Eric Ocansey|Ocansey]] {{goal|84}}
+|stadium    = [[ETO Park]], [[Győr]]
+|attendance = 5,055<ref>{{UEFA match attendance|2045480|Győri ETO vs. Pyunik|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Mervan Bejtullahu]] ([[Football Federation of Kosovo|Kosovo]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045480/ |title=Győri ETO vs Pyunik |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Győri ETO won 4–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Riga FC|Riga]] {{fbaicon|LVA}}
+|score      = 2–1
+|team2      = {{fbaicon|GEO}} [[FC Dila Gori|Dila Gori]]
+|goals1     =
+*[[Reginaldo Ramires|Ramires]] {{goal|45+6}}
+*[[Iago Siqueira|Siqueira]] {{goal|66}}
+|goals2     =
+*[[El Bachir Ngom|Ngom]] {{goal|86|o.g.}}
+|stadium    = [[Skonto Stadium]], [[Riga]]
+|attendance = 4,123<ref>{{UEFA match attendance|2045431|Riga vs. Dila Gori|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Donald Robertson (referee)|Donald Robertson]] ([[Scottish Football Association|Scotland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045431/ |title=Riga vs Dila Gori |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+04:00|UTC+4]])}}
+|team1      = Dila Gori {{fbaicon|GEO}}
+|score      = 3–3
+|team2      = {{fbaicon|LVA}} Riga
+|goals1     =
+*[[João Araújo (footballer, born 2004)|João Araújo]] {{goal|15}}
+*[[Déo Bassinga|Bassinga]] {{goal|51}}
+*[[Blankson Anoff|Anoff]] {{goal|81}}
+|goals2     =
+*[[Reginaldo Ramires|Ramires]] {{goal|45+7|pen.}}
+*[[Baba Musah|Musah]] {{goal|64}}
+*[[Antonijs Černomordijs|Černomordijs]] {{goal|90+6}}
+|stadium    = [[Tengiz Burjanadze Stadium]], [[Gori, Georgia|Gori]]
+|attendance = 3,635<ref>{{UEFA match attendance|2045481|Dila Gori vs. Riga|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Mohammad Usman Aslam]] ([[Norwegian Football Federation|Norway]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045481/ |title=Dila Gori vs Riga |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Riga won 5–4 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 21:00
+|team1      = [[Raków Częstochowa]] {{fbaicon|POL}}
+|score      = 3–0
+|team2      = {{fbaicon|SVK}} [[MŠK Žilina|Žilina]]
+|goals1     =
+*[[Oskar Repka|Repka]] {{goal|48}}
+*[[Jonatan Braut Brunes|Brunes]] {{goal|58|pen.}}
+*[[Lamine Diaby-Fadiga|Diaby-Fadiga]] {{goal|73}}
+|goals2     =
+|stadium    = [[Miejski Stadion Piłkarski Raków]], [[Częstochowa]]
+|attendance = 5,240<ref>{{UEFA match attendance|2045432|Raków Częstochowa vs. Žilina|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Fabio Verissimo]] ([[Portuguese Football Federation|Portugal]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045432/ |title=Raków Częstochowa vs Žilina |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:30
+|team1      = Žilina {{fbaicon|SVK}}
+|score      = 1–3
+|team2      = {{fbaicon|POL}} Raków Częstochowa
+|goals1     =
+*[[Dávid Ďuriš|Ďuriš]] {{goal|13}}
+|goals2     =
+*[[Patryk Makuch|Makuch]] {{goal|37}}
+*[[Jonatan Braut Brunes|Brunes]] {{goal|52}}
+*[[Lamine Diaby-Fadiga|Diaby-Fadiga]] {{goal|72}}
+|stadium    = [[Štadión pod Dubňom]], [[Žilina]]
+|attendance = 4,229<ref>{{UEFA match attendance|2045482|Žilina vs. Raków Częstochowa|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Genc Nuza]] ([[Football Federation of Kosovo|Kosovo]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045482/ |title=Žilina vs Raków Częstochowa |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+''Raków Częstochowa won 6–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FC Petrocub Hîncești|Petrocub Hîncești]] {{fbaicon|MDA}}
+|score      = 0–2
+|team2      = {{fbaicon|AZE}} [[Sabah FC (Azerbaijan)|Sabah]]
+|goals1     =
+|goals2     =
+*[[Pavol Šafranko|Šafranko]] {{goal|82}}
+*[[Kaheem Parris|Parris]] {{goal|90}}
+|stadium    = [[Zimbru Stadium]], [[Chișinău]]{{refn|group=note|name=Petrocub}}
+|attendance = 4,953<ref>{{UEFA match attendance|2045433|Petrocub Hîncești vs. Sabah|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Gai Leibovich]] ([[Israel Football Association|Israel]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045433/ |title=Petrocub Hîncești vs Sabah |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+04:00|UTC+4]])}}
+|team1      = Sabah {{fbaicon|AZE}}
+|score      = 4–1
+|team2      = {{fbaicon|MDA}} Petrocub Hîncești
+|goals1     =
+*[[Joy-Lance Mickels|Mickels]] {{goal|22||28||44}}
+*[[Pavol Šafranko|Šafranko]] {{goal|45+1}}
+|goals2     =
+*[[Steve Solvet|Solvet]] {{goal|41|o.g.}}
+|stadium    = [[Bank Respublika Arena]], [[Masazir]]
+|attendance = 5,621<ref>{{UEFA match attendance|2045483|Sabah vs. Petrocub Hîncești|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Danilo Nikolić (referee)|Danilo Nikolić]] ([[Football Association of Serbia|Serbia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045483/ |title=Sabah vs Petrocub Hîncești |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Sabah won 6–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+04:00|UTC+4]])}}
+|team1      = [[FC Ararat-Armenia|Ararat-Armenia]] {{fbaicon|ARM}}
+|score      = 0–0
+|team2      = {{fbaicon|ROU}} [[FC Universitatea Cluj|Universitatea Cluj]]
+|goals1     =
+|goals2     =
+|stadium    = [[Yerevan Football Academy Stadium]], [[Yerevan]]
+|attendance = 1,450<ref>{{UEFA match attendance|2045434|Ararat-Armenia vs. Universitatea Cluj|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Dzmitry Dzmitryieu]] ([[Football Federation of Belarus|Belarus]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045434/ |title=Ararat-Armenia vs Universitatea Cluj |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Universitatea Cluj {{fbaicon|ROU}}
+|score      = 1–2
+|aet        = yes
+|team2      = {{fbaicon|ARM}} Ararat-Armenia
+|goals1     =
+*[[Jovo Lukić|Lukić]] {{goal|13}}
+|goals2     =
+*[[Kamo Hovhannisyan|Hovhannisyan]] {{goal|53}}
+*[[Paul Ayongo|Ayongo]] {{goal|117}}
+|stadium    = [[Sibiu Municipal Stadium]], [[Sibiu]]{{refn|group=note|name=Cluj|Universitatea Cluj played their home match at the Sibiu Municipal Stadium in Sibiu, instead of their regular stadium, [[Cluj Arena]], in [[Cluj-Napoca]], due to scheduling conflict with the [[Untold Festival]].<ref>{{cite news |title="U" Cluj va juca împotriva unei echipe din Armenia în Conference League! |url=https://cluj24.ro/u-cluj-va-juca-impotriva-unei-echipe-din-armenia-in-conference-league-251253.html |access-date=5 July 2025 |work=Cluj24.ro |date=18 June 2025 |language=ro-RO}}</ref>}}
+|attendance = 10,158<ref>{{UEFA match attendance|2045484|Universitatea Cluj vs. Ararat-Armenia|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[David Fuxman]] ([[Israel Football Association|Israel]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045484/ |title=Universitatea Cluj vs Ararat-Armenia |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+''Ararat-Armenia won 2–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 20:00
+|team1      = [[NK Varaždin (2012)|Varaždin]] {{fbaicon|CRO}}
+|score      = 2–1
+|team2      = {{fbaicon|POR}} [[C.D. Santa Clara|Santa Clara]]
+|goals1     =
+*[[Ivan Mamut|Mamut]] {{goal|10|pen.}}
+*[[Marko Dabro|Dabro]] {{goal|85}}
+|goals2     =
+*[[Adriano (footballer, born November 1999)|Adriano]] {{goal|55}}
+|stadium    = [[Stadion Varteks]], [[Varaždin]]
+|attendance = 5,031<ref>{{UEFA match attendance|2045435|Varaždin vs. Santa Clara|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Luca Cibelli]] ([[Swiss Football Association|Switzerland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045435/ |title=Varaždin vs Santa Clara |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:00 {{small|(18:00 [[UTC+00:00|UTC+0]])}}
+|team1      = Santa Clara {{fbaicon|POR}}
+|score      = 2–0
+|team2      = {{fbaicon|CRO}} Varaždin
+|goals1     =
+*[[Vinícius Lopes (footballer, born 1999)|Lopes]] {{goal|5}}
+*[[Gabriel Silva (footballer, born March 2002)|Silva]] {{goal|68}}
+|goals2     =
+|stadium    = [[Estádio de São Miguel (Ponta Delgada)|Estádio de São Miguel]], [[Ponta Delgada]]
+|attendance = 4,053<ref>{{UEFA match attendance|2045485|Santa Clara vs. Varaždin|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Jasper Vergoote]] ([[Royal Belgian Football Association|Belgium]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045485/ |title=Santa Clara vs Varaždin |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+''Santa Clara won 3–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FK Kauno Žalgiris|Kauno Žalgiris]] {{fbaicon|LTU}}
+|score      = 1–1
+|team2      = {{fbaicon|ISL}} [[Valur (men's football)|Valur]]
+|goals1     =
+*[[Romualdas Jansonas|Jansonas]] {{goal|58}}
+|goals2     =
+*[[Tryggvi Hrafn Haraldsson|Haraldsson]] {{goal|88}}
+|stadium    = [[Darius and Girėnas Stadium]], [[Kaunas]]
+|attendance = 3,723<ref>{{UEFA match attendance|2045436|Kauno Žalgiris. vs Valur|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Jamie Robinson (referee)|Jamie Robinson]] ([[Irish Football Association|Northern Ireland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045436/ |title=Kauno Žalgiris vs Valur |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:30 {{small|(18:30 [[UTC+00:00|UTC+0]])}}
+|team1      = Valur {{fbaicon|ISL}}
+|score      = 1–2
+|team2      = {{fbaicon|LTU}} Kauno Žalgiris
+|goals1     =
+*[[Orri Sigurður Ómarsson|Ómarsson]] {{goal|45+4}}
+|goals2     =
+*[[Temur Chogadze|Chogadze]] {{goal|38}}
+*[[Amine Benchaib|Benchaib]] {{goal|51}}
+|stadium    = [[Hlíðarendi (stadium)|Hlíðarendi]], [[Reykjavík]]
+|attendance = 886<ref>{{UEFA match attendance|2045486|Valur vs. Kauno Žalgiris|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Dalibor Černý]] ([[Football Association of the Czech Republic|Czech Republic]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045486/ |title=Valur vs Kauno Žalgiris |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Kauno Žalgiris won 3–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 19:00
+|team1      = [[Paksi FC|Paks]] {{fbaicon|HUN}}
+|score      = 1–0
+|team2      = {{fbaicon|SVN}} [[NK Maribor|Maribor]]
+|goals1     =
+*[[József Windecker|Windecker]] {{goal|52}}
+|goals2     =
+|stadium    = [[Fehérvári úti Stadion]], [[Paks]]
+|attendance = 2,398<ref>{{UEFA match attendance|2045437|Paks vs. Maribor|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Rob Harvey (referee)|Rob Harvey]] ([[Football Association of Ireland|Republic of Ireland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045437/ |title=Paks vs Maribor |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:00
+|team1      = Maribor {{fbaicon|SVN}}
+|score      = 1–1
+|team2      = {{fbaicon|HUN}} Paks
+|goals1     =
+*[[Isaac Tshipamba|Tshipamba]] {{goal|34}}
+|goals2     =
+*[[Kristóf Papp|Papp]] {{goal|57}}
+|stadium    = [[Ljudski vrt]], [[Maribor]]
+|attendance = 6,000<ref>{{UEFA match attendance|2045487|Maribor vs. Paks|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Dennis Higler]] ([[Royal Dutch Football Association|Netherlands]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045487/ |title=Maribor vs Paks |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Paks won 2–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 20:30
+|team1      = [[KF Vllaznia Shkodër|Vllaznia]] {{fbaicon|ALB}}
+|score      = 2–1
+|team2      = {{fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]]
+|goals1     =
+*[[Melos Bajrami|Bajrami]] {{goal|67}}
+*[[Esat Mala|Mala]] {{goal|75}}
+|goals2     =
+*[[Karl Fridleifur Gunnarsson|Gunnarsson]] {{goal|10}}
+|stadium    = [[Loro Boriçi Stadium]], [[Shkodër]]
+|attendance = 5,320<ref>{{UEFA match attendance|2045438|Vllaznia vs. Víkingur Reykjavík|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Alexandros Tsakalidis]] ([[Hellenic Football Federation|Greece]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045438/ |title=Vllaznia vs Víkingur Reykjavík |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:45 {{small|(18:45 [[UTC+00:00|UTC+0]])}}
+|team1      = Víkingur Reykjavík {{fbaicon|ISL}}
+|score      = 4–2
+|aet        = yes
+|team2      = {{fbaicon|ALB}} Vllaznia
+|goals1     =
+*[[Daníel Hafsteinsson|Hafsteinsson]] {{goal|10}}
+*[[Nikolaj Hansen (footballer, born 1993)|Hansen]] {{goal|55||86}}
+*[[Róbert Orri Þorkelsson|R. Þorkelsson]] {{goal|94}}
+|goals2     =
+*[[Bekim Balaj|Balaj]] {{goal|26|pen.|85|pen.}}
+|stadium    = [[Víkingsvöllur]], [[Reykjavík]]
+|attendance = 876<ref>{{UEFA match attendance|2045488|Víkingur Reykjavík vs. Vllaznia|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Mihály Káprály]] ([[Hungarian Football Federation|Hungary]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045488/ |title=Víkingur Reykjavík vs Vllaznia |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Víkingur Reykjavík won 5–4 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 19:00
+|team1      = [[Hammarby Fotboll|Hammarby IF]] {{fbaicon|SWE}}
+|score      = 0–0
+|team2      = {{fbaicon|BEL}} [[Royal Charleroi S.C.|Charleroi]]
+|goals1     =
+|goals2     =
+|stadium    = [[3Arena (Stockholm)|3Arena]], [[Stockholm]]
+|attendance = 20,855<ref>{{UEFA match attendance|2045439|Hammarby IF vs. Charleroi|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Mathieu Vernice]] ([[French Football Federation|France]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045439/ |title=Hammarby IF vs Charleroi |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:00
+|team1      = Charleroi {{fbaicon|BEL}}
+|score      = 1–2
+|aet        = yes
+|team2      = {{fbaicon|SWE}} Hammarby IF
+|goals1     =
+*[[Nikola Štulić|Štulić]] {{goal|47}}
+|goals2     =
+*[[Jusef Erabi|Erabi]] {{goal|21}}
+*[[Victor Eriksson|Eriksson]] {{goal|120}}
+|stadium    = [[Stade du Pays de Charleroi]], [[Charleroi]]
+|attendance = 12,842<ref>{{UEFA match attendance|2045489|Charleroi vs. Hammarby IF|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Vitālijs Spasjoņņikovs]] ([[Latvian Football Federation|Latvia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045489/ |title=Charleroi vs Hammarby IF |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+''Hammarby IF won 2–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 20:00
+|team1      = [[FK Radnički 1923|Radnički 1923]] {{fbaicon|SRB}}
+|score      = 0–0
+|team2      = {{fbaicon|FRO}} [[Klaksvíkar Ítróttarfelag|KÍ]]
+|goals1     =
+|goals2     =
+|stadium    = [[Čika Dača Stadium]], [[Kragujevac]]
+|attendance = 8,423<ref>{{UEFA match attendance|2045440|Radnički 1923 vs. KÍ|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Bence Csonka]] ([[Hungarian Football Federation|Hungary]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045440/ |title=Radnički 1923 vs KÍ |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = KÍ {{fbaicon|FRO}}
+|score      = 1–0
+|team2      = {{fbaicon|SRB}} Radnički 1923
+|goals1     =
+*[[Páll Klettskarð|Klettskarð]] {{goal|39}}
+|goals2     =
+|stadium    = [[Við Djúpumýrar]], [[Klaksvík]]
+|attendance = 1,493<ref>{{UEFA match attendance|2045490|KÍ vs. Radnički 1923|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Roman Jitari]] ([[Moldovan Football Federation|Moldova]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045490/ |title=KÍ vs Radnički 1923 |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''KÍ won 1–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 19:00
+|team1      = [[FK Novi Pazar|Novi Pazar]] {{fbaicon|SRB}}
+|score      = 1–2
+|team2      = {{fbaicon|POL}} [[Jagiellonia Białystok]]
+|goals1     =
+*[[Ejike Opara|Opara]] {{goal|19}}
+|goals2     =
+*[[Dimitris Rallis|Rallis]] {{goal|9}}
+*[[Afimico Pululu|Pululu]] {{goal|90+5}}
+|stadium    = [[Novi Pazar City Stadium]], [[Novi Pazar]]
+|attendance = 6,271<ref>{{UEFA match attendance|2045441|Novi Pazar vs. Jagiellonia Białystok|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Matthew De Gabriele]] ([[Malta Football Association|Malta]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045441/ |title=Novi Pazar vs Jagiellonia Białystok |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:15
+|team1      = Jagiellonia Białystok {{fbaicon|POL}}
+|score      = 3–1
+|team2      = {{fbaicon|SRB}} Novi Pazar
+|goals1     =
+*[[Afimico Pululu|Pululu]] {{goal|50||73|pen.}}
+*[[Taras Romanczuk|Romanczuk]] {{goal|90+4}}
+|goals2     =
+*[[Abdulsamed Abdullahi|Abdullahi]] {{goal|85}}
+|stadium    = [[Stadion Miejski (Białystok)|Stadion Miejski]], [[Białystok]]
+|attendance = 16,128<ref>{{UEFA match attendance|2045491|Jagiellonia Białystok vs. Novi Pazar|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Atilla Karaoglan]] ([[Turkish Football Federation|Turkey]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045491/ |title=Jagiellonia Białystok vs Novi Pazar |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+''Jagiellonia Białystok won 5–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 19:00
+|team1      = [[FC Polissya Zhytomyr|Polissya Zhytomyr]] {{fbaicon|UKR}}
+|score      = 1–2
+|team2      = {{fbaicon|AND}} [[FC Santa Coloma]]
+|goals1     =
+*[[Oleksiy Hutsulyak|Hutsulyak]] {{goal|21}}
+|goals2     =
+*[[Ot Remolins|Remolins]] {{goal|27}}
+*[[David Crespo (Spanish footballer)|Crespo]] {{goal|44}}
+|stadium    = [[Futbal Tatran Arena]], [[Prešov]], Slovakia{{refn|group=note|name=Ukraine|Due to the [[2022 Russian invasion of Ukraine|Russian invasion of Ukraine]], Ukrainian teams were required to play their home matches at neutral venues until further notice.<ref>{{cite news |url=https://www.uefa.com/news-media/news/0272-148740475a92-1b97baa3e9d7-1000/ |title=Decisions from today's extraordinary UEFA Executive Committee meeting |work=[[UEFA]] |publisher=Union of European Football Associations |date=25 February 2022 |access-date=25 February 2022}}</ref>}}
+|attendance = 1,052<ref>{{UEFA match attendance|2045442|Polissya Zhytomyr vs. FC Santa Coloma|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Jacob Karlsen (referee)|Jacob Karlsen]] ([[Danish Football Association|Denmark]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045442/ |title=Polissya Zhytomyr vs Santa Coloma |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 18:00
+|team1      = FC Santa Coloma {{fbaicon|AND}}
+|score      = 1–4
+|team2      = {{fbaicon|UKR}} Polissya Zhytomyr
+|goals1     =
+*[[Borys Krushynskyi|Krushynskyi]] {{goal|49|o.g.}}
+|goals2     =
+*[[Bohdan Mykhaylichenko|Mykhaylichenko]] {{goal|4}}
+*[[Oleksandr Filippov|Filippov]] {{goal|48}}
+*[[Oleksandr Andriyevskyi|Andrievskyi]] {{goal|60}}
+*[[Mykola Hayduchyk|Hayduchyk]] {{goal|77}}
+|stadium    = [[Estadi de la FAF]], [[Encamp]]
+|attendance = 551<ref>{{UEFA match attendance|2045492|FC Santa Coloma vs. Polissya Zhytomyr|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Ben Mcmaster]] ([[Irish Football Association|Northern Ireland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045492/ |title=Santa Coloma vs Polissya Zhytomyr |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Polissya Zhytomyr won 5–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 20:30
+|team1      = [[FK Vardar|Vardar]] {{fbaicon|MKD}}
+|score      = 2–1
+|team2      = {{fbaicon|SUI}} [[FC Lausanne-Sport|Lausanne-Sport]]
+|goals1     =
+*[[Rogers Mato|Mato]] {{goal|45+2}}
+*[[Azer Omeragić|Omeragić]] {{goal|78}}
+|goals2     =
+*[[Gaoussou Diakité|Diakité]] {{goal|58}}
+|stadium    = [[Toše Proeski Arena]], [[Skopje]]
+|attendance = 6,642<ref>{{UEFA match attendance|2045443|Vardar vs. Lausanne-Sport|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Dominik Starý]] ([[Football Association of the Czech Republic|Czech Republic]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045443/ |title=Vardar vs Lausanne-Sport |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:15
+|team1      = Lausanne-Sport {{fbaicon|SUI}}
+|score      = 5–0
+|team2      = {{fbaicon|MKD}} Vardar
+|goals1     =
+*[[Noë Dussenne|Dussenne]] {{goal|16}}
+*[[Mamadou Kaly Sène|Sène]] {{goal|33||45+2}}
+*[[Alban Ajdini|Ajdini]] {{goal|55}}
+*[[Seydou Traoré (footballer, born 2004)|Traoré]] {{goal|84}}
+|goals2     =
+|stadium    = [[Stade de la Tuilière]], [[Lausanne]]
+|attendance = 9,051<ref>{{UEFA match attendance|2045493|Lausanne-Sport vs. Vardar|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Snir Levy]] ([[Israel Football Association|Israel]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045493/ |title=Lausanne-Sport vs Vardar |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Lausanne-Sport won 6–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = [[Havnar Bóltfelag|HB]] {{fbaicon|FRO}}
+|score      = 1–1
+|team2      = {{fbaicon|DEN}} [[Brøndby IF|Brøndby]]
+|goals1     =
+*[[Jákup Thomsen|Thomsen]] {{goal|89}}
+|goals2     =
+*[[Filip Bundgaard|Bundgaard]] {{goal|62}}
+|stadium    = [[Tórsvøllur]], [[Tórshavn]]{{refn|group=note|name=HB|HB Tórshavn played their home match at Tórsvøllur, instead of their regular stadium, [[Gundadalur]], which did not meet UEFA requirements.}}
+|attendance = 3,589<ref>{{UEFA match attendance|2045444|HB vs. Brøndby|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Joakim Östling]] ([[Swedish Football Association|Sweden]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045444/ |title=HB vs Brøndby |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 19:30
+|team1      = Brøndby {{fbaicon|DEN}}
+|score      = 1–0
+|team2      = {{fbaicon|FRO}} HB
+|goals1     =
+*[[Shō Fukuda|Fukuda]] {{goal|31}}
+|goals2     =
+|stadium    = [[Brøndby Stadium]], [[Brøndbyvester]]
+|attendance = 20,815<ref>{{UEFA match attendance|2045494|Brøndby vs. HB|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Rob Hennessy]] ([[Football Association of Ireland|Republic of Ireland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045494/ |title=Brøndby vs HB |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+''Brøndby won 2–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 19:00
+|team1      = [[FC Oleksandriya|Oleksandriya]] {{fbaicon|UKR}}
+|score      = 0–2
+|team2      = {{fbaicon|SRB}} [[FK Partizan|Partizan]]
+|goals1     =
+|goals2     =
+*[[Bogdan Kostić|B. Kostić]] {{goal|14}}
+*[[Ognjen Ugrešić|Ugrešić]] {{goal|56}}
+|stadium    = [[Arena Katowice]], [[Katowice]], Poland{{refn|group=note|name=Ukraine}}
+|attendance = 776<ref>{{UEFA match attendance|2045445|Oleksandriya vs. Partizan|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Joonas Jaanovits]] ([[Estonian Football Association|Estonia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045445/ |title=Oleksandriya vs Partizan |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 21:00
+|team1      = Partizan {{fbaicon|SRB}}
+|score      = 4–0
+|team2      = {{fbaicon|UKR}} Oleksandriya
+|goals1     =
+*[[Jovan Milošević|J. Milošević]] {{goal|13||23||45}}
+*[[Milan Vukotić|Vukotić]] {{goal|63}}
+|goals2     =
+|stadium    = [[Partizan Stadium]], [[Belgrade]]
+|attendance = 27,775<ref>{{UEFA match attendance|2045495|Partizan vs. Oleksandriya|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Henrik Nalbandyan]] ([[Football Federation of Armenia|Armenia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045495/ |title=Partizan vs Oleksandriya |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Partizan won 6–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 18:00
+|team1      = [[Hibernians F.C.|Hibernians]] {{fbaicon|MLT}}
+|score      = 1–2
+|team2      = {{fbaicon|SVK}} [[FC Spartak Trnava|Spartak Trnava]]
+|goals1     =
+*[[Charleston Silva dos Santos|Charleston]] {{goal|79}}
+|goals2     =
+*[[Libor Holík|Holík]] {{goal|27}}
+*[[Roman Procházka|Procházka]] {{goal|84|pen.}}
+|stadium    = [[Tony Bezzina Stadium]], [[Paola, Malta|Paola]]
+|attendance = 723<ref>{{UEFA match attendance|2045446|Hibernians vs. Spartak Trnava|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Visar Kastrati]] ([[Football Federation of Kosovo|Kosovo]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045446/ |title=Hibernians vs Spartak Trnava |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 17:30
+|team1      = Spartak Trnava {{fbaicon|SVK}}
+|score      = 5–1
+|team2      = {{fbaicon|MLT}} Hibernians
+|goals1     =
+*[[Libor Holík|Holík]] {{goal|4}}
+*[[Stefan Škrbo|Škrbo]] {{goal|13}}
+*[[Michal Tomič|Tomič]] {{goal|47}}
+*[[Pedrão (footballer, born 2000)|Pedrão]] {{goal|54|o.g.}}
+*[[Philip Azango|Azango]] {{goal|57}}
+|goals2     =
+*[[Miullen]] {{goal|37}}
+|stadium    = [[Anton Malatinský Stadium]], [[Trnava]]
+|attendance = 9,310<ref>{{UEFA match attendance|2045496|Spartak Trnava vs. Hibernians|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Pavle Ilić]] ([[Football Association of Serbia|Serbia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045496/ |title=Spartak Trnava vs Hibernians |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Spartak Trnava won 7–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 20:45 {{small|(19:45 [[UTC+01:00|UTC+1]])}}
+|team1      = [[St Patrick's Athletic F.C.|St Patrick's Athletic]] {{fbaicon|IRL}}
+|score      = 1–0
+|team2      = {{fbaicon|EST}} [[Nõmme Kalju FC|Nõmme Kalju]]
+|goals1     =
+*[[Chris Forrester|Forrester]] {{goal|90}}
+|goals2     =
+|stadium    = [[Richmond Park (football ground)|Richmond Park]], [[Dublin]]
+|attendance = 2,330<ref>{{UEFA match attendance|2045447|St Patrick's Athletic vs. Nõmme Kalju|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Ladislav Szikszay]] ([[Football Association of the Czech Republic|Czech Republic]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045447/ |title=St Patrick's Athletic vs Nõmme Kalju |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 18:45 {{small|(19:45 [[UTC+03:00|UTC+3]])}}
+|team1      = Nõmme Kalju {{fbaicon|EST}}
+|score      = 2–2
+|aet        = yes
+|team2      = {{fbaicon|IRL}} St Patrick's Athletic
+|goals1     =
+*[[Ivans Patrikejevs|Patrikejevs]] {{goal|43}}
+*[[Mattias Männilaan|Männilaan]] {{goal|49}}
+|goals2     =
+*[[Joe Redmond (footballer)|Redmond]] {{goal|90+1}}
+*[[Jake Mulraney|Mulraney]] {{goal|93}}
+|stadium    = [[Lilleküla Stadium]], [[Tallinn]]{{refn|group=note|name=Kalju2|Nõmme Kalju played their Second Round home match at Lilleküla Stadium, instead of their regular stadium, [[Hiiu Stadium]], which did not meet UEFA requirements.}}
+|attendance = 2,866<ref>{{UEFA match attendance|2045497|Nõmme Kalju vs. St Patrick's Athletic|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Menelaos Antoniou]] ([[Cyprus Football Association|Cyprus]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045497/ |title=Nõmme Kalju vs St Patrick's Athletic |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''St Patrick's Athletic won 3–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 18:30 {{small|(19:30 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Paide Linnameeskond]] {{fbaicon|EST}}
+|score      = 0–2
+|team2      = {{fbaicon|SWE}} [[AIK Fotboll|AIK]]
+|goals1     =
+|goals2     =
+*[[Bersant Celina|Celina]] {{goal|7}}
+*[[Áron Csongvai|Csongvai]] {{goal|68}}
+|stadium    = [[Kadriorg Stadium]], [[Tallinn]]{{refn|group=note|name=Paide}}
+|attendance = 3,286<ref>{{UEFA match attendance|2045448|Paide Linnameeskond vs. AIK|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Joni Hyytiä]] ([[Football Association of Finland|Finland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045448/ |title=Paide Linnameeskond vs AIK |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 19:00
+|team1      = AIK {{fbaicon|SWE}}
+|score      = 6–0
+|team2      = {{fbaicon|EST}} Paide Linnameeskond
+|goals1     =
+*[[Nikita Baranov|Baranov]] {{goal|16|o.g.}}
+*[[Martin Miller (footballer)|Miller]] {{goal|24|o.g.}}
+*[[Johan Hove|Hove]] {{goal|45||54}}
+*[[Anton Salétros|Salétros]] {{goal|50|pen.|76}}
+|goals2     =
+|stadium    = [[Strawberry Arena]], [[Stockholm]]
+|attendance = 16,374<ref>{{UEFA match attendance|2045498|AIK vs. Paide Linnameeskond|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Helgi Mikael Jónasson]] ([[Football Association of Iceland|Iceland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045498/ |title=AIK vs Paide Linnameeskond |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''AIK won 8–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 21:00
+|team1      = [[FK Sarajevo|Sarajevo]] {{fbaicon|BIH}}
+|score      = 2–1
+|team2      = {{fbaicon|ROU}} [[CS Universitatea Craiova|Universitatea Craiova]]
+|goals1     =
+*[[Francis Kyeremeh|Kyeremeh]] {{goal|10}}
+*[[Giorgi Guliashvili|Guliashvili]] {{goal|20}}
+|goals2     =
+*[[Oleksandr Romanchuk (footballer, born 1999)|Romanchuk]] {{goal|69}}
+|stadium    = [[Koševo City Stadium]], [[Sarajevo]]
+|attendance = 20,897<ref>{{UEFA match attendance|2045449|Sarajevo vs. Universitatea Craiova|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Dmytro Panchyshyn]] ([[Ukrainian Association of Football|Ukraine]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045449/ |title=Sarajevo vs Universitatea Craiova |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 19:30 {{small|(20:30 [[UTC+03:00|UTC+3]])}}
+|team1      = Universitatea Craiova {{fbaicon|ROU}}
+|score      = 4–0
+|team2      = {{fbaicon|BIH}} Sarajevo
+|goals1     =
+*[[Assad Al Hamlawi|Al Hamlawi]] {{goal|51||79||83}}
+*[[Alexandru Cicâldău|Cicâldău]] {{goal|68}}
+|goals2     =
+|stadium    = [[Ion Oblemenco Stadium]], [[Craiova]]
+|attendance = 19,640<ref>{{UEFA match attendance|2045499|Universitatea Craiova vs. Sarajevo|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Daniyar Sakhi]] ([[Kazakhstan Football Federation|Kazakhstan]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045499/ |title=Universitatea Craiova vs Sarajevo |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+''Universitatea Craiova won 5–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Aris Limassol FC|Aris Limassol]] {{fbaicon|CYP}}
+|score      = 3–2
+|team2      = {{fbaicon|HUN}} [[Puskás Akadémia FC|Puskás Akadémia]]
+|goals1     =
+*[[Jaden Montnor|Montnor]] {{goal|6}}
+*[[Giorgi Kvilitaia|Kvilitaia]] {{goal|16|pen.}}
+*[[Edi Semedo|Semedo]] {{goal|87}}
+|goals2     =
+*[[Lamin Colley|Colley]] {{goal|78||81}}
+|stadium    = [[Alphamega Stadium]], [[Limassol]]
+|attendance = 1,620<ref>{{UEFA match attendance|2045450|Aris Limassol vs. Puskás Akadémia|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[David Šmajc]] ([[Football Association of Slovenia|Slovenia]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045450/ |title=Aris Limassol vs Puskás Akadémia |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:00
+|team1      = Puskás Akadémia {{fbaicon|HUN}}
+|score      = 0–2
+|team2      = {{fbaicon|CYP}} Aris Limassol
+|goals1     =
+|goals2     =
+*[[Giorgi Kvilitaia|Kvilitaia]] {{goal|77}}
+*[[Andronikos Kakoullis|Kakoullis]] {{goal|78}}
+|stadium    = [[Pancho Aréna]], [[Felcsút]]
+|attendance = 1,986<ref>{{UEFA match attendance|2045500|Puskás Akadémia vs. Aris Limassol|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Robertas Valikonis]] ([[Lithuanian Football Federation|Lithuania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045500/ |title=Puskás Akadémia vs Aris Limassol |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+''Aris Limassol won 5–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 18:00
+|team1      = [[St Joseph's F.C.|St Joseph's]] {{fbaicon|GIB}}
+|score      = 0–4
+|team2      = {{fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]]
+|goals1     =
+|goals2     =
+*[[Rory Gaffney|Gaffney]] {{goal|13}}
+*[[Danny Mandroiu|Mandroiu]] {{goal|67}}
+*[[John McGovern (footballer, born 2002)|McGovern]] {{goal|73}}
+*[[Jack Byrne (footballer, born 1996)|Byrne]] {{goal|75}}
+|stadium    = [[Europa Sports Park]], [[Gibraltar]]{{refn|group=note|name=Gibraltar}}
+|attendance = 632<ref>{{UEFA match attendance|2045451|St Joseph's vs. Shamrock Rovers|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Matthew MacDermid]] ([[Scottish Football Association|Scotland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045451/ |title=St Joseph's vs Shamrock Rovers |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 21:00 {{small|(20:00 [[UTC+01:00|UTC+1]])}}
+|team1      = Shamrock Rovers {{fbaicon|IRL}}
+|score      = 0–0
+|team2      = {{fbaicon|GIB}} St Joseph's
+|goals1     =
+|goals2     =
+|stadium    = [[Tallaght Stadium]], [[Dublin]]
+|attendance = 5,128<ref>{{UEFA match attendance|2045501|Shamrock Rovers vs. St Joseph's|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Granit Maqedonci]] ([[Swedish Football Association|Sweden]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045501/ |title=Shamrock Rovers vs St Joseph's |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Shamrock Rovers won 4–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[Ilves (football)|Ilves]] {{fbaicon|FIN}}
+|score      = 4–3
+|team2      = {{fbaicon|NED}} [[AZ Alkmaar|AZ]]
+|goals1     =
+*[[Roope Riski|Riski]] {{goal|8||45+2}}
+*[[Adeleke Akinyemi|Akinyemi]] {{goal|68}}
+*[[Marius Söderbäck|Söderbäck]] {{goal|71}}
+|goals2     =
+*[[Troy Parrott|Parrott]] {{goal|16}}
+*[[Sven Mijnans|Mijnans]] {{goal|61}}
+*[[Mexx Meerdink|Meerdink]] {{goal|90+1}}
+|stadium    = [[Tammelan Stadion]], [[Tampere]]
+|attendance = 5,413<ref>{{UEFA match attendance|2045452|Ilves vs. AZ|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Matteo Marcenaro]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045452/ |title=Ilves vs AZ |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 18:45
+|team1      = AZ {{fbaicon|NED}}
+|score      = 5–0
+|team2      = {{fbaicon|FIN}} Ilves
+|goals1     =
+*[[Troy Parrott|Parrott]] {{goal|22||26}}
+*[[Ernest Poku|Poku]] {{goal|36}}
+*[[Denso Kasius|Kasius]] {{goal|42}}
+*[[Mees de Wit|De Wit]] {{goal|74}}
+|goals2     =
+|stadium    = [[AFAS Stadion]], [[Alkmaar]]
+|attendance = 13,057<ref>{{UEFA match attendance|2045502|AZ vs. Ilves|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Ivar Orri Kristjansson]] ([[Football Association of Iceland|Iceland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045502/ |title=AZ vs Ilves |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''AZ won 8–4 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|23|df=y}}
+|time       = 17:30 {{small|(19:30 [[UTC+04:00|UTC+4]])}}
+|team1      = [[Zira FK|Zira]] {{fbaicon|AZE}}
+|score      = 1–1
+|team2      = {{fbaicon|CRO}} [[HNK Hajduk Split|Hajduk Split]]
+|goals1     =
+*[[Brahim Konaté|Konaté]] {{goal|31}}
+|goals2     =
+*[[Anthony Kalik|Kalik]] {{goal|68}}
+|stadium    = [[Neftçi Arena]], [[Baku]]{{refn|group=note|name=Zira|Zira played their home match at the Neftçi Arena in Baku, instead of their regular stadium, the [[Zira Olympic Sport Complex Stadium]], in [[Zirə]], which did not meet UEFA requirements.}}
+|attendance = 5,232<ref>{{UEFA match attendance|2045453|Zira vs. Hajduk Split|date=23 July 2025|access-date=23 July 2025}}</ref>
+|referee    = [[Christos Vergetis]] ([[Hellenic Football Federation|Greece]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045453/ |title=Zira vs Hajduk Split |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 21:00
+|team1      = Hajduk Split {{fbaicon|CRO}}
+|score      = 2–1
+|aet        = yes
+|team2      = {{fbaicon|AZE}} Zira
+|goals1     =
+*[[Filip Krovinović|Krovinović]] {{goal|19}}
+*[[Yassine Benrahou|Benrahou]] {{goal|95}}
+|goals2     =
+*[[Issa Djibrilla|Djibrilla]] {{goal|90+3}}
+|stadium    = [[Stadion Poljud]], [[Split, Croatia|Split]]
+|attendance = 30,086<ref>{{UEFA match attendance|2045503|Hajduk Split vs. Zira|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Luca Pairetto]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045503/ |title=Hajduk Split vs Zira |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+''Hajduk Split won 3–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[FC Arda Kardzhali|Arda]] {{fbaicon|BUL}}
+|score      = 0–0
+|team2      = {{fbaicon|FIN}} [[Helsingin Jalkapalloklubi|HJK]]
+|goals1     =
+|goals2     =
+|stadium    = [[Arena Arda]], [[Kardzhali]]
+|attendance = 3,500<ref>{{UEFA match attendance|2045454|Arda vs. HJK|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Bulat Sariyev]] ([[Kazakhstan Football Federation|Kazakhstan]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045454/ |title=Arda vs HJK |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 18:00 {{small|(19:00 [[UTC+03:00|UTC+3]])}}
+|team1      = HJK {{fbaicon|FIN}}
+|score      = 2–2
+|aet        = yes
+|team2      = {{fbaicon|BUL}} Arda
+|goals1     =
+*[[Kai Meriluoto|Meriluoto]] {{goal|38}}
+*[[Teemu Pukki|Pukki]] {{goal|69}}
+|goals2     =
+*[[David Idowu|Idowu]] {{goal|25}}
+*[[Birsent Karagaren|Karagaren]] {{goal|86}}
+|stadium    = [[Töölö Football Stadium]], [[Helsinki]]
+|attendance = 7,587<ref>{{UEFA match attendance|2045504|HJK vs. Arda|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Iwan Arwel Griffith]] ([[Football Association of Wales|Wales]])
+|penalties1 =
+*[[Teemu Pukki|Pukki]] {{pengoal}}
+*[[Benji Michel|Michel]] {{penmiss}}
+*[[Santeri Hostikka|Hostikka]] {{pengoal}}
+*[[Alexander Ring|Ring]] {{pengoal}}
+*[[Georgios Antzoulas|Antzoulas]] {{penmiss}}
+|penaltyscore = 3–4
+|penalties2 =
+*{{pengoal}} [[Antonio Vutov|Vutov]]
+*{{pengoal}} [[Dimitar Velkovski|Velkovski]]
+*{{pengoal}} [[Lachezar Kotev|Kotev]]
+*{{penmiss}} [[David Idowu|Idowu]]
+*{{pengoal}} [[Andre Shinyashiki|Shinyashiki]]
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045504/ |title=HJK vs Arda |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''2–2 on aggregate; Arda won 4–3 on penalties.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 18:00 {{small|(21:00 [[UTC+05:00|UTC+5]])}}
+|team1      = [[FC Aktobe|Aktobe]] {{fbaicon|KAZ}}
+|score      = 2–1
+|team2      = {{fbaicon|CZE}} [[AC Sparta Prague|Sparta Prague]]
+|goals1     =
+*[[Daniel Sosah|Sosah]] {{goal|29}}
+*[[Oralkhan Omirtayev|Omirtayev]] {{goal|83}}
+|goals2     =
+*[[Veljko Birmančević|Birmančević]] {{goal|90|pen.}}
+|stadium    = [[Central Stadium (Aktobe)|Central Stadium]], [[Aktobe]]
+|attendance = 12,100<ref>{{UEFA match attendance|2045455|Aktobe vs. Sparta Prague|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Kristoffer Hagenes]] ([[Norwegian Football Federation|Norway]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045455/ |title=Aktobe vs Sparta Prague |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:00
+|team1      = Sparta Prague {{fbaicon|CZE}}
+|score      = 4–0
+|team2      = {{fbaicon|KAZ}} Aktobe
+|goals1     =
+*[[Veljko Birmančević|Birmančević]] {{goal|57}}
+*[[Matěj Ryneš|Ryneš]] {{goal|60}}
+*[[Jan Kuchta|Kuchta]] {{goal|64}}
+*[[Albion Rrahmani|Rrahmani]] {{goal|90+4}}
+|goals2     =
+|stadium    = [[Stadion Letná]], [[Prague]]
+|attendance = 17,235<ref>{{UEFA match attendance|2045505|Sparta Prague vs. Aktobe|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Daniele Chiffi]] ([[Italian Football Federation|Italy]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045505/ |title=Sparta Prague vs Aktobe |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Sparta Prague won 5–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 16:00 {{small|(19:00 [[UTC+05:00|UTC+5]])}}
+|team1      = [[FC Astana|Astana]] {{fbaicon|KAZ}}
+|score      = 1–1
+|team2      = {{fbaicon|MDA}} [[FC Zimbru Chișinău|Zimbru Chișinău]]
+|goals1     =
+*[[Ivan Bašić|Bašić]] {{goal|56}}
+|goals2     =
+*[[Guy Dahan|Dahan]] {{goal|45+1}}
+|stadium    = [[Astana Arena]], [[Astana]]
+|attendance = 23,524<ref>{{UEFA match attendance|2045456|Astana vs. Zimbru Chișinău|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Amine Kourgheli]] ([[Football Federation of Belarus|Belarus]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045456/ |title=Astana vs Zimbru Chișinău |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = Zimbru Chișinău {{fbaicon|MDA}}
+|score      = 0–2
+|team2      = {{fbaicon|KAZ}} Astana
+|goals1     =
+|goals2     =
+*[[Geoffrey Chinedu|Chinedu]] {{goal|18}}
+*[[Ousmane Camara (footballer, born 1998)|Camara]] {{goal|21}}
+|stadium    = [[Zimbru Stadium]], [[Chișinău]]
+|attendance = 8,572<ref>{{UEFA match attendance|2045506|Zimbru Chișinău vs. Astana|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Bram Van Driessche]] ([[Royal Belgian Football Association|Belgium]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045506/ |title=Zimbru Chișinău vs Astana |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+''Astana won 3–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 21:00
+|team1      = [[FK Dečić|Dečić]] {{fbaicon|MNE}}
+|score      = 0–2
+|team2      = {{fbaicon|AUT}} [[SK Rapid Wien|Rapid Wien]]
+|goals1     =
+|goals2     =
+*[[Jannes Horn|Horn]] {{goal|17}}
+*[[Matthias Seidl|Seidl]] {{goal|40|pen.}}
+|stadium    = [[Stadion Tuško Polje]], [[Tuzi]]
+|attendance = 980<ref>{{UEFA match attendance|2045457|Dečić vs. Rapid Wien|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Kadir Sağlam]] ([[Turkish Football Federation|Turkey]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045457/ |title=Dečić vs Rapid Wien |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:30
+|team1      = Rapid Wien {{fbaicon|AUT}}
+|score      = 4–2
+|team2      = {{fbaicon|MNE}} Dečić
+|goals1     =
+*[[Petter Nosa Dahl|Dahl]] {{goal|17}}
+*[[Andrija Radulović (footballer)|Radulović]] {{goal|27}}
+*[[Dominik Weixelbraun|Weixelbraun]] {{goal|69}}
+*[[Claudy Mbuyi|Mbuyi]] {{goal|71}}
+|goals2     =
+*[[Vuk Striković|Striković]] {{goal|60}}
+*[[Petar Sekulović|Sekulović]] {{goal|82}}
+|stadium    = [[Allianz Stadion]], [[Vienna]]
+|attendance = 16,217<ref>{{UEFA match attendance|2045507|Rapid Wien vs. Dečić|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Dumitri Muntean]] ([[Moldovan Football Federation|Moldova]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045507/ |title=Rapid Wien vs Dečić |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Rapid Wien won 6–2 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 20:00
+|team1      = [[FC Torpedo-BelAZ Zhodino|Torpedo-BelAZ Zhodino]] {{fbaicon|BLR}}
+|score      = 1–1
+|team2      = {{fbaicon|ISR}} [[Maccabi Haifa F.C.|Maccabi Haifa]]
+|goals1     =
+*[[Kirill Premudrov|Premudrov]] {{goal|48}}
+|goals2     =
+*[[Abdoulaye Seck (footballer, born 1992)|Seck]] {{goal|45+1}}
+|stadium    = [[Haladás Sportkomplexum]], [[Szombathely]], Hungary{{refn|group=note|name=Belarus}}
+|attendance = 0<ref>{{UEFA match attendance|2045458|Torpedo-BelAZ Zhodino vs. Maccabi Haifa|date=24 July 2025|access-date=24 July 2025}}</ref>{{refn|group=note|name=Belarus}}
+|referee    = [[Jakob Semler]] ([[Austrian Football Association|Austria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045458/ |title=Torpedo-BelAZ Zhodino vs Maccabi Haifa |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:00
+|team1      = Maccabi Haifa {{fbaicon|ISR}}
+|score      = 3–0
+|team2      = {{fbaicon|BLR}} Torpedo-BelAZ Zhodino
+|goals1     =
+*[[Dia Saba|Saba]] {{goal|14}}
+*[[Dolev Haziza|Haziza]] {{goal|22}}
+*[[Trivante Stewart|Stewart]] {{goal|78}}
+|goals2     =
+|stadium    = [[Várkerti Stadion]], [[Kisvárda]], Hungary{{refn|group=note|name=Israel|Due to the [[Gaza war]], Israeli teams were required to play their home matches at neutral venues until further notice.<ref>{{cite news |url=https://www.uefa.com/news-media/news/0286-194079070fc0-ee97b2cd5400-1000/ |title=European Qualifier match between Belgium and Sweden declared abandoned with half-time result confirmed as final |website=[[UEFA]] |publisher=Union of European Football Associations |date=19 October 2023 |access-date=23 November 2023}}</ref>}}
+|attendance = 244<ref>{{UEFA match attendance|2045508|Maccabi Haifa vs. Torpedo-BelAZ Zhodino|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Sam Barrott]] ([[The Football Association|England]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045508/ |title=Maccabi Haifa vs Torpedo-BelAZ Zhodino |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Maccabi Haifa won 4–1 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 18:00 {{small|(20:00 [[UTC+04:00|UTC+4]])}}
+|team1      = [[Araz-Naxçıvan PFK|Araz-Naxçıvan]] {{fbaicon|AZE}}
+|score      = 2–1
+|team2      = {{fbaicon|GRE}} [[Aris Thessaloniki F.C.|Aris]]
+|goals1     =
+*[[Felipe Santos (footballer)|Santos]] {{goal|75}}
+*[[Patrick Andrade|Andrade]] {{goal|78}}
+|goals2     =
+*[[Loren Morón (footballer, born 1993)|Morón]] {{goal|66}}
+|stadium    = [[Dalga Arena]], [[Baku]]{{refn|group=note|name=Araz|Araz-Naxçıvan played their home match at the Neftçi Arena in Baku, instead of their regular stadium, the [[Nakhchivan City Stadium]], in [[Nakhchivan (city)|Nakhchivan]], which did not meet UEFA requirements.}}
+|attendance = 1,800<ref>{{UEFA match attendance|2045459|Araz-Naxçıvan vs. Aris|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Andrei Chivulete]] ([[Romanian Football Federation|Romania]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045459/ |title=Araz-Naxçıvan vs Aris |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 20:15 {{small|(21:15 [[UTC+03:00|UTC+3]])}}
+|team1      = Aris {{fbaicon|GRE}}
+|score      = 2–2
+|team2      = {{fbaicon|AZE}} Araz-Naxçıvan
+|goals1     =
+*[[Fabiano Leismann|Leismann]] {{goal|62}}
+*[[Monchu]] {{goal|90}}
+|goals2     =
+*[[Charles Boli|Boli]] {{goal|11}}
+*[[Felipe Santos (footballer)|Santos]] {{goal|38|pen.}}
+|stadium    = [[Kleanthis Vikelidis Stadium]], [[Thessaloniki]]
+|attendance = 14,897<ref>{{UEFA match attendance|2045509|Aris vs. Araz-Naxçıvan|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[David Dickinson (referee)|David Dickinson]] ([[Scottish Football Association|Scotland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045509/ |title=Aris vs Araz-Naxçıvan |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+''Araz-Naxçıvan won 4–3 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[AC Omonia|Omonia]] {{fbaicon|CYP}}
+|score      = 1–0
+|team2      = {{fbaicon|GEO}} [[FC Torpedo Kutaisi|Torpedo Kutaisi]]
+|goals1     =
+*[[Stevan Jovetić|Jovetić]] {{goal|20}}
+|goals2     =
+|stadium    = [[GSP Stadium]], [[Nicosia]]
+|attendance = 8,714<ref>{{UEFA match attendance|2045460|Omonia vs. Torpedo Kutaisi|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Lukas Fähndrich]] ([[Swiss Football Association|Switzerland]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045460/ |title=Omonia vs Torpedo Kutaisi |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 19:00 {{small|(21:00 [[UTC+04:00|UTC+4]])}}
+|team1      = Torpedo Kutaisi {{fbaicon|GEO}}
+|score      = 0–4
+|team2      = {{fbaicon|CYP}} Omonia
+|goals1     =
+|goals2     =
+*[[Stevan Jovetić|Jovetić]] {{goal|30||63}}
+*[[Willy Semedo|Semedo]] {{goal|47||78}}
+|stadium    = [[Ramaz Shengelia Stadium]], [[Kutaisi]]
+|attendance = 10,083<ref>{{UEFA match attendance|2045510|Torpedo Kutaisi vs. Omonia|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Mikkel Redder]] ([[Danish Football Association|Denmark]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045510/ |title=Torpedo Kutaisi vs Omonia |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Omonia won 5–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 19:00 {{small|(20:00 [[UTC+03:00|UTC+3]])}}
+|team1      = [[PFC Cherno More Varna|Cherno More]] {{fbaicon|BUL}}
+|score      = 0–1
+|team2      = {{fbaicon|TUR}} [[İstanbul Başakşehir F.K.|İstanbul Başakşehir]]
+|goals1     =
+|goals2     =
+*[[Ömer Ali Şahiner|Şahiner]] {{goal|52}}
+|stadium    = [[Huvepharma Arena]], [[Razgrad]]{{refn|group=note|name=Cherno More|Cherno More played their home match at the Huvepharma Arena in Razgrad, instead of their regular stadium, [[Stadion Ticha]], in [[Varna, Bulgaria|Varna]], which did not meet UEFA requirements.}}
+|attendance = 3,601<ref>{{UEFA match attendance|2045461|Cherno More vs. İstanbul Başakşehir|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Luka Bilbija]] ([[Football Association of Bosnia and Herzegovina|Bosnia and Herzegovina]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045461/ |title=Cherno More vs İstanbul Başakşehir |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 19:45 {{small|(20:45 [[UTC+03:00|UTC+3]])}}
+|team1      = İstanbul Başakşehir {{fbaicon|TUR}}
+|score      = 4–0
+|team2      = {{fbaicon|BUL}} Cherno More
+|goals1     =
+*[[Ivan Brnić|Brnić]] {{goal|17}}
+*[[Miguel Crespo|Crespo]] {{goal|31}}
+*[[Nuno da Costa|Da Costa]] {{goal|36}}
+*[[Christopher Opéri|Opéri]] {{goal|80}}
+|goals2     =
+|stadium    = [[Başakşehir Fatih Terim Stadium]], [[Istanbul]]
+|attendance = 7,158<ref>{{UEFA match attendance|2045511|İstanbul Başakşehir vs. Cherno More|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Viktor Kopiievskyi]] ([[Ukrainian Association of Football|Ukraine]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045511/ |title=İstanbul Başakşehir vs Cherno More |website=UEFA.com |publisher=Union of European Football Associations |access-date=27 June 2025}}</ref>
+}}
+''İstanbul Başakşehir won 5–0 on aggregate.''
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|24|df=y}}
+|time       = 20:30
+|team1      = [[FK Sutjeska Nikšić|Sutjeska]] {{fbaicon|MNE}}
+|score      = 1–2
+|team2      = {{fbaicon|ISR}} [[Beitar Jerusalem F.C.|Beitar Jerusalem]]
+|goals1     =
+*[[Balša Tošković|Tošković]] {{goal|28}}
+|goals2     =
+*[[Yarden Shua|Shua]] {{goal|34}}
+*[[Omer Atzili|Atzili]] {{goal|87}}
+|stadium    = [[Gradski stadion (Nikšić)|Gradski stadion]], [[Nikšić]]
+|attendance = 3,850<ref>{{UEFA match attendance|2045462|Sutjeska vs. Beitar Jerusalem|date=24 July 2025|access-date=24 July 2025}}</ref>
+|referee    = [[Georgi Ginchev]] ([[Bulgarian Football Union|Bulgaria]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045462/ |title=Sutjeska vs Beitar Jerusalem |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+{{#invoke:Football box|main
+|date       = {{Start date|2025|7|31|df=y}}
+|time       = 19:30 {{small|(20:30 [[UTC+03:00|UTC+3]])}}
+|team1      = Beitar Jerusalem {{fbaicon|ISR}}
+|score      = 5–2
+|team2      = {{fbaicon|MNE}} Sutjeska
+|goals1     =
+*[[Omer Atzili|Atzili]] {{goal|42}}
+*[[Yarden Shua|Shua]] {{goal|45+5}}
+*[[Grigori Morozov|Morozov]] {{goal|51}}
+*[[Johnbosco Kalu|Kalu]] {{goal|83}}
+*[[Timothy Muzie|Muzie]] {{goal|88}}
+|goals2     =
+*[[Balša Tošković|Tošković]] {{goal|11|pen.}}
+*[[Boris Kopitović|Kopitović]] {{goal|28}}
+|stadium    = [[Ilie Oană Stadium]], [[Ploiești]], Romania{{refn|group=note|name=Israel}}
+|attendance = 1,300<ref>{{UEFA match attendance|2045512|Beitar Jerusalem vs. Sutjeska|date=31 July 2025|access-date=31 July 2025}}</ref>
+|referee    = [[Ishmael Barbara]] ([[Malta Football Association|Malta]])
+|report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2045512/ |title=Beitar Jerusalem vs Sutjeska |website=UEFA.com |publisher=Union of European Football Associations |access-date=18 July 2025}}</ref>
+}}
+''Beitar Jerusalem won 7–3 on aggregate.''
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{reflist}}
+
+==External links==
+*{{Official website|https://www.uefa.com/uefaconferenceleague/}}
+
+{{UEFA Conference League phases}}
+{{2025–26 in European football (UEFA)}}
+
+{{DEFAULTSORT:2025-26 Uefa Conference League qualifying}}
+[[Category:2025–26 UEFA Conference League|*1.1]]
+[[Category:UEFA Conference League qualifying rounds|Matches 2025-26 1]]
