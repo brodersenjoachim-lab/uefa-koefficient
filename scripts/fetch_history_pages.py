@@ -2,7 +2,9 @@
 Brug: python3 -I scripts/fetch_history_pages.py data/raw-history 2022–23 2023–24 ...
 Kilde: en.wikipedia.org (CC BY-SA 4.0)."""
 import json, os, sys, time, urllib.parse, urllib.request
-out_dir, seasons = sys.argv[1], sys.argv[2:]
+out_dir, args = sys.argv[1], sys.argv[2:]
+seasons = [a for a in args if not a.startswith("T:")]
+extra = [a[2:].replace("_", " ") for a in args if a.startswith("T:")]
 UA = {"User-Agent": "uefa-koefficient-bot/0.1 (open data pipeline; python-urllib)"}
 def api(params):
     url = "https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode({**params, "format": "json", "formatversion": 2})
@@ -26,4 +28,12 @@ for y in seasons:
             if "parse" not in d: continue
             open(os.path.join(out_dir, fn), "w", encoding="utf-8").write(d["parse"]["wikitext"])
             index[t] = fn; print(t, len(d["parse"]["wikitext"])); time.sleep(3)
+for t in extra:
+    fn = t.replace(" ", "_").replace("/", "-") + ".txt"
+    if os.path.exists(os.path.join(out_dir, fn)): continue
+    d = api({"action": "parse", "page": t, "prop": "wikitext", "redirects": 1})
+    if "parse" in d:
+        open(os.path.join(out_dir, fn), "w", encoding="utf-8").write(d["parse"]["wikitext"]); print(t); time.sleep(3)
+old = json.load(open(os.path.join(out_dir, "index.json"))) if os.path.exists(os.path.join(out_dir, "index.json")) else {}
+index = {**old, **index}
 json.dump(index, open(os.path.join(out_dir, "index.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
