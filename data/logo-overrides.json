@@ -1,5 +1,19 @@
 {
  "SRB:Red Star Belgrade": "Crvena Zvezda",
  "GRE:Olympiacos": "Olympiakos Piraeus",
- "ALB:Dinamo City": "Dinamo Tirana"
+ "ALB:Dinamo City": "Dinamo Tirana",
+ "ITA:Inter Milan": 505,
+ "FRA:Brest": 106,
+ "ARM:Ararat-Armenia": 3683,
+ "ARM:Ararat Yerevan": 3682,
+ "BLR:Isloch Minsk Raion": 391,
+ "EST:FCI Levadia": 706,
+ "GEO:Saburtalo Tbilisi": 3502,
+ "DEN:AGF": 406,
+ "HUN:ETO Győr": 2402,
+ "UKR:Polissya Zhytomyr": 6496,
+ "SCO:Dundee United": 1386,
+ "LVA:RFS": null,
+ "WAL:Connah's Quay Nomads": 357,
+ "KAZ:Aktobe": 4563
 }
