@@ -152,9 +152,9 @@
    "file": "aze-gabala.png"
   },
   "AZE:Neftçi": {
-   "apiId": 24207,
-   "apiName": "Neftçi Bakı",
-   "score": 0.96,
+   "apiId": 2270,
+   "apiName": "Neftchi Baku",
+   "score": 1.0,
    "file": "aze-neftci.png"
   },
   "AZE:Qarabağ": {
@@ -402,12 +402,6 @@
    "apiName": "AEK Larnaca",
    "score": 1.0,
    "file": "cyp-aek-larnaca.png"
-  },
-  "CYP:APOEL": {
-   "apiId": 557,
-   "apiName": "Apoel",
-   "score": 1.0,
-   "file": "cyp-apoel.png"
   },
   "CYP:Apollon Limassol": {
    "apiId": 602,
@@ -698,8 +692,8 @@
    "file": "esp-villarreal.png"
   },
   "EST:FCI Levadia": {
-   "apiId": 706,
-   "apiName": "Levadia Tallinn",
+   "apiId": 2273,
+   "apiName": "FC Levadia Tallinn",
    "score": 1.0,
    "file": "est-fci-levadia.png"
   },
@@ -1621,12 +1615,6 @@
    "score": 1.0,
    "file": "mlt-birkirkara.png"
   },
-  "MLT:Floriana": {
-   "apiId": 671,
-   "apiName": "Floriana FC",
-   "score": 1.0,
-   "file": "mlt-floriana.png"
-  },
   "MLT:Gżira United": {
    "apiId": 2264,
    "apiName": "Gzira United",
@@ -1638,12 +1626,6 @@
    "apiName": "Hamrun Spartans",
    "score": 1.0,
    "file": "mlt-hamrun-spartans.png"
-  },
-  "MLT:Hibernians": {
-   "apiId": 590,
-   "apiName": "Hibernians FC",
-   "score": 1.0,
-   "file": "mlt-hibernians.png"
   },
   "MLT:Marsaxlokk": {
    "apiId": 14507,
@@ -2209,12 +2191,6 @@
    "score": 1.0,
    "file": "svk-kosice.png"
   },
-  "SVK:Ružomberok": {
-   "apiId": 623,
-   "apiName": "MFK Ruzomberok",
-   "score": 1.0,
-   "file": "svk-ruzomberok.png"
-  },
   "SVK:Slovan Bratislava": {
    "apiId": 656,
    "apiName": "Slovan Bratislava",
@@ -2419,12 +2395,6 @@
    "score": 1.0,
    "file": "ukr-lnz-cherkasy.png"
   },
-  "UKR:Oleksandriya": {
-   "apiId": 613,
-   "apiName": "FC Oleksandriya",
-   "score": 1.0,
-   "file": "ukr-oleksandriya.png"
-  },
   "UKR:Polissya Zhytomyr": {
    "apiId": 6496,
    "apiName": "Polessya",
@@ -2492,5 +2462,31 @@
    "file": "wal-the-new-saints.png"
   }
  },
- "unmatched": []
+ "unmatched": [
+  {
+   "id": "CYP:APOEL",
+   "best": "Apoel",
+   "score": "placeholder"
+  },
+  {
+   "id": "MLT:Floriana",
+   "best": "Floriana FC",
+   "score": "placeholder"
+  },
+  {
+   "id": "MLT:Hibernians",
+   "best": "Hibernians FC",
+   "score": "placeholder"
+  },
+  {
+   "id": "SVK:Ružomberok",
+   "best": "MFK Ruzomberok",
+   "score": "placeholder"
+  },
+  {
+   "id": "UKR:Oleksandriya",
+   "best": "FC Oleksandriya",
+   "score": "placeholder"
+  }
+ ]
 }
