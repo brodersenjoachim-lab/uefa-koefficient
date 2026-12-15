@@ -25,8 +25,12 @@ for a in R["associations"]:
     assoc.append({"code": a["code"], "name": DA[a["code"]], "nameEn": a["name"], "flag": FLAG[a["code"]], "rank": a["rank"], "previousRank": a["previousRank"],
         "seasons": {k.replace("–", "/"): v for k, v in a["seasons"].items()}, "total": a["total"],
         "teamsActive": a["teamsActive"], "teamsTotal": a["teamsTotal"], "places2028": places(a["rank"], a["code"])})
+# Klublogoer (API-Football, kun til identifikation; se scripts/fetch_logos.py)
+_LM = P("data", "logo-map.json")
+LOGO_BASE = "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/"
+LOGOS = {k: LOGO_BASE + v["file"] for k, v in json.load(open(_LM, encoding="utf-8"))["clubs"].items()} if os.path.exists(_LM) else {}
 clubs = [{"id": c["association"] + ":" + c["name"], "name": c["name"], "short": SHORT_EN.get(c["name"], c["name"]),
-          "shortDa": SHORT.get(c["name"], c["name"]), "logo": None, "association": c["association"],
+          "shortDa": SHORT.get(c["name"], c["name"]), "logo": LOGOS.get(c["association"] + ":" + c["name"]), "association": c["association"],
           "competition": c["competition"], "active": c["active"], "points": c["points"]} for c in C]
 upcoming = [m for m in M if m["homeGoals"] is None]
 # Sæsonrang blandt alle klubber (point i denne sæson)
@@ -70,7 +74,7 @@ import datetime
 out = {"season": "2026/27", "asOf": R["asOf"], "generatedAt": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
        "verification": json.load(open(P("data", "verification.json"))) if os.path.exists(P("data", "verification.json")) else None, "source": "UEFA via Wikipedia (CC BY-SA 4.0)",
        "matchesPlayed": len(M) - len(upcoming), "matchesTotal": len(M),
-       "associations": assoc, "clubs": clubs, "leaguePhase": league, "leagueTables": json.load(open(P("data", "league-tables-2026-27.json"), encoding="utf-8")) if os.path.exists(P("data", "league-tables-2026-27.json")) else {}, "qualifying": qualifying,
+       "associations": assoc, "clubs": clubs, "logos": LOGOS, "leaguePhase": league, "leagueTables": json.load(open(P("data", "league-tables-2026-27.json"), encoding="utf-8")) if os.path.exists(P("data", "league-tables-2026-27.json")) else {}, "qualifying": qualifying,
        "upcoming": [{"id": f'{m["competition"]}-{M.index(m)}', "date": m["date"], "time": m.get("time"), "competition": m["competition"], "home": SHORT.get(m["home"], m["home"]), "homeAssoc": m["homeAssoc"],
                      "away": SHORT.get(m["away"], m["away"]), "awayAssoc": m["awayAssoc"]} for m in upcoming]}
 json.dump(out, open(P("data", "site-data.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))

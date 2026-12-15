@@ -1,0 +1,24 @@
+name: Hent klublogoer
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 -I scripts/fetch_logos.py
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+      - run: python3 -I scripts/build-site-data.py
+      - name: Commit logoer
+        run: |
+          git config user.name "uefa-koefficient-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Opdater klublogoer"
+          git push
