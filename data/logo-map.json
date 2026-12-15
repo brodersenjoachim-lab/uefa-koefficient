@@ -76,12 +76,12 @@
   "ARM:Ararat Yerevan": {
    "apiId": 3682,
    "apiName": "Ararat",
-   "score": 0.94,
+   "score": 1.0,
    "file": "arm-ararat-yerevan.png"
   },
   "ARM:Ararat-Armenia": {
-   "apiId": 3682,
-   "apiName": "Ararat",
+   "apiId": 3683,
+   "apiName": "Ararat-Armenia",
    "score": 1.0,
    "file": "arm-ararat-armenia.png"
   },
@@ -296,9 +296,9 @@
    "file": "blr-gomel.png"
   },
   "BLR:Isloch Minsk Raion": {
-   "apiId": 380,
-   "apiName": "FC Minsk",
-   "score": 0.93,
+   "apiId": 391,
+   "apiName": "FC Isloch Minsk R.",
+   "score": 1.0,
    "file": "blr-isloch-minsk-raion.png"
   },
   "BLR:ML Vitebsk": {
@@ -488,10 +488,16 @@
    "file": "cze-sparta-prague.png"
   },
   "CZE:Viktoria Plzeň": {
-   "apiId": 14843,
-   "apiName": "Viktoria Plzeň W",
-   "score": 0.99,
+   "apiId": 567,
+   "apiName": "Plzen",
+   "score": 0.88,
    "file": "cze-viktoria-plzen.png"
+  },
+  "DEN:AGF": {
+   "apiId": 406,
+   "apiName": "Aarhus",
+   "score": 1.0,
+   "file": "den-agf.png"
   },
   "DEN:Brøndby": {
    "apiId": 407,
@@ -691,6 +697,12 @@
    "score": 1.0,
    "file": "esp-villarreal.png"
   },
+  "EST:FCI Levadia": {
+   "apiId": 706,
+   "apiName": "Levadia Tallinn",
+   "score": 1.0,
+   "file": "est-fci-levadia.png"
+  },
   "EST:Flora": {
    "apiId": 687,
    "apiName": "Flora Tallinn",
@@ -770,9 +782,9 @@
    "file": "fin-vps.png"
   },
   "FRA:Brest": {
-   "apiId": 3246,
-   "apiName": "ASPTT Brest",
-   "score": 0.89,
+   "apiId": 106,
+   "apiName": "Stade Brestois 29",
+   "score": 1.0,
    "file": "fra-brest.png"
   },
   "FRA:Lens": {
@@ -896,9 +908,9 @@
    "file": "geo-iberia-1999.png"
   },
   "GEO:Saburtalo Tbilisi": {
-   "apiId": 16503,
-   "apiName": "FC Tbilisi",
-   "score": 0.89,
+   "apiId": 3502,
+   "apiName": "FC Iberia 1999",
+   "score": 1.0,
    "file": "geo-saburtalo-tbilisi.png"
   },
   "GEO:Spaeri": {
@@ -1050,6 +1062,12 @@
    "apiName": "Debreceni VSC",
    "score": 0.76,
    "file": "hun-debrecen.png"
+  },
+  "HUN:ETO Győr": {
+   "apiId": 2402,
+   "apiName": "Gyori ETO FC",
+   "score": 1.0,
+   "file": "hun-eto-gyor.png"
   },
   "HUN:Fehérvár": {
    "apiId": 610,
@@ -1250,9 +1268,9 @@
    "file": "ita-fiorentina.png"
   },
   "ITA:Inter Milan": {
-   "apiId": 489,
-   "apiName": "AC Milan",
-   "score": 0.94,
+   "apiId": 505,
+   "apiName": "Inter",
+   "score": 1.0,
    "file": "ita-inter-milan.png"
   },
   "ITA:Juventus": {
@@ -1286,8 +1304,8 @@
    "file": "ita-roma.png"
   },
   "KAZ:Aktobe": {
-   "apiId": 4546,
-   "apiName": "Aktobe Jas",
+   "apiId": 4563,
+   "apiName": "Aktobe",
    "score": 1.0,
    "file": "kaz-aktobe.png"
   },
@@ -1494,12 +1512,6 @@
    "apiName": "FK Liepaja",
    "score": 1.0,
    "file": "lva-liepaja.png"
-  },
-  "LVA:RFS": {
-   "apiId": 27769,
-   "apiName": "RFK/RFS",
-   "score": 0.89,
-   "file": "lva-rfs.png"
   },
   "LVA:Riga": {
    "apiId": 2263,
@@ -2000,9 +2012,9 @@
    "file": "sco-celtic.png"
   },
   "SCO:Dundee United": {
-   "apiId": 253,
-   "apiName": "Dundee",
-   "score": 0.94,
+   "apiId": 1386,
+   "apiName": "Dundee Utd",
+   "score": 1.0,
    "file": "sco-dundee-united.png"
   },
   "SCO:Heart of Midlothian": {
@@ -2270,9 +2282,9 @@
    "file": "svn-olimpija-ljubljana.png"
   },
   "SWE:AIK": {
-   "apiId": 15629,
-   "apiName": "AIK W",
-   "score": 0.96,
+   "apiId": 377,
+   "apiName": "AIK Stockholm",
+   "score": 0.91,
    "file": "swe-aik.png"
   },
   "SWE:BK Häcken": {
@@ -2413,6 +2425,12 @@
    "score": 1.0,
    "file": "ukr-oleksandriya.png"
   },
+  "UKR:Polissya Zhytomyr": {
+   "apiId": 6496,
+   "apiName": "Polessya",
+   "score": 1.0,
+   "file": "ukr-polissya-zhytomyr.png"
+  },
   "UKR:Shakhtar Donetsk": {
    "apiId": 550,
    "apiName": "Shakhtar Donetsk",
@@ -2444,9 +2462,9 @@
    "file": "wal-caernarfon-town.png"
   },
   "WAL:Connah's Quay Nomads": {
-   "apiId": 28677,
-   "apiName": "FC Nomads",
-   "score": 0.87,
+   "apiId": 357,
+   "apiName": "GAP Connah S Quay FC",
+   "score": 1.0,
    "file": "wal-connah-s-quay-nomads.png"
   },
   "WAL:Haverfordwest County": {
@@ -2474,26 +2492,5 @@
    "file": "wal-the-new-saints.png"
   }
  },
- "unmatched": [
-  {
-   "id": "DEN:AGF",
-   "best": "BK Chang",
-   "score": 0.57
-  },
-  {
-   "id": "EST:FCI Levadia",
-   "best": "Levadia Tallinn",
-   "score": 0.6
-  },
-  {
-   "id": "HUN:ETO Győr",
-   "best": "Pénzügyőr",
-   "score": 0.62
-  },
-  {
-   "id": "UKR:Polissya Zhytomyr",
-   "best": "Podillya Khmelnytskyi",
-   "score": 0.59
-  }
- ]
+ "unmatched": []
 }

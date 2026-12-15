@@ -1,0 +1,1378 @@
+[
+{
+"id": 560,
+"name": "Slavia Praha"
+},
+{
+"id": 567,
+"name": "Plzen"
+},
+{
+"id": 603,
+"name": "Zlin"
+},
+{
+"id": 628,
+"name": "Sparta Praha"
+},
+{
+"id": 640,
+"name": "Mlada Boleslav"
+},
+{
+"id": 782,
+"name": "Slovan Liberec"
+},
+{
+"id": 1122,
+"name": "FK Jablonec"
+},
+{
+"id": 2250,
+"name": "Sigma Olomouc"
+},
+{
+"id": 3713,
+"name": "Baník Ostrava"
+},
+{
+"id": 3714,
+"name": "Bohemians 1905"
+},
+{
+"id": 3715,
+"name": "Dukla Praha"
+},
+{
+"id": 3716,
+"name": "Karviná"
+},
+{
+"id": 3717,
+"name": "Opava"
+},
+{
+"id": 3718,
+"name": "Příbram"
+},
+{
+"id": 3719,
+"name": "Slovácko"
+},
+{
+"id": 3720,
+"name": "Teplice"
+},
+{
+"id": 3721,
+"name": "Baník Sokolov"
+},
+{
+"id": 3722,
+"name": "Chrudim"
+},
+{
+"id": 3723,
+"name": "Hradec Králové"
+},
+{
+"id": 3724,
+"name": "Pardubice"
+},
+{
+"id": 3725,
+"name": "Prostějov"
+},
+{
+"id": 3726,
+"name": "Táborsko"
+},
+{
+"id": 3727,
+"name": "Třinec"
+},
+{
+"id": 3728,
+"name": "Varnsdorf"
+},
+{
+"id": 3729,
+"name": "Viktoria Žižkov"
+},
+{
+"id": 3730,
+"name": "Vlašim"
+},
+{
+"id": 3731,
+"name": "Vysočina Jihlava"
+},
+{
+"id": 3732,
+"name": "Vítkovice"
+},
+{
+"id": 3733,
+"name": "Zbrojovka Brno"
+},
+{
+"id": 3734,
+"name": "Znojmo"
+},
+{
+"id": 3735,
+"name": "Ústí nad Labem"
+},
+{
+"id": 3736,
+"name": "České Budějovice"
+},
+{
+"id": 4257,
+"name": "Artis"
+},
+{
+"id": 4258,
+"name": "Slavoj Vyšehrad"
+},
+{
+"id": 7268,
+"name": "Admira Praha"
+},
+{
+"id": 7269,
+"name": "Aritma Praha"
+},
+{
+"id": 7270,
+"name": "Arsenal Česká Lípa"
+},
+{
+"id": 7271,
+"name": "Baník Souš"
+},
+{
+"id": 7272,
+"name": "Baník Union Nové Sedlo"
+},
+{
+"id": 7273,
+"name": "Benešov"
+},
+{
+"id": 7274,
+"name": "Benátky nad Jizerou"
+},
+{
+"id": 7275,
+"name": "Beskyd Frenštát"
+},
+{
+"id": 7276,
+"name": "Blansko"
+},
+{
+"id": 7277,
+"name": "Bospor Bohumín"
+},
+{
+"id": 7278,
+"name": "Brandýs nad Labem"
+},
+{
+"id": 7279,
+"name": "Brumov"
+},
+{
+"id": 7280,
+"name": "Bzenec"
+},
+{
+"id": 7281,
+"name": "Chlumec nad Cidlinou"
+},
+{
+"id": 7282,
+"name": "Chomutov"
+},
+{
+"id": 7283,
+"name": "Dobříš"
+},
+{
+"id": 7284,
+"name": "Dolní Benešov"
+},
+{
+"id": 7285,
+"name": "Doubravka"
+},
+{
+"id": 7286,
+"name": "Dvůr Králové"
+},
+{
+"id": 7287,
+"name": "Dětmarovice"
+},
+{
+"id": 7288,
+"name": "Frýdek-Místek"
+},
+{
+"id": 7289,
+"name": "Frýdlant"
+},
+{
+"id": 7290,
+"name": "HFK Olomouc"
+},
+{
+"id": 7291,
+"name": "Hanácká"
+},
+{
+"id": 7292,
+"name": "Havlíčkův Brod"
+},
+{
+"id": 7293,
+"name": "Havířov"
+},
+{
+"id": 7294,
+"name": "Heřmanice Slezská"
+},
+{
+"id": 7295,
+"name": "Hlinsko"
+},
+{
+"id": 7296,
+"name": "Hlučín"
+},
+{
+"id": 7297,
+"name": "Hodonín"
+},
+{
+"id": 7298,
+"name": "Horky nad Jizerou"
+},
+{
+"id": 7299,
+"name": "Hořovicko"
+},
+{
+"id": 7300,
+"name": "Hranice"
+},
+{
+"id": 7301,
+"name": "Humpolec"
+},
+{
+"id": 7302,
+"name": "Hvězda Cheb"
+},
+{
+"id": 7303,
+"name": "Jindřichův Hradec"
+},
+{
+"id": 7304,
+"name": "Jiskra Domažlice"
+},
+{
+"id": 7305,
+"name": "Jiskra Rýmařov"
+},
+{
+"id": 7306,
+"name": "Karlovy Vary"
+},
+{
+"id": 7307,
+"name": "Kladno"
+},
+{
+"id": 7308,
+"name": "Klatovy"
+},
+{
+"id": 7309,
+"name": "Kolín"
+},
+{
+"id": 7310,
+"name": "Komárov"
+},
+{
+"id": 7311,
+"name": "Kozlovice"
+},
+{
+"id": 7312,
+"name": "Králův Dvůr"
+},
+{
+"id": 7313,
+"name": "Letohrad"
+},
+{
+"id": 7314,
+"name": "Libčany"
+},
+{
+"id": 7315,
+"name": "Loko Vltavín"
+},
+{
+"id": 7316,
+"name": "Louny"
+},
+{
+"id": 7317,
+"name": "Mariánské Lázně"
+},
+{
+"id": 7318,
+"name": "Meteor Praha"
+},
+{
+"id": 7319,
+"name": "Motorlet Praha"
+},
+{
+"id": 7320,
+"name": "Neratovice-Byškovice"
+},
+{
+"id": 7321,
+"name": "Nová Včelnice"
+},
+{
+"id": 7322,
+"name": "Nové Sady"
+},
+{
+"id": 7323,
+"name": "Nový Jičín"
+},
+{
+"id": 7324,
+"name": "Náchod"
+},
+{
+"id": 7325,
+"name": "Odra Petřkovice"
+},
+{
+"id": 7326,
+"name": "Olešnice u Bouzova"
+},
+{
+"id": 7327,
+"name": "Olympie Březová"
+},
+{
+"id": 7328,
+"name": "Ostrov"
+},
+{
+"id": 7329,
+"name": "Ostrá"
+},
+{
+"id": 7330,
+"name": "Petřín Plzeň"
+},
+{
+"id": 7331,
+"name": "Polaban Nymburk"
+},
+{
+"id": 7332,
+"name": "Polanka nad Odrou"
+},
+{
+"id": 7333,
+"name": "Poříčany"
+},
+{
+"id": 7334,
+"name": "Písek"
+},
+{
+"id": 7335,
+"name": "Přední Kopanina"
+},
+{
+"id": 7336,
+"name": "Přepeře"
+},
+{
+"id": 7337,
+"name": "Přeštice"
+},
+{
+"id": 7338,
+"name": "Rakovník"
+},
+{
+"id": 7339,
+"name": "Rokycany"
+},
+{
+"id": 7340,
+"name": "Skalice"
+},
+{
+"id": 7341,
+"name": "Skaštice"
+},
+{
+"id": 7342,
+"name": "Slaný"
+},
+{
+"id": 7343,
+"name": "Slavičín"
+},
+{
+"id": 7344,
+"name": "Slavoj Olympia Bruntál"
+},
+{
+"id": 7345,
+"name": "Slavoj Polná"
+},
+{
+"id": 7346,
+"name": "Slovan Moravská Třebová"
+},
+{
+"id": 7347,
+"name": "Slovan Rosice"
+},
+{
+"id": 7348,
+"name": "Slovan Velvary"
+},
+{
+"id": 7349,
+"name": "Sokol Brozany"
+},
+{
+"id": 7350,
+"name": "Sokol Hostouň"
+},
+{
+"id": 7351,
+"name": "Sokol Lanžhot"
+},
+{
+"id": 7352,
+"name": "Sokol Libiš"
+},
+{
+"id": 7353,
+"name": "Sokol Nevšová"
+},
+{
+"id": 7354,
+"name": "Sokol Srbice"
+},
+{
+"id": 7355,
+"name": "Sokol Tasovice"
+},
+{
+"id": 7356,
+"name": "Sokol Zápy"
+},
+{
+"id": 7357,
+"name": "Sokol Želetava"
+},
+{
+"id": 7358,
+"name": "Sokol Živanice"
+},
+{
+"id": 7359,
+"name": "Sparta Kutná Hora"
+},
+{
+"id": 7360,
+"name": "Spartak Soběslav"
+},
+{
+"id": 7361,
+"name": "Start Brno"
+},
+{
+"id": 7362,
+"name": "Stará Říše"
+},
+{
+"id": 7363,
+"name": "Strání"
+},
+{
+"id": 7364,
+"name": "Tatran Rakovník"
+},
+{
+"id": 7365,
+"name": "Tatran Sedlčany"
+},
+{
+"id": 7366,
+"name": "Tatran Všechovice"
+},
+{
+"id": 7367,
+"name": "Trutnov"
+},
+{
+"id": 7368,
+"name": "Unie Hlubina"
+},
+{
+"id": 7369,
+"name": "Uničov"
+},
+{
+"id": 7370,
+"name": "Valašské Meziříčí"
+},
+{
+"id": 7371,
+"name": "Velká Bíteš"
+},
+{
+"id": 7372,
+"name": "Velké Hamry"
+},
+{
+"id": 7373,
+"name": "Velké Meziříčí"
+},
+{
+"id": 7374,
+"name": "Viktoria Otrokovice"
+},
+{
+"id": 7375,
+"name": "Viktorie Přerov"
+},
+{
+"id": 7376,
+"name": "Vrchovina"
+},
+{
+"id": 7377,
+"name": "Vsetín"
+},
+{
+"id": 7378,
+"name": "Vysoké Mýto"
+},
+{
+"id": 7379,
+"name": "Vyškov"
+},
+{
+"id": 7380,
+"name": "Zbuzany"
+},
+{
+"id": 7381,
+"name": "Ústí nad Orlicí"
+},
+{
+"id": 7382,
+"name": "Český Brod"
+},
+{
+"id": 7383,
+"name": "Český lev - Union Beroun"
+},
+{
+"id": 7384,
+"name": "Čáslav"
+},
+{
+"id": 7385,
+"name": "Štěchovice"
+},
+{
+"id": 7386,
+"name": "Štětí"
+},
+{
+"id": 7387,
+"name": "Šumperk"
+},
+{
+"id": 7388,
+"name": "Ždírec nad Doubravou"
+},
+{
+"id": 7389,
+"name": "Žďár nad Sázavou"
+},
+{
+"id": 7933,
+"name": "Slavia Praha U19"
+},
+{
+"id": 7969,
+"name": "Sigma Olomouc U19"
+},
+{
+"id": 7970,
+"name": "Viktoria Plzeň U19"
+},
+{
+"id": 7995,
+"name": "Sparta Praha U19"
+},
+{
+"id": 8617,
+"name": "Příbram II"
+},
+{
+"id": 8618,
+"name": "Slavia Praha II"
+},
+{
+"id": 8619,
+"name": "Sparta Praha II"
+},
+{
+"id": 8620,
+"name": "Viktoria Plzeň II"
+},
+{
+"id": 8621,
+"name": "Baník Ostrava II"
+},
+{
+"id": 8622,
+"name": "Sigma Olomouc II"
+},
+{
+"id": 8623,
+"name": "Slovácko II"
+},
+{
+"id": 8624,
+"name": "Uherský Brod"
+},
+{
+"id": 8625,
+"name": "Zlín II"
+},
+{
+"id": 8626,
+"name": "Otava Katovice"
+},
+{
+"id": 8627,
+"name": "Slavoj Mýto"
+},
+{
+"id": 8628,
+"name": "Sokol Čížová"
+},
+{
+"id": 8629,
+"name": "České Budějovice II"
+},
+{
+"id": 8630,
+"name": "Bystřice nad Pernštejnem"
+},
+{
+"id": 8631,
+"name": "Břeclav"
+},
+{
+"id": 8632,
+"name": "Vysočina Jihlava II"
+},
+{
+"id": 8633,
+"name": "Zbrojovka Brno II"
+},
+{
+"id": 10923,
+"name": "Slavia Praha W"
+},
+{
+"id": 10925,
+"name": "Sparta Praha W"
+},
+{
+"id": 12797,
+"name": "Jablonec II"
+},
+{
+"id": 12816,
+"name": "Mladá Boleslav II"
+},
+{
+"id": 12855,
+"name": "Slovan Liberec II"
+},
+{
+"id": 12877,
+"name": "Teplice II"
+},
+{
+"id": 14004,
+"name": "Kosmonosy"
+},
+{
+"id": 14005,
+"name": "Povltava FA"
+},
+{
+"id": 14473,
+"name": "Bohemians 1905 II"
+},
+{
+"id": 14495,
+"name": "Hradec Králové II"
+},
+{
+"id": 14649,
+"name": "Bystrc Kníničky"
+},
+{
+"id": 14657,
+"name": "Dobrovice"
+},
+{
+"id": 14747,
+"name": "Pardubice II"
+},
+{
+"id": 14830,
+"name": "Baník Ostrava U19"
+},
+{
+"id": 14831,
+"name": "Hradec Králové U19"
+},
+{
+"id": 14832,
+"name": "Karviná U19"
+},
+{
+"id": 14833,
+"name": "Meteor Praha U19"
+},
+{
+"id": 14834,
+"name": "Mladá Boleslav U19"
+},
+{
+"id": 14835,
+"name": "Opava U19"
+},
+{
+"id": 14836,
+"name": "Pardubice U19"
+},
+{
+"id": 14837,
+"name": "Příbram U19"
+},
+{
+"id": 14838,
+"name": "Slovácko U19"
+},
+{
+"id": 14839,
+"name": "Zbrojovka Brno U19"
+},
+{
+"id": 14840,
+"name": "Zlín U19"
+},
+{
+"id": 14841,
+"name": "České Budějovice U19"
+},
+{
+"id": 14842,
+"name": "Horní Heršpice W"
+},
+{
+"id": 14843,
+"name": "Viktoria Plzeň W"
+},
+{
+"id": 14844,
+"name": "Dukla Praha W"
+},
+{
+"id": 14845,
+"name": "Pardubice W"
+},
+{
+"id": 14846,
+"name": "Slovan Liberec W"
+},
+{
+"id": 14847,
+"name": "Slovácko W"
+},
+{
+"id": 15132,
+"name": "Dukla Praha II"
+},
+{
+"id": 15133,
+"name": "Sokol Lom"
+},
+{
+"id": 15134,
+"name": "Karviná II"
+},
+{
+"id": 15135,
+"name": "Opava II"
+},
+{
+"id": 15136,
+"name": "Třinec II"
+},
+{
+"id": 16875,
+"name": "Bílovec"
+},
+{
+"id": 16876,
+"name": "Holešov"
+},
+{
+"id": 16877,
+"name": "Vratimov"
+},
+{
+"id": 17018,
+"name": "Brná"
+},
+{
+"id": 17235,
+"name": "Baník Most"
+},
+{
+"id": 17236,
+"name": "Tochovice"
+},
+{
+"id": 17237,
+"name": "Baník Most"
+},
+{
+"id": 19060,
+"name": "Czechia U19 W"
+},
+{
+"id": 19197,
+"name": "Baník Ostrava W"
+},
+{
+"id": 19200,
+"name": "Dukla Praha U19"
+},
+{
+"id": 19201,
+"name": "Vysočina Jihlava U19"
+},
+{
+"id": 19420,
+"name": "Baťov"
+},
+{
+"id": 19421,
+"name": "Břidličná"
+},
+{
+"id": 19422,
+"name": "Cidlina Novy Bydzov"
+},
+{
+"id": 19423,
+"name": "Dolany"
+},
+{
+"id": 19424,
+"name": "Dálnice Speřice"
+},
+{
+"id": 19425,
+"name": "Hřebeč"
+},
+{
+"id": 19426,
+"name": "Jankov"
+},
+{
+"id": 19427,
+"name": "Karlovy Vary-Dvory"
+},
+{
+"id": 19428,
+"name": "Krnov"
+},
+{
+"id": 19429,
+"name": "Libišany"
+},
+{
+"id": 19430,
+"name": "Nový Bor"
+},
+{
+"id": 19431,
+"name": "Rousínov"
+},
+{
+"id": 19432,
+"name": "Slavoj Český Krumlov"
+},
+{
+"id": 19433,
+"name": "Sokol Kateřinice"
+},
+{
+"id": 19434,
+"name": "Sokol Kralovice"
+},
+{
+"id": 19435,
+"name": "Sokol Nová Ves pod Pleší"
+},
+{
+"id": 19436,
+"name": "Tatran Bohunice"
+},
+{
+"id": 19437,
+"name": "Turnov"
+},
+{
+"id": 19438,
+"name": "Vilémov"
+},
+{
+"id": 19439,
+"name": "Újezd Praha 4"
+},
+{
+"id": 19440,
+"name": "Šternberk"
+},
+{
+"id": 19638,
+"name": "Horní Bříza"
+},
+{
+"id": 19639,
+"name": "Jiskra Domažlice II"
+},
+{
+"id": 19640,
+"name": "Admira Praha II"
+},
+{
+"id": 19641,
+"name": "Chrudim II"
+},
+{
+"id": 19655,
+"name": "Bohunice"
+},
+{
+"id": 19688,
+"name": "Krupka"
+},
+{
+"id": 19689,
+"name": "Kuřim"
+},
+{
+"id": 19720,
+"name": "Velim"
+},
+{
+"id": 19734,
+"name": "Čáslav II"
+},
+{
+"id": 19785,
+"name": "Nová Ves NMM"
+},
+{
+"id": 20825,
+"name": "Sparta Brno"
+},
+{
+"id": 20893,
+"name": "Stitna nad Vlari"
+},
+{
+"id": 20894,
+"name": "Trebon"
+},
+{
+"id": 21031,
+"name": "Olympia Radotin"
+},
+{
+"id": 21483,
+"name": "Kolovec"
+},
+{
+"id": 21499,
+"name": "Strakonice"
+},
+{
+"id": 21559,
+"name": "Frýdek-Místek U19"
+},
+{
+"id": 21560,
+"name": "Slovan Liberec U19"
+},
+{
+"id": 21617,
+"name": "Jeseník"
+},
+{
+"id": 21618,
+"name": "Kostelec na Hané"
+},
+{
+"id": 21619,
+"name": "Petřvald na Moravě"
+},
+{
+"id": 21620,
+"name": "Sokol Čechovice"
+},
+{
+"id": 21646,
+"name": "Tachov"
+},
+{
+"id": 21647,
+"name": "Sokol Nespeky"
+},
+{
+"id": 21648,
+"name": "Slavia Hradec Králové"
+},
+{
+"id": 21649,
+"name": "Spoje Praha"
+},
+{
+"id": 21650,
+"name": "Líšeň II"
+},
+{
+"id": 21651,
+"name": "Pelhřimov"
+},
+{
+"id": 21652,
+"name": "Řepiště"
+},
+{
+"id": 21901,
+"name": "Boskovice"
+},
+{
+"id": 21903,
+"name": "Cesky Tesin"
+},
+{
+"id": 21912,
+"name": "Kravare"
+},
+{
+"id": 21913,
+"name": "Liberec U19"
+},
+{
+"id": 21914,
+"name": "Luhacovice"
+},
+{
+"id": 21980,
+"name": "Baník Modlany"
+},
+{
+"id": 21981,
+"name": "Chrastava"
+},
+{
+"id": 21982,
+"name": "Hluboka nad Vltavou"
+},
+{
+"id": 21983,
+"name": "MILO Olomouc"
+},
+{
+"id": 21984,
+"name": "Spartak Průhonice"
+},
+{
+"id": 21985,
+"name": "Tempo Praha"
+},
+{
+"id": 22094,
+"name": "Táborsko II"
+},
+{
+"id": 22421,
+"name": "Sparta Praha U21"
+},
+{
+"id": 24109,
+"name": "FC Praha W"
+},
+{
+"id": 24187,
+"name": "Jablonec U19"
+},
+{
+"id": 24188,
+"name": "Pustá Polom"
+},
+{
+"id": 24189,
+"name": "Kvasice"
+},
+{
+"id": 24190,
+"name": "FS Třebíč"
+},
+{
+"id": 24191,
+"name": "Horní Ředice"
+},
+{
+"id": 24192,
+"name": "Slovan Hrádek nad Nisou"
+},
+{
+"id": 24193,
+"name": "Spartak Police n/Metují"
+},
+{
+"id": 24194,
+"name": "Ústí nad Labem II"
+},
+{
+"id": 24195,
+"name": "Milin"
+},
+{
+"id": 24196,
+"name": "Slavia Vejprnice"
+},
+{
+"id": 24197,
+"name": "TJ Přeštice"
+},
+{
+"id": 24199,
+"name": "Pěnčín"
+},
+{
+"id": 24200,
+"name": "Rapid Psáry"
+},
+{
+"id": 24201,
+"name": "Slavoj Žatec"
+},
+{
+"id": 24202,
+"name": "Sokol Železnice"
+},
+{
+"id": 24204,
+"name": "Česká Třebová"
+},
+{
+"id": 24224,
+"name": "Petřín Plzeň II"
+},
+{
+"id": 26124,
+"name": "Chotebor"
+},
+{
+"id": 26125,
+"name": "Jakubcovice"
+},
+{
+"id": 26126,
+"name": "Litomericko"
+},
+{
+"id": 26127,
+"name": "Milevsko"
+},
+{
+"id": 26128,
+"name": "Svitavy"
+},
+{
+"id": 26129,
+"name": "Zabreh"
+},
+{
+"id": 26228,
+"name": "Křimice"
+},
+{
+"id": 26229,
+"name": "Třebíč"
+},
+{
+"id": 26230,
+"name": "Kroměříž II"
+},
+{
+"id": 26231,
+"name": "Stonava"
+},
+{
+"id": 26232,
+"name": "Slavia III"
+},
+{
+"id": 26241,
+"name": "Ráječko"
+},
+{
+"id": 26991,
+"name": "Kbely"
+},
+{
+"id": 26992,
+"name": "Hluk"
+},
+{
+"id": 26993,
+"name": "Ledec nad Sazavou"
+},
+{
+"id": 27092,
+"name": "Czechia U16 W"
+},
+{
+"id": 27093,
+"name": "Czechia U17 W"
+},
+{
+"id": 27094,
+"name": "Czechia U23 W"
+},
+{
+"id": 27305,
+"name": "FK Ceska Lipa B"
+},
+{
+"id": 27311,
+"name": "Junior Decin"
+},
+{
+"id": 27887,
+"name": "Spartak Pribram"
+},
+{
+"id": 27888,
+"name": "Nyrsko"
+},
+{
+"id": 27889,
+"name": "Vykan"
+},
+{
+"id": 27891,
+"name": "Teplice U19"
+},
+{
+"id": 27927,
+"name": "Bedrichov"
+},
+{
+"id": 27928,
+"name": "Prostejov B"
+},
+{
+"id": 27929,
+"name": "SK Krumvir"
+},
+{
+"id": 27930,
+"name": "Frydek-Mistek B"
+},
+{
+"id": 27970,
+"name": "Belotin"
+},
+{
+"id": 27971,
+"name": "Branik"
+},
+{
+"id": 27972,
+"name": "Hermanuv Mestec"
+},
+{
+"id": 27973,
+"name": "Sl. Ceske Budejovice"
+},
+{
+"id": 27974,
+"name": "Horni Becva"
+},
+{
+"id": 27975,
+"name": "Klasterec n. Oh."
+},
+{
+"id": 27976,
+"name": "Rychnov n. Kneznou"
+},
+{
+"id": 27977,
+"name": "TJ Bystrice"
+},
+{
+"id": 27978,
+"name": "Vestec"
+},
+{
+"id": 28234,
+"name": "Prague Raptors W"
+},
+{
+"id": 28561,
+"name": "Tichá"
+}
+]

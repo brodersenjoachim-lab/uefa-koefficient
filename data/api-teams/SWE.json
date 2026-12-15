@@ -1,0 +1,1946 @@
+[
+{
+"id": 363,
+"name": "Hammarby FF"
+},
+{
+"id": 364,
+"name": "Djurgardens IF"
+},
+{
+"id": 365,
+"name": "Orebro SK"
+},
+{
+"id": 366,
+"name": "IFK Goteborg"
+},
+{
+"id": 367,
+"name": "BK Hacken"
+},
+{
+"id": 368,
+"name": "Dalkurd FF"
+},
+{
+"id": 369,
+"name": "Trelleborg"
+},
+{
+"id": 370,
+"name": "Sirius"
+},
+{
+"id": 371,
+"name": "IF Brommapojkarna"
+},
+{
+"id": 372,
+"name": "IF Elfsborg"
+},
+{
+"id": 373,
+"name": "GIF Sundsvall"
+},
+{
+"id": 374,
+"name": "Kalmar FF"
+},
+{
+"id": 375,
+"name": "Malmo FF"
+},
+{
+"id": 376,
+"name": "Ostersunds FK"
+},
+{
+"id": 377,
+"name": "AIK Stockholm"
+},
+{
+"id": 378,
+"name": "IFK Norrkoping"
+},
+{
+"id": 764,
+"name": "Jonkopings Sodra"
+},
+{
+"id": 765,
+"name": "AFC Eskilstuna"
+},
+{
+"id": 766,
+"name": "Halmstad"
+},
+{
+"id": 811,
+"name": "Helsingborg"
+},
+{
+"id": 812,
+"name": "Falkenbergs FF"
+},
+{
+"id": 813,
+"name": "Gefle IF"
+},
+{
+"id": 2162,
+"name": "Atvidabergs FF"
+},
+{
+"id": 2163,
+"name": "IFK Varnamo"
+},
+{
+"id": 2164,
+"name": "IK Frej"
+},
+{
+"id": 2165,
+"name": "Ljungskile SK"
+},
+{
+"id": 2166,
+"name": "Orgryte IS"
+},
+{
+"id": 2167,
+"name": "Syrianska FC"
+},
+{
+"id": 2168,
+"name": "Angelholms FF"
+},
+{
+"id": 2169,
+"name": "Assyriska FF"
+},
+{
+"id": 2170,
+"name": "Gais"
+},
+{
+"id": 2171,
+"name": "Varbergs BoIS FC"
+},
+{
+"id": 2172,
+"name": "Degerfors IF"
+},
+{
+"id": 2173,
+"name": "Norrby IF"
+},
+{
+"id": 2174,
+"name": "Osters IF"
+},
+{
+"id": 2175,
+"name": "IK brage"
+},
+{
+"id": 2176,
+"name": "Landskrona BoIS"
+},
+{
+"id": 2240,
+"name": "Mjallby AIF"
+},
+{
+"id": 2241,
+"name": "Vasteras SK FK"
+},
+{
+"id": 6655,
+"name": "Akropolis"
+},
+{
+"id": 6656,
+"name": "Assyriska BK"
+},
+{
+"id": 6657,
+"name": "Astrio"
+},
+{
+"id": 6658,
+"name": "Bromölla"
+},
+{
+"id": 6659,
+"name": "Carlstad United"
+},
+{
+"id": 6660,
+"name": "Dagsbergs"
+},
+{
+"id": 6661,
+"name": "Eneby"
+},
+{
+"id": 6662,
+"name": "Enskede"
+},
+{
+"id": 6663,
+"name": "Eskilsminne"
+},
+{
+"id": 6664,
+"name": "Forssa"
+},
+{
+"id": 6665,
+"name": "Franke"
+},
+{
+"id": 6666,
+"name": "Gamla Upsala"
+},
+{
+"id": 6667,
+"name": "Gauthiod"
+},
+{
+"id": 6668,
+"name": "Gnosjö"
+},
+{
+"id": 6669,
+"name": "Gottne"
+},
+{
+"id": 6670,
+"name": "Grebbestad"
+},
+{
+"id": 6671,
+"name": "Gute"
+},
+{
+"id": 6672,
+"name": "Haninge"
+},
+{
+"id": 6673,
+"name": "Hittarp"
+},
+{
+"id": 6674,
+"name": "Hudiksvall"
+},
+{
+"id": 6675,
+"name": "Husqvarna"
+},
+{
+"id": 6676,
+"name": "Hässleholms IF"
+},
+{
+"id": 6677,
+"name": "Höganäs"
+},
+{
+"id": 6678,
+"name": "Högsäter"
+},
+{
+"id": 6679,
+"name": "IFK Luleå"
+},
+{
+"id": 6680,
+"name": "IFK Timrå"
+},
+{
+"id": 6681,
+"name": "IFK Östersund"
+},
+{
+"id": 6682,
+"name": "Karlberg"
+},
+{
+"id": 6683,
+"name": "Karlskrona"
+},
+{
+"id": 6684,
+"name": "Karlstad"
+},
+{
+"id": 6685,
+"name": "Lidingö"
+},
+{
+"id": 6686,
+"name": "Lindome"
+},
+{
+"id": 6687,
+"name": "Lund"
+},
+{
+"id": 6689,
+"name": "Newroz"
+},
+{
+"id": 6690,
+"name": "Norrtälje"
+},
+{
+"id": 6691,
+"name": "Nyköping"
+},
+{
+"id": 6692,
+"name": "Oskarshamns AIK"
+},
+{
+"id": 6693,
+"name": "Qviding FIF"
+},
+{
+"id": 6694,
+"name": "Rosengård"
+},
+{
+"id": 6695,
+"name": "Rynninge"
+},
+{
+"id": 6696,
+"name": "Råslätts"
+},
+{
+"id": 6697,
+"name": "Sandviken"
+},
+{
+"id": 6698,
+"name": "Skövde AIK"
+},
+{
+"id": 6699,
+"name": "Sollentuna"
+},
+{
+"id": 6700,
+"name": "Stocksund"
+},
+{
+"id": 6701,
+"name": "Torns"
+},
+{
+"id": 6702,
+"name": "Trollhättan"
+},
+{
+"id": 6703,
+"name": "Tvååker"
+},
+{
+"id": 6704,
+"name": "Tågarps AIK"
+},
+{
+"id": 6705,
+"name": "Umeå FC"
+},
+{
+"id": 6706,
+"name": "Utsikten"
+},
+{
+"id": 6707,
+"name": "Vartans"
+},
+{
+"id": 6708,
+"name": "Vasalund"
+},
+{
+"id": 6709,
+"name": "Vattholma"
+},
+{
+"id": 6710,
+"name": "Velebit"
+},
+{
+"id": 6711,
+"name": "Vendelsö"
+},
+{
+"id": 6712,
+"name": "Vinberg"
+},
+{
+"id": 6713,
+"name": "Vänersborgs IF"
+},
+{
+"id": 6714,
+"name": "Värmbols"
+},
+{
+"id": 6715,
+"name": "Växjö United"
+},
+{
+"id": 6716,
+"name": "Vårgårda"
+},
+{
+"id": 6717,
+"name": "Östria Lambohov"
+},
+{
+"id": 7880,
+"name": "APOEL U19"
+},
+{
+"id": 10156,
+"name": "Mora"
+},
+{
+"id": 10302,
+"name": "Senegal U20"
+},
+{
+"id": 10893,
+"name": "Göteborg W"
+},
+{
+"id": 10900,
+"name": "Piteå W"
+},
+{
+"id": 11075,
+"name": "Rosengård W"
+},
+{
+"id": 11076,
+"name": "Djurgården W"
+},
+{
+"id": 11077,
+"name": "Eskilstuna United W"
+},
+{
+"id": 11078,
+"name": "KIF Örebro W"
+},
+{
+"id": 11079,
+"name": "Kristianstad W"
+},
+{
+"id": 11080,
+"name": "Linköping W"
+},
+{
+"id": 11081,
+"name": "Umeå W"
+},
+{
+"id": 11082,
+"name": "Uppsala W"
+},
+{
+"id": 11083,
+"name": "Vittsjö W"
+},
+{
+"id": 11084,
+"name": "Växjö W"
+},
+{
+"id": 11659,
+"name": "IF Karlstad"
+},
+{
+"id": 11660,
+"name": "Karlslund"
+},
+{
+"id": 11661,
+"name": "Sylvia"
+},
+{
+"id": 11662,
+"name": "Umea FF"
+},
+{
+"id": 11663,
+"name": "Täby"
+},
+{
+"id": 11664,
+"name": "Örebro Syrianska"
+},
+{
+"id": 11665,
+"name": "Boden"
+},
+{
+"id": 11666,
+"name": "Forward"
+},
+{
+"id": 11667,
+"name": "Linköping City"
+},
+{
+"id": 11668,
+"name": "Arameiska / Syrianska"
+},
+{
+"id": 11669,
+"name": "Skellefteå"
+},
+{
+"id": 11670,
+"name": "Sleipner"
+},
+{
+"id": 11671,
+"name": "Piteå"
+},
+{
+"id": 11672,
+"name": "Assyriska Turabdin"
+},
+{
+"id": 11673,
+"name": "Motala"
+},
+{
+"id": 11674,
+"name": "Oddevold"
+},
+{
+"id": 11675,
+"name": "Kristianstad"
+},
+{
+"id": 11676,
+"name": "Höllviken"
+},
+{
+"id": 11677,
+"name": "Prespa Birlik"
+},
+{
+"id": 12570,
+"name": "Ahlafors"
+},
+{
+"id": 12571,
+"name": "IF Karlstad II"
+},
+{
+"id": 12572,
+"name": "IFK Tidaholm"
+},
+{
+"id": 12573,
+"name": "Lidköping"
+},
+{
+"id": 12574,
+"name": "Nordvärmland"
+},
+{
+"id": 12575,
+"name": "Stenungsund"
+},
+{
+"id": 12576,
+"name": "Sävedalen"
+},
+{
+"id": 12577,
+"name": "Vänersborgs FK"
+},
+{
+"id": 12578,
+"name": "Enköping"
+},
+{
+"id": 12579,
+"name": "Fagersta Södra IK"
+},
+{
+"id": 12580,
+"name": "Fanna BK"
+},
+{
+"id": 12581,
+"name": "IFK Österåker"
+},
+{
+"id": 12582,
+"name": "Kungsängen"
+},
+{
+"id": 12583,
+"name": "Kvarnsveden"
+},
+{
+"id": 12584,
+"name": "Skiljebo"
+},
+{
+"id": 12585,
+"name": "Stockholm Internazionale"
+},
+{
+"id": 12586,
+"name": "Friska Viljor"
+},
+{
+"id": 12587,
+"name": "IFK Umeå"
+},
+{
+"id": 12588,
+"name": "Morön"
+},
+{
+"id": 12589,
+"name": "Notvikens IK"
+},
+{
+"id": 12590,
+"name": "Sandviks"
+},
+{
+"id": 12591,
+"name": "Stöde"
+},
+{
+"id": 12592,
+"name": "Täfteå"
+},
+{
+"id": 12593,
+"name": "Umeå FC Akademi"
+},
+{
+"id": 12594,
+"name": "Ytterhogdal"
+},
+{
+"id": 12595,
+"name": "Assyriska IF"
+},
+{
+"id": 12596,
+"name": "Huddinge"
+},
+{
+"id": 12597,
+"name": "IFK Eskilstuna"
+},
+{
+"id": 12598,
+"name": "Kumla"
+},
+{
+"id": 12599,
+"name": "Trosa-Vagnhärad SK"
+},
+{
+"id": 12600,
+"name": "Tyresö W"
+},
+{
+"id": 12601,
+"name": "Olympic"
+},
+{
+"id": 12602,
+"name": "Eslov"
+},
+{
+"id": 12603,
+"name": "Halmia"
+},
+{
+"id": 12604,
+"name": "IFK Malmö"
+},
+{
+"id": 12605,
+"name": "Limhamn Bunkeflo 07"
+},
+{
+"id": 12606,
+"name": "Onsala"
+},
+{
+"id": 12607,
+"name": "Ullared"
+},
+{
+"id": 12608,
+"name": "Varbergs GIF"
+},
+{
+"id": 12609,
+"name": "Västra Frölunda"
+},
+{
+"id": 12610,
+"name": "Almeboda Linneryd"
+},
+{
+"id": 12611,
+"name": "Asarum"
+},
+{
+"id": 12612,
+"name": "Berga"
+},
+{
+"id": 12613,
+"name": "Dalstorps"
+},
+{
+"id": 12614,
+"name": "IFK Hässleholm"
+},
+{
+"id": 12615,
+"name": "Karlshamn"
+},
+{
+"id": 12616,
+"name": "Nosaby"
+},
+{
+"id": 12617,
+"name": "Räppe"
+},
+{
+"id": 12618,
+"name": "Tord"
+},
+{
+"id": 12619,
+"name": "Österlen"
+},
+{
+"id": 12620,
+"name": "Torslanda"
+},
+{
+"id": 12621,
+"name": "Uddevalla"
+},
+{
+"id": 12622,
+"name": "FBK Karlstad"
+},
+{
+"id": 12623,
+"name": "Hisingsbacka"
+},
+{
+"id": 12624,
+"name": "Skoftebyn"
+},
+{
+"id": 12625,
+"name": "Lerum"
+},
+{
+"id": 12626,
+"name": "Gunnilse"
+},
+{
+"id": 12627,
+"name": "Kortedala"
+},
+{
+"id": 12628,
+"name": "Sundbyberg"
+},
+{
+"id": 12629,
+"name": "Valbo"
+},
+{
+"id": 12630,
+"name": "Bollnäs"
+},
+{
+"id": 12631,
+"name": "Strömsberg"
+},
+{
+"id": 12632,
+"name": "Aspudden-Tellus"
+},
+{
+"id": 12633,
+"name": "Eskilstuna City"
+},
+{
+"id": 12634,
+"name": "Håbo"
+},
+{
+"id": 12635,
+"name": "Syrianska IF"
+},
+{
+"id": 12636,
+"name": "Boo"
+},
+{
+"id": 12637,
+"name": "Värmdö"
+},
+{
+"id": 12638,
+"name": "Västerås IK"
+},
+{
+"id": 12639,
+"name": "Anundsjö"
+},
+{
+"id": 12640,
+"name": "Kramfors-Alliansen"
+},
+{
+"id": 12641,
+"name": "Gällivare Malmbergets"
+},
+{
+"id": 12642,
+"name": "Härnösand"
+},
+{
+"id": 12643,
+"name": "Söderhamn"
+},
+{
+"id": 12644,
+"name": "Ånge"
+},
+{
+"id": 12645,
+"name": "Tyresö"
+},
+{
+"id": 12646,
+"name": "AFK Linköping"
+},
+{
+"id": 12647,
+"name": "Södertälje"
+},
+{
+"id": 12648,
+"name": "Nora"
+},
+{
+"id": 12650,
+"name": "Smedby"
+},
+{
+"id": 12651,
+"name": "Vimmerby"
+},
+{
+"id": 12652,
+"name": "Stafsinge"
+},
+{
+"id": 12653,
+"name": "Högaborg"
+},
+{
+"id": 12654,
+"name": "Kvarnby"
+},
+{
+"id": 12655,
+"name": "Tenhult"
+},
+{
+"id": 12656,
+"name": "Akademi HIF"
+},
+{
+"id": 12657,
+"name": "Laholm"
+},
+{
+"id": 12658,
+"name": "Nässjö"
+},
+{
+"id": 12659,
+"name": "Lindsdal"
+},
+{
+"id": 12660,
+"name": "Sölvesborg"
+},
+{
+"id": 12661,
+"name": "Nybro"
+},
+{
+"id": 12662,
+"name": "BW 90"
+},
+{
+"id": 12810,
+"name": "Lunds SK"
+},
+{
+"id": 12854,
+"name": "Skabersjö"
+},
+{
+"id": 13165,
+"name": "FBK Karlstad"
+},
+{
+"id": 13810,
+"name": "Åmål"
+},
+{
+"id": 14107,
+"name": "Anderstorp"
+},
+{
+"id": 14108,
+"name": "Angered BK"
+},
+{
+"id": 14109,
+"name": "Boxholm"
+},
+{
+"id": 14110,
+"name": "Ekedalen"
+},
+{
+"id": 14111,
+"name": "IFK Falköping"
+},
+{
+"id": 14112,
+"name": "Lödde"
+},
+{
+"id": 14113,
+"name": "Rosersberg"
+},
+{
+"id": 14114,
+"name": "Åryd"
+},
+{
+"id": 14467,
+"name": "Argo"
+},
+{
+"id": 14482,
+"name": "Eskilstuna FC"
+},
+{
+"id": 14486,
+"name": "Flagg"
+},
+{
+"id": 14491,
+"name": "GoF"
+},
+{
+"id": 14492,
+"name": "Helsingkrona"
+},
+{
+"id": 14497,
+"name": "Härlanda Prisoners"
+},
+{
+"id": 14505,
+"name": "Kullavägen"
+},
+{
+"id": 14510,
+"name": "Nacka Iliria"
+},
+{
+"id": 14514,
+"name": "Näshulta"
+},
+{
+"id": 14519,
+"name": "Rinkeby United"
+},
+{
+"id": 14529,
+"name": "Strass"
+},
+{
+"id": 14538,
+"name": "Västra Ingelstad"
+},
+{
+"id": 14543,
+"name": "Åstorp"
+},
+{
+"id": 14544,
+"name": "Nike"
+},
+{
+"id": 15629,
+"name": "AIK W"
+},
+{
+"id": 15630,
+"name": "Hammarby W"
+},
+{
+"id": 15957,
+"name": "Sandviken W"
+},
+{
+"id": 16001,
+"name": "Alingsås W"
+},
+{
+"id": 16002,
+"name": "Bollstanäs W"
+},
+{
+"id": 16003,
+"name": "Borgeby W"
+},
+{
+"id": 16004,
+"name": "Brommapojkarna W"
+},
+{
+"id": 16005,
+"name": "Jitex W"
+},
+{
+"id": 16006,
+"name": "Kalmar W"
+},
+{
+"id": 16007,
+"name": "Mallbacken W"
+},
+{
+"id": 16008,
+"name": "Norrköping W"
+},
+{
+"id": 16009,
+"name": "Sundsvall W"
+},
+{
+"id": 16010,
+"name": "Älvsjö AIK W"
+},
+{
+"id": 16011,
+"name": "Lidköping W"
+},
+{
+"id": 16012,
+"name": "Morön W"
+},
+{
+"id": 16013,
+"name": "Gefle W"
+},
+{
+"id": 16014,
+"name": "Göteborgs DFF W"
+},
+{
+"id": 16015,
+"name": "Hammenhögs W"
+},
+{
+"id": 16016,
+"name": "Hittarps W"
+},
+{
+"id": 16017,
+"name": "Luleå SK W"
+},
+{
+"id": 16018,
+"name": "Mariebo W"
+},
+{
+"id": 16019,
+"name": "Nittorps W"
+},
+{
+"id": 16020,
+"name": "Norrstrands IF W"
+},
+{
+"id": 16021,
+"name": "Ostervala W"
+},
+{
+"id": 16022,
+"name": "Qviding W"
+},
+{
+"id": 16023,
+"name": "Själevad W"
+},
+{
+"id": 16024,
+"name": "Stuvsta W"
+},
+{
+"id": 16025,
+"name": "Tranås W"
+},
+{
+"id": 16026,
+"name": "Umedalen W"
+},
+{
+"id": 16027,
+"name": "Västerås BK 30 W"
+},
+{
+"id": 16028,
+"name": "Örebro SK W"
+},
+{
+"id": 16029,
+"name": "Bromölla W"
+},
+{
+"id": 16030,
+"name": "Enskede W"
+},
+{
+"id": 16031,
+"name": "Eskilsminne W"
+},
+{
+"id": 16032,
+"name": "Gamla Upsala W"
+},
+{
+"id": 16033,
+"name": "Husqvarna W"
+},
+{
+"id": 16034,
+"name": "Skoftebyn W"
+},
+{
+"id": 16035,
+"name": "Täby W"
+},
+{
+"id": 16036,
+"name": "Uddevalla W"
+},
+{
+"id": 16037,
+"name": "Älta W"
+},
+{
+"id": 16483,
+"name": "Häcken W"
+},
+{
+"id": 16596,
+"name": "Hammarby Talang"
+},
+{
+"id": 16597,
+"name": "Arlanda"
+},
+{
+"id": 16598,
+"name": "Järfälla"
+},
+{
+"id": 16599,
+"name": "Sandvikens AIK"
+},
+{
+"id": 16600,
+"name": "Mjölby"
+},
+{
+"id": 16601,
+"name": "United Nordic"
+},
+{
+"id": 16602,
+"name": "Bergnäsets"
+},
+{
+"id": 16603,
+"name": "Frösö"
+},
+{
+"id": 16604,
+"name": "Storfors"
+},
+{
+"id": 16605,
+"name": "IFK Skövde"
+},
+{
+"id": 16606,
+"name": "Yxhult"
+},
+{
+"id": 16741,
+"name": "Bälinge"
+},
+{
+"id": 16742,
+"name": "Dalby"
+},
+{
+"id": 16743,
+"name": "Hvetlanda"
+},
+{
+"id": 16744,
+"name": "IFK Visby"
+},
+{
+"id": 16745,
+"name": "Rågsved"
+},
+{
+"id": 16746,
+"name": "Viken"
+},
+{
+"id": 17119,
+"name": "Balkan"
+},
+{
+"id": 17630,
+"name": "Dalhem W"
+},
+{
+"id": 17631,
+"name": "Degerfors W"
+},
+{
+"id": 17632,
+"name": "Infjärden W"
+},
+{
+"id": 17633,
+"name": "Linköping Tinnis W"
+},
+{
+"id": 17634,
+"name": "Ljusdal W"
+},
+{
+"id": 17635,
+"name": "Lödöse Nygård W"
+},
+{
+"id": 17636,
+"name": "Rävåsen W"
+},
+{
+"id": 17637,
+"name": "Sätra W"
+},
+{
+"id": 17638,
+"name": "Team TG FF W"
+},
+{
+"id": 17639,
+"name": "Trelleborg W"
+},
+{
+"id": 17640,
+"name": "Trollhättans W"
+},
+{
+"id": 17641,
+"name": "Värnamo W"
+},
+{
+"id": 17642,
+"name": "Älmhults IF W"
+},
+{
+"id": 17643,
+"name": "Öckerö W"
+},
+{
+"id": 17644,
+"name": "Boo W"
+},
+{
+"id": 17645,
+"name": "Lidingö W"
+},
+{
+"id": 17698,
+"name": "Malmö FF U19"
+},
+{
+"id": 18381,
+"name": "Bergdalens W"
+},
+{
+"id": 18420,
+"name": "Kiruna FF"
+},
+{
+"id": 18421,
+"name": "Älgarna"
+},
+{
+"id": 18422,
+"name": "Herrestads"
+},
+{
+"id": 18423,
+"name": "Sifhälla"
+},
+{
+"id": 18424,
+"name": "Landvetter IS"
+},
+{
+"id": 18425,
+"name": "Tölö"
+},
+{
+"id": 18426,
+"name": "Forsbacka"
+},
+{
+"id": 18427,
+"name": "Korsnäs"
+},
+{
+"id": 18784,
+"name": "Uppsala"
+},
+{
+"id": 18998,
+"name": "Brålanda"
+},
+{
+"id": 18999,
+"name": "Lucksta"
+},
+{
+"id": 19000,
+"name": "Simrishamn"
+},
+{
+"id": 19001,
+"name": "Älmhults"
+},
+{
+"id": 19011,
+"name": "Färjestaden W"
+},
+{
+"id": 19012,
+"name": "IK Tun W"
+},
+{
+"id": 19013,
+"name": "Ope W"
+},
+{
+"id": 19014,
+"name": "P18 W"
+},
+{
+"id": 19015,
+"name": "Rimbo W"
+},
+{
+"id": 19016,
+"name": "Rosengård 1917 W"
+},
+{
+"id": 19017,
+"name": "Smedby AIS W"
+},
+{
+"id": 19018,
+"name": "Sunnanå W"
+},
+{
+"id": 19019,
+"name": "Säffle W"
+},
+{
+"id": 19020,
+"name": "Ulricehamn W"
+},
+{
+"id": 19044,
+"name": "Högsby"
+},
+{
+"id": 19316,
+"name": "Sollentuna W"
+},
+{
+"id": 19694,
+"name": "Malmö City"
+},
+{
+"id": 20227,
+"name": "AIK U19"
+},
+{
+"id": 20820,
+"name": "Häcken II W"
+},
+{
+"id": 20834,
+"name": "Liver Brothers"
+},
+{
+"id": 20835,
+"name": "Farsta"
+},
+{
+"id": 20837,
+"name": "Säffle SK"
+},
+{
+"id": 20838,
+"name": "Viggbyholms IK"
+},
+{
+"id": 20839,
+"name": "IFK Trelleborg"
+},
+{
+"id": 20840,
+"name": "VMA"
+},
+{
+"id": 20843,
+"name": "Mpheni Home Defenders"
+},
+{
+"id": 21030,
+"name": "Klagshamn"
+},
+{
+"id": 21204,
+"name": "Veberods"
+},
+{
+"id": 21309,
+"name": "Zenith"
+},
+{
+"id": 21357,
+"name": "Göteborgs FF"
+},
+{
+"id": 21358,
+"name": "Hemgårdarnas"
+},
+{
+"id": 21359,
+"name": "Jonsered"
+},
+{
+"id": 21360,
+"name": "Jönköpings BK"
+},
+{
+"id": 21361,
+"name": "Katrineholms SK"
+},
+{
+"id": 21362,
+"name": "Roslagsbro"
+},
+{
+"id": 21363,
+"name": "Skå IK Bygdegård"
+},
+{
+"id": 21364,
+"name": "Torestorp-Älekulla"
+},
+{
+"id": 21365,
+"name": "Torstorps"
+},
+{
+"id": 21366,
+"name": "Åsarp-Trädet"
+},
+{
+"id": 21435,
+"name": "Ariana"
+},
+{
+"id": 21691,
+"name": "Bankeryds W"
+},
+{
+"id": 21692,
+"name": "Brage W"
+},
+{
+"id": 21693,
+"name": "Elfsborg W"
+},
+{
+"id": 21694,
+"name": "Ramdala W"
+},
+{
+"id": 21695,
+"name": "Örgryte W"
+},
+{
+"id": 21696,
+"name": "IFK Göteborg W"
+},
+{
+"id": 21697,
+"name": "Kramfors-Alliansen W"
+},
+{
+"id": 21698,
+"name": "Malmö FF W"
+},
+{
+"id": 21699,
+"name": "Vänersborgs FK W"
+},
+{
+"id": 22726,
+"name": "Sweden U16"
+},
+{
+"id": 22932,
+"name": "Falu BS"
+},
+{
+"id": 22933,
+"name": "Öckerö"
+},
+{
+"id": 22934,
+"name": "Bergdalens"
+},
+{
+"id": 22935,
+"name": "Kongahälla"
+},
+{
+"id": 22936,
+"name": "Ljungsbro"
+},
+{
+"id": 23626,
+"name": "Sweden U17 W"
+},
+{
+"id": 23653,
+"name": "Borens"
+},
+{
+"id": 23654,
+"name": "Götaholm"
+},
+{
+"id": 23655,
+"name": "Haga"
+},
+{
+"id": 23656,
+"name": "Kristianopels"
+},
+{
+"id": 23657,
+"name": "Stegeborgs"
+},
+{
+"id": 23658,
+"name": "Styrsö"
+},
+{
+"id": 23659,
+"name": "Sunnersta"
+},
+{
+"id": 23660,
+"name": "Tidaholms GoIF"
+},
+{
+"id": 23661,
+"name": "Timmernabbens"
+},
+{
+"id": 23671,
+"name": "Årsunda"
+},
+{
+"id": 24030,
+"name": "Kubikenborg"
+},
+{
+"id": 24079,
+"name": "Lilla Torg W"
+},
+{
+"id": 24080,
+"name": "Segeltorp W"
+},
+{
+"id": 24081,
+"name": "Skellefteå FC W"
+},
+{
+"id": 24082,
+"name": "Spjutstorp"
+},
+{
+"id": 24083,
+"name": "Sturehov W"
+},
+{
+"id": 24084,
+"name": "Tjust W"
+},
+{
+"id": 24085,
+"name": "Varberg W"
+},
+{
+"id": 24086,
+"name": "Helsingborg W"
+},
+{
+"id": 24087,
+"name": "IFK Östersund W"
+},
+{
+"id": 24088,
+"name": "Utsikten W"
+},
+{
+"id": 24981,
+"name": "IFK Göteborg U19"
+},
+{
+"id": 25569,
+"name": "Skara"
+},
+{
+"id": 25570,
+"name": "Eker Örebro"
+},
+{
+"id": 25571,
+"name": "Syrianska Eskilstuna"
+},
+{
+"id": 25572,
+"name": "Linero"
+},
+{
+"id": 25573,
+"name": "Växjö Norra"
+},
+{
+"id": 25574,
+"name": "Bollstanäs"
+},
+{
+"id": 25575,
+"name": "Böljan"
+},
+{
+"id": 25576,
+"name": "Hestrafor"
+},
+{
+"id": 25577,
+"name": "Boden City"
+},
+{
+"id": 26087,
+"name": "Centern"
+},
+{
+"id": 26088,
+"name": "Dvärsätt"
+},
+{
+"id": 26089,
+"name": "Gimo"
+},
+{
+"id": 26090,
+"name": "Hjulsbro"
+},
+{
+"id": 26091,
+"name": "Jönköping Torpa"
+},
+{
+"id": 26092,
+"name": "Myresjö / Vetlanda"
+},
+{
+"id": 26093,
+"name": "Ursvik"
+},
+{
+"id": 26094,
+"name": "Västboås"
+},
+{
+"id": 26122,
+"name": "Dalarnas FF"
+},
+{
+"id": 26123,
+"name": "Gestriklands"
+},
+{
+"id": 26379,
+"name": "Gimonäs W"
+},
+{
+"id": 26380,
+"name": "Sjöstaden W"
+},
+{
+"id": 26381,
+"name": "Skepplanda W"
+},
+{
+"id": 26382,
+"name": "Stafsinge W"
+},
+{
+"id": 26383,
+"name": "Tierp W"
+},
+{
+"id": 26384,
+"name": "Värmdö W"
+},
+{
+"id": 26385,
+"name": "Rada W"
+},
+{
+"id": 26438,
+"name": "Staffanstorp W"
+},
+{
+"id": 26618,
+"name": "Brommapojkarna U19"
+},
+{
+"id": 26890,
+"name": "Fittja"
+},
+{
+"id": 26891,
+"name": "Staffanstorp United"
+},
+{
+"id": 26892,
+"name": "Akersberga"
+},
+{
+"id": 27191,
+"name": "Sweden U16 W"
+},
+{
+"id": 27192,
+"name": "Sweden U18 W"
+},
+{
+"id": 27193,
+"name": "Sweden U23 W"
+},
+{
+"id": 27307,
+"name": "Hanaskogs"
+},
+{
+"id": 27308,
+"name": "Lindo FF"
+},
+{
+"id": 27309,
+"name": "Galtabacks"
+},
+{
+"id": 27310,
+"name": "Halmstad U19"
+},
+{
+"id": 27386,
+"name": "Helges"
+},
+{
+"id": 27410,
+"name": "Angby"
+},
+{
+"id": 27459,
+"name": "Fransta"
+},
+{
+"id": 27669,
+"name": "AFC Malmo"
+},
+{
+"id": 27758,
+"name": "Football Primetime"
+},
+{
+"id": 27759,
+"name": "Hovshaga"
+},
+{
+"id": 27760,
+"name": "Malmslatts AIK"
+},
+{
+"id": 27761,
+"name": "Studenterna"
+},
+{
+"id": 27762,
+"name": "Unik FK"
+},
+{
+"id": 27763,
+"name": "Vastkurd"
+},
+{
+"id": 27764,
+"name": "Ostra Ersboda"
+},
+{
+"id": 27849,
+"name": "Lilla Torg"
+},
+{
+"id": 28059,
+"name": "Varbergs BoIS W"
+},
+{
+"id": 28060,
+"name": "IF Karlstad W"
+},
+{
+"id": 28061,
+"name": "Ulvakers IF W"
+},
+{
+"id": 28062,
+"name": "Ulricehamns IFK W"
+},
+{
+"id": 28063,
+"name": "Sjalevads IK W"
+},
+{
+"id": 28064,
+"name": "Hu Ge W"
+},
+{
+"id": 28065,
+"name": "Lunds BK W"
+},
+{
+"id": 28066,
+"name": "Kvarnsvedens IK W"
+},
+{
+"id": 28067,
+"name": "Heffnersklubbans W"
+},
+{
+"id": 28068,
+"name": "Falkopings KIK W"
+},
+{
+"id": 28069,
+"name": "FC Djursholm W"
+},
+{
+"id": 28165,
+"name": "Bergnasets W"
+},
+{
+"id": 28166,
+"name": "Rappe GOIF W"
+},
+{
+"id": 28167,
+"name": "Wreta Kloster W"
+},
+{
+"id": 28448,
+"name": "Sturehov IK"
+},
+{
+"id": 28572,
+"name": "Croatia Malmo"
+},
+{
+"id": 28573,
+"name": "Hanvikens SK"
+},
+{
+"id": 28574,
+"name": "Vallentuna"
+},
+{
+"id": 28575,
+"name": "Woodys FC"
+}
+]
