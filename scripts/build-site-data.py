@@ -33,6 +33,43 @@ clubs = [{"id": c["association"] + ":" + c["name"], "name": c["name"], "short": 
           "shortDa": SHORT.get(c["name"], c["name"]), "logo": LOGOS.get(c["association"] + ":" + c["name"]), "association": c["association"],
           "competition": c["competition"], "active": c["active"], "points": c["points"]} for c in C]
 upcoming = [m for m in M if m["homeGoals"] is None]
+
+# Seneste kamprunde: spillede kampe inden for 3 dage før sidste spilledag (en UEFA-kampuge).
+# Bruges til pile op/ned: placering før runden vs. nu.
+import datetime as _dt, math
+_played = [m for m in M if m["homeGoals"] is not None]
+last_round = None
+if _played:
+    _last = max(_dt.date.fromisoformat(m["date"]) for m in _played)
+    _rnd = [m for m in _played if (_last - _dt.date.fromisoformat(m["date"])).days <= 3]
+    last_round = {"from": min(m["date"] for m in _rnd), "to": max(m["date"] for m in _rnd), "matches": len(_rnd)}
+    _delta = {}
+    for m in _rnd:
+        w, d = (2, 1) if m["phase"] == "main" else (1, 0.5)
+        hg, ag = m["homeGoals"], m["awayGoals"]
+        hp = w if hg > ag else d if hg == ag else 0
+        ap = w if ag > hg else d if hg == ag else 0
+        for name, a, pts in ((m["home"], m["homeAssoc"], hp), (m["away"], m["awayAssoc"], ap)):
+            _delta[a + ":" + name] = _delta.get(a + ":" + name, 0) + pts
+    _tr = lambda x: math.floor(x * 1000 + 1e-9) / 1000
+    _sum = {}
+    for c in clubs:
+        _sum[c["association"]] = _sum.get(c["association"], 0) + c["points"]
+    _sumd = {}
+    for k, v in _delta.items():
+        _sumd[k.split(":")[0]] = _sumd.get(k.split(":")[0], 0) + v
+    _before = {}
+    for a in assoc:
+        t = a["teamsTotal"] or 1
+        change = _tr(_sum.get(a["code"], 0) / t) - _tr((_sum.get(a["code"], 0) - _sumd.get(a["code"], 0)) / t)
+        cur = a["seasons"].get("2026/27", 0)
+        _before[a["code"]] = (round(a["total"] - change, 3), round(cur - change, 3))
+    for a in assoc:
+        tot, ses = _before[a["code"]]
+        a["rankBeforeRound"] = 1 + sum(1 for o in assoc if o["code"] != a["code"] and (_before[o["code"]][0], _before[o["code"]][1]) > (tot, ses))
+    for c in clubs:
+        pb = c["points"] - _delta.get(c["id"], 0)
+        c["seasonRankBeforeRound"] = 1 + sum(1 for o in clubs if (o["points"] - _delta.get(o["id"], 0)) > pb)
 # Sæsonrang blandt alle klubber (point i denne sæson)
 for i, c in enumerate(sorted(clubs, key=lambda c: -c["points"])):
     c["seasonRank"] = 1 + sum(1 for o in clubs if o["points"] > c["points"])
@@ -73,7 +110,7 @@ qualifying = [lm(i, m) for i, m in enumerate(M) if m["phase"] == "qualifying"]
 import datetime
 out = {"season": "2026/27", "asOf": R["asOf"], "generatedAt": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
        "verification": json.load(open(P("data", "verification.json"))) if os.path.exists(P("data", "verification.json")) else None, "source": "UEFA via Wikipedia (CC BY-SA 4.0)",
-       "matchesPlayed": len(M) - len(upcoming), "matchesTotal": len(M),
+       "lastRound": last_round, "matchesPlayed": len(M) - len(upcoming), "matchesTotal": len(M),
        "associations": assoc, "clubs": clubs, "logos": LOGOS, "leaguePhase": league, "leagueTables": json.load(open(P("data", "league-tables-2026-27.json"), encoding="utf-8")) if os.path.exists(P("data", "league-tables-2026-27.json")) else {}, "qualifying": qualifying,
        "upcoming": [{"id": f'{m["competition"]}-{M.index(m)}', "date": m["date"], "time": m.get("time"), "competition": m["competition"], "home": SHORT.get(m["home"], m["home"]), "homeAssoc": m["homeAssoc"],
                      "away": SHORT.get(m["away"], m["away"]), "awayAssoc": m["awayAssoc"]} for m in upcoming]}
