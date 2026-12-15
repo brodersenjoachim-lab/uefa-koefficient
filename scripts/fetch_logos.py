@@ -1,17 +1,17 @@
 """Henter klublogoer fra API-Football (api-sports.io) og gemmer dem i data/logos/.
 
 Kører i GitHub Actions med secret API_FOOTBALL_KEY (gratis plan: 100 kald/dag).
-Bruger ét kald til /countries og ét kald pr. land til /teams?country=..., så hele
-kørslen holder sig under ~60 kald. Logo-billederne (media.api-sports.io) tæller ikke
-i kvoten.
+Holdlister pr. land caches i data/api-teams/<ASSOC>.json, så API'et kun kaldes for
+lande uden cache (eller dem i env ONLY, fx ONLY=DEN,GRE; ONLY=none = brug kun cache).
+Logo-billederne (media.api-sports.io) tæller ikke i kvoten.
 
 Logoerne vises kun redaktionelt til identifikation af klubberne (ikke ved odds eller
 affiliate-indhold); klubberne ejer deres logoer. Se metodesidens afsnit om varemærker.
 
 Output:
   data/logos/<slug>.png      ét billede pr. klub
-  data/logo-map.json         {clubId: {apiId, apiName, score, file}} + "unmatched"
-Manuelle rettelser: data/logo-overrides.json  {clubId: apiTeamId | null}
+  data/logo-map.json         {clubs: {clubId: {apiId, apiName, score, file}}, unmatched: [...]}
+Manuelle rettelser: data/logo-overrides.json  {clubId: apiTeamId | "API-navn" | null}
 """
 import difflib
 import json
@@ -27,11 +27,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 LOGOS = DATA / "logos"
+CACHE = DATA / "api-teams"
 API = "https://v3.football.api-sports.io"
 MEDIA = "https://media.api-sports.io/football/teams/{id}.png"
 MIN_SCORE = 0.72
+NEAR = 0.08  # blandt kandidater tæt på bedste score vælges laveste id (hovedholdet)
 
-# Vores engelske landenavne -> API-Footballs navne, hvor de afviger
 COUNTRY_ALIASES = {
     "Czechia": "Czech-Republic",
     "Republic of Ireland": "Ireland",
@@ -44,8 +45,10 @@ COUNTRY_ALIASES = {
 
 STOP = {"fc", "afc", "cf", "sc", "sk", "fk", "nk", "ac", "as", "if", "bk", "ik", "ff", "kf",
         "cd", "ud", "sd", "rc", "rcd", "sv", "vfl", "vfb", "tsg", "ssc", "us", "osc", "ogc",
-        "pfc", "fcsb", "hnk", "gnk", "ks", "mfk", "ofk", "club", "de", "the", "and", "1",
-        "calcio", "football", "futebol", "clube", "sporting"}
+        "pfc", "hnk", "gnk", "ks", "mfk", "ofk", "club", "de", "the", "and",
+        "calcio", "football", "futebol", "clube"}
+# Reserve-, ungdoms- og kvindehold i API'et
+NOT_FIRST_TEAM = re.compile(r"(\s(w|ii|iii|2|b|u\d{2}|res\.?|reserves|women|youth)$|akad[eē]mija$)", re.I)
 
 
 def slug(club_id: str) -> str:
@@ -55,7 +58,7 @@ def slug(club_id: str) -> str:
 
 def norm(name: str) -> str:
     s = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
-    s = s.replace("&", " ").replace(".", " ").replace("-", " ").replace("'", "")
+    s = s.replace("&", " ").replace(".", " ").replace("-", " ").replace("'", "").replace("/", " ")
     words = [w for w in re.split(r"\s+", s) if w and w not in STOP]
     return " ".join(words) or s.strip()
 
@@ -86,8 +89,7 @@ def api_get(path: str, params: dict, key: str) -> dict:
     return body
 
 
-def load_clubs() -> dict:
-    """clubId -> (name, association code) fra både sæsondata og 5-årsranglisten."""
+def load_clubs():
     clubs = {}
     site = json.loads((DATA / "site-data.json").read_text())
     for c in site["clubs"]:
@@ -99,67 +101,93 @@ def load_clubs() -> dict:
     return clubs, names
 
 
+def pick(name: str, teams: list):
+    first = [t for t in teams if not NOT_FIRST_TEAM.search(t["name"].strip())] or teams
+    scored = sorted(((score(name, t["name"]), t) for t in first), key=lambda x: -x[0])
+    if not scored:
+        return None, 0.0
+    best = scored[0][0]
+    near = [t for s, t in scored if s >= best - NEAR]
+    return min(near, key=lambda t: t["id"]), best
+
+
 def main() -> int:
     key = (os.environ.get("API_FOOTBALL_KEY") or "").strip()
-    if not key:
-        print("API_FOOTBALL_KEY mangler", file=sys.stderr)
-        return 1
+    only = os.environ.get("ONLY", "").strip()
+    only_set = None if not only else set() if only == "none" else set(only.split(","))
     clubs, country_names = load_clubs()
     overrides_path = DATA / "logo-overrides.json"
     overrides = json.loads(overrides_path.read_text()) if overrides_path.exists() else {}
     map_path = DATA / "logo-map.json"
     old = json.loads(map_path.read_text()) if map_path.exists() else {"clubs": {}}
+    CACHE.mkdir(parents=True, exist_ok=True)
 
-    api_countries = {c["name"] for c in api_get("countries", {}, key)["response"]}
-    by_assoc: dict[str, list] = {}
-    for _cid, (_n, assoc) in clubs.items():
-        by_assoc.setdefault(assoc, [])
+    assocs = sorted({a for _n, a in clubs.values()})
+    need = [a for a in assocs if (only_set is None and not (CACHE / f"{a}.json").exists())
+            or (only_set is not None and a in only_set)]
+    api_countries = None
+    if need:
+        if not key:
+            print("API_FOOTBALL_KEY mangler", file=sys.stderr)
+            return 1
+        api_countries = {c["name"] for c in api_get("countries", {}, key)["response"]}
     teams_by_assoc = {}
-    for assoc in sorted(by_assoc):
-        en = country_names.get(assoc, assoc)
-        country = COUNTRY_ALIASES.get(en, en.replace(" ", "-"))
-        if country not in api_countries:
-            print(f"! ukendt land i API: {assoc} {en} -> {country}")
-            teams_by_assoc[assoc] = []
-            continue
-        resp = api_get("teams", {"country": country}, key)["response"]
-        teams_by_assoc[assoc] = [r["team"] for r in resp if not r["team"].get("national")]
-        print(f"{assoc}: {len(teams_by_assoc[assoc])} hold")
+    for assoc in assocs:
+        cache = CACHE / f"{assoc}.json"
+        if assoc in need:
+            en = country_names.get(assoc, assoc)
+            country = COUNTRY_ALIASES.get(en, en.replace(" ", "-"))
+            if country not in api_countries:
+                print(f"! ukendt land i API: {assoc} {en} -> {country}")
+                continue
+            resp = api_get("teams", {"country": country}, key)["response"]
+            teams = [{"id": r["team"]["id"], "name": r["team"]["name"]} for r in resp if not r["team"].get("national")]
+            cache.write_text(json.dumps(teams, ensure_ascii=False, indent=0))
+            print(f"{assoc}: {len(teams)} hold (hentet)")
+        if cache.exists():
+            teams_by_assoc[assoc] = json.loads(cache.read_text())
 
     LOGOS.mkdir(parents=True, exist_ok=True)
     result, unmatched = {}, []
     for cid, (name, assoc) in sorted(clubs.items()):
-        teams = teams_by_assoc.get(assoc, [])
-        if cid in overrides:
-            tid = overrides[cid]
-            if tid is None:
-                continue
-            team = next((t for t in teams if t["id"] == tid), {"id": tid, "name": "(override)"})
-            best, best_score = team, 1.0
+        if assoc not in teams_by_assoc:
+            if cid in old.get("clubs", {}):
+                result[cid] = old["clubs"][cid]
+            continue
+        teams = teams_by_assoc[assoc]
+        ov = overrides.get(cid, "__none__")
+        if ov is None:
+            continue
+        if isinstance(ov, int):
+            best, s = next((t for t in teams if t["id"] == ov), {"id": ov, "name": "(override)"}), 1.0
+        elif isinstance(ov, str) and ov != "__none__":
+            hits = [t for t in teams if norm(t["name"]) == norm(ov)] or [t for t in teams if norm(ov) in norm(t["name"])]
+            best, s = (min(hits, key=lambda t: t["id"]), 1.0) if hits else (None, 0.0)
         else:
-            best, best_score = None, 0.0
-            for t in teams:
-                s = score(name, t["name"])
-                if s > best_score:
-                    best, best_score = t, s
-            if best is None or best_score < MIN_SCORE:
-                unmatched.append({"id": cid, "best": best and best["name"], "score": round(best_score, 2)})
-                continue
+            best, s = pick(name, teams)
+        if best is None or s < MIN_SCORE:
+            unmatched.append({"id": cid, "best": best and best["name"], "score": round(s, 2)})
+            continue
         file = f"{slug(cid)}.png"
         target = LOGOS / file
         prev = old.get("clubs", {}).get(cid)
         if not target.exists() or not prev or prev.get("apiId") != best["id"]:
             urllib.request.urlretrieve(MEDIA.format(id=best["id"]), target)
-        result[cid] = {"apiId": best["id"], "apiName": best["name"], "score": round(best_score, 2), "file": file}
+        result[cid] = {"apiId": best["id"], "apiName": best["name"], "score": round(s, 2), "file": file}
 
+    # Fjern billeder for klubber, der ikke længere har et match
+    keep = {v["file"] for v in result.values()}
+    for f in LOGOS.glob("*.png"):
+        if f.name not in keep:
+            f.unlink()
     map_path.write_text(json.dumps({"source": "API-Football (api-sports.io), logos for identification only",
                                     "clubs": result, "unmatched": unmatched}, ensure_ascii=False, indent=1))
     print(f"matchet {len(result)}, umatchet {len(unmatched)}")
     for u in unmatched:
         print("  ?", u)
-    low = [(k, v["apiName"], v["score"]) for k, v in result.items() if v["score"] < 0.85]
-    for k in low:
-        print("  lav sikkerhed:", k)
+    for k, v in result.items():
+        if norm(k.split(":", 1)[1]) != norm(v["apiName"]):
+            print(f"  tjek: {k} -> {v['apiName']} ({v['apiId']}, {v['score']})")
     return 0
 
 
