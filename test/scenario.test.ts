@@ -43,3 +43,17 @@ test("maks. potentiale er konsistent", () => {
     if (p.activeClubs === 0) assert.equal(p.maxTotal, p.total, p.code);
   }
 });
+
+test("sikret bonus: ikke negativ, kun for ikke-afgjorte ligafaser, og top-8-sikre klubber får 1/8-finalebonus", async () => {
+  const { securedBonus } = await import("../src/scenario.ts");
+  const data = JSON.parse(readFileSync(new URL("../data/site-data.json", import.meta.url), "utf8"));
+  const res = securedBonus(data);
+  assert.equal(res.length, data.associations.length);
+  for (const a of res) {
+    assert.ok(a.points >= 0 && a.seasonEffect >= 0);
+    for (const c of a.clubs) {
+      assert.ok(c.worstPos >= 1 && c.worstPos <= 36);
+      assert.equal(c.r16Bonus > 0, c.worstPos <= 8);
+    }
+  }
+});

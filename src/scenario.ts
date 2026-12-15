@@ -195,6 +195,42 @@ export function potential(data: SiteData): Potential[] {
   }).sort((x, y) => x.rank - y.rank);
 }
 
+/**
+ * Sikret bonus: den placeringsbonus (og evt. 1/8-finalebonus), hver klub matematisk er sikret
+ * ud fra sin værste mulige slutplacering i ligafasen. Lægges først officielt til, når ligafasen
+ * er færdig; her vises den adskilt fra de officielle point. Konservativ: ved mulig pointlighed
+ * regnes med, at klubben taber.
+ */
+export interface SecuredClub { id: string; comp: Comp; worstPos: number; positionBonus: number; r16Bonus: number; total: number }
+export interface SecuredAssociation { code: string; points: number; seasonEffect: number; clubs: SecuredClub[] }
+export function securedBonus(data: SiteData): SecuredAssociation[] {
+  const clubById = new Map(data.clubs.map((c) => [c.id, c]));
+  const byAssoc = new Map<string, SecuredClub[]>();
+  for (const comp of COMPS) {
+    const t = leagueTable(data.leaguePhase, comp);
+    if (!t.length || t.every((r) => r.remaining === 0)) continue; // afgjort: bonus lægges til som normalt
+    for (const r of t) {
+      const club = clubById.get(r.id);
+      if (!club) continue;
+      const worstPos = 1 + t.filter((o) => o.id !== r.id && o.pts + 3 * o.remaining >= r.pts).length;
+      const pb = positionBonus(comp, worstPos);
+      const r16 = worstPos <= 8 ? KO_BONUS[comp] : 0;
+      if (pb + r16 <= 0) continue;
+      const list = byAssoc.get(club.association) ?? [];
+      list.push({ id: r.id, comp, worstPos, positionBonus: pb, r16Bonus: r16, total: pb + r16 });
+      byAssoc.set(club.association, list);
+    }
+  }
+  return data.associations.map((a) => {
+    const clubs = byAssoc.get(a.code) ?? [];
+    const points = round3(clubs.reduce((t, c) => t + c.total, 0));
+    const cur = data.clubs.filter((c) => c.association === a.code).reduce((t, c) => t + c.points, 0);
+    const div = a.teamsTotal || 1;
+    const seasonEffect = round3(truncate3((cur + points) / div) - truncate3(cur / div));
+    return { code: a.code, points, seasonEffect, clubs };
+  });
+}
+
 /** Point en klub giver sit land pr. resultat (til "hvad er kampen værd"). */
 export function matchValue(data: SiteData, m: LeagueMatch) {
   const div = (id: string) => data.associations.find((a) => a.code === data.clubs.find((c) => c.id === id)?.association)?.teamsTotal || 1;
