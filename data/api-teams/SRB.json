@@ -1,0 +1,814 @@
+[
+{
+"id": 573,
+"name": "FK Partizan"
+},
+{
+"id": 598,
+"name": "FK Crvena Zvezda"
+},
+{
+"id": 699,
+"name": "Mladost Lucani"
+},
+{
+"id": 702,
+"name": "Vojvodina"
+},
+{
+"id": 2251,
+"name": "FK Spartak Zdrepceva KRV"
+},
+{
+"id": 2254,
+"name": "Radnicki NIS"
+},
+{
+"id": 2627,
+"name": "Bezanija"
+},
+{
+"id": 2628,
+"name": "Buducnost Dobanovci"
+},
+{
+"id": 2629,
+"name": "CSK Pivara"
+},
+{
+"id": 2630,
+"name": "Dinamo Vranje"
+},
+{
+"id": 2631,
+"name": "Indjija"
+},
+{
+"id": 2632,
+"name": "Jagodina"
+},
+{
+"id": 2633,
+"name": "OFK Beograd"
+},
+{
+"id": 2634,
+"name": "Sindjelic Beograd"
+},
+{
+"id": 2635,
+"name": "BSK Borca"
+},
+{
+"id": 2636,
+"name": "Kolubara"
+},
+{
+"id": 2637,
+"name": "Macva"
+},
+{
+"id": 2638,
+"name": "Odzaci"
+},
+{
+"id": 2639,
+"name": "Proleter Novi SAD"
+},
+{
+"id": 2640,
+"name": "Radnicki Pirot"
+},
+{
+"id": 2641,
+"name": "Sloboda Uzice"
+},
+{
+"id": 2642,
+"name": "Zemun"
+},
+{
+"id": 2643,
+"name": "Novi Pazar"
+},
+{
+"id": 2644,
+"name": "Radnicki 1923"
+},
+{
+"id": 2645,
+"name": "Teleoptik"
+},
+{
+"id": 2646,
+"name": "TSC Backa Topola"
+},
+{
+"id": 2647,
+"name": "Metalac GM"
+},
+{
+"id": 2648,
+"name": "Temnic 1924"
+},
+{
+"id": 2649,
+"name": "Borac Cacak"
+},
+{
+"id": 2650,
+"name": "FK Becej"
+},
+{
+"id": 2651,
+"name": "FK Trayal"
+},
+{
+"id": 2652,
+"name": "FK Zlatibor"
+},
+{
+"id": 2653,
+"name": "Javor"
+},
+{
+"id": 2654,
+"name": "Zarkovo"
+},
+{
+"id": 2655,
+"name": "Napredak"
+},
+{
+"id": 2656,
+"name": "Cukaricki"
+},
+{
+"id": 2657,
+"name": "Radnik Surdulica"
+},
+{
+"id": 2658,
+"name": "FK Vozdovac"
+},
+{
+"id": 2659,
+"name": "Backa"
+},
+{
+"id": 2660,
+"name": "RAD"
+},
+{
+"id": 4252,
+"name": "Grafičar"
+},
+{
+"id": 4253,
+"name": "Kabel Novi Sad"
+},
+{
+"id": 4254,
+"name": "Semendrija 1924"
+},
+{
+"id": 7894,
+"name": "Crvena Zvezda U19"
+},
+{
+"id": 10903,
+"name": "Spartak Subotica W"
+},
+{
+"id": 12302,
+"name": "1. Maj Ruma"
+},
+{
+"id": 12303,
+"name": "Bačka 1901"
+},
+{
+"id": 12304,
+"name": "Borac Sakule"
+},
+{
+"id": 12305,
+"name": "Bratstvo Prigrevica"
+},
+{
+"id": 12306,
+"name": "Brodarac"
+},
+{
+"id": 12307,
+"name": "Budućnost Popovac"
+},
+{
+"id": 12308,
+"name": "Budučnost Krušik"
+},
+{
+"id": 12309,
+"name": "Car Konstantin"
+},
+{
+"id": 12310,
+"name": "Crvena Zvezda MML"
+},
+{
+"id": 12311,
+"name": "Dinamo Pančevo"
+},
+{
+"id": 12312,
+"name": "Dubočica"
+},
+{
+"id": 12313,
+"name": "Dunav Prahovo"
+},
+{
+"id": 12314,
+"name": "Dunav Stari Banovci"
+},
+{
+"id": 12315,
+"name": "Hajduk 1912 Kula"
+},
+{
+"id": 12316,
+"name": "IMT Novi Beograd"
+},
+{
+"id": 12317,
+"name": "Jedinstvo Bošnjace"
+},
+{
+"id": 12318,
+"name": "Jedinstvo Su"
+},
+{
+"id": 12319,
+"name": "Jedinstvo Ub"
+},
+{
+"id": 12320,
+"name": "Jošanica"
+},
+{
+"id": 12321,
+"name": "Kozara"
+},
+{
+"id": 12322,
+"name": "Lokomotiva Beograd"
+},
+{
+"id": 12323,
+"name": "Loznica"
+},
+{
+"id": 12324,
+"name": "Mačva 1929"
+},
+{
+"id": 12325,
+"name": "Mladenovac"
+},
+{
+"id": 12326,
+"name": "Mladi Radnik"
+},
+{
+"id": 12327,
+"name": "Mokra Gora"
+},
+{
+"id": 12328,
+"name": "Moravac Mrštane"
+},
+{
+"id": 12329,
+"name": "OFK Vršac"
+},
+{
+"id": 12330,
+"name": "Omladinac NB"
+},
+{
+"id": 12331,
+"name": "Polet Dorćol"
+},
+{
+"id": 12332,
+"name": "Proleter Mihajlovac"
+},
+{
+"id": 12333,
+"name": "RSK Rabrovo"
+},
+{
+"id": 12334,
+"name": "Radan"
+},
+{
+"id": 12335,
+"name": "Radnički Novi Beograd"
+},
+{
+"id": 12336,
+"name": "Radnički Obrenovac"
+},
+{
+"id": 12337,
+"name": "Radnički Sombor"
+},
+{
+"id": 12338,
+"name": "Radnički Sr. Mitrovica"
+},
+{
+"id": 12339,
+"name": "Radnički Zrenjanin"
+},
+{
+"id": 12340,
+"name": "Rembas"
+},
+{
+"id": 12341,
+"name": "SFS Borac"
+},
+{
+"id": 12342,
+"name": "Sinđelić"
+},
+{
+"id": 12343,
+"name": "Sloga Kraljevo"
+},
+{
+"id": 12344,
+"name": "Sloga Petrovac na Mlavi"
+},
+{
+"id": 12345,
+"name": "Sloga Požega"
+},
+{
+"id": 12346,
+"name": "Sremčica"
+},
+{
+"id": 12347,
+"name": "Stepojevac Vaga"
+},
+{
+"id": 12348,
+"name": "Sušica"
+},
+{
+"id": 12349,
+"name": "TEK Sloga"
+},
+{
+"id": 12350,
+"name": "Takovo"
+},
+{
+"id": 12351,
+"name": "Timočanin"
+},
+{
+"id": 12352,
+"name": "Toplicanin Prokuplje"
+},
+{
+"id": 12353,
+"name": "Trepča"
+},
+{
+"id": 12354,
+"name": "Trstenik PPT"
+},
+{
+"id": 12355,
+"name": "Tutin"
+},
+{
+"id": 12356,
+"name": "Vlasina"
+},
+{
+"id": 12357,
+"name": "Vojvodina 1928"
+},
+{
+"id": 12358,
+"name": "Zvezdara"
+},
+{
+"id": 12359,
+"name": "Šumadija Aranđelovac"
+},
+{
+"id": 12360,
+"name": "Železničar Pančevo"
+},
+{
+"id": 14244,
+"name": "Jedinstvo Paraćin"
+},
+{
+"id": 14245,
+"name": "Kablovi Zaječar"
+},
+{
+"id": 14246,
+"name": "Mladost Medoševac"
+},
+{
+"id": 14247,
+"name": "Morava Vladičin Han"
+},
+{
+"id": 14248,
+"name": "Pčinja Trgovište"
+},
+{
+"id": 14249,
+"name": "Radnički Svilajnac"
+},
+{
+"id": 14250,
+"name": "Timok Zaječar"
+},
+{
+"id": 14251,
+"name": "Župa"
+},
+{
+"id": 14252,
+"name": "BASK"
+},
+{
+"id": 14253,
+"name": "BSK Batajnica"
+},
+{
+"id": 14254,
+"name": "Leštane"
+},
+{
+"id": 14255,
+"name": "Studentski Grad"
+},
+{
+"id": 14256,
+"name": "Bane Raška"
+},
+{
+"id": 14257,
+"name": "Budućnost Arilje"
+},
+{
+"id": 14258,
+"name": "Gruža"
+},
+{
+"id": 14259,
+"name": "Železničar Lajkovac"
+},
+{
+"id": 14260,
+"name": "Jedinstvo Stara Pazova"
+},
+{
+"id": 14261,
+"name": "Mladost Novi Sad"
+},
+{
+"id": 14262,
+"name": "Sloboda Novi Kozarci"
+},
+{
+"id": 14263,
+"name": "Sloga Čonoplja"
+},
+{
+"id": 14264,
+"name": "Stari Grad"
+},
+{
+"id": 14265,
+"name": "Tisa Adorjan"
+},
+{
+"id": 15974,
+"name": "Jedinstvo Rumenka"
+},
+{
+"id": 15975,
+"name": "Sloga Majdevo"
+},
+{
+"id": 17096,
+"name": "Sloboda"
+},
+{
+"id": 17429,
+"name": "Brzi Brod"
+},
+{
+"id": 17430,
+"name": "Hajduk Veljko"
+},
+{
+"id": 17431,
+"name": "Meševo"
+},
+{
+"id": 17432,
+"name": "Sloga Leskovac"
+},
+{
+"id": 17433,
+"name": "Radjevac Krupanj"
+},
+{
+"id": 17434,
+"name": "Real Podunavci"
+},
+{
+"id": 17435,
+"name": "Sloga Bajina Bašta"
+},
+{
+"id": 17436,
+"name": "Borac Šajkaš"
+},
+{
+"id": 17437,
+"name": "Kikinda"
+},
+{
+"id": 17438,
+"name": "Tekstilac Odžaci"
+},
+{
+"id": 17439,
+"name": "Borac Lazarevac"
+},
+{
+"id": 17440,
+"name": "Prva Iskra"
+},
+{
+"id": 17977,
+"name": "Serbia U17"
+},
+{
+"id": 19839,
+"name": "Naftagas"
+},
+{
+"id": 19840,
+"name": "Podunavac"
+},
+{
+"id": 19841,
+"name": "Stanišić"
+},
+{
+"id": 19842,
+"name": "Torlak"
+},
+{
+"id": 19843,
+"name": "Mihajlovac"
+},
+{
+"id": 19844,
+"name": "Polet Ljubić"
+},
+{
+"id": 19845,
+"name": "FAP"
+},
+{
+"id": 20391,
+"name": "RFK Novi Sad"
+},
+{
+"id": 22079,
+"name": "Omladinac Zablaće"
+},
+{
+"id": 22080,
+"name": "Vrelo Sport"
+},
+{
+"id": 22081,
+"name": "Djerdap Kladovo"
+},
+{
+"id": 22082,
+"name": "Jedinstvo Kruševac"
+},
+{
+"id": 22083,
+"name": "Žitorađa"
+},
+{
+"id": 22084,
+"name": "Sloven Ruma"
+},
+{
+"id": 22085,
+"name": "Zeleznicar Inđija"
+},
+{
+"id": 22086,
+"name": "Padinska Skela"
+},
+{
+"id": 22424,
+"name": "Gracko"
+},
+{
+"id": 22437,
+"name": "Serbia U18"
+},
+{
+"id": 23030,
+"name": "Crvena Zvezda U18"
+},
+{
+"id": 23597,
+"name": "Serbia U16"
+},
+{
+"id": 23604,
+"name": "Serbia U19 W"
+},
+{
+"id": 24206,
+"name": "Crvena zvezda W"
+},
+{
+"id": 24616,
+"name": "Budućnost Dudovica"
+},
+{
+"id": 24617,
+"name": "Ravna Gora"
+},
+{
+"id": 24618,
+"name": "Jedinstvo Putevi"
+},
+{
+"id": 24619,
+"name": "Lipolist"
+},
+{
+"id": 24620,
+"name": "Napredak Markovac"
+},
+{
+"id": 24621,
+"name": "Dinamo Jug"
+},
+{
+"id": 24622,
+"name": "Morava Ćuprija"
+},
+{
+"id": 24623,
+"name": "Hajduk Divoš"
+},
+{
+"id": 24624,
+"name": "OFK Vrbas"
+},
+{
+"id": 24625,
+"name": "Sloboda DT"
+},
+{
+"id": 24959,
+"name": "Pusta Reka"
+},
+{
+"id": 24982,
+"name": "IMT Novi Beograd U19"
+},
+{
+"id": 26140,
+"name": "Usce"
+},
+{
+"id": 26406,
+"name": "FK T6 Nika"
+},
+{
+"id": 26407,
+"name": "FK Rembas Resavica"
+},
+{
+"id": 26408,
+"name": "FK Rudar 2016 Aleksinački Rudnik"
+},
+{
+"id": 26409,
+"name": "OFK Bor 1919"
+},
+{
+"id": 26410,
+"name": "FK Mladost Omoljica"
+},
+{
+"id": 26411,
+"name": "FK Veternik"
+},
+{
+"id": 26412,
+"name": "Mladost Bački Jarak"
+},
+{
+"id": 26413,
+"name": "OFK Bačka"
+},
+{
+"id": 26414,
+"name": "FK Mladi Radnik 1940 Radinac"
+},
+{
+"id": 26415,
+"name": "FK Polimlje Prijepolje"
+},
+{
+"id": 26416,
+"name": "FK Radnički Valjevo"
+},
+{
+"id": 26417,
+"name": "FK Šumadija 1903 Kragujevac"
+},
+{
+"id": 26604,
+"name": "Korićani"
+},
+{
+"id": 27180,
+"name": "Serbia U16 W"
+},
+{
+"id": 27181,
+"name": "Serbia U17 W"
+},
+{
+"id": 27879,
+"name": "TSC W"
+},
+{
+"id": 28266,
+"name": "Cukaricki U19"
+},
+{
+"id": 28267,
+"name": "Jedinstvo U. U19"
+},
+{
+"id": 28268,
+"name": "Mladost Lucani U19"
+},
+{
+"id": 28269,
+"name": "Vozdovac U19"
+},
+{
+"id": 28270,
+"name": "Vojvodina U19"
+},
+{
+"id": 28271,
+"name": "Usce U19"
+},
+{
+"id": 28272,
+"name": "TSC U19"
+},
+{
+"id": 28273,
+"name": "Sp. Subotica U19"
+},
+{
+"id": 28274,
+"name": "OFK Beograd U19"
+},
+{
+"id": 28275,
+"name": "Novi Pazar U19"
+}
+]

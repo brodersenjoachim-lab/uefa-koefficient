@@ -1,0 +1,3258 @@
+[
+{
+"id": 259,
+"name": "Lommel United"
+},
+{
+"id": 260,
+"name": "OH Leuven"
+},
+{
+"id": 261,
+"name": "KVC Westerlo"
+},
+{
+"id": 262,
+"name": "Tubize"
+},
+{
+"id": 263,
+"name": "Beerschot VA"
+},
+{
+"id": 264,
+"name": "Roeselare"
+},
+{
+"id": 266,
+"name": "KV Mechelen"
+},
+{
+"id": 554,
+"name": "Anderlecht"
+},
+{
+"id": 569,
+"name": "Club Brugge KV"
+},
+{
+"id": 600,
+"name": "Zulte Waregem"
+},
+{
+"id": 624,
+"name": "Oostende"
+},
+{
+"id": 631,
+"name": "Gent"
+},
+{
+"id": 733,
+"name": "Standard Liege"
+},
+{
+"id": 734,
+"name": "Kortrijk"
+},
+{
+"id": 735,
+"name": "St. Truiden"
+},
+{
+"id": 736,
+"name": "Charleroi"
+},
+{
+"id": 737,
+"name": "Lokeren"
+},
+{
+"id": 738,
+"name": "SK Beveren"
+},
+{
+"id": 739,
+"name": "AS Eupen"
+},
+{
+"id": 740,
+"name": "Antwerp"
+},
+{
+"id": 741,
+"name": "Cercle Brugge"
+},
+{
+"id": 742,
+"name": "Genk"
+},
+{
+"id": 743,
+"name": "Royal Excel Mouscron"
+},
+{
+"id": 1392,
+"name": "Lierse"
+},
+{
+"id": 1393,
+"name": "Union St. Gilloise"
+},
+{
+"id": 1786,
+"name": "Genk W"
+},
+{
+"id": 1787,
+"name": "K.S.K. Heist W"
+},
+{
+"id": 1788,
+"name": "Tienen W"
+},
+{
+"id": 1789,
+"name": "Gent W"
+},
+{
+"id": 1790,
+"name": "OH Leuven W"
+},
+{
+"id": 1791,
+"name": "Standard Liege W"
+},
+{
+"id": 1792,
+"name": "Anderlecht W"
+},
+{
+"id": 4653,
+"name": "Mons"
+},
+{
+"id": 4654,
+"name": "Beerschot"
+},
+{
+"id": 4715,
+"name": "Excelsior Virton"
+},
+{
+"id": 5734,
+"name": "Lille"
+},
+{
+"id": 5735,
+"name": "Chaumont"
+},
+{
+"id": 5736,
+"name": "AEDEC Hyon"
+},
+{
+"id": 5737,
+"name": "Acren-Lessines"
+},
+{
+"id": 5738,
+"name": "Adegem"
+},
+{
+"id": 5739,
+"name": "Aische"
+},
+{
+"id": 5740,
+"name": "Albert Quévy-Mons"
+},
+{
+"id": 5741,
+"name": "Alken"
+},
+{
+"id": 5742,
+"name": "Andennais"
+},
+{
+"id": 5743,
+"name": "Anderlecht-Milan"
+},
+{
+"id": 5744,
+"name": "Anderlues"
+},
+{
+"id": 5745,
+"name": "Ardennen"
+},
+{
+"id": 5746,
+"name": "Avanti"
+},
+{
+"id": 5747,
+"name": "Aywaille"
+},
+{
+"id": 5748,
+"name": "Baal"
+},
+{
+"id": 5749,
+"name": "Bambrugge"
+},
+{
+"id": 5750,
+"name": "Belœil"
+},
+{
+"id": 5751,
+"name": "Berchem Sport"
+},
+{
+"id": 5752,
+"name": "Berg en Dal"
+},
+{
+"id": 5753,
+"name": "Berg-Op"
+},
+{
+"id": 5754,
+"name": "Beringen"
+},
+{
+"id": 5755,
+"name": "Bertem-Leefdaal"
+},
+{
+"id": 5756,
+"name": "Betekom"
+},
+{
+"id": 5757,
+"name": "Biesme"
+},
+{
+"id": 5758,
+"name": "Bilzerse Waltwilder"
+},
+{
+"id": 5759,
+"name": "Blankenberge"
+},
+{
+"id": 5760,
+"name": "Bocholt"
+},
+{
+"id": 5761,
+"name": "Bokrijk Sport"
+},
+{
+"id": 5762,
+"name": "Bornem"
+},
+{
+"id": 5763,
+"name": "Bosquetia Frameries"
+},
+{
+"id": 5764,
+"name": "Braine"
+},
+{
+"id": 5765,
+"name": "Breugel"
+},
+{
+"id": 5766,
+"name": "Bütgenbach"
+},
+{
+"id": 5767,
+"name": "Cappellen"
+},
+{
+"id": 5768,
+"name": "City Pirates Antwerpen"
+},
+{
+"id": 5769,
+"name": "Couvin-Mariembourg"
+},
+{
+"id": 5770,
+"name": "Crossing Schaerbeek"
+},
+{
+"id": 5771,
+"name": "Dadizele"
+},
+{
+"id": 5772,
+"name": "De Goé"
+},
+{
+"id": 5773,
+"name": "De Kempen"
+},
+{
+"id": 5774,
+"name": "De Neffe"
+},
+{
+"id": 5775,
+"name": "Dendermonde"
+},
+{
+"id": 5776,
+"name": "Diegem Sport"
+},
+{
+"id": 5777,
+"name": "Diest"
+},
+{
+"id": 5778,
+"name": "Dikkelvenne"
+},
+{
+"id": 5779,
+"name": "Dottignies"
+},
+{
+"id": 5780,
+"name": "Drongen"
+},
+{
+"id": 5781,
+"name": "ES de la Molignée"
+},
+{
+"id": 5782,
+"name": "Edeboys"
+},
+{
+"id": 5783,
+"name": "Eendracht Aalst"
+},
+{
+"id": 5784,
+"name": "Eendracht Aalter"
+},
+{
+"id": 5785,
+"name": "Eendracht Stevoort"
+},
+{
+"id": 5786,
+"name": "Eendracht Termien"
+},
+{
+"id": 5787,
+"name": "Eendracht Wervik"
+},
+{
+"id": 5788,
+"name": "Eendracht Zele"
+},
+{
+"id": 5789,
+"name": "Eghezée"
+},
+{
+"id": 5790,
+"name": "Elene-Grotenberge"
+},
+{
+"id": 5791,
+"name": "Elsautoise"
+},
+{
+"id": 5792,
+"name": "Entité Floreffe"
+},
+{
+"id": 5793,
+"name": "Entité Manageoise"
+},
+{
+"id": 5794,
+"name": "Eppegem"
+},
+{
+"id": 5795,
+"name": "Esperanza Pelt"
+},
+{
+"id": 5796,
+"name": "Ethe Belmont"
+},
+{
+"id": 5797,
+"name": "Etoile de Faimes"
+},
+{
+"id": 5798,
+"name": "Etterbeek"
+},
+{
+"id": 5799,
+"name": "Excelsior Bouwel"
+},
+{
+"id": 5800,
+"name": "Excelsior Mariakerke"
+},
+{
+"id": 5801,
+"name": "FC Bercheux"
+},
+{
+"id": 5802,
+"name": "FC Eupen"
+},
+{
+"id": 5803,
+"name": "FC Lebbeke"
+},
+{
+"id": 5804,
+"name": "Florenville"
+},
+{
+"id": 5805,
+"name": "Francs Borains"
+},
+{
+"id": 5806,
+"name": "Ganshoren"
+},
+{
+"id": 5807,
+"name": "Geel"
+},
+{
+"id": 5808,
+"name": "Geetbets"
+},
+{
+"id": 5809,
+"name": "Gosselies Sports"
+},
+{
+"id": 5810,
+"name": "Grand-Leez"
+},
+{
+"id": 5811,
+"name": "Greunsjotters Vossem"
+},
+{
+"id": 5812,
+"name": "Gullegem"
+},
+{
+"id": 5813,
+"name": "HO Kalken"
+},
+{
+"id": 5814,
+"name": "Habay-la-Neuve"
+},
+{
+"id": 5815,
+"name": "Hades"
+},
+{
+"id": 5816,
+"name": "Hamoir"
+},
+{
+"id": 5817,
+"name": "Harelbeke"
+},
+{
+"id": 5818,
+"name": "Helson Helchteren"
+},
+{
+"id": 5819,
+"name": "Herderen-Millen"
+},
+{
+"id": 5820,
+"name": "Herk"
+},
+{
+"id": 5821,
+"name": "Herstal"
+},
+{
+"id": 5822,
+"name": "Heur Tongeren"
+},
+{
+"id": 5823,
+"name": "Heusden-Zolder"
+},
+{
+"id": 5824,
+"name": "Hoboken"
+},
+{
+"id": 5825,
+"name": "Hoogstraten"
+},
+{
+"id": 5826,
+"name": "Horion"
+},
+{
+"id": 5827,
+"name": "Hornu"
+},
+{
+"id": 5828,
+"name": "Houtem"
+},
+{
+"id": 5829,
+"name": "Houtvenne"
+},
+{
+"id": 5830,
+"name": "Huizingen"
+},
+{
+"id": 5831,
+"name": "Huvo Jeuk"
+},
+{
+"id": 5832,
+"name": "Huy"
+},
+{
+"id": 5833,
+"name": "Ixelles"
+},
+{
+"id": 5834,
+"name": "Jehaytois"
+},
+{
+"id": 5835,
+"name": "Jespo Comines-Warneton"
+},
+{
+"id": 5836,
+"name": "Jette"
+},
+{
+"id": 5837,
+"name": "Jeunesse Tavietoise"
+},
+{
+"id": 5838,
+"name": "Jodoigne"
+},
+{
+"id": 5839,
+"name": "Jong Lede"
+},
+{
+"id": 5840,
+"name": "Jong Zulte"
+},
+{
+"id": 5841,
+"name": "K. Kontich"
+},
+{
+"id": 5842,
+"name": "KFC Duffel"
+},
+{
+"id": 5843,
+"name": "KRC Gent"
+},
+{
+"id": 5844,
+"name": "Kabouters Opglabbeek"
+},
+{
+"id": 5845,
+"name": "Kesselt"
+},
+{
+"id": 5846,
+"name": "Kleit Maldegem"
+},
+{
+"id": 5847,
+"name": "Knokke"
+},
+{
+"id": 5848,
+"name": "Kobbegem"
+},
+{
+"id": 5849,
+"name": "Kortemark"
+},
+{
+"id": 5850,
+"name": "Kosova Schaerbeek"
+},
+{
+"id": 5851,
+"name": "La Hulpe"
+},
+{
+"id": 5852,
+"name": "La Roche"
+},
+{
+"id": 5853,
+"name": "Lauwe"
+},
+{
+"id": 5854,
+"name": "Le Roeulx"
+},
+{
+"id": 5855,
+"name": "Lembeke"
+},
+{
+"id": 5856,
+"name": "Lendelede Sport"
+},
+{
+"id": 5857,
+"name": "Leopoldsburg"
+},
+{
+"id": 5858,
+"name": "Libramont"
+},
+{
+"id": 5859,
+"name": "Linden"
+},
+{
+"id": 5860,
+"name": "Lochristi"
+},
+{
+"id": 5861,
+"name": "Loenhout"
+},
+{
+"id": 5862,
+"name": "Londerzeel"
+},
+{
+"id": 5863,
+"name": "Loyers"
+},
+{
+"id": 5864,
+"name": "Lyra-Lierse Berlaar"
+},
+{
+"id": 5865,
+"name": "Léopold"
+},
+{
+"id": 5866,
+"name": "Maarkedal"
+},
+{
+"id": 5867,
+"name": "Malmundaria"
+},
+{
+"id": 5868,
+"name": "Mandel United"
+},
+{
+"id": 5869,
+"name": "Mariekerke"
+},
+{
+"id": 5870,
+"name": "Meix-Devant-Virton"
+},
+{
+"id": 5871,
+"name": "Merelbeke"
+},
+{
+"id": 5872,
+"name": "Meux"
+},
+{
+"id": 5873,
+"name": "Minderhout"
+},
+{
+"id": 5874,
+"name": "Molenbaix"
+},
+{
+"id": 5875,
+"name": "Montignies"
+},
+{
+"id": 5876,
+"name": "Mormont"
+},
+{
+"id": 5877,
+"name": "Mormont II"
+},
+{
+"id": 5878,
+"name": "Muno"
+},
+{
+"id": 5879,
+"name": "Naastois"
+},
+{
+"id": 5880,
+"name": "Nassogne"
+},
+{
+"id": 5881,
+"name": "Neufvilles"
+},
+{
+"id": 5882,
+"name": "Nieuwkerke"
+},
+{
+"id": 5883,
+"name": "Nijlen"
+},
+{
+"id": 5884,
+"name": "Ninove"
+},
+{
+"id": 5885,
+"name": "Nismes"
+},
+{
+"id": 5886,
+"name": "Olsa Brakel"
+},
+{
+"id": 5887,
+"name": "Olympia Wijgmaal"
+},
+{
+"id": 5888,
+"name": "Onhaye"
+},
+{
+"id": 5889,
+"name": "Oostduinkerke"
+},
+{
+"id": 5890,
+"name": "Oostkamp"
+},
+{
+"id": 5891,
+"name": "Oostnieuwkerke"
+},
+{
+"id": 5892,
+"name": "Oppagne-Wéris"
+},
+{
+"id": 5893,
+"name": "Ostiches"
+},
+{
+"id": 5894,
+"name": "Oudenaarde"
+},
+{
+"id": 5895,
+"name": "Oupeye"
+},
+{
+"id": 5896,
+"name": "PAC Buzet"
+},
+{
+"id": 5897,
+"name": "Park Houthalen"
+},
+{
+"id": 5898,
+"name": "Pepingen-Halle"
+},
+{
+"id": 5899,
+"name": "Poperinge"
+},
+{
+"id": 5900,
+"name": "Putte SK"
+},
+{
+"id": 5901,
+"name": "Pâturages"
+},
+{
+"id": 5902,
+"name": "RAAL La Louvière"
+},
+{
+"id": 5903,
+"name": "RC Lauwe"
+},
+{
+"id": 5904,
+"name": "RES Durbuy"
+},
+{
+"id": 5905,
+"name": "RFC Wetteren"
+},
+{
+"id": 5906,
+"name": "Racing Mechelen"
+},
+{
+"id": 5907,
+"name": "Racing Waregem"
+},
+{
+"id": 5908,
+"name": "Raeren-Eynatten"
+},
+{
+"id": 5909,
+"name": "Rapid Symphorinois"
+},
+{
+"id": 5910,
+"name": "Rebecq"
+},
+{
+"id": 5911,
+"name": "Rhisnes"
+},
+{
+"id": 5912,
+"name": "Rhodienne-De Hoek"
+},
+{
+"id": 5913,
+"name": "Richelle United"
+},
+{
+"id": 5914,
+"name": "Rochefort"
+},
+{
+"id": 5915,
+"name": "Rocherath"
+},
+{
+"id": 5916,
+"name": "Ronse"
+},
+{
+"id": 5917,
+"name": "SG-Tertre-Hautrage"
+},
+{
+"id": 5918,
+"name": "SG-Tertre-Hautrage II"
+},
+{
+"id": 5919,
+"name": "Saint-Josse"
+},
+{
+"id": 5920,
+"name": "Saint-Louis-Saint-Léger"
+},
+{
+"id": 5921,
+"name": "Sassport Boezinge"
+},
+{
+"id": 5922,
+"name": "Schelle Sport"
+},
+{
+"id": 5923,
+"name": "Schriek"
+},
+{
+"id": 5924,
+"name": "Sint-Job"
+},
+{
+"id": 5925,
+"name": "Sint-Lenaarts"
+},
+{
+"id": 5926,
+"name": "Solières Sport"
+},
+{
+"id": 5927,
+"name": "Sparta Petegem"
+},
+{
+"id": 5928,
+"name": "Sport Koersel"
+},
+{
+"id": 5929,
+"name": "Sport Liège"
+},
+{
+"id": 5930,
+"name": "Sporting Club Jemappes"
+},
+{
+"id": 5931,
+"name": "Sporting Hasselt"
+},
+{
+"id": 5932,
+"name": "Sporting Kampenhout"
+},
+{
+"id": 5933,
+"name": "Sportive Brainoise"
+},
+{
+"id": 5934,
+"name": "Spouwen-Mopertingen"
+},
+{
+"id": 5935,
+"name": "Sprimont"
+},
+{
+"id": 5936,
+"name": "Spy"
+},
+{
+"id": 5937,
+"name": "St-Joris Sleidinge"
+},
+{
+"id": 5938,
+"name": "Stade Brainois"
+},
+{
+"id": 5939,
+"name": "Stade Everois"
+},
+{
+"id": 5940,
+"name": "Standard Elen"
+},
+{
+"id": 5941,
+"name": "Ster-Francorchamps"
+},
+{
+"id": 5942,
+"name": "Stockay-Warfusée"
+},
+{
+"id": 5943,
+"name": "Stockel"
+},
+{
+"id": 5944,
+"name": "Svelta Melsele"
+},
+{
+"id": 5945,
+"name": "TK Meldert"
+},
+{
+"id": 5946,
+"name": "Templiers Nandrin"
+},
+{
+"id": 5947,
+"name": "Tempo Overijse"
+},
+{
+"id": 5948,
+"name": "Temse"
+},
+{
+"id": 5949,
+"name": "Ternesse"
+},
+{
+"id": 5950,
+"name": "Tervuren-Duisburg"
+},
+{
+"id": 5951,
+"name": "Tienen"
+},
+{
+"id": 5952,
+"name": "Tilleur"
+},
+{
+"id": 5953,
+"name": "Toekomst Menen"
+},
+{
+"id": 5954,
+"name": "Tollembeek"
+},
+{
+"id": 5955,
+"name": "Torhout"
+},
+{
+"id": 5956,
+"name": "Torpedo Hasselt"
+},
+{
+"id": 5957,
+"name": "Tournai"
+},
+{
+"id": 5958,
+"name": "Trivières"
+},
+{
+"id": 5959,
+"name": "Turnhout"
+},
+{
+"id": 5960,
+"name": "UCE Liège"
+},
+{
+"id": 5961,
+"name": "US Givry"
+},
+{
+"id": 5962,
+"name": "US d'Ophain"
+},
+{
+"id": 5963,
+"name": "Union Lasne-Ohain"
+},
+{
+"id": 5964,
+"name": "Union Namur"
+},
+{
+"id": 5965,
+"name": "VC Groot Dilbeek"
+},
+{
+"id": 5966,
+"name": "VW Hamme"
+},
+{
+"id": 5967,
+"name": "Vacresse"
+},
+{
+"id": 5968,
+"name": "Vaux-Noville"
+},
+{
+"id": 5969,
+"name": "Veltem"
+},
+{
+"id": 5970,
+"name": "Verlaine"
+},
+{
+"id": 5971,
+"name": "Villers-La-Ville"
+},
+{
+"id": 5972,
+"name": "Vlamertinge"
+},
+{
+"id": 5973,
+"name": "Vliermaal"
+},
+{
+"id": 5974,
+"name": "Voh. Wintam Eikevliet"
+},
+{
+"id": 5975,
+"name": "Voorde Appelterre"
+},
+{
+"id": 5976,
+"name": "Voorwaarts Zwevezele"
+},
+{
+"id": 5977,
+"name": "Vosselaar"
+},
+{
+"id": 5978,
+"name": "Vrasene"
+},
+{
+"id": 5979,
+"name": "Vyle-Tharoul"
+},
+{
+"id": 5980,
+"name": "Walhain"
+},
+{
+"id": 5981,
+"name": "Wallonia Libin"
+},
+{
+"id": 5982,
+"name": "Wallonne Ciney"
+},
+{
+"id": 5983,
+"name": "Wanze / Bas-Oha"
+},
+{
+"id": 5984,
+"name": "Waremme"
+},
+{
+"id": 5985,
+"name": "Warnant"
+},
+{
+"id": 5986,
+"name": "Wavre Sports"
+},
+{
+"id": 5987,
+"name": "Ways Genappe"
+},
+{
+"id": 5988,
+"name": "Weerstand Koersel"
+},
+{
+"id": 5989,
+"name": "Wellen"
+},
+{
+"id": 5990,
+"name": "Westhoek"
+},
+{
+"id": 5991,
+"name": "Wielsbeke"
+},
+{
+"id": 5992,
+"name": "Wingene"
+},
+{
+"id": 5993,
+"name": "Witgoor Sport"
+},
+{
+"id": 5994,
+"name": "Woluwe-Zaventem"
+},
+{
+"id": 5995,
+"name": "Wolvertem Merchtem"
+},
+{
+"id": 5996,
+"name": "Wortel"
+},
+{
+"id": 5997,
+"name": "Wépion"
+},
+{
+"id": 5998,
+"name": "Zaffelare"
+},
+{
+"id": 5999,
+"name": "Zandhovense"
+},
+{
+"id": 6000,
+"name": "Zandvliet Sport"
+},
+{
+"id": 6001,
+"name": "Zelzate"
+},
+{
+"id": 6002,
+"name": "Zuun"
+},
+{
+"id": 6003,
+"name": "Zwarte Leeuw"
+},
+{
+"id": 6213,
+"name": "Sint-Niklaas"
+},
+{
+"id": 6214,
+"name": "Deinze"
+},
+{
+"id": 6215,
+"name": "Dender"
+},
+{
+"id": 6216,
+"name": "Dessel Sport"
+},
+{
+"id": 6217,
+"name": "Heist"
+},
+{
+"id": 6218,
+"name": "La Louvière Centre"
+},
+{
+"id": 6219,
+"name": "K. Lierse S.K."
+},
+{
+"id": 6220,
+"name": "Liège"
+},
+{
+"id": 6221,
+"name": "Olympic Charleroi"
+},
+{
+"id": 6222,
+"name": "Patro Eisden"
+},
+{
+"id": 6223,
+"name": "RFC Seraing"
+},
+{
+"id": 6224,
+"name": "RWDM"
+},
+{
+"id": 6225,
+"name": "Rupel Boom"
+},
+{
+"id": 6226,
+"name": "Sint-Eloois-Winkel"
+},
+{
+"id": 6227,
+"name": "Thes Sport"
+},
+{
+"id": 6228,
+"name": "URSL Visé"
+},
+{
+"id": 6344,
+"name": "Club Brugge W"
+},
+{
+"id": 7893,
+"name": "Club Brugge U19"
+},
+{
+"id": 7901,
+"name": "Genk U19"
+},
+{
+"id": 7948,
+"name": "Anderlecht U19"
+},
+{
+"id": 8421,
+"name": "Lyra"
+},
+{
+"id": 8422,
+"name": "'s Gravenwezel-Schilde"
+},
+{
+"id": 8423,
+"name": "Antonia"
+},
+{
+"id": 8424,
+"name": "Berlaar-Heikant"
+},
+{
+"id": 8425,
+"name": "Eendracht Zoersel"
+},
+{
+"id": 8426,
+"name": "Oppuurs"
+},
+{
+"id": 8427,
+"name": "Sint-Dymphna"
+},
+{
+"id": 8428,
+"name": "VC Herentals"
+},
+{
+"id": 8429,
+"name": "Wezel"
+},
+{
+"id": 8430,
+"name": "Aarschot"
+},
+{
+"id": 8431,
+"name": "BX Brussels"
+},
+{
+"id": 8432,
+"name": "Boitsfort"
+},
+{
+"id": 8433,
+"name": "Borght-Humbeek"
+},
+{
+"id": 8434,
+"name": "Football Club Schaerbeek"
+},
+{
+"id": 8435,
+"name": "Genappe"
+},
+{
+"id": 8436,
+"name": "Grimbergen"
+},
+{
+"id": 8437,
+"name": "Hoegaarden-Outgaarden"
+},
+{
+"id": 8438,
+"name": "Huldenberg"
+},
+{
+"id": 8439,
+"name": "Kester-Gooik"
+},
+{
+"id": 8440,
+"name": "Liedekerke"
+},
+{
+"id": 8441,
+"name": "Meise"
+},
+{
+"id": 8442,
+"name": "Melsbroek"
+},
+{
+"id": 8443,
+"name": "Nivellois"
+},
+{
+"id": 8444,
+"name": "Sporting Bruxelles"
+},
+{
+"id": 8445,
+"name": "Stade Bierbeek"
+},
+{
+"id": 8446,
+"name": "Waterloo"
+},
+{
+"id": 8447,
+"name": "Antoing"
+},
+{
+"id": 8448,
+"name": "Binche"
+},
+{
+"id": 8449,
+"name": "Gilly"
+},
+{
+"id": 8450,
+"name": "Houdeng"
+},
+{
+"id": 8451,
+"name": "Olympic Warcoing"
+},
+{
+"id": 8452,
+"name": "RAS Monceau"
+},
+{
+"id": 8453,
+"name": "Snef-Tyber"
+},
+{
+"id": 8454,
+"name": "Soignies Sports"
+},
+{
+"id": 8455,
+"name": "Solre-sur-Sambre"
+},
+{
+"id": 8456,
+"name": "Aubel"
+},
+{
+"id": 8457,
+"name": "Espoir Minerois"
+},
+{
+"id": 8458,
+"name": "FC Du Geer"
+},
+{
+"id": 8459,
+"name": "Grün-Weiss Amel"
+},
+{
+"id": 8460,
+"name": "JS Fizoise"
+},
+{
+"id": 8461,
+"name": "La Calamine"
+},
+{
+"id": 8462,
+"name": "Mélen-Micheroux"
+},
+{
+"id": 8463,
+"name": "Ougrée"
+},
+{
+"id": 8464,
+"name": "Rechain"
+},
+{
+"id": 8465,
+"name": "Sprimont II"
+},
+{
+"id": 8466,
+"name": "Stade Disonais"
+},
+{
+"id": 8467,
+"name": "Weywertz"
+},
+{
+"id": 8468,
+"name": "Achel"
+},
+{
+"id": 8469,
+"name": "Bregel Sport"
+},
+{
+"id": 8470,
+"name": "Eendracht Maasmechelen"
+},
+{
+"id": 8471,
+"name": "Groen Star Beek"
+},
+{
+"id": 8472,
+"name": "Herkol"
+},
+{
+"id": 8473,
+"name": "MD Halen"
+},
+{
+"id": 8474,
+"name": "Meeuwen"
+},
+{
+"id": 8475,
+"name": "Schoonbeek-Beverst"
+},
+{
+"id": 8476,
+"name": "Zepperen-Brustem"
+},
+{
+"id": 8477,
+"name": "Zonhoven United"
+},
+{
+"id": 8478,
+"name": "Gouvy"
+},
+{
+"id": 8479,
+"name": "Jeunesse Freylangeoise"
+},
+{
+"id": 8480,
+"name": "Lorraine Arlon"
+},
+{
+"id": 8481,
+"name": "Marloie Sport"
+},
+{
+"id": 8482,
+"name": "Saint-Hubert"
+},
+{
+"id": 8483,
+"name": "Sartoise"
+},
+{
+"id": 8484,
+"name": "Beauraing"
+},
+{
+"id": 8485,
+"name": "Chevetogne"
+},
+{
+"id": 8486,
+"name": "Condruzien"
+},
+{
+"id": 8487,
+"name": "Fernelmont-Hemptinne"
+},
+{
+"id": 8488,
+"name": "Jeunesse Tamines"
+},
+{
+"id": 8489,
+"name": "Pesche"
+},
+{
+"id": 8490,
+"name": "Profondeville"
+},
+{
+"id": 8491,
+"name": "Berlare"
+},
+{
+"id": 8492,
+"name": "Denderhoutem"
+},
+{
+"id": 8493,
+"name": "Haasdonk"
+},
+{
+"id": 8494,
+"name": "Kruibeke"
+},
+{
+"id": 8495,
+"name": "Latem"
+},
+{
+"id": 8496,
+"name": "Anzegem"
+},
+{
+"id": 8497,
+"name": "Excelsior Zedelgem"
+},
+{
+"id": 8498,
+"name": "Varsenare"
+},
+{
+"id": 8499,
+"name": "Wevelgem City"
+},
+{
+"id": 10110,
+"name": "Péruwelz"
+},
+{
+"id": 10244,
+"name": "Seraing United"
+},
+{
+"id": 10844,
+"name": "Anderlecht U21"
+},
+{
+"id": 10845,
+"name": "Club Brugge U21"
+},
+{
+"id": 10846,
+"name": "Genk U21"
+},
+{
+"id": 10847,
+"name": "Gent U21"
+},
+{
+"id": 10848,
+"name": "Mechelen U21"
+},
+{
+"id": 10849,
+"name": "OH Leuven U21"
+},
+{
+"id": 10850,
+"name": "Sint-Truiden U21"
+},
+{
+"id": 10851,
+"name": "Standard Liège U21"
+},
+{
+"id": 14015,
+"name": "AS Eupen U21"
+},
+{
+"id": 14016,
+"name": "Waasland-Beveren U21"
+},
+{
+"id": 14034,
+"name": "White Star Woluwe W"
+},
+{
+"id": 14035,
+"name": "Zulte-Waregem W"
+},
+{
+"id": 14036,
+"name": "Charleroi W"
+},
+{
+"id": 14037,
+"name": "Eendracht Aalst W"
+},
+{
+"id": 14128,
+"name": "Lokeren-Temse"
+},
+{
+"id": 14130,
+"name": "Club Brugge II"
+},
+{
+"id": 14149,
+"name": "AFC Evere"
+},
+{
+"id": 14150,
+"name": "Arquet"
+},
+{
+"id": 14151,
+"name": "Bastogne"
+},
+{
+"id": 14152,
+"name": "Berchem Sport II"
+},
+{
+"id": 14153,
+"name": "Bossière"
+},
+{
+"id": 14154,
+"name": "Broechem"
+},
+{
+"id": 14155,
+"name": "Calcio Genk"
+},
+{
+"id": 14156,
+"name": "Crossing Vissenaken"
+},
+{
+"id": 14157,
+"name": "Diksmuide"
+},
+{
+"id": 14158,
+"name": "Eeklo Meetjesland"
+},
+{
+"id": 14159,
+"name": "Entente Blegnytoise II"
+},
+{
+"id": 14160,
+"name": "Excelsior Biévène"
+},
+{
+"id": 14161,
+"name": "Excelsior Mariaburg"
+},
+{
+"id": 14162,
+"name": "FC Tilleur"
+},
+{
+"id": 14163,
+"name": "Forchies"
+},
+{
+"id": 14164,
+"name": "Galmaarden"
+},
+{
+"id": 14165,
+"name": "Gembloux"
+},
+{
+"id": 14166,
+"name": "Gerpinnes"
+},
+{
+"id": 14167,
+"name": "Glabbeek-Zuurbemde"
+},
+{
+"id": 14168,
+"name": "Herent"
+},
+{
+"id": 14169,
+"name": "Herselt"
+},
+{
+"id": 14170,
+"name": "Hoeilaart"
+},
+{
+"id": 14171,
+"name": "Hombourg"
+},
+{
+"id": 14172,
+"name": "Houdinois"
+},
+{
+"id": 14173,
+"name": "Houthulst"
+},
+{
+"id": 14174,
+"name": "Huccorgne"
+},
+{
+"id": 14175,
+"name": "Juve Hasselt"
+},
+{
+"id": 14176,
+"name": "Kadijk Overpelt"
+},
+{
+"id": 14177,
+"name": "Luingnois"
+},
+{
+"id": 14178,
+"name": "Malonne"
+},
+{
+"id": 14179,
+"name": "Meix-Devant-Virton II"
+},
+{
+"id": 14180,
+"name": "Melreux"
+},
+{
+"id": 14181,
+"name": "Meslin Grand-Marais"
+},
+{
+"id": 14182,
+"name": "Messancy"
+},
+{
+"id": 14183,
+"name": "Mesvin"
+},
+{
+"id": 14184,
+"name": "Mons Nord"
+},
+{
+"id": 14185,
+"name": "Munkzwalm"
+},
+{
+"id": 14186,
+"name": "Noordstar Noorderwijk"
+},
+{
+"id": 14187,
+"name": "Olympic Burst"
+},
+{
+"id": 14188,
+"name": "Opitter"
+},
+{
+"id": 14189,
+"name": "Oud-Turnhout"
+},
+{
+"id": 14190,
+"name": "Punt-Larum"
+},
+{
+"id": 14191,
+"name": "Racing Vaux"
+},
+{
+"id": 14192,
+"name": "Ransart"
+},
+{
+"id": 14193,
+"name": "Ranst"
+},
+{
+"id": 14194,
+"name": "Rapid Leest"
+},
+{
+"id": 14195,
+"name": "Rumbeke"
+},
+{
+"id": 14196,
+"name": "Rupelmonde"
+},
+{
+"id": 14197,
+"name": "SK Meldert"
+},
+{
+"id": 14198,
+"name": "Sart-Bernard"
+},
+{
+"id": 14199,
+"name": "Sart-Tilman"
+},
+{
+"id": 14200,
+"name": "Schelde Serskamp"
+},
+{
+"id": 14201,
+"name": "Sint-Denijs Sport"
+},
+{
+"id": 14202,
+"name": "Sint-Jozef Londerzeel"
+},
+{
+"id": 14203,
+"name": "Spa"
+},
+{
+"id": 14204,
+"name": "St-Jozef Rijkevorsel"
+},
+{
+"id": 14205,
+"name": "Standaard Meerbeek"
+},
+{
+"id": 14206,
+"name": "Ster-Francorchamps II"
+},
+{
+"id": 14207,
+"name": "TSC Proven"
+},
+{
+"id": 14208,
+"name": "Templeuve"
+},
+{
+"id": 14209,
+"name": "Tenneville Sports"
+},
+{
+"id": 14210,
+"name": "Trois Frontières"
+},
+{
+"id": 14211,
+"name": "Verbroedering Lommel"
+},
+{
+"id": 14212,
+"name": "Voorwaarts Zwevezele II"
+},
+{
+"id": 14213,
+"name": "Vorselaar"
+},
+{
+"id": 14214,
+"name": "Waanrode"
+},
+{
+"id": 14215,
+"name": "Walcourt"
+},
+{
+"id": 14216,
+"name": "Wambeek"
+},
+{
+"id": 14217,
+"name": "Wemmel"
+},
+{
+"id": 14218,
+"name": "Willebroekse"
+},
+{
+"id": 14224,
+"name": "Grembergen"
+},
+{
+"id": 14225,
+"name": "Lokeren Doorslaar"
+},
+{
+"id": 14535,
+"name": "Vise"
+},
+{
+"id": 15154,
+"name": "Bevel"
+},
+{
+"id": 15155,
+"name": "Kalmthout"
+},
+{
+"id": 15156,
+"name": "Retie"
+},
+{
+"id": 15157,
+"name": "Bodegem Kapelle United"
+},
+{
+"id": 15158,
+"name": "Houtem-Oplinter"
+},
+{
+"id": 15159,
+"name": "Morlanwelz"
+},
+{
+"id": 15160,
+"name": "Beaufays"
+},
+{
+"id": 15161,
+"name": "Pontisse Cité"
+},
+{
+"id": 15162,
+"name": "KFC Eksel"
+},
+{
+"id": 15163,
+"name": "Aubange"
+},
+{
+"id": 15164,
+"name": "Longlier"
+},
+{
+"id": 15165,
+"name": "RAC Saint-Mard"
+},
+{
+"id": 15166,
+"name": "Flavion-Morialmé"
+},
+{
+"id": 15167,
+"name": "Meux II"
+},
+{
+"id": 15168,
+"name": "US Dinantaise"
+},
+{
+"id": 15169,
+"name": "Meulebeke"
+},
+{
+"id": 15170,
+"name": "SC Zonnebeke"
+},
+{
+"id": 15171,
+"name": "Sparta Heestert"
+},
+{
+"id": 15172,
+"name": "Grez-Doiceau"
+},
+{
+"id": 15173,
+"name": "NSeth Berchem"
+},
+{
+"id": 16965,
+"name": "Aubel II"
+},
+{
+"id": 16966,
+"name": "Courcelles"
+},
+{
+"id": 16967,
+"name": "Eendracht Henis"
+},
+{
+"id": 16968,
+"name": "Erpe-Mere United"
+},
+{
+"id": 16969,
+"name": "Erpion"
+},
+{
+"id": 16970,
+"name": "Estaimbourg"
+},
+{
+"id": 16971,
+"name": "Gravelo"
+},
+{
+"id": 16972,
+"name": "Grimbie"
+},
+{
+"id": 16973,
+"name": "Harchies-Bernissart"
+},
+{
+"id": 16974,
+"name": "Havinnes"
+},
+{
+"id": 16975,
+"name": "Herseaux"
+},
+{
+"id": 16976,
+"name": "Lummen"
+},
+{
+"id": 16977,
+"name": "Montigny"
+},
+{
+"id": 16978,
+"name": "Obigies"
+},
+{
+"id": 16979,
+"name": "Renaissance Mons 44 II"
+},
+{
+"id": 16980,
+"name": "Roeselare Daisel"
+},
+{
+"id": 16981,
+"name": "Rutten"
+},
+{
+"id": 16982,
+"name": "SLW Maaseik"
+},
+{
+"id": 17049,
+"name": "Hooikt"
+},
+{
+"id": 17476,
+"name": "Antwerp U21"
+},
+{
+"id": 17477,
+"name": "Cercle Brugge U21"
+},
+{
+"id": 17478,
+"name": "Sporting Charleroi U21"
+},
+{
+"id": 17479,
+"name": "Zulte-Waregem U21"
+},
+{
+"id": 17495,
+"name": "Tubize II"
+},
+{
+"id": 18387,
+"name": "Lierse K. U21"
+},
+{
+"id": 19045,
+"name": "KRC Genk II"
+},
+{
+"id": 19046,
+"name": "RSC Anderlecht II"
+},
+{
+"id": 19047,
+"name": "Standard Liège II"
+},
+{
+"id": 19160,
+"name": "Mechelen W"
+},
+{
+"id": 19493,
+"name": "AC Lustin"
+},
+{
+"id": 19494,
+"name": "Anvaing"
+},
+{
+"id": 19495,
+"name": "Bressoux"
+},
+{
+"id": 19496,
+"name": "Chastre"
+},
+{
+"id": 19497,
+"name": "Club Roeselare"
+},
+{
+"id": 19498,
+"name": "De Kempen II"
+},
+{
+"id": 19499,
+"name": "Deerlijk Sport"
+},
+{
+"id": 19500,
+"name": "Destelbergen"
+},
+{
+"id": 19501,
+"name": "Ecaussinnes"
+},
+{
+"id": 19502,
+"name": "Eendracht Louwel"
+},
+{
+"id": 19503,
+"name": "Eendracht Winnik"
+},
+{
+"id": 19504,
+"name": "Etoilés Ére-Allain"
+},
+{
+"id": 19505,
+"name": "FC Eupen II"
+},
+{
+"id": 19506,
+"name": "Geraardsbergen"
+},
+{
+"id": 19507,
+"name": "Heide Hasselt"
+},
+{
+"id": 19508,
+"name": "Hoeselt"
+},
+{
+"id": 19509,
+"name": "Huy II"
+},
+{
+"id": 19510,
+"name": "JSM Roselies"
+},
+{
+"id": 19511,
+"name": "Jabbeke"
+},
+{
+"id": 19512,
+"name": "KMR Biesen"
+},
+{
+"id": 19513,
+"name": "Kalfort Puursica"
+},
+{
+"id": 19514,
+"name": "Lutlommel"
+},
+{
+"id": 19515,
+"name": "Montegnée"
+},
+{
+"id": 19516,
+"name": "Montignies II"
+},
+{
+"id": 19517,
+"name": "Neeroeteren"
+},
+{
+"id": 19518,
+"name": "Nielse"
+},
+{
+"id": 19519,
+"name": "Olympic Namur"
+},
+{
+"id": 19520,
+"name": "Oreye Union"
+},
+{
+"id": 19521,
+"name": "Perwez"
+},
+{
+"id": 19522,
+"name": "Poesele"
+},
+{
+"id": 19523,
+"name": "RAEC Mons II"
+},
+{
+"id": 19524,
+"name": "RESC Houffaloise"
+},
+{
+"id": 19525,
+"name": "RU Rixensartoise"
+},
+{
+"id": 19526,
+"name": "RUS Assenois"
+},
+{
+"id": 19527,
+"name": "RWL Sport"
+},
+{
+"id": 19528,
+"name": "Racing Peer"
+},
+{
+"id": 19529,
+"name": "Rapid Leest II"
+},
+{
+"id": 19530,
+"name": "Rapid Symphorinois II"
+},
+{
+"id": 19531,
+"name": "SK Oetingen"
+},
+{
+"id": 19532,
+"name": "STA Genk"
+},
+{
+"id": 19533,
+"name": "Saint-Vith"
+},
+{
+"id": 19534,
+"name": "Sart-Lez-Spa"
+},
+{
+"id": 19535,
+"name": "Sparta Lille"
+},
+{
+"id": 19536,
+"name": "Toekomst Relegem"
+},
+{
+"id": 19537,
+"name": "Trois-Ponts"
+},
+{
+"id": 19538,
+"name": "Union Bossière Gembloux"
+},
+{
+"id": 19539,
+"name": "VS Kortenaken"
+},
+{
+"id": 19540,
+"name": "Vamos Zandvoorde"
+},
+{
+"id": 19541,
+"name": "Vilvoorde"
+},
+{
+"id": 19542,
+"name": "Vlijtingen"
+},
+{
+"id": 19543,
+"name": "WS Schorvoort"
+},
+{
+"id": 19544,
+"name": "Wallonia Thisnes"
+},
+{
+"id": 19545,
+"name": "Wambeek-Ternat"
+},
+{
+"id": 19546,
+"name": "Wijnegem"
+},
+{
+"id": 19547,
+"name": "Zingem"
+},
+{
+"id": 19580,
+"name": "Deinze U21"
+},
+{
+"id": 19581,
+"name": "Dender U21"
+},
+{
+"id": 19582,
+"name": "Excelsior Virton U21"
+},
+{
+"id": 19583,
+"name": "KV Oostende U21"
+},
+{
+"id": 19584,
+"name": "Kortrijk U21"
+},
+{
+"id": 19585,
+"name": "Lommel U21"
+},
+{
+"id": 19586,
+"name": "RWDM U21"
+},
+{
+"id": 19587,
+"name": "Westerlo U21"
+},
+{
+"id": 19642,
+"name": "Fenixx BeigHum"
+},
+{
+"id": 19643,
+"name": "Lissewege"
+},
+{
+"id": 19645,
+"name": "RAFC Cuesmes"
+},
+{
+"id": 19646,
+"name": "Royal Wavre-Limal"
+},
+{
+"id": 19685,
+"name": "KAA Gent II"
+},
+{
+"id": 19770,
+"name": "Sporting Tisselt"
+},
+{
+"id": 19771,
+"name": "Hechtel"
+},
+{
+"id": 19772,
+"name": "DT Borsbeke"
+},
+{
+"id": 19773,
+"name": "Heikant Zele"
+},
+{
+"id": 19774,
+"name": "KSK Beveren"
+},
+{
+"id": 19775,
+"name": "Sottegem"
+},
+{
+"id": 19776,
+"name": "Moen"
+},
+{
+"id": 19777,
+"name": "Veurne"
+},
+{
+"id": 19778,
+"name": "Saint-Michel"
+},
+{
+"id": 19779,
+"name": "Flénu"
+},
+{
+"id": 19780,
+"name": "Evelette-Jallet"
+},
+{
+"id": 19781,
+"name": "St-Hadelin-Haversin"
+},
+{
+"id": 19782,
+"name": "Hannut"
+},
+{
+"id": 19783,
+"name": "Eendracht Mazenzele"
+},
+{
+"id": 19784,
+"name": "Elewijt"
+},
+{
+"id": 19786,
+"name": "FC Vilvoorde"
+},
+{
+"id": 19787,
+"name": "Tongeren"
+},
+{
+"id": 19897,
+"name": "Cercle Brugge II"
+},
+{
+"id": 19898,
+"name": "Zulte Waregem II"
+},
+{
+"id": 19899,
+"name": "Beerschot VA II"
+},
+{
+"id": 19900,
+"name": "Mechelen II"
+},
+{
+"id": 19901,
+"name": "Seraing II"
+},
+{
+"id": 19902,
+"name": "Union Saint-Gilloise II"
+},
+{
+"id": 19956,
+"name": "KBSK Retie"
+},
+{
+"id": 19957,
+"name": "Oud-Heverlee Leuven II"
+},
+{
+"id": 19958,
+"name": "Royal Antwerp II"
+},
+{
+"id": 19959,
+"name": "Sporting Charleroi II"
+},
+{
+"id": 20403,
+"name": "RUS Binche"
+},
+{
+"id": 21271,
+"name": "Belgium U19 W"
+},
+{
+"id": 21497,
+"name": "Putte"
+},
+{
+"id": 21690,
+"name": "Verviers"
+},
+{
+"id": 21774,
+"name": "'s Herenelderen"
+},
+{
+"id": 21775,
+"name": "Ans Montegnée"
+},
+{
+"id": 21776,
+"name": "Ardooie"
+},
+{
+"id": 21777,
+"name": "Auderghem"
+},
+{
+"id": 21778,
+"name": "Bellem"
+},
+{
+"id": 21779,
+"name": "Binkom"
+},
+{
+"id": 21780,
+"name": "Boutersem United"
+},
+{
+"id": 21781,
+"name": "Brasschaat"
+},
+{
+"id": 21782,
+"name": "Bredene"
+},
+{
+"id": 21783,
+"name": "Croatia Wandre"
+},
+{
+"id": 21784,
+"name": "Daring Brugge"
+},
+{
+"id": 21785,
+"name": "Eendracht Houthalen"
+},
+{
+"id": 21786,
+"name": "Ekeren Donk"
+},
+{
+"id": 21787,
+"name": "Entité Wasseiges"
+},
+{
+"id": 21788,
+"name": "Fortuna Smeermaas"
+},
+{
+"id": 21789,
+"name": "Geluwe"
+},
+{
+"id": 21790,
+"name": "Genker"
+},
+{
+"id": 21791,
+"name": "Halvenweg Zonhoven"
+},
+{
+"id": 21792,
+"name": "Havré"
+},
+{
+"id": 21793,
+"name": "Heusy Rouheid"
+},
+{
+"id": 21794,
+"name": "Honsfeld"
+},
+{
+"id": 21795,
+"name": "Isièroise"
+},
+{
+"id": 21796,
+"name": "Jumet"
+},
+{
+"id": 21797,
+"name": "KFC Zammel"
+},
+{
+"id": 21798,
+"name": "KMR Biesen II"
+},
+{
+"id": 21799,
+"name": "Kattenbos"
+},
+{
+"id": 21800,
+"name": "Landen"
+},
+{
+"id": 21801,
+"name": "Luingnois II"
+},
+{
+"id": 21802,
+"name": "Meer"
+},
+{
+"id": 21803,
+"name": "Mortsel"
+},
+{
+"id": 21804,
+"name": "Nieuwerkerken"
+},
+{
+"id": 21805,
+"name": "Olen United"
+},
+{
+"id": 21806,
+"name": "PSV 1820"
+},
+{
+"id": 21807,
+"name": "Paliseulois"
+},
+{
+"id": 21808,
+"name": "Petigny-Frasnes"
+},
+{
+"id": 21809,
+"name": "Richelle United II"
+},
+{
+"id": 21810,
+"name": "Ritterklub Jette"
+},
+{
+"id": 21811,
+"name": "Rotselaar"
+},
+{
+"id": 21812,
+"name": "Roy-Lignieres"
+},
+{
+"id": 21813,
+"name": "Ruddervoorde II"
+},
+{
+"id": 21814,
+"name": "SC Duffel"
+},
+{
+"id": 21815,
+"name": "SSD Opoeteren"
+},
+{
+"id": 21816,
+"name": "Saint-André Ochamps"
+},
+{
+"id": 21817,
+"name": "Saive"
+},
+{
+"id": 21818,
+"name": "Seraing Athlétique"
+},
+{
+"id": 21819,
+"name": "Sterrebeek"
+},
+{
+"id": 21820,
+"name": "Stormvogels Drieslinter"
+},
+{
+"id": 21821,
+"name": "Svelta Melsele II"
+},
+{
+"id": 21822,
+"name": "Thumaide"
+},
+{
+"id": 21823,
+"name": "Tielt-Winge 3000"
+},
+{
+"id": 21824,
+"name": "Union La Calamine II"
+},
+{
+"id": 21825,
+"name": "Volkegem"
+},
+{
+"id": 21826,
+"name": "Voorwaarts Gijzel"
+},
+{
+"id": 21827,
+"name": "WIK Eine"
+},
+{
+"id": 21828,
+"name": "WSAC Fleurus"
+},
+{
+"id": 21829,
+"name": "Wanze / Bas-Oha II"
+},
+{
+"id": 21830,
+"name": "Westrozebeke"
+},
+{
+"id": 21831,
+"name": "Wilrijk"
+},
+{
+"id": 21832,
+"name": "Zeveren Sportief"
+},
+{
+"id": 21833,
+"name": "Zwaluwen Olmen"
+},
+{
+"id": 21834,
+"name": "Zwijndrecht"
+},
+{
+"id": 21837,
+"name": "Nechin"
+},
+{
+"id": 21838,
+"name": "Anhée"
+},
+{
+"id": 21839,
+"name": "Rochefort II"
+},
+{
+"id": 21840,
+"name": "RCS Stavelotain"
+},
+{
+"id": 21841,
+"name": "Tilffois"
+},
+{
+"id": 21842,
+"name": "Trooz"
+},
+{
+"id": 21843,
+"name": "Union Flémalloise"
+},
+{
+"id": 21844,
+"name": "Kraainem"
+},
+{
+"id": 21845,
+"name": "Standard Denderleeuw"
+},
+{
+"id": 21846,
+"name": "HIH Hoepertingen"
+},
+{
+"id": 21847,
+"name": "Sporting Nevok Gruitrode"
+},
+{
+"id": 21848,
+"name": "Turkse Rangers"
+},
+{
+"id": 21849,
+"name": "Harre-Manhay"
+},
+{
+"id": 21850,
+"name": "Nothomb-Post"
+},
+{
+"id": 21851,
+"name": "Érezée"
+},
+{
+"id": 21852,
+"name": "Amicii Bruxelles"
+},
+{
+"id": 22198,
+"name": "Francs Borains U21"
+},
+{
+"id": 22199,
+"name": "Patro Eisden U21"
+},
+{
+"id": 22200,
+"name": "RFC de Liege U21"
+},
+{
+"id": 22256,
+"name": "Stade Verviers"
+},
+{
+"id": 22370,
+"name": "Antwerp U19"
+},
+{
+"id": 22395,
+"name": "Gent U19"
+},
+{
+"id": 22426,
+"name": "Belgium U20"
+},
+{
+"id": 22496,
+"name": "Belgium U16"
+},
+{
+"id": 24035,
+"name": "Westerlo W"
+},
+{
+"id": 24135,
+"name": "Arquet II"
+},
+{
+"id": 24136,
+"name": "Aye"
+},
+{
+"id": 24137,
+"name": "Aywaille II"
+},
+{
+"id": 24138,
+"name": "BO Beerzel"
+},
+{
+"id": 24139,
+"name": "Beauvechain"
+},
+{
+"id": 24140,
+"name": "Beveren-Leie"
+},
+{
+"id": 24141,
+"name": "Casteau"
+},
+{
+"id": 24142,
+"name": "Corbion"
+},
+{
+"id": 24143,
+"name": "Diepenbeek"
+},
+{
+"id": 24144,
+"name": "Ekeren"
+},
+{
+"id": 24145,
+"name": "Elsautoise II"
+},
+{
+"id": 24146,
+"name": "Excelsior Stéphanois"
+},
+{
+"id": 24147,
+"name": "Fontaine-l'Évêque"
+},
+{
+"id": 24148,
+"name": "Frasnoise"
+},
+{
+"id": 24149,
+"name": "GD Ingooigem"
+},
+{
+"id": 24150,
+"name": "Gooreind"
+},
+{
+"id": 24151,
+"name": "Habay-la-Vieille"
+},
+{
+"id": 24152,
+"name": "Ham United"
+},
+{
+"id": 24153,
+"name": "Jalhay"
+},
+{
+"id": 24154,
+"name": "Juprelle"
+},
+{
+"id": 24155,
+"name": "Knesselare"
+},
+{
+"id": 24156,
+"name": "Linkhout"
+},
+{
+"id": 24157,
+"name": "Lint"
+},
+{
+"id": 24158,
+"name": "Londerzeel United"
+},
+{
+"id": 24159,
+"name": "Mol"
+},
+{
+"id": 24160,
+"name": "Nieuwmoer"
+},
+{
+"id": 24161,
+"name": "Racing Waregem II"
+},
+{
+"id": 24162,
+"name": "Rapid Oudler"
+},
+{
+"id": 24163,
+"name": "Saintoise"
+},
+{
+"id": 24164,
+"name": "Sparta Waasmunster"
+},
+{
+"id": 24165,
+"name": "Sparta Wortegem"
+},
+{
+"id": 24166,
+"name": "Standard Bouillon"
+},
+{
+"id": 24167,
+"name": "Uikhoven"
+},
+{
+"id": 24168,
+"name": "Unico Tongeren"
+},
+{
+"id": 24169,
+"name": "Union Limbourg"
+},
+{
+"id": 24170,
+"name": "Veldwezelt"
+},
+{
+"id": 24171,
+"name": "Warsage"
+},
+{
+"id": 24172,
+"name": "Weerstand Koersel II"
+},
+{
+"id": 24173,
+"name": "Zwaneven"
+},
+{
+"id": 24174,
+"name": "Zwevegem Sport"
+},
+{
+"id": 24175,
+"name": "Zwijnaarde"
+},
+{
+"id": 24386,
+"name": "AS Eupen II"
+},
+{
+"id": 24387,
+"name": "Westerlo II"
+},
+{
+"id": 24388,
+"name": "Sint-Truiden II"
+},
+{
+"id": 24389,
+"name": "Lommel II"
+},
+{
+"id": 24548,
+"name": "Jong Male"
+},
+{
+"id": 24549,
+"name": "Marke"
+},
+{
+"id": 24550,
+"name": "Evergem 2020"
+},
+{
+"id": 24551,
+"name": "Hedes"
+},
+{
+"id": 24552,
+"name": "Laarne-Kalken"
+},
+{
+"id": 24553,
+"name": "Gedinne"
+},
+{
+"id": 24554,
+"name": "Jette II"
+},
+{
+"id": 24555,
+"name": "Suryoyés Bruxellois"
+},
+{
+"id": 24556,
+"name": "Stade Mouscronnois"
+},
+{
+"id": 24557,
+"name": "Lindelhoeven"
+},
+{
+"id": 24558,
+"name": "Turkse"
+},
+{
+"id": 24559,
+"name": "Gouvy II"
+},
+{
+"id": 24560,
+"name": "Averbode Okselaar"
+},
+{
+"id": 24561,
+"name": "Leeuwkens Teralfene"
+},
+{
+"id": 24562,
+"name": "Entente Blegnytoise"
+},
+{
+"id": 24563,
+"name": "Ferrières"
+},
+{
+"id": 24564,
+"name": "Union Momalloise"
+},
+{
+"id": 24565,
+"name": "Xhoris"
+},
+{
+"id": 24650,
+"name": "RAAL La Louviere U21"
+},
+{
+"id": 24651,
+"name": "Union St-Gilloise U21"
+},
+{
+"id": 25121,
+"name": "Lokeren-Temse U21"
+},
+{
+"id": 25275,
+"name": "TK Meldert II"
+},
+{
+"id": 26130,
+"name": "Daring"
+},
+{
+"id": 26251,
+"name": "Bioul"
+},
+{
+"id": 26252,
+"name": "Dessel"
+},
+{
+"id": 26253,
+"name": "Ezaart Sport Mol"
+},
+{
+"id": 26254,
+"name": "Grobbendonk"
+},
+{
+"id": 26255,
+"name": "Noduwez"
+},
+{
+"id": 26256,
+"name": "Verlaine II"
+},
+{
+"id": 26402,
+"name": "Jeugd Patro Eisden Maasmechelen U21"
+},
+{
+"id": 26403,
+"name": "RFC Seraing Reserve U21"
+},
+{
+"id": 26404,
+"name": "K. Beerschot V.A. Reserve U21"
+},
+{
+"id": 26625,
+"name": "R. Union SG U19"
+},
+{
+"id": 27081,
+"name": "Belgium U16 W"
+},
+{
+"id": 27082,
+"name": "Belgium U23 W"
+},
+{
+"id": 27853,
+"name": "RAAL La Louviere W"
+},
+{
+"id": 28081,
+"name": "Sp. Hasselt U21"
+},
+{
+"id": 28540,
+"name": "KFC Hekelgem"
+},
+{
+"id": 28685,
+"name": "ES Bleid"
+},
+{
+"id": 28686,
+"name": "SC Jodoigne"
+}
+]

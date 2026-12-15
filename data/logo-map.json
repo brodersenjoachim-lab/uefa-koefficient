@@ -1,6 +1,12 @@
 {
  "source": "API-Football (api-sports.io), logos for identification only",
  "clubs": {
+  "ALB:Dinamo City": {
+   "apiId": 3326,
+   "apiName": "Dinamo Tirana",
+   "score": 1.0,
+   "file": "alb-dinamo-city.png"
+  },
   "ALB:Egnatia": {
    "apiId": 3327,
    "apiName": "Egnatia Rrogozhinë",
@@ -32,9 +38,9 @@
    "file": "alb-tirana.png"
   },
   "ALB:Vllaznia": {
-   "apiId": 10906,
-   "apiName": "Vllaznia W",
-   "score": 0.98,
+   "apiId": 3339,
+   "apiName": "Vllaznia Shkodër",
+   "score": 0.95,
    "file": "alb-vllaznia.png"
   },
   "AND:Atlètic Club d'Escaldes": {
@@ -74,8 +80,8 @@
    "file": "arm-ararat-yerevan.png"
   },
   "ARM:Ararat-Armenia": {
-   "apiId": 3683,
-   "apiName": "Ararat-Armenia",
+   "apiId": 3682,
+   "apiName": "Ararat",
    "score": 1.0,
    "file": "arm-ararat-armenia.png"
   },
@@ -86,9 +92,9 @@
    "file": "arm-noah.png"
   },
   "ARM:Pyunik": {
-   "apiId": 24208,
-   "apiName": "Pyunik W",
-   "score": 0.98,
+   "apiId": 709,
+   "apiName": "Pyunik Yerevan",
+   "score": 0.94,
    "file": "arm-pyunik.png"
   },
   "ARM:Urartu": {
@@ -98,21 +104,21 @@
    "file": "arm-urartu.png"
   },
   "AUT:Austria Wien": {
-   "apiId": 17575,
-   "apiName": "Austria Wien W",
-   "score": 0.99,
+   "apiId": 601,
+   "apiName": "Austria Vienna",
+   "score": 0.9,
    "file": "aut-austria-wien.png"
   },
   "AUT:LASK": {
-   "apiId": 24440,
-   "apiName": "LASK W",
-   "score": 0.97,
+   "apiId": 1026,
+   "apiName": "Lask Linz",
+   "score": 0.94,
    "file": "aut-lask.png"
   },
   "AUT:Rapid Wien": {
-   "apiId": 8247,
-   "apiName": "Rapid Wien II",
-   "score": 0.98,
+   "apiId": 781,
+   "apiName": "Rapid Vienna",
+   "score": 0.87,
    "file": "aut-rapid-wien.png"
   },
   "AUT:Red Bull Salzburg": {
@@ -146,9 +152,9 @@
    "file": "aze-gabala.png"
   },
   "AZE:Neftçi": {
-   "apiId": 5493,
-   "apiName": "Neftçi II",
-   "score": 0.97,
+   "apiId": 24207,
+   "apiName": "Neftçi Bakı",
+   "score": 0.96,
    "file": "aze-neftci.png"
   },
   "AZE:Qarabağ": {
@@ -158,9 +164,9 @@
    "file": "aze-qarabag.png"
   },
   "AZE:Sabah": {
-   "apiId": 24893,
-   "apiName": "Sabah W",
-   "score": 0.98,
+   "apiId": 13976,
+   "apiName": "Sabah FA",
+   "score": 0.97,
    "file": "aze-sabah.png"
   },
   "AZE:Sumgayit": {
@@ -200,9 +206,9 @@
    "file": "bel-charleroi.png"
   },
   "BEL:Club Brugge": {
-   "apiId": 6344,
-   "apiName": "Club Brugge W",
-   "score": 0.98,
+   "apiId": 569,
+   "apiName": "Club Brugge KV",
+   "score": 0.97,
    "file": "bel-club-brugge.png"
   },
   "BEL:Genk": {
@@ -218,15 +224,15 @@
    "file": "bel-gent.png"
   },
   "BEL:Sint-Truiden": {
-   "apiId": 24388,
-   "apiName": "Sint-Truiden II",
-   "score": 0.98,
+   "apiId": 735,
+   "apiName": "St. Truiden",
+   "score": 0.91,
    "file": "bel-sint-truiden.png"
   },
   "BEL:Union Saint-Gilloise": {
-   "apiId": 19902,
-   "apiName": "Union Saint-Gilloise II",
-   "score": 0.99,
+   "apiId": 1393,
+   "apiName": "Union St. Gilloise",
+   "score": 0.97,
    "file": "bel-union-saint-gilloise.png"
   },
   "BIH:Borac Banja Luka": {
@@ -290,21 +296,21 @@
    "file": "blr-gomel.png"
   },
   "BLR:Isloch Minsk Raion": {
-   "apiId": 391,
-   "apiName": "FC Isloch Minsk R.",
+   "apiId": 380,
+   "apiName": "FC Minsk",
    "score": 0.93,
    "file": "blr-isloch-minsk-raion.png"
   },
   "BLR:ML Vitebsk": {
-   "apiId": 7808,
-   "apiName": "ML Vitebsk",
+   "apiId": 382,
+   "apiName": "FC Vitebsk",
    "score": 1.0,
    "file": "blr-ml-vitebsk.png"
   },
   "BLR:Neman Grodno": {
-   "apiId": 23436,
-   "apiName": "Neman Grodno II",
-   "score": 0.98,
+   "apiId": 387,
+   "apiName": "Neman",
+   "score": 0.94,
    "file": "blr-neman-grodno.png"
   },
   "BLR:Shakhtyor Soligorsk": {
@@ -344,9 +350,9 @@
    "file": "bul-cska-sofia.png"
   },
   "BUL:Cherno More": {
-   "apiId": 19891,
-   "apiName": "Cherno more II",
-   "score": 0.98,
+   "apiId": 851,
+   "apiName": "Cherno More Varna",
+   "score": 0.97,
    "file": "bul-cherno-more.png"
   },
   "BUL:Levski Sofia": {
@@ -416,9 +422,9 @@
    "file": "cyp-aris-limassol.png"
   },
   "CYP:Omonia": {
-   "apiId": 27876,
-   "apiName": "Omonia W",
-   "score": 0.98,
+   "apiId": 3402,
+   "apiName": "Omonia Nicosia",
+   "score": 0.94,
    "file": "cyp-omonia.png"
   },
   "CYP:Pafos": {
@@ -487,16 +493,10 @@
    "score": 0.99,
    "file": "cze-viktoria-plzen.png"
   },
-  "DEN:AGF": {
-   "apiId": 14243,
-   "apiName": "AGF W",
-   "score": 0.96,
-   "file": "den-agf.png"
-  },
   "DEN:Brøndby": {
-   "apiId": 10883,
-   "apiName": "Brøndby W",
-   "score": 0.98,
+   "apiId": 407,
+   "apiName": "Brondby",
+   "score": 0.92,
    "file": "den-brndby.png"
   },
   "DEN:Copenhagen": {
@@ -512,9 +512,9 @@
    "file": "den-midtjylland.png"
   },
   "DEN:Nordsjælland": {
-   "apiId": 13983,
-   "apiName": "Nordsjælland W",
-   "score": 0.99,
+   "apiId": 398,
+   "apiName": "FC Nordsjaelland",
+   "score": 0.92,
    "file": "den-nordsjlland.png"
   },
   "DEN:Silkeborg": {
@@ -584,9 +584,9 @@
    "file": "eng-manchester-united.png"
   },
   "ENG:Newcastle United": {
-   "apiId": 15515,
-   "apiName": "Newcastle United W",
-   "score": 0.99,
+   "apiId": 34,
+   "apiName": "Newcastle",
+   "score": 0.96,
    "file": "eng-newcastle-united.png"
   },
   "ENG:Nottingham Forest": {
@@ -602,15 +602,15 @@
    "file": "eng-sunderland.png"
   },
   "ENG:Tottenham Hotspur": {
-   "apiId": 4899,
-   "apiName": "Tottenham Hotspur W",
-   "score": 0.99,
+   "apiId": 47,
+   "apiName": "Tottenham",
+   "score": 0.95,
    "file": "eng-tottenham-hotspur.png"
   },
   "ENG:West Ham United": {
-   "apiId": 7203,
-   "apiName": "West Ham United U21",
-   "score": 0.98,
+   "apiId": 48,
+   "apiName": "West Ham",
+   "score": 0.95,
    "file": "eng-west-ham-united.png"
   },
   "ESP:Athletic Bilbao": {
@@ -691,16 +691,10 @@
    "score": 1.0,
    "file": "esp-villarreal.png"
   },
-  "EST:FCI Levadia": {
-   "apiId": 3517,
-   "apiName": "FCI Levadia II",
-   "score": 0.98,
-   "file": "est-fci-levadia.png"
-  },
   "EST:Flora": {
-   "apiId": 10889,
-   "apiName": "Flora W",
-   "score": 0.98,
+   "apiId": 687,
+   "apiName": "Flora Tallinn",
+   "score": 0.97,
    "file": "est-flora.png"
   },
   "EST:Narva Trans": {
@@ -710,9 +704,9 @@
    "file": "est-narva-trans.png"
   },
   "EST:Nõmme Kalju": {
-   "apiId": 13826,
-   "apiName": "Nõmme Kalju II",
-   "score": 0.98,
+   "apiId": 662,
+   "apiName": "Kalju Nomme",
+   "score": 0.87,
    "file": "est-nomme-kalju.png"
   },
   "EST:Paide Linnameeskond": {
@@ -728,9 +722,9 @@
    "file": "est-tallinna-kalev.png"
   },
   "FIN:HJK": {
-   "apiId": 13990,
-   "apiName": "HJK W",
-   "score": 0.96,
+   "apiId": 649,
+   "apiName": "HJK Helsinki",
+   "score": 0.93,
    "file": "fin-hjk.png"
   },
   "FIN:Haka": {
@@ -776,9 +770,9 @@
    "file": "fin-vps.png"
   },
   "FRA:Brest": {
-   "apiId": 9958,
-   "apiName": "Brest II",
-   "score": 0.97,
+   "apiId": 3246,
+   "apiName": "ASPTT Brest",
+   "score": 0.89,
    "file": "fra-brest.png"
   },
   "FRA:Lens": {
@@ -848,15 +842,15 @@
    "file": "fra-toulouse.png"
   },
   "FRO:B36": {
-   "apiId": 4185,
-   "apiName": "B36 II",
-   "score": 0.95,
+   "apiId": 678,
+   "apiName": "B36 Torshavn",
+   "score": 0.91,
    "file": "fro-b36.png"
   },
   "FRO:HB": {
-   "apiId": 4179,
-   "apiName": "HB II",
-   "score": 0.94,
+   "apiId": 4133,
+   "apiName": "HB Torshavn",
+   "score": 0.9,
    "file": "fro-hb.png"
   },
   "FRO:KÍ": {
@@ -866,15 +860,15 @@
    "file": "fro-ki.png"
   },
   "FRO:NSÍ": {
-   "apiId": 26161,
-   "apiName": "NSÍ W",
-   "score": 0.96,
+   "apiId": 682,
+   "apiName": "NSI Runavik",
+   "score": 0.91,
    "file": "fro-nsi.png"
   },
   "FRO:Víkingur": {
-   "apiId": 4183,
-   "apiName": "Víkingur II",
-   "score": 0.98,
+   "apiId": 580,
+   "apiName": "Vikingur Gota",
+   "score": 0.96,
    "file": "fro-vikingur.png"
   },
   "GEO:Dila Gori": {
@@ -938,9 +932,9 @@
    "file": "ger-bayer-leverkusen.png"
   },
   "GER:Bayern Munich": {
-   "apiId": 1860,
-   "apiName": "Bayern Munich W",
-   "score": 0.99,
+   "apiId": 157,
+   "apiName": "Bayern München",
+   "score": 0.94,
    "file": "ger-bayern-munich.png"
   },
   "GER:Borussia Dortmund": {
@@ -956,9 +950,9 @@
    "file": "ger-eintracht-frankfurt.png"
   },
   "GER:Mainz 05": {
-   "apiId": 21564,
-   "apiName": "Mainz 05 W",
-   "score": 0.98,
+   "apiId": 164,
+   "apiName": "FSV Mainz 05",
+   "score": 0.92,
    "file": "ger-mainz-05.png"
   },
   "GER:RB Leipzig": {
@@ -974,9 +968,9 @@
    "file": "ger-sc-freiburg.png"
   },
   "GER:TSG Hoffenheim": {
-   "apiId": 9364,
-   "apiName": "Hoffenheim II",
-   "score": 0.98,
+   "apiId": 167,
+   "apiName": "1899 Hoffenheim",
+   "score": 0.92,
    "file": "ger-tsg-hoffenheim.png"
   },
   "GER:Union Berlin": {
@@ -1022,8 +1016,8 @@
    "file": "gre-aek-athens.png"
   },
   "GRE:Aris": {
-   "apiId": 5031,
-   "apiName": "Aris Avato",
+   "apiId": 1123,
+   "apiName": "Aris Thessalonikis",
    "score": 0.94,
    "file": "gre-aris.png"
   },
@@ -1032,6 +1026,12 @@
    "apiName": "OFI",
    "score": 1.0,
    "file": "gre-ofi.png"
+  },
+  "GRE:Olympiacos": {
+   "apiId": 553,
+   "apiName": "Olympiakos Piraeus",
+   "score": 1.0,
+   "file": "gre-olympiacos.png"
   },
   "GRE:PAOK": {
    "apiId": 619,
@@ -1046,9 +1046,9 @@
    "file": "gre-panathinaikos.png"
   },
   "HUN:Debrecen": {
-   "apiId": 13153,
-   "apiName": "Debrecen II",
-   "score": 0.98,
+   "apiId": 2392,
+   "apiName": "Debreceni VSC",
+   "score": 0.76,
    "file": "hun-debrecen.png"
   },
   "HUN:Fehérvár": {
@@ -1058,9 +1058,9 @@
    "file": "hun-fehervar.png"
   },
   "HUN:Ferencváros": {
-   "apiId": 10888,
-   "apiName": "Ferencváros W",
-   "score": 0.99,
+   "apiId": 651,
+   "apiName": "Ferencvarosi TC",
+   "score": 0.85,
    "file": "hun-ferencvaros.png"
   },
   "HUN:Győri ETO": {
@@ -1088,9 +1088,9 @@
    "file": "hun-paks.png"
   },
   "HUN:Puskás Akadémia": {
-   "apiId": 22399,
-   "apiName": "Puskás Akadémia U19",
-   "score": 0.98,
+   "apiId": 2391,
+   "apiName": "Puskas Academy",
+   "score": 0.88,
    "file": "hun-puskas-akademia.png"
   },
   "HUN:Zalaegerszeg": {
@@ -1154,9 +1154,9 @@
    "file": "isl-ka.png"
   },
   "ISL:KR": {
-   "apiId": 14849,
-   "apiName": "KR W",
-   "score": 0.95,
+   "apiId": 271,
+   "apiName": "KR Reykjavik",
+   "score": 0.89,
    "file": "isl-kr.png"
   },
   "ISL:Stjarnan": {
@@ -1166,9 +1166,9 @@
    "file": "isl-stjarnan.png"
   },
   "ISL:Valur": {
-   "apiId": 14851,
-   "apiName": "Valur W",
-   "score": 0.98,
+   "apiId": 274,
+   "apiName": "Valur Reykjavik",
+   "score": 0.93,
    "file": "isl-valur.png"
   },
   "ISL:Vestri": {
@@ -1250,8 +1250,8 @@
    "file": "ita-fiorentina.png"
   },
   "ITA:Inter Milan": {
-   "apiId": 505,
-   "apiName": "Inter",
+   "apiId": 489,
+   "apiName": "AC Milan",
    "score": 0.94,
    "file": "ita-inter-milan.png"
   },
@@ -1286,8 +1286,8 @@
    "file": "ita-roma.png"
   },
   "KAZ:Aktobe": {
-   "apiId": 4563,
-   "apiName": "Aktobe",
+   "apiId": 4546,
+   "apiName": "Aktobe Jas",
    "score": 1.0,
    "file": "kaz-aktobe.png"
   },
@@ -1298,14 +1298,14 @@
    "file": "kaz-astana.png"
   },
   "KAZ:Kairat": {
-   "apiId": 7984,
-   "apiName": "Kairat U19",
-   "score": 0.96,
+   "apiId": 664,
+   "apiName": "Kairat Almaty",
+   "score": 0.94,
    "file": "kaz-kairat.png"
   },
   "KAZ:Kyzylzhar": {
-   "apiId": 11484,
-   "apiName": "Kyzylzhar",
+   "apiId": 4554,
+   "apiName": "Kyzyl-Zhar",
    "score": 1.0,
    "file": "kaz-kyzylzhar.png"
   },
@@ -1316,9 +1316,9 @@
    "file": "kaz-ordabasy.png"
   },
   "KAZ:Tobol": {
-   "apiId": 27634,
-   "apiName": "Tobol 2",
-   "score": 0.98,
+   "apiId": 2259,
+   "apiName": "FK Tobol Kostanay",
+   "score": 0.93,
    "file": "kaz-tobol.png"
   },
   "KAZ:Yelimay": {
@@ -1382,9 +1382,9 @@
    "file": "ltu-banga.png"
   },
   "LTU:Hegelmann": {
-   "apiId": 23156,
-   "apiName": "Hegelmann II",
-   "score": 0.98,
+   "apiId": 3861,
+   "apiName": "Hegelmann Litauen",
+   "score": 0.95,
    "file": "ltu-hegelmann.png"
   },
   "LTU:Kauno Žalgiris": {
@@ -1400,15 +1400,15 @@
    "file": "ltu-panevezys.png"
   },
   "LTU:Sūduva": {
-   "apiId": 16523,
-   "apiName": "Sūduva II",
-   "score": 0.97,
+   "apiId": 612,
+   "apiName": "Suduva Marijampole",
+   "score": 0.93,
    "file": "ltu-suduva.png"
   },
   "LTU:TransINVEST": {
-   "apiId": 27557,
-   "apiName": "Transinvest 2",
-   "score": 0.99,
+   "apiId": 18878,
+   "apiName": "TransINVEST Vilnius",
+   "score": 0.96,
    "file": "ltu-transinvest.png"
   },
   "LTU:Šiauliai": {
@@ -1418,9 +1418,9 @@
    "file": "ltu-siauliai.png"
   },
   "LTU:Žalgiris": {
-   "apiId": 3871,
-   "apiName": "Žalgiris II",
-   "score": 0.98,
+   "apiId": 586,
+   "apiName": "FK Zalgiris Vilnius",
+   "score": 0.95,
    "file": "ltu-zalgiris.png"
   },
   "LUX:Atert Bissen": {
@@ -1460,9 +1460,9 @@
    "file": "lux-progres-niederkorn.png"
   },
   "LUX:Racing Union": {
-   "apiId": 20239,
-   "apiName": "Racing Union U19",
-   "score": 0.98,
+   "apiId": 2030,
+   "apiName": "Racing FC Union Luxembourg",
+   "score": 0.95,
    "file": "lux-racing-union.png"
   },
   "LUX:Swift Hesperange": {
@@ -1496,9 +1496,9 @@
    "file": "lva-liepaja.png"
   },
   "LVA:RFS": {
-   "apiId": 21382,
-   "apiName": "RFS akadēmija",
-   "score": 0.91,
+   "apiId": 27769,
+   "apiName": "RFK/RFS",
+   "score": 0.89,
    "file": "lva-rfs.png"
   },
   "LVA:Riga": {
@@ -1508,9 +1508,9 @@
    "file": "lva-riga.png"
   },
   "LVA:Valmiera": {
-   "apiId": 18838,
-   "apiName": "Valmiera II",
-   "score": 0.98,
+   "apiId": 4153,
+   "apiName": "Valmiera / BSS",
+   "score": 0.97,
    "file": "lva-valmiera.png"
   },
   "MDA:Milsami Orhei": {
@@ -1538,9 +1538,9 @@
    "file": "mda-sheriff-tiraspol.png"
   },
   "MDA:Zimbru Chișinău": {
-   "apiId": 27872,
-   "apiName": "Zimbru Chisinau W",
-   "score": 0.99,
+   "apiId": 4633,
+   "apiName": "Zimbru",
+   "score": 0.94,
    "file": "mda-zimbru-chisinau.png"
   },
   "MKD:Akademija Pandev": {
@@ -1694,9 +1694,9 @@
    "file": "mne-sutjeska.png"
   },
   "NED:AZ": {
-   "apiId": 21939,
-   "apiName": "AZ W",
-   "score": 0.95,
+   "apiId": 201,
+   "apiName": "AZ Alkmaar",
+   "score": 0.9,
    "file": "ned-az.png"
   },
   "NED:Ajax": {
@@ -1718,9 +1718,9 @@
    "file": "ned-go-ahead-eagles.png"
   },
   "NED:NEC": {
-   "apiId": 14908,
-   "apiName": "NEC U21",
-   "score": 0.94,
+   "apiId": 413,
+   "apiName": "NEC Nijmegen",
+   "score": 0.91,
    "file": "ned-nec.png"
   },
   "NED:PSV Eindhoven": {
@@ -1802,9 +1802,9 @@
    "file": "nor-fredrikstad.png"
   },
   "NOR:Lillestrøm": {
-   "apiId": 16207,
-   "apiName": "Lillestrøm II",
-   "score": 0.98,
+   "apiId": 321,
+   "apiName": "Lillestrom",
+   "score": 0.95,
    "file": "nor-lillestrm.png"
   },
   "NOR:Molde": {
@@ -1820,9 +1820,9 @@
    "file": "nor-rosenborg.png"
   },
   "NOR:Tromsø": {
-   "apiId": 16232,
-   "apiName": "Tromsø II",
-   "score": 0.97,
+   "apiId": 325,
+   "apiName": "Tromso",
+   "score": 0.91,
    "file": "nor-troms.png"
   },
   "NOR:Viking": {
@@ -1880,9 +1880,9 @@
    "file": "pol-rakow-czestochowa.png"
   },
   "POL:Wisła Kraków": {
-   "apiId": 24324,
-   "apiName": "Wisła Kraków II",
-   "score": 0.98,
+   "apiId": 338,
+   "apiName": "Wisla Krakow",
+   "score": 0.96,
    "file": "pol-wisa-krakow.png"
   },
   "POL:Śląsk Wrocław": {
@@ -1940,15 +1940,15 @@
    "file": "por-torreense.png"
   },
   "POR:Vitória de Guimarães": {
-   "apiId": 26784,
-   "apiName": "Vitoria Guimaraes W",
-   "score": 0.99,
+   "apiId": 224,
+   "apiName": "Vitória SC",
+   "score": 0.94,
    "file": "por-vitoria-de-guimaraes.png"
   },
   "ROU:CFR Cluj": {
-   "apiId": 19658,
-   "apiName": "CFR Cluj II",
-   "score": 0.98,
+   "apiId": 2246,
+   "apiName": "CFR 1907 Cluj",
+   "score": 0.96,
    "file": "rou-cfr-cluj.png"
   },
   "ROU:Corvinul Hunedoara": {
@@ -2000,9 +2000,9 @@
    "file": "sco-celtic.png"
   },
   "SCO:Dundee United": {
-   "apiId": 23292,
-   "apiName": "Dundee United W",
-   "score": 0.99,
+   "apiId": 253,
+   "apiName": "Dundee",
+   "score": 0.94,
    "file": "sco-dundee-united.png"
   },
   "SCO:Heart of Midlothian": {
@@ -2095,10 +2095,16 @@
    "score": 1.0,
    "file": "srb-radnicki-nis.png"
   },
+  "SRB:Red Star Belgrade": {
+   "apiId": 598,
+   "apiName": "FK Crvena Zvezda",
+   "score": 1.0,
+   "file": "srb-red-star-belgrade.png"
+  },
   "SRB:TSC": {
-   "apiId": 27879,
-   "apiName": "TSC W",
-   "score": 0.96,
+   "apiId": 2646,
+   "apiName": "TSC Backa Topola",
+   "score": 0.9,
    "file": "srb-tsc.png"
   },
   "SRB:Vojvodina": {
@@ -2120,15 +2126,15 @@
    "file": "srb-zeleznicar-pancevo.png"
   },
   "SUI:Basel": {
-   "apiId": 16038,
-   "apiName": "Basel W",
-   "score": 0.98,
+   "apiId": 551,
+   "apiName": "FC Basel 1893",
+   "score": 0.95,
    "file": "sui-basel.png"
   },
   "SUI:Lausanne-Sport": {
-   "apiId": 12693,
-   "apiName": "Lausanne Sport II",
-   "score": 0.99,
+   "apiId": 1014,
+   "apiName": "Lausanne",
+   "score": 0.96,
    "file": "sui-lausanne-sport.png"
   },
   "SUI:Lugano": {
@@ -2168,9 +2174,9 @@
    "file": "sui-thun.png"
   },
   "SUI:Young Boys": {
-   "apiId": 17367,
-   "apiName": "Young Boys W",
-   "score": 0.99,
+   "apiId": 565,
+   "apiName": "BSC Young Boys",
+   "score": 0.93,
    "file": "sui-young-boys.png"
   },
   "SUI:Zürich": {
@@ -2372,9 +2378,9 @@
    "file": "tur-trabzonspor.png"
   },
   "TUR:İstanbul Başakşehir": {
-   "apiId": 16397,
-   "apiName": "İstanbul Başakşehir U19",
-   "score": 0.99,
+   "apiId": 564,
+   "apiName": "Başakşehir",
+   "score": 0.9,
    "file": "tur-istanbul-basaksehir.png"
   },
   "UKR:Dnipro-1": {
@@ -2470,29 +2476,24 @@
  },
  "unmatched": [
   {
-   "id": "ALB:Dinamo City",
-   "best": "Dinamo Tirana",
-   "score": 0.72
+   "id": "DEN:AGF",
+   "best": "BK Chang",
+   "score": 0.57
   },
   {
-   "id": "GRE:Olympiacos",
-   "best": "Olympiakos Volos",
-   "score": 0.69
+   "id": "EST:FCI Levadia",
+   "best": "Levadia Tallinn",
+   "score": 0.6
   },
   {
    "id": "HUN:ETO Győr",
-   "best": "DAC Gyor",
+   "best": "Pénzügyőr",
    "score": 0.62
   },
   {
-   "id": "SRB:Red Star Belgrade",
-   "best": "Stari Grad",
-   "score": 0.67
-  },
-  {
    "id": "UKR:Polissya Zhytomyr",
-   "best": "Polissya II",
-   "score": 0.69
+   "best": "Podillya Khmelnytskyi",
+   "score": 0.59
   }
  ]
 }

@@ -1,0 +1,558 @@
+[
+{
+"id": 589,
+"name": "Spartaks Jurmala"
+},
+{
+"id": 661,
+"name": "FK Liepaja"
+},
+{
+"id": 690,
+"name": "FK jelgava"
+},
+{
+"id": 707,
+"name": "FK Ventspils"
+},
+{
+"id": 2263,
+"name": "Riga FC"
+},
+{
+"id": 4135,
+"name": "Auda"
+},
+{
+"id": 4136,
+"name": "Balvu"
+},
+{
+"id": 4137,
+"name": "Dinamo Rīga / Staicele"
+},
+{
+"id": 4138,
+"name": "Grobiņa"
+},
+{
+"id": 4139,
+"name": "JDFS Alberts"
+},
+{
+"id": 4140,
+"name": "New Project"
+},
+{
+"id": 4141,
+"name": "Rēzekne FA"
+},
+{
+"id": 4142,
+"name": "Smiltene"
+},
+{
+"id": 4143,
+"name": "Super Nova"
+},
+{
+"id": 4144,
+"name": "Tukums"
+},
+{
+"id": 4145,
+"name": "Daugavpils / Progress"
+},
+{
+"id": 4146,
+"name": "Preiļu BJSS"
+},
+{
+"id": 4147,
+"name": "RTU"
+},
+{
+"id": 4148,
+"name": "Staiceles Bebri"
+},
+{
+"id": 4149,
+"name": "BFC Daugavpils"
+},
+{
+"id": 4150,
+"name": "Jēkabpils"
+},
+{
+"id": 4151,
+"name": "Ogre"
+},
+{
+"id": 4152,
+"name": "Progress / AFA Olaine"
+},
+{
+"id": 4153,
+"name": "Valmiera / BSS"
+},
+{
+"id": 4154,
+"name": "Babīte"
+},
+{
+"id": 4155,
+"name": "Olaine / Super Nova"
+},
+{
+"id": 4156,
+"name": "Saldus / Brocēnu"
+},
+{
+"id": 4157,
+"name": "Skonto"
+},
+{
+"id": 4158,
+"name": "Jelgava"
+},
+{
+"id": 4159,
+"name": "Metta / LU"
+},
+{
+"id": 4160,
+"name": "Rīgas FS"
+},
+{
+"id": 10124,
+"name": "Riga"
+},
+{
+"id": 10325,
+"name": "Lokomotiv Daugavpils"
+},
+{
+"id": 11862,
+"name": "1625 Liepāja"
+},
+{
+"id": 11863,
+"name": "Salaspils"
+},
+{
+"id": 11864,
+"name": "Gulbene"
+},
+{
+"id": 11865,
+"name": "Pļaviņas / DM"
+},
+{
+"id": 11866,
+"name": "SFK United"
+},
+{
+"id": 11867,
+"name": "FK Jūrmala II"
+},
+{
+"id": 11868,
+"name": "Jelgava II"
+},
+{
+"id": 11869,
+"name": "Liepājas Metalurgs II"
+},
+{
+"id": 11870,
+"name": "Metta II / Salaspils"
+},
+{
+"id": 11871,
+"name": "Skonto II"
+},
+{
+"id": 11872,
+"name": "Ventspils II"
+},
+{
+"id": 11873,
+"name": "Ilukstes NSS"
+},
+{
+"id": 11874,
+"name": "Spartaks II"
+},
+{
+"id": 11875,
+"name": "Daugava Rīga"
+},
+{
+"id": 11876,
+"name": "FC Jūrmala"
+},
+{
+"id": 11877,
+"name": "Liepājas Metalurgs"
+},
+{
+"id": 11878,
+"name": "Gulbene 2005"
+},
+{
+"id": 13999,
+"name": "Saldus SS/Leevon"
+},
+{
+"id": 14348,
+"name": "Albatroz"
+},
+{
+"id": 14349,
+"name": "Alberts"
+},
+{
+"id": 14350,
+"name": "Aliance"
+},
+{
+"id": 14351,
+"name": "Cēsis"
+},
+{
+"id": 14352,
+"name": "DVSK Traktors"
+},
+{
+"id": 14353,
+"name": "Dinamo Rīga"
+},
+{
+"id": 14354,
+"name": "Dobele Allegro"
+},
+{
+"id": 14355,
+"name": "Gauja"
+},
+{
+"id": 14356,
+"name": "Jurnieks"
+},
+{
+"id": 14357,
+"name": "Jūrmalas SS"
+},
+{
+"id": 14358,
+"name": "Kalupe"
+},
+{
+"id": 14359,
+"name": "Karosta"
+},
+{
+"id": 14360,
+"name": "Kauguri"
+},
+{
+"id": 14361,
+"name": "Krimulda"
+},
+{
+"id": 14362,
+"name": "Lielupe"
+},
+{
+"id": 14363,
+"name": "Liepājas FS"
+},
+{
+"id": 14364,
+"name": "Limbaži"
+},
+{
+"id": 14365,
+"name": "Lubāna Degumnieki MBJSS"
+},
+{
+"id": 14366,
+"name": "Mārupe"
+},
+{
+"id": 14367,
+"name": "Priekuļi"
+},
+{
+"id": 14368,
+"name": "Talsu NSS / Laidze"
+},
+{
+"id": 14369,
+"name": "Tente"
+},
+{
+"id": 14370,
+"name": "Upesciems"
+},
+{
+"id": 14371,
+"name": "Valka"
+},
+{
+"id": 16462,
+"name": "Noah Jūrmala"
+},
+{
+"id": 16753,
+"name": "JFC Jelgava"
+},
+{
+"id": 16754,
+"name": "Bauskas / Mēmele"
+},
+{
+"id": 16755,
+"name": "Kengaroos"
+},
+{
+"id": 16756,
+"name": "Līvāni"
+},
+{
+"id": 16757,
+"name": "Sigulda"
+},
+{
+"id": 16828,
+"name": "Rīga United"
+},
+{
+"id": 16829,
+"name": "Caramba"
+},
+{
+"id": 16830,
+"name": "Kadaga"
+},
+{
+"id": 16831,
+"name": "Kuivižu Spartaks"
+},
+{
+"id": 16832,
+"name": "Kvarcs / Madona"
+},
+{
+"id": 16833,
+"name": "Ludzas"
+},
+{
+"id": 16834,
+"name": "Preili"
+},
+{
+"id": 16835,
+"name": "Skanste"
+},
+{
+"id": 16836,
+"name": "Spēks"
+},
+{
+"id": 16855,
+"name": "Varakļāni"
+},
+{
+"id": 17112,
+"name": "Warth"
+},
+{
+"id": 17139,
+"name": "Favoritner"
+},
+{
+"id": 17694,
+"name": "BFC Daugavpils U19"
+},
+{
+"id": 18834,
+"name": "FS Jelgava"
+},
+{
+"id": 18835,
+"name": "Riga FC II"
+},
+{
+"id": 18836,
+"name": "Rīgas FS II"
+},
+{
+"id": 18837,
+"name": "Tukums II"
+},
+{
+"id": 18838,
+"name": "Valmiera II"
+},
+{
+"id": 18935,
+"name": "Augšdaugava"
+},
+{
+"id": 18936,
+"name": "Ogre United"
+},
+{
+"id": 18956,
+"name": "Babītes SK"
+},
+{
+"id": 18957,
+"name": "Beitar"
+},
+{
+"id": 18958,
+"name": "Gulbenes BJSS"
+},
+{
+"id": 18959,
+"name": "LBF FK Daugava"
+},
+{
+"id": 18960,
+"name": "PPK"
+},
+{
+"id": 18961,
+"name": "Parks"
+},
+{
+"id": 18962,
+"name": "Ķekava / Auda"
+},
+{
+"id": 19051,
+"name": "SFK Rīga W"
+},
+{
+"id": 19247,
+"name": "Laakkwartier"
+},
+{
+"id": 20231,
+"name": "FS Jelgava U19"
+},
+{
+"id": 21202,
+"name": "JFK Ventspils"
+},
+{
+"id": 21268,
+"name": "Ludza"
+},
+{
+"id": 21269,
+"name": "Namejs"
+},
+{
+"id": 21336,
+"name": "Iecava"
+},
+{
+"id": 21337,
+"name": "Madona / BJSS"
+},
+{
+"id": 21338,
+"name": "RSU"
+},
+{
+"id": 21339,
+"name": "Upesciema Warriors"
+},
+{
+"id": 21371,
+"name": "Union"
+},
+{
+"id": 21382,
+"name": "RFS akadēmija"
+},
+{
+"id": 22902,
+"name": "KF Grobiņa"
+},
+{
+"id": 23266,
+"name": "Leevon / PPK"
+},
+{
+"id": 23543,
+"name": "Beitar / Riga Mariners"
+},
+{
+"id": 23544,
+"name": "DSVK Traktors"
+},
+{
+"id": 23545,
+"name": "Jules Verne"
+},
+{
+"id": 23546,
+"name": "Kadaga / Ostas"
+},
+{
+"id": 23547,
+"name": "Kuldīgas / Goldingen"
+},
+{
+"id": 23548,
+"name": "Sports United / Cēsis"
+},
+{
+"id": 23549,
+"name": "Talsi"
+},
+{
+"id": 25785,
+"name": "Riga Mariners"
+},
+{
+"id": 26044,
+"name": "Dienvidkurzemes"
+},
+{
+"id": 26045,
+"name": "Union / Daugava"
+},
+{
+"id": 26162,
+"name": "Riga W"
+},
+{
+"id": 27140,
+"name": "Latvia U16 W"
+},
+{
+"id": 27141,
+"name": "Latvia U19 W"
+},
+{
+"id": 27565,
+"name": "Super Nova 2"
+},
+{
+"id": 27769,
+"name": "RFK/RFS"
+},
+{
+"id": 27770,
+"name": "Saldus NSS"
+},
+{
+"id": 28406,
+"name": "Super Nova U19"
+}
+]

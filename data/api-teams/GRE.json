@@ -1,0 +1,1670 @@
+[
+{
+"id": 553,
+"name": "Olympiakos Piraeus"
+},
+{
+"id": 575,
+"name": "AEK Athens FC"
+},
+{
+"id": 617,
+"name": "Panathinaikos"
+},
+{
+"id": 619,
+"name": "PAOK"
+},
+{
+"id": 622,
+"name": "Panionios"
+},
+{
+"id": 949,
+"name": "Panetolikos"
+},
+{
+"id": 950,
+"name": "PAS Giannina"
+},
+{
+"id": 951,
+"name": "Apollon Smirnis"
+},
+{
+"id": 953,
+"name": "Larisa"
+},
+{
+"id": 955,
+"name": "Asteras Tripolis"
+},
+{
+"id": 956,
+"name": "Lamia"
+},
+{
+"id": 957,
+"name": "Levadiakos"
+},
+{
+"id": 958,
+"name": "Platanias"
+},
+{
+"id": 959,
+"name": "Xanthi FC"
+},
+{
+"id": 960,
+"name": "AEP Iraklis 1908 PAE"
+},
+{
+"id": 961,
+"name": "Veria"
+},
+{
+"id": 1123,
+"name": "Aris Thessalonikis"
+},
+{
+"id": 1124,
+"name": "OFI"
+},
+{
+"id": 2086,
+"name": "Acharnaikos"
+},
+{
+"id": 2087,
+"name": "AEL Kallonis"
+},
+{
+"id": 2088,
+"name": "Chania"
+},
+{
+"id": 2089,
+"name": "Panelefsiniakos"
+},
+{
+"id": 2090,
+"name": "Panthrakikos"
+},
+{
+"id": 2091,
+"name": "Trikala"
+},
+{
+"id": 2093,
+"name": "Agrotikos Asteras"
+},
+{
+"id": 2094,
+"name": "Anagennisi Karditsas"
+},
+{
+"id": 2095,
+"name": "Kallithea"
+},
+{
+"id": 2096,
+"name": "Kissamikos"
+},
+{
+"id": 2097,
+"name": "Panegialios"
+},
+{
+"id": 2098,
+"name": "Sparti"
+},
+{
+"id": 2099,
+"name": "Panserraikos"
+},
+{
+"id": 2100,
+"name": "Aiginiakos"
+},
+{
+"id": 2101,
+"name": "Apollon Larissa FC"
+},
+{
+"id": 2102,
+"name": "Apollon Pontou"
+},
+{
+"id": 2103,
+"name": "AE Karaiskakis"
+},
+{
+"id": 2104,
+"name": "Doxa Dramas"
+},
+{
+"id": 2105,
+"name": "Ergotelis"
+},
+{
+"id": 2106,
+"name": "Panachaiki FC"
+},
+{
+"id": 2107,
+"name": "Irodotos"
+},
+{
+"id": 2108,
+"name": "Aittitos Spaton"
+},
+{
+"id": 2109,
+"name": "Iraklis"
+},
+{
+"id": 2110,
+"name": "Volos NFC"
+},
+{
+"id": 2111,
+"name": "AOK Kerkyra"
+},
+{
+"id": 5027,
+"name": "Aiolikos"
+},
+{
+"id": 5028,
+"name": "Anagennisi Plagia"
+},
+{
+"id": 5029,
+"name": "Antimachos"
+},
+{
+"id": 5030,
+"name": "Apollon Paralimniou"
+},
+{
+"id": 5031,
+"name": "Aris Avato"
+},
+{
+"id": 5032,
+"name": "Asteras Itea"
+},
+{
+"id": 5033,
+"name": "Chalkis"
+},
+{
+"id": 5034,
+"name": "Dafni Dafnona"
+},
+{
+"id": 5035,
+"name": "Diagoras Vrachneika"
+},
+{
+"id": 5036,
+"name": "Doxa Neo Sidirochori"
+},
+{
+"id": 5037,
+"name": "Enosis V.-Pansamiakos"
+},
+{
+"id": 5038,
+"name": "Episkopi"
+},
+{
+"id": 5039,
+"name": "Ermionida"
+},
+{
+"id": 5040,
+"name": "Ermis Amyntaio"
+},
+{
+"id": 5041,
+"name": "Ethnikos Neou Keramidiou"
+},
+{
+"id": 5042,
+"name": "Ethnikos Piraeus"
+},
+{
+"id": 5043,
+"name": "Giannitsa"
+},
+{
+"id": 5044,
+"name": "Iraklis Elefsina"
+},
+{
+"id": 5045,
+"name": "Iraklis Polykarpi"
+},
+{
+"id": 5046,
+"name": "Kalamata"
+},
+{
+"id": 5047,
+"name": "Kalampaki"
+},
+{
+"id": 5048,
+"name": "Kardia"
+},
+{
+"id": 5049,
+"name": "Kavala"
+},
+{
+"id": 5050,
+"name": "Kifisia"
+},
+{
+"id": 5051,
+"name": "Kitheron Kapareliou"
+},
+{
+"id": 5052,
+"name": "Korinthos 2006"
+},
+{
+"id": 5053,
+"name": "M. Alexandros Trikala"
+},
+{
+"id": 5054,
+"name": "Makedonikos Foufas"
+},
+{
+"id": 5055,
+"name": "Mesolongi"
+},
+{
+"id": 5056,
+"name": "Niki Volos"
+},
+{
+"id": 5057,
+"name": "OF Ierapetra"
+},
+{
+"id": 5058,
+"name": "Oikonomos"
+},
+{
+"id": 5059,
+"name": "Palaiochora"
+},
+{
+"id": 5060,
+"name": "Pallixouriakos"
+},
+{
+"id": 5061,
+"name": "Sellana"
+},
+{
+"id": 5062,
+"name": "Thesprotos"
+},
+{
+"id": 5063,
+"name": "Thraki Feres"
+},
+{
+"id": 5064,
+"name": "Thyella Diastavroseos"
+},
+{
+"id": 5065,
+"name": "Thyella Kamari"
+},
+{
+"id": 5066,
+"name": "Tilikratis"
+},
+{
+"id": 5067,
+"name": "Xirovouni"
+},
+{
+"id": 6293,
+"name": "AEEK INKA"
+},
+{
+"id": 6294,
+"name": "Aetos Orfani"
+},
+{
+"id": 6295,
+"name": "Apollo Efpaliou"
+},
+{
+"id": 6296,
+"name": "Atalanti"
+},
+{
+"id": 6297,
+"name": "Atromitos Agios Georgios"
+},
+{
+"id": 6298,
+"name": "Atromitos Patras"
+},
+{
+"id": 6299,
+"name": "Atsalenios"
+},
+{
+"id": 6300,
+"name": "Doxa Arta"
+},
+{
+"id": 6301,
+"name": "Edessaikos"
+},
+{
+"id": 6302,
+"name": "Elassona"
+},
+{
+"id": 6303,
+"name": "Ethnikos Alexandroupoli"
+},
+{
+"id": 6304,
+"name": "Ilisiakos"
+},
+{
+"id": 6305,
+"name": "Ipato"
+},
+{
+"id": 6306,
+"name": "Karitsa"
+},
+{
+"id": 6307,
+"name": "Korinthos"
+},
+{
+"id": 6308,
+"name": "Leonidio"
+},
+{
+"id": 6309,
+"name": "M. Alexandros Iasmos"
+},
+{
+"id": 6310,
+"name": "M. Alexandros Kallithea"
+},
+{
+"id": 6311,
+"name": "Meteora"
+},
+{
+"id": 6312,
+"name": "Nea Artaki"
+},
+{
+"id": 6313,
+"name": "Omiros Neochori"
+},
+{
+"id": 6314,
+"name": "Orfeas Xanthi"
+},
+{
+"id": 6315,
+"name": "Panargiakos"
+},
+{
+"id": 6316,
+"name": "Pandramaikos"
+},
+{
+"id": 6317,
+"name": "Pansamiakos Vathyllou"
+},
+{
+"id": 6318,
+"name": "Panthiraikos"
+},
+{
+"id": 6319,
+"name": "Paone"
+},
+{
+"id": 6320,
+"name": "Pellana"
+},
+{
+"id": 6321,
+"name": "Potamia"
+},
+{
+"id": 6322,
+"name": "Souli Paramythia"
+},
+{
+"id": 6323,
+"name": "Thermaikos Thermis"
+},
+{
+"id": 6324,
+"name": "Thinaliakos"
+},
+{
+"id": 6325,
+"name": "Xenophon Krestena"
+},
+{
+"id": 6326,
+"name": "Zakynthos"
+},
+{
+"id": 7509,
+"name": "Aspropyrgos Enosis"
+},
+{
+"id": 7510,
+"name": "Diagoras"
+},
+{
+"id": 7511,
+"name": "Egaleo"
+},
+{
+"id": 7512,
+"name": "Ialysos"
+},
+{
+"id": 7513,
+"name": "Ionikos"
+},
+{
+"id": 7514,
+"name": "Triglia"
+},
+{
+"id": 7519,
+"name": "Olympiakos Volos"
+},
+{
+"id": 7918,
+"name": "Olympiakos Piraeus U19"
+},
+{
+"id": 7920,
+"name": "PAOK U19"
+},
+{
+"id": 7944,
+"name": "AEK Athens U19"
+},
+{
+"id": 10915,
+"name": "PAOK W"
+},
+{
+"id": 12260,
+"name": "Atromitos"
+},
+{
+"id": 12361,
+"name": "Antheias-Aristinou"
+},
+{
+"id": 12362,
+"name": "Doxa Kato Kamila"
+},
+{
+"id": 12363,
+"name": "Doxa Theologos"
+},
+{
+"id": 12364,
+"name": "Iraklis Zygou"
+},
+{
+"id": 12365,
+"name": "Keravnos Pernis"
+},
+{
+"id": 12366,
+"name": "Kilkisiakos"
+},
+{
+"id": 12367,
+"name": "Nestos Chrisoupolis"
+},
+{
+"id": 12368,
+"name": "Almopos"
+},
+{
+"id": 12369,
+"name": "Aris Palaiochori"
+},
+{
+"id": 12370,
+"name": "Astrapi Mesopotamia"
+},
+{
+"id": 12371,
+"name": "Florina"
+},
+{
+"id": 12372,
+"name": "Makedonikos Neapolis"
+},
+{
+"id": 12373,
+"name": "Nea Kallikrateia"
+},
+{
+"id": 12374,
+"name": "Niki Agkathia"
+},
+{
+"id": 12375,
+"name": "Poseidon Nea Michaniona"
+},
+{
+"id": 12376,
+"name": "Seirína"
+},
+{
+"id": 12377,
+"name": "Thyella Sarakinoi"
+},
+{
+"id": 12378,
+"name": "Almyros"
+},
+{
+"id": 12379,
+"name": "Atromitos Palamas"
+},
+{
+"id": 12380,
+"name": "Diagoras Stefanovik"
+},
+{
+"id": 12381,
+"name": "Dias Diou"
+},
+{
+"id": 12382,
+"name": "Digenis Neochori"
+},
+{
+"id": 12383,
+"name": "Iraklis Larissa"
+},
+{
+"id": 12384,
+"name": "Pierikos"
+},
+{
+"id": 12385,
+"name": "Thiseas Agria"
+},
+{
+"id": 12386,
+"name": "Acheron Kanalaki"
+},
+{
+"id": 12387,
+"name": "Anagennisi Artas"
+},
+{
+"id": 12388,
+"name": "Anatoli"
+},
+{
+"id": 12389,
+"name": "Lefkimmi"
+},
+{
+"id": 12390,
+"name": "Missolonghi"
+},
+{
+"id": 12391,
+"name": "Nafpaktiakos"
+},
+{
+"id": 12392,
+"name": "Pontion Karagiannion"
+},
+{
+"id": 12393,
+"name": "Preveza"
+},
+{
+"id": 12394,
+"name": "Agioi Anargyroi"
+},
+{
+"id": 12395,
+"name": "Agios Ierotheos"
+},
+{
+"id": 12396,
+"name": "Akratitos"
+},
+{
+"id": 12397,
+"name": "Ano Meras"
+},
+{
+"id": 12398,
+"name": "Ermis Korydallos"
+},
+{
+"id": 12399,
+"name": "Fostiras"
+},
+{
+"id": 12400,
+"name": "Keratsini"
+},
+{
+"id": 12401,
+"name": "Moschato"
+},
+{
+"id": 12402,
+"name": "Kitheron"
+},
+{
+"id": 12403,
+"name": "Marko"
+},
+{
+"id": 12404,
+"name": "Palliniakos"
+},
+{
+"id": 12405,
+"name": "Panarkadikos"
+},
+{
+"id": 12406,
+"name": "Rodos"
+},
+{
+"id": 12407,
+"name": "Tripolis"
+},
+{
+"id": 12408,
+"name": "Asteras Vlachioti"
+},
+{
+"id": 12409,
+"name": "Diavolitsi"
+},
+{
+"id": 12410,
+"name": "Nafplio 2017"
+},
+{
+"id": 12411,
+"name": "Olympiakos Zacharo"
+},
+{
+"id": 12412,
+"name": "PAO Vardas"
+},
+{
+"id": 12413,
+"name": "Pangytheatikos"
+},
+{
+"id": 12414,
+"name": "Paniliakos"
+},
+{
+"id": 12415,
+"name": "Thyella Patras"
+},
+{
+"id": 12416,
+"name": "Tsilivi"
+},
+{
+"id": 12417,
+"name": "Agios Nikolaos"
+},
+{
+"id": 12418,
+"name": "Giouchtas"
+},
+{
+"id": 12419,
+"name": "Panakrotiriakos"
+},
+{
+"id": 12420,
+"name": "Poros"
+},
+{
+"id": 12421,
+"name": "Rethymniakos"
+},
+{
+"id": 13910,
+"name": "AOT Alimos"
+},
+{
+"id": 13911,
+"name": "Ethnikos Gazoros"
+},
+{
+"id": 13912,
+"name": "Fokikos"
+},
+{
+"id": 13913,
+"name": "Iraklis Psachna"
+},
+{
+"id": 13914,
+"name": "Tyrnavos"
+},
+{
+"id": 13915,
+"name": "Asteras Magoula"
+},
+{
+"id": 13916,
+"name": "Glyfadas"
+},
+{
+"id": 13917,
+"name": "Vataniakos"
+},
+{
+"id": 13918,
+"name": "Vyzas"
+},
+{
+"id": 13919,
+"name": "Anagennisi Epanomis"
+},
+{
+"id": 13920,
+"name": "Doxa Kranoulas"
+},
+{
+"id": 13921,
+"name": "Ethnikos Asteras"
+},
+{
+"id": 13922,
+"name": "Ethnikos Sidirokastro"
+},
+{
+"id": 13923,
+"name": "Odysseas Kordelio"
+},
+{
+"id": 13924,
+"name": "Proodeftiki"
+},
+{
+"id": 13925,
+"name": "Rouvas"
+},
+{
+"id": 13926,
+"name": "Thrasyvoulos"
+},
+{
+"id": 13927,
+"name": "AEP Iraklis"
+},
+{
+"id": 13928,
+"name": "Aetos Skydra"
+},
+{
+"id": 13929,
+"name": "M. Alexandros Irakleia"
+},
+{
+"id": 13930,
+"name": "Odysseas Anagennisi"
+},
+{
+"id": 13931,
+"name": "PAO Rouf"
+},
+{
+"id": 15227,
+"name": "Aetos Loutron"
+},
+{
+"id": 15228,
+"name": "Aias Salamina"
+},
+{
+"id": 15229,
+"name": "Asteras Varis"
+},
+{
+"id": 15230,
+"name": "Karavas"
+},
+{
+"id": 15231,
+"name": "Mikrasiatiki"
+},
+{
+"id": 15232,
+"name": "Pyliou"
+},
+{
+"id": 15233,
+"name": "Pythagoras Karlovasi"
+},
+{
+"id": 15234,
+"name": "Charavgiakos"
+},
+{
+"id": 15235,
+"name": "Ilioupoli"
+},
+{
+"id": 15236,
+"name": "Pannaxiakos"
+},
+{
+"id": 15237,
+"name": "Santorini 2020"
+},
+{
+"id": 15238,
+"name": "Ampelokipon Drama"
+},
+{
+"id": 15239,
+"name": "Anagennisi Thalassias"
+},
+{
+"id": 15240,
+"name": "Didymoteicho"
+},
+{
+"id": 15241,
+"name": "Elpida Sapes"
+},
+{
+"id": 15242,
+"name": "Ethnikos Sochos"
+},
+{
+"id": 15243,
+"name": "Evosmou"
+},
+{
+"id": 15244,
+"name": "Iraklis Ampelokipon"
+},
+{
+"id": 15245,
+"name": "M. Alexandros Orfaniou"
+},
+{
+"id": 15246,
+"name": "Aetos Varvaras"
+},
+{
+"id": 15247,
+"name": "Ethnikos Giannitsa"
+},
+{
+"id": 15248,
+"name": "PAO Koufalion"
+},
+{
+"id": 15249,
+"name": "PAOK Alexandreia"
+},
+{
+"id": 15250,
+"name": "Agios Matthaios"
+},
+{
+"id": 15251,
+"name": "Amvrakikos Loutrou"
+},
+{
+"id": 15252,
+"name": "Asteras Kalirachis"
+},
+{
+"id": 15253,
+"name": "M. Alexandros Kastorias"
+},
+{
+"id": 15254,
+"name": "Panagriniakos"
+},
+{
+"id": 15255,
+"name": "Thyella Katsikas"
+},
+{
+"id": 15256,
+"name": "Thyella Monastirakiou"
+},
+{
+"id": 15257,
+"name": "Aetos Makrychoriou"
+},
+{
+"id": 15258,
+"name": "Fikis"
+},
+{
+"id": 15259,
+"name": "Kozani"
+},
+{
+"id": 15260,
+"name": "Aris Skalas"
+},
+{
+"id": 15261,
+"name": "Atromitos Chiliomodi"
+},
+{
+"id": 15262,
+"name": "Ermis Meligous"
+},
+{
+"id": 15263,
+"name": "Foinikas N. Epidavrou"
+},
+{
+"id": 15264,
+"name": "Koronida Koiladas"
+},
+{
+"id": 15265,
+"name": "Molaikos"
+},
+{
+"id": 15266,
+"name": "Amvrysseas"
+},
+{
+"id": 15267,
+"name": "Dimitra Efxeinoupolis"
+},
+{
+"id": 15268,
+"name": "Opountios"
+},
+{
+"id": 15364,
+"name": "Achaiki"
+},
+{
+"id": 15365,
+"name": "Aias Gastounis"
+},
+{
+"id": 15366,
+"name": "Ethnikos Skoulikadou"
+},
+{
+"id": 15367,
+"name": "Pamisos Messini"
+},
+{
+"id": 15368,
+"name": "AE Neapolis"
+},
+{
+"id": 15369,
+"name": "Almyros Gaziou"
+},
+{
+"id": 15370,
+"name": "Anagennisi Ierapetra"
+},
+{
+"id": 15371,
+"name": "Aris Rethymnou"
+},
+{
+"id": 15372,
+"name": "Aris Soudas"
+},
+{
+"id": 15373,
+"name": "Asteras Rethymnou"
+},
+{
+"id": 15374,
+"name": "Damastas"
+},
+{
+"id": 15475,
+"name": "Agiou Leonta"
+},
+{
+"id": 15476,
+"name": "Anatoli Serron"
+},
+{
+"id": 15477,
+"name": "Aris Archangelou"
+},
+{
+"id": 15478,
+"name": "Ellispontos NL"
+},
+{
+"id": 15479,
+"name": "Eordaikos"
+},
+{
+"id": 15480,
+"name": "Falaniakos"
+},
+{
+"id": 15481,
+"name": "Hephaestus Vrontama"
+},
+{
+"id": 15482,
+"name": "Iraklis Xylokastro"
+},
+{
+"id": 15483,
+"name": "Kokkino"
+},
+{
+"id": 15484,
+"name": "Megalon Kalyvion"
+},
+{
+"id": 15485,
+"name": "Mesotopos"
+},
+{
+"id": 15486,
+"name": "Minotavros"
+},
+{
+"id": 15487,
+"name": "Paxoi"
+},
+{
+"id": 15488,
+"name": "Talos Melidoniou"
+},
+{
+"id": 17956,
+"name": "Greece U17"
+},
+{
+"id": 17991,
+"name": "Iraklis 1908"
+},
+{
+"id": 18016,
+"name": "AEK Athens II"
+},
+{
+"id": 18017,
+"name": "Olympiakos Piraeus II"
+},
+{
+"id": 18018,
+"name": "PAOK II"
+},
+{
+"id": 18019,
+"name": "Panathinaikos II"
+},
+{
+"id": 18057,
+"name": "AE Mykonos"
+},
+{
+"id": 20043,
+"name": "Afantou"
+},
+{
+"id": 20044,
+"name": "Apollon Agios Ioannis"
+},
+{
+"id": 20045,
+"name": "Aris Petinos"
+},
+{
+"id": 20046,
+"name": "Aris Voula"
+},
+{
+"id": 20047,
+"name": "Asteras Petriti"
+},
+{
+"id": 20048,
+"name": "Asteras Stavros"
+},
+{
+"id": 20049,
+"name": "Asteras Tripotamos"
+},
+{
+"id": 20050,
+"name": "Byron Kavala"
+},
+{
+"id": 20051,
+"name": "Ermis Zoniana"
+},
+{
+"id": 20052,
+"name": "Ionikos Ionia"
+},
+{
+"id": 20053,
+"name": "Katastari"
+},
+{
+"id": 20054,
+"name": "Nea Selefkia"
+},
+{
+"id": 20055,
+"name": "PAO Koutselio"
+},
+{
+"id": 20056,
+"name": "PAO Kristoni"
+},
+{
+"id": 20057,
+"name": "Panargiakos Argos"
+},
+{
+"id": 20058,
+"name": "Pankamariakos"
+},
+{
+"id": 20059,
+"name": "Panthouriakos"
+},
+{
+"id": 20060,
+"name": "Poseidon Kardamyla"
+},
+{
+"id": 20061,
+"name": "Pyrasos Nea Anchialos"
+},
+{
+"id": 20398,
+"name": "Kastoria"
+},
+{
+"id": 20675,
+"name": "Agia Paraskevi"
+},
+{
+"id": 20676,
+"name": "Aris Petroupolis"
+},
+{
+"id": 20677,
+"name": "Tympaki"
+},
+{
+"id": 20678,
+"name": "Chaniotis"
+},
+{
+"id": 20679,
+"name": "Dotieas Agias"
+},
+{
+"id": 20680,
+"name": "Svoronos"
+},
+{
+"id": 20681,
+"name": "Apollon Parga"
+},
+{
+"id": 20682,
+"name": "Vyzas Megara"
+},
+{
+"id": 20683,
+"name": "Kampaniakos Chalastra"
+},
+{
+"id": 20684,
+"name": "APS Patrai"
+},
+{
+"id": 21143,
+"name": "Atromitos U19"
+},
+{
+"id": 22238,
+"name": "M. Alexandros Ag. Marina"
+},
+{
+"id": 22239,
+"name": "Niki Efkarpia"
+},
+{
+"id": 22240,
+"name": "Orestis Orestiadas"
+},
+{
+"id": 22241,
+"name": "Astir Stavros"
+},
+{
+"id": 22242,
+"name": "Kileler"
+},
+{
+"id": 22243,
+"name": "Magnisiakos"
+},
+{
+"id": 22244,
+"name": "Ellas Syros"
+},
+{
+"id": 22245,
+"name": "Erani Filiatra"
+},
+{
+"id": 22246,
+"name": "Atromitos Piraeus"
+},
+{
+"id": 22247,
+"name": "Chaidari"
+},
+{
+"id": 22248,
+"name": "Ellopiakos"
+},
+{
+"id": 22249,
+"name": "Peramaikos"
+},
+{
+"id": 22270,
+"name": "Agioi Theodoroi"
+},
+{
+"id": 22271,
+"name": "Asteras Kaisarianis"
+},
+{
+"id": 22272,
+"name": "Dilinaton"
+},
+{
+"id": 22273,
+"name": "Dimitsana"
+},
+{
+"id": 22274,
+"name": "Doxa Volakas"
+},
+{
+"id": 22275,
+"name": "Graniths Agias Marinas"
+},
+{
+"id": 22276,
+"name": "Kroussonas"
+},
+{
+"id": 22277,
+"name": "Vistonida"
+},
+{
+"id": 22928,
+"name": "Greece U16"
+},
+{
+"id": 24850,
+"name": "Agios Dimitrios Agrinio"
+},
+{
+"id": 24851,
+"name": "Aigeas Plomariou"
+},
+{
+"id": 24852,
+"name": "Akadimia Platamona"
+},
+{
+"id": 24853,
+"name": "Apollon Krya Vrysi"
+},
+{
+"id": 24854,
+"name": "Diagoras Ikaria"
+},
+{
+"id": 24855,
+"name": "Ermis Kanaliou"
+},
+{
+"id": 24856,
+"name": "Kydonias"
+},
+{
+"id": 24857,
+"name": "Mandraikos"
+},
+{
+"id": 24858,
+"name": "Naousa"
+},
+{
+"id": 24859,
+"name": "Panlakonikos"
+},
+{
+"id": 24860,
+"name": "Saronikos Anavyssou"
+},
+{
+"id": 24861,
+"name": "Sartis"
+},
+{
+"id": 24862,
+"name": "Smolikas Falanis"
+},
+{
+"id": 24863,
+"name": "Spartakos Graikochoriou"
+},
+{
+"id": 24864,
+"name": "Thyella Chalkeiou"
+},
+{
+"id": 24865,
+"name": "Aris Piges"
+},
+{
+"id": 24866,
+"name": "Iraklis Ammoudia"
+},
+{
+"id": 24867,
+"name": "Moudania"
+},
+{
+"id": 24868,
+"name": "Pontion Nea Amisos"
+},
+{
+"id": 24869,
+"name": "Alexandreia"
+},
+{
+"id": 24870,
+"name": "Amvrakikos Vonitsa"
+},
+{
+"id": 24871,
+"name": "Anthoupoli"
+},
+{
+"id": 24872,
+"name": "Aris Filiates"
+},
+{
+"id": 24873,
+"name": "Amarynthiakos"
+},
+{
+"id": 24874,
+"name": "Loutraki"
+},
+{
+"id": 24875,
+"name": "Malesina"
+},
+{
+"id": 24876,
+"name": "Miltiadis Pyrgos"
+},
+{
+"id": 24877,
+"name": "Pannafpliakos"
+},
+{
+"id": 24878,
+"name": "Asteras Kaisariani"
+},
+{
+"id": 24879,
+"name": "Nea Ionia"
+},
+{
+"id": 24880,
+"name": "Thiva"
+},
+{
+"id": 25017,
+"name": "Asteras Tripolis II"
+},
+{
+"id": 25827,
+"name": "Asteras Tripolis U18"
+},
+{
+"id": 26158,
+"name": "AEK Athens W"
+},
+{
+"id": 26577,
+"name": "Apollon KV"
+},
+{
+"id": 26578,
+"name": "Iraklis Therm."
+},
+{
+"id": 26579,
+"name": "PAOK Dytiko"
+},
+{
+"id": 26580,
+"name": "Proodos Rogon"
+},
+{
+"id": 26581,
+"name": "Akrites Sykeon"
+},
+{
+"id": 26582,
+"name": "Asteras Kard."
+},
+{
+"id": 26583,
+"name": "Ermis Exochi"
+},
+{
+"id": 26584,
+"name": "Sarakinos"
+},
+{
+"id": 26585,
+"name": "A. Schimatari"
+},
+{
+"id": 26586,
+"name": "Pelopas Kiatou"
+},
+{
+"id": 26587,
+"name": "Pyrgos 1968"
+},
+{
+"id": 26588,
+"name": "Apollon Kalyt."
+},
+{
+"id": 26589,
+"name": "Karystos"
+},
+{
+"id": 26590,
+"name": "Kentavros"
+},
+{
+"id": 26591,
+"name": "Vyrona"
+},
+{
+"id": 27118,
+"name": "Greece U16 W"
+},
+{
+"id": 27119,
+"name": "Greece U17 W"
+},
+{
+"id": 27120,
+"name": "Greece U19 W"
+},
+{
+"id": 28140,
+"name": "Eleftheroupolis"
+},
+{
+"id": 28141,
+"name": "MAS Ardas Kastanion"
+},
+{
+"id": 28142,
+"name": "Thrakis"
+},
+{
+"id": 28146,
+"name": "Agiou Nikolaou"
+},
+{
+"id": 28149,
+"name": "Finikas Polichnis"
+},
+{
+"id": 28150,
+"name": "Mpam"
+},
+{
+"id": 28152,
+"name": "Panedessaikos"
+},
+{
+"id": 28154,
+"name": "Polykastrou"
+},
+{
+"id": 28156,
+"name": "Doxa Mascholouriou"
+},
+{
+"id": 28157,
+"name": "Makedonikos Siatista"
+},
+{
+"id": 28158,
+"name": "Vatolakkos"
+},
+{
+"id": 28159,
+"name": "Feraios"
+},
+{
+"id": 28160,
+"name": "Diagoras Agias"
+},
+{
+"id": 28161,
+"name": "Katsantonis Agrafon"
+},
+{
+"id": 28162,
+"name": "Kifissos"
+},
+{
+"id": 28163,
+"name": "Tamynaikos Aliveriou"
+},
+{
+"id": 28164,
+"name": "Plataria"
+},
+{
+"id": 28408,
+"name": "Levante"
+},
+{
+"id": 28417,
+"name": "Alexandros Florinas"
+},
+{
+"id": 28457,
+"name": "Amfiali"
+},
+{
+"id": 28458,
+"name": "Telos Agras"
+},
+{
+"id": 28459,
+"name": "Panthyreatikos"
+},
+{
+"id": 28460,
+"name": "Ermis Kiveriou"
+},
+{
+"id": 28461,
+"name": "Chersonissos"
+},
+{
+"id": 28462,
+"name": "Asteras Amaliadas"
+},
+{
+"id": 28692,
+"name": "Kozanis"
+}
+]

@@ -1,0 +1,2074 @@
+[
+{
+"id": 576,
+"name": "Budapest Honved"
+},
+{
+"id": 610,
+"name": "Fehérvár FC"
+},
+{
+"id": 651,
+"name": "Ferencvarosi TC"
+},
+{
+"id": 675,
+"name": "Vasas"
+},
+{
+"id": 2255,
+"name": "Ujpest"
+},
+{
+"id": 2389,
+"name": "Mezokovesd-zsory"
+},
+{
+"id": 2390,
+"name": "Paks"
+},
+{
+"id": 2391,
+"name": "Puskas Academy"
+},
+{
+"id": 2392,
+"name": "Debreceni VSC"
+},
+{
+"id": 2393,
+"name": "Diosgyori VTK"
+},
+{
+"id": 2394,
+"name": "Kisvarda FC"
+},
+{
+"id": 2395,
+"name": "Szombathelyi Haladas"
+},
+{
+"id": 2396,
+"name": "MTK Budapest"
+},
+{
+"id": 2397,
+"name": "Balmazujvaros"
+},
+{
+"id": 2398,
+"name": "Gyirmot SE"
+},
+{
+"id": 2399,
+"name": "Budafoki LC"
+},
+{
+"id": 2400,
+"name": "Cegledi VSE"
+},
+{
+"id": 2401,
+"name": "Dorogi FC"
+},
+{
+"id": 2402,
+"name": "Gyori ETO FC"
+},
+{
+"id": 2403,
+"name": "Nyiregyhaza"
+},
+{
+"id": 2404,
+"name": "Soroksar"
+},
+{
+"id": 2405,
+"name": "VAC"
+},
+{
+"id": 2406,
+"name": "Bekescsaba 1912"
+},
+{
+"id": 2407,
+"name": "Kaposvar"
+},
+{
+"id": 2408,
+"name": "Budaorsi SC"
+},
+{
+"id": 2409,
+"name": "Csakvar"
+},
+{
+"id": 2410,
+"name": "Kazincbarcikai"
+},
+{
+"id": 2411,
+"name": "Monori Se"
+},
+{
+"id": 2412,
+"name": "MTE 1904"
+},
+{
+"id": 2413,
+"name": "Siofok"
+},
+{
+"id": 2414,
+"name": "Zalaegerszegi TE"
+},
+{
+"id": 2415,
+"name": "Tiszakecske FC"
+},
+{
+"id": 2416,
+"name": "Szolnoki MAV FC"
+},
+{
+"id": 2417,
+"name": "Soproni VSE"
+},
+{
+"id": 2418,
+"name": "Szeged 2011"
+},
+{
+"id": 2419,
+"name": "Cigand SE"
+},
+{
+"id": 2420,
+"name": "Kozarmisleny FC"
+},
+{
+"id": 2421,
+"name": "Szeol Sc"
+},
+{
+"id": 4714,
+"name": "Ajka"
+},
+{
+"id": 5068,
+"name": "1908 SZAC"
+},
+{
+"id": 5069,
+"name": "Andráshida"
+},
+{
+"id": 5070,
+"name": "BKV Előre"
+},
+{
+"id": 5071,
+"name": "BVSC"
+},
+{
+"id": 5072,
+"name": "Balassagyarmat VSE"
+},
+{
+"id": 5073,
+"name": "Balatonfüredi"
+},
+{
+"id": 5074,
+"name": "Balatonlelle SE"
+},
+{
+"id": 5075,
+"name": "Balkanyi SE"
+},
+{
+"id": 5076,
+"name": "Berkenye"
+},
+{
+"id": 5077,
+"name": "Biatorbágy"
+},
+{
+"id": 5078,
+"name": "Bonyhád Völgység"
+},
+{
+"id": 5079,
+"name": "Bátaszék SE"
+},
+{
+"id": 5080,
+"name": "Bőny"
+},
+{
+"id": 5081,
+"name": "Csepel"
+},
+{
+"id": 5082,
+"name": "DEAC"
+},
+{
+"id": 5083,
+"name": "Dabas"
+},
+{
+"id": 5084,
+"name": "Dabas-Gyón"
+},
+{
+"id": 5085,
+"name": "Dunaharaszti MTK"
+},
+{
+"id": 5086,
+"name": "Dunaújváros-Pálhalma"
+},
+{
+"id": 5087,
+"name": "ESMTK"
+},
+{
+"id": 5088,
+"name": "Edelény"
+},
+{
+"id": 5089,
+"name": "Eger"
+},
+{
+"id": 5090,
+"name": "FC Hatvan"
+},
+{
+"id": 5091,
+"name": "Fegyvernek"
+},
+{
+"id": 5092,
+"name": "Felsőtárkány SE"
+},
+{
+"id": 5093,
+"name": "Füzesgyarmati"
+},
+{
+"id": 5094,
+"name": "Fővárosi Vízművek"
+},
+{
+"id": 5095,
+"name": "Fűzfői"
+},
+{
+"id": 5096,
+"name": "Gesztely"
+},
+{
+"id": 5097,
+"name": "Gyöngyös"
+},
+{
+"id": 5098,
+"name": "Gyöngyöshalász SE"
+},
+{
+"id": 5099,
+"name": "Hajdúböszörményi"
+},
+{
+"id": 5100,
+"name": "Hévíz"
+},
+{
+"id": 5101,
+"name": "Hódmezővásárhely"
+},
+{
+"id": 5102,
+"name": "III. Kerületi TUE"
+},
+{
+"id": 5103,
+"name": "Ibrány SE"
+},
+{
+"id": 5104,
+"name": "Iváncsa"
+},
+{
+"id": 5105,
+"name": "Jánoshalmi"
+},
+{
+"id": 5106,
+"name": "Jánossomorja"
+},
+{
+"id": 5107,
+"name": "Jászberényi Vasas"
+},
+{
+"id": 5108,
+"name": "KSE Csesztreg"
+},
+{
+"id": 5109,
+"name": "Kalocsai"
+},
+{
+"id": 5110,
+"name": "Kecskeméti LC"
+},
+{
+"id": 5111,
+"name": "Kecskeméti TE"
+},
+{
+"id": 5112,
+"name": "Király SZE"
+},
+{
+"id": 5113,
+"name": "Komárom"
+},
+{
+"id": 5114,
+"name": "Körmendi"
+},
+{
+"id": 5115,
+"name": "Körösladány"
+},
+{
+"id": 5116,
+"name": "Lipót Pékség"
+},
+{
+"id": 5117,
+"name": "Lukácsháza"
+},
+{
+"id": 5118,
+"name": "Makó"
+},
+{
+"id": 5119,
+"name": "Maroshegy"
+},
+{
+"id": 5120,
+"name": "Mezőfalva"
+},
+{
+"id": 5121,
+"name": "Ménfőcsanak"
+},
+{
+"id": 5122,
+"name": "Nagyatádi"
+},
+{
+"id": 5123,
+"name": "Nagykanizsai ULE"
+},
+{
+"id": 5124,
+"name": "Nagykőrösi Kinizsi"
+},
+{
+"id": 5125,
+"name": "Nyírbátori"
+},
+{
+"id": 5126,
+"name": "Oroszlány"
+},
+{
+"id": 5127,
+"name": "PTE-PEAC"
+},
+{
+"id": 5128,
+"name": "Putnok VSE"
+},
+{
+"id": 5129,
+"name": "Pápai Perutz"
+},
+{
+"id": 5130,
+"name": "Pécsi MFC"
+},
+{
+"id": 5131,
+"name": "Pénzügyőr"
+},
+{
+"id": 5132,
+"name": "Rákosmenti KSK"
+},
+{
+"id": 5133,
+"name": "Sajóbábony Vegyész"
+},
+{
+"id": 5134,
+"name": "Salgótarjáni BTC"
+},
+{
+"id": 5135,
+"name": "Siklós"
+},
+{
+"id": 5136,
+"name": "Szabadkikötő"
+},
+{
+"id": 5137,
+"name": "Szarvasi"
+},
+{
+"id": 5138,
+"name": "Szekszárd"
+},
+{
+"id": 5139,
+"name": "Szentlőrinc SE"
+},
+{
+"id": 5140,
+"name": "Sárisápi Bányász"
+},
+{
+"id": 5141,
+"name": "Sárrétudvari"
+},
+{
+"id": 5142,
+"name": "Sárvári"
+},
+{
+"id": 5143,
+"name": "Sényő Carnifex"
+},
+{
+"id": 5144,
+"name": "Taksony"
+},
+{
+"id": 5145,
+"name": "Tatabánya"
+},
+{
+"id": 5146,
+"name": "Teskánd"
+},
+{
+"id": 5147,
+"name": "Tiszafuredi VSE"
+},
+{
+"id": 5148,
+"name": "Tiszasziget"
+},
+{
+"id": 5149,
+"name": "Tiszaújváros"
+},
+{
+"id": 5150,
+"name": "Tordas"
+},
+{
+"id": 5151,
+"name": "Tállya"
+},
+{
+"id": 5152,
+"name": "Vecsés"
+},
+{
+"id": 5153,
+"name": "Érdi VSE"
+},
+{
+"id": 5154,
+"name": "Ózdi"
+},
+{
+"id": 5155,
+"name": "Öttevényi"
+},
+{
+"id": 5156,
+"name": "Úrkút"
+},
+{
+"id": 7534,
+"name": "Balatoni Vasas"
+},
+{
+"id": 7535,
+"name": "Berettyoujfalui SE"
+},
+{
+"id": 7536,
+"name": "Bicskei"
+},
+{
+"id": 7537,
+"name": "Bogács"
+},
+{
+"id": 7538,
+"name": "Csornai SE"
+},
+{
+"id": 7539,
+"name": "Egerszalók"
+},
+{
+"id": 7540,
+"name": "Gázgyár"
+},
+{
+"id": 7541,
+"name": "Hajdúszoboszlói SE"
+},
+{
+"id": 7542,
+"name": "Hevesi LSC"
+},
+{
+"id": 7543,
+"name": "Kecskéd"
+},
+{
+"id": 7544,
+"name": "Kelen"
+},
+{
+"id": 7545,
+"name": "Kinizsi"
+},
+{
+"id": 7546,
+"name": "Kiskunfelegyhazi HTK"
+},
+{
+"id": 7547,
+"name": "Lipot SK"
+},
+{
+"id": 7548,
+"name": "MVSC"
+},
+{
+"id": 7549,
+"name": "Maglódi TC"
+},
+{
+"id": 7550,
+"name": "Móri SE"
+},
+{
+"id": 7551,
+"name": "Nagybajomi AC"
+},
+{
+"id": 7552,
+"name": "Nagyecsed RSE"
+},
+{
+"id": 7553,
+"name": "Nádasd"
+},
+{
+"id": 7554,
+"name": "Olajmunkás"
+},
+{
+"id": 7555,
+"name": "Pilisi LK"
+},
+{
+"id": 7556,
+"name": "Pétervására"
+},
+{
+"id": 7557,
+"name": "SC Sopron"
+},
+{
+"id": 7558,
+"name": "Soltvadkerti"
+},
+{
+"id": 7559,
+"name": "Svábhegy"
+},
+{
+"id": 7560,
+"name": "Szajol"
+},
+{
+"id": 7561,
+"name": "Szegedi VSE"
+},
+{
+"id": 7562,
+"name": "Sárbogárd"
+},
+{
+"id": 7563,
+"name": "Tamási"
+},
+{
+"id": 7564,
+"name": "Tihany"
+},
+{
+"id": 7565,
+"name": "Törökszentmiklós"
+},
+{
+"id": 7566,
+"name": "Unione"
+},
+{
+"id": 7567,
+"name": "Vasvár"
+},
+{
+"id": 7568,
+"name": "Velence SE"
+},
+{
+"id": 7569,
+"name": "Veszprém"
+},
+{
+"id": 7570,
+"name": "Villány"
+},
+{
+"id": 7571,
+"name": "Vép"
+},
+{
+"id": 7572,
+"name": "Újfehértó"
+},
+{
+"id": 7576,
+"name": "Gönyü"
+},
+{
+"id": 7912,
+"name": "MTK U19"
+},
+{
+"id": 7956,
+"name": "Illés Akadémia U19"
+},
+{
+"id": 10162,
+"name": "Budaörs"
+},
+{
+"id": 10888,
+"name": "Ferencváros W"
+},
+{
+"id": 11691,
+"name": "Algyő SK"
+},
+{
+"id": 11692,
+"name": "Budakalasz"
+},
+{
+"id": 11693,
+"name": "Bácsa"
+},
+{
+"id": 11694,
+"name": "Csetény"
+},
+{
+"id": 11695,
+"name": "Csongrád Tiszapart"
+},
+{
+"id": 11696,
+"name": "Csácsbozsok-Nemesapáti"
+},
+{
+"id": 11697,
+"name": "Duna-Tisza"
+},
+{
+"id": 11698,
+"name": "Ercsi Kinizsi"
+},
+{
+"id": 11699,
+"name": "Felsőzsolca"
+},
+{
+"id": 11700,
+"name": "Gárdony"
+},
+{
+"id": 11701,
+"name": "Gödöllő"
+},
+{
+"id": 11702,
+"name": "Jászárokszállási VSE"
+},
+{
+"id": 11703,
+"name": "Karancslapujtő"
+},
+{
+"id": 11704,
+"name": "Kondorosi"
+},
+{
+"id": 11705,
+"name": "Lajoskomárom"
+},
+{
+"id": 11706,
+"name": "Maklár"
+},
+{
+"id": 11707,
+"name": "Mohácsi TE"
+},
+{
+"id": 11708,
+"name": "Mád"
+},
+{
+"id": 11709,
+"name": "Mórahalom"
+},
+{
+"id": 11710,
+"name": "Nagyhalászi"
+},
+{
+"id": 11711,
+"name": "Nyíradony"
+},
+{
+"id": 11712,
+"name": "Pecsvarad Spartacus"
+},
+{
+"id": 11713,
+"name": "Pestszentimrei"
+},
+{
+"id": 11714,
+"name": "Petőfi Vasszécsény"
+},
+{
+"id": 11715,
+"name": "RAFC"
+},
+{
+"id": 11716,
+"name": "Salgótarján"
+},
+{
+"id": 11717,
+"name": "Szabadszállási"
+},
+{
+"id": 11718,
+"name": "Szarvaskend"
+},
+{
+"id": 11719,
+"name": "Tatai"
+},
+{
+"id": 11720,
+"name": "Testvériség"
+},
+{
+"id": 11721,
+"name": "Tolna"
+},
+{
+"id": 11722,
+"name": "Ásotthalmi"
+},
+{
+"id": 11723,
+"name": "Babócsa"
+},
+{
+"id": 11724,
+"name": "Baktalórántháza"
+},
+{
+"id": 11725,
+"name": "Bácsalmási"
+},
+{
+"id": 11726,
+"name": "Celldomolki VSE"
+},
+{
+"id": 11727,
+"name": "Cered"
+},
+{
+"id": 11728,
+"name": "Diósdi TC"
+},
+{
+"id": 11729,
+"name": "Gyulai Termál"
+},
+{
+"id": 11730,
+"name": "Inter CDF"
+},
+{
+"id": 11731,
+"name": "Komlói Bányász SK"
+},
+{
+"id": 11732,
+"name": "Koroncó"
+},
+{
+"id": 11733,
+"name": "Marcali VFC"
+},
+{
+"id": 11734,
+"name": "Méhkeréki"
+},
+{
+"id": 11735,
+"name": "Nagykanizsai TE"
+},
+{
+"id": 11736,
+"name": "Nagykáta"
+},
+{
+"id": 11737,
+"name": "Nyúl"
+},
+{
+"id": 11738,
+"name": "Pécsi EAC"
+},
+{
+"id": 11739,
+"name": "REAC"
+},
+{
+"id": 11740,
+"name": "Rakamaz"
+},
+{
+"id": 11741,
+"name": "SZTK-Erima"
+},
+{
+"id": 11742,
+"name": "Sellye"
+},
+{
+"id": 11743,
+"name": "Szentantalfa"
+},
+{
+"id": 11744,
+"name": "Tevel"
+},
+{
+"id": 11745,
+"name": "Tura VSK"
+},
+{
+"id": 11746,
+"name": "Várpalotai BSK"
+},
+{
+"id": 11747,
+"name": "Zalakomár"
+},
+{
+"id": 11748,
+"name": "Építők"
+},
+{
+"id": 11749,
+"name": "Bajai"
+},
+{
+"id": 11750,
+"name": "Balatonalmádi"
+},
+{
+"id": 11751,
+"name": "Bölcskei"
+},
+{
+"id": 11752,
+"name": "Ceredvölgye"
+},
+{
+"id": 11753,
+"name": "DAC Gyor"
+},
+{
+"id": 11754,
+"name": "Dudar"
+},
+{
+"id": 11755,
+"name": "ETO Futsal"
+},
+{
+"id": 11756,
+"name": "Géderlak"
+},
+{
+"id": 11757,
+"name": "Hidasnémeti"
+},
+{
+"id": 11758,
+"name": "Lenti TE Sport"
+},
+{
+"id": 11759,
+"name": "Mezőhegyesi"
+},
+{
+"id": 11760,
+"name": "Mátészalka"
+},
+{
+"id": 11761,
+"name": "Somogyvár KÖSE"
+},
+{
+"id": 11762,
+"name": "Somos"
+},
+{
+"id": 11763,
+"name": "Szerencs"
+},
+{
+"id": 11764,
+"name": "Szőlőskert Nagyréde SC"
+},
+{
+"id": 11765,
+"name": "Tiszakanyár SE"
+},
+{
+"id": 11766,
+"name": "Tököl Egyesülete"
+},
+{
+"id": 11767,
+"name": "Veresegyhaz VSK"
+},
+{
+"id": 11768,
+"name": "Vértessomlói"
+},
+{
+"id": 11769,
+"name": "Újbuda TC"
+},
+{
+"id": 11770,
+"name": "Alsózsolcai"
+},
+{
+"id": 11771,
+"name": "Ebes KKSE"
+},
+{
+"id": 11772,
+"name": "Fertőszentmiklós"
+},
+{
+"id": 11773,
+"name": "Gyulaháza"
+},
+{
+"id": 11774,
+"name": "Győrszemere"
+},
+{
+"id": 11775,
+"name": "Győrsövényház"
+},
+{
+"id": 11776,
+"name": "Himesháza"
+},
+{
+"id": 11777,
+"name": "Ikarus BSE"
+},
+{
+"id": 11778,
+"name": "Jászapáti VSE"
+},
+{
+"id": 11779,
+"name": "Jászfényszarui"
+},
+{
+"id": 11780,
+"name": "Kisújszállási"
+},
+{
+"id": 11781,
+"name": "Kunszállás"
+},
+{
+"id": 11782,
+"name": "Kótaj SE"
+},
+{
+"id": 11783,
+"name": "Létavértes SC"
+},
+{
+"id": 11784,
+"name": "Majosi"
+},
+{
+"id": 11785,
+"name": "Mezőkovácsház"
+},
+{
+"id": 11786,
+"name": "Nőtincs"
+},
+{
+"id": 11787,
+"name": "Orosháza"
+},
+{
+"id": 11788,
+"name": "Pápa"
+},
+{
+"id": 11789,
+"name": "Püspökladányi LE"
+},
+{
+"id": 11790,
+"name": "Rákóczi FSE Szakoly"
+},
+{
+"id": 11791,
+"name": "Répcelaki SE"
+},
+{
+"id": 11792,
+"name": "Semjénháza"
+},
+{
+"id": 11793,
+"name": "Szászvári"
+},
+{
+"id": 11794,
+"name": "Sárosd"
+},
+{
+"id": 11795,
+"name": "Taliándörögd"
+},
+{
+"id": 11796,
+"name": "Tököl"
+},
+{
+"id": 11797,
+"name": "Voyage"
+},
+{
+"id": 11798,
+"name": "Ónod"
+},
+{
+"id": 11799,
+"name": "Andrashida LSC"
+},
+{
+"id": 11800,
+"name": "Balatonkenese"
+},
+{
+"id": 11801,
+"name": "Balmazújvárosi FC"
+},
+{
+"id": 11802,
+"name": "Bábolna"
+},
+{
+"id": 11803,
+"name": "Csanádpalotai"
+},
+{
+"id": 11804,
+"name": "Elek"
+},
+{
+"id": 11805,
+"name": "Geresdlak"
+},
+{
+"id": 11806,
+"name": "Hetényegyház"
+},
+{
+"id": 11807,
+"name": "Kemecse SE"
+},
+{
+"id": 11808,
+"name": "Kunhegyes"
+},
+{
+"id": 11809,
+"name": "Letenye SE"
+},
+{
+"id": 11810,
+"name": "Markas"
+},
+{
+"id": 11811,
+"name": "Martonvásár"
+},
+{
+"id": 11812,
+"name": "Nagyberki"
+},
+{
+"id": 11813,
+"name": "Nagyszekeres Unió"
+},
+{
+"id": 11814,
+"name": "Nyírgyulaj"
+},
+{
+"id": 11815,
+"name": "Pannonhalma"
+},
+{
+"id": 11816,
+"name": "Pápateszér"
+},
+{
+"id": 11817,
+"name": "Péti"
+},
+{
+"id": 11818,
+"name": "RKSK-Rojik"
+},
+{
+"id": 11819,
+"name": "Szikszó-Tomor-Lak"
+},
+{
+"id": 11820,
+"name": "Szombathelyi Haladás II"
+},
+{
+"id": 11821,
+"name": "Sárszentmiklós"
+},
+{
+"id": 11822,
+"name": "Uraiújfalu"
+},
+{
+"id": 11823,
+"name": "Zalaszentgrót"
+},
+{
+"id": 11824,
+"name": "Babót"
+},
+{
+"id": 11825,
+"name": "Bánk"
+},
+{
+"id": 11826,
+"name": "Bükkábrány"
+},
+{
+"id": 11827,
+"name": "Dunakanyar-Vác"
+},
+{
+"id": 11828,
+"name": "Grund 1986"
+},
+{
+"id": 11829,
+"name": "Göd"
+},
+{
+"id": 11830,
+"name": "Hosszúpályi"
+},
+{
+"id": 11831,
+"name": "Jánosháza"
+},
+{
+"id": 11832,
+"name": "Magyarpolány"
+},
+{
+"id": 11833,
+"name": "Mecsekvölgye SK Gyód"
+},
+{
+"id": 11834,
+"name": "Mórahalmi VSE"
+},
+{
+"id": 11835,
+"name": "Nagybátony"
+},
+{
+"id": 11836,
+"name": "Nagyesztergár SE"
+},
+{
+"id": 11837,
+"name": "Nagykálló"
+},
+{
+"id": 11838,
+"name": "Nagyszénási"
+},
+{
+"id": 11839,
+"name": "Nyírkarász"
+},
+{
+"id": 11840,
+"name": "Pecsi VSK"
+},
+{
+"id": 11841,
+"name": "Petoházi SE"
+},
+{
+"id": 11842,
+"name": "Rábapatyi KSK"
+},
+{
+"id": 11843,
+"name": "Sava-Borsfa-Borsfa"
+},
+{
+"id": 11844,
+"name": "Szedres"
+},
+{
+"id": 11845,
+"name": "Sárisáp-Task"
+},
+{
+"id": 11846,
+"name": "TIAC Honved VSE Tapolca"
+},
+{
+"id": 11847,
+"name": "Terem"
+},
+{
+"id": 11848,
+"name": "Vésztoi"
+},
+{
+"id": 11849,
+"name": "Aszaló"
+},
+{
+"id": 11850,
+"name": "Bóly"
+},
+{
+"id": 11851,
+"name": "Gyori ETO II"
+},
+{
+"id": 11852,
+"name": "Hartai"
+},
+{
+"id": 11853,
+"name": "Honvéd II"
+},
+{
+"id": 11854,
+"name": "Kaposvári Rákóczi FC II"
+},
+{
+"id": 11855,
+"name": "Nagyiváni"
+},
+{
+"id": 11856,
+"name": "Paksi SE II"
+},
+{
+"id": 11857,
+"name": "Töltéstava"
+},
+{
+"id": 11858,
+"name": "Videoton II"
+},
+{
+"id": 11859,
+"name": "Zalaegerszegi TE II"
+},
+{
+"id": 11860,
+"name": "Újpest II"
+},
+{
+"id": 11861,
+"name": "Ferencváros II"
+},
+{
+"id": 12509,
+"name": "Hungary U17"
+},
+{
+"id": 13153,
+"name": "Debrecen II"
+},
+{
+"id": 13154,
+"name": "Diósgyőr II"
+},
+{
+"id": 13155,
+"name": "Puskás II"
+},
+{
+"id": 14122,
+"name": "Kisvárda II"
+},
+{
+"id": 14123,
+"name": "Mezőkövesd II"
+},
+{
+"id": 14501,
+"name": "Klampfer Gabersdorf"
+},
+{
+"id": 15181,
+"name": "Abda"
+},
+{
+"id": 15182,
+"name": "Ajka Kristály"
+},
+{
+"id": 15183,
+"name": "BTE Felsőzsolca"
+},
+{
+"id": 15184,
+"name": "Bodajk"
+},
+{
+"id": 15185,
+"name": "Cso-Ki Sport"
+},
+{
+"id": 15186,
+"name": "Diósjenő"
+},
+{
+"id": 15187,
+"name": "Fehérgyarmat"
+},
+{
+"id": 15188,
+"name": "Fémalk-Dunavarsány"
+},
+{
+"id": 15189,
+"name": "Kabai Meteorit"
+},
+{
+"id": 15190,
+"name": "Kerekegyházi"
+},
+{
+"id": 15191,
+"name": "Lőrinci"
+},
+{
+"id": 15192,
+"name": "Mezőkeresztes"
+},
+{
+"id": 15193,
+"name": "Mezőtúri"
+},
+{
+"id": 15194,
+"name": "Mándok KSE"
+},
+{
+"id": 15195,
+"name": "Mátraterenye"
+},
+{
+"id": 15196,
+"name": "Ráckeve VAFC"
+},
+{
+"id": 15197,
+"name": "Szeghalmi"
+},
+{
+"id": 15198,
+"name": "Tarpa"
+},
+{
+"id": 15199,
+"name": "Tiszaföldvár"
+},
+{
+"id": 15200,
+"name": "Toponár"
+},
+{
+"id": 15201,
+"name": "Zsámbéki SK"
+},
+{
+"id": 16389,
+"name": "Ferencváros U19"
+},
+{
+"id": 16390,
+"name": "Győri ETO U19"
+},
+{
+"id": 17064,
+"name": "MTK Budapest II"
+},
+{
+"id": 17170,
+"name": "Gyirmót II"
+},
+{
+"id": 17173,
+"name": "Békéscsaba II"
+},
+{
+"id": 17174,
+"name": "Gerjeni"
+},
+{
+"id": 17175,
+"name": "Mohács"
+},
+{
+"id": 17274,
+"name": "Albertirsa"
+},
+{
+"id": 17275,
+"name": "Balatonkeresztúr"
+},
+{
+"id": 17277,
+"name": "Csenger"
+},
+{
+"id": 17278,
+"name": "Csolnok"
+},
+{
+"id": 17279,
+"name": "DLSE"
+},
+{
+"id": 17280,
+"name": "Encs"
+},
+{
+"id": 17281,
+"name": "Energia Gyöngyös"
+},
+{
+"id": 17282,
+"name": "Esztergom"
+},
+{
+"id": 17283,
+"name": "Gyömrő"
+},
+{
+"id": 17284,
+"name": "Győrújbarát"
+},
+{
+"id": 17285,
+"name": "Haladás VSE"
+},
+{
+"id": 17286,
+"name": "Heréd"
+},
+{
+"id": 17287,
+"name": "Jamina"
+},
+{
+"id": 17288,
+"name": "Kadarkút"
+},
+{
+"id": 17289,
+"name": "Karcag SE"
+},
+{
+"id": 17290,
+"name": "Kiskundorozsma"
+},
+{
+"id": 17291,
+"name": "Kiskőrös"
+},
+{
+"id": 17292,
+"name": "Körmend VSE"
+},
+{
+"id": 17293,
+"name": "MUN"
+},
+{
+"id": 17294,
+"name": "Monostorpályi"
+},
+{
+"id": 17295,
+"name": "Mosonszentmiklós"
+},
+{
+"id": 17296,
+"name": "Nagydobos"
+},
+{
+"id": 17297,
+"name": "Perbál"
+},
+{
+"id": 17298,
+"name": "Somogysárd"
+},
+{
+"id": 17299,
+"name": "Szepetnek"
+},
+{
+"id": 17300,
+"name": "Tanakajd"
+},
+{
+"id": 17301,
+"name": "Táplán"
+},
+{
+"id": 17302,
+"name": "Vásárosnamény"
+},
+{
+"id": 17303,
+"name": "Érsekvadkert"
+},
+{
+"id": 19462,
+"name": "Vasas II"
+},
+{
+"id": 19463,
+"name": "Kecskeméti TE II"
+},
+{
+"id": 19800,
+"name": "Bag"
+},
+{
+"id": 19801,
+"name": "Balatonszepezd"
+},
+{
+"id": 19802,
+"name": "Bugyi"
+},
+{
+"id": 19803,
+"name": "Deszk"
+},
+{
+"id": 19804,
+"name": "Devecser"
+},
+{
+"id": 19805,
+"name": "Dunakeszi VSE"
+},
+{
+"id": 19806,
+"name": "Főnix"
+},
+{
+"id": 19807,
+"name": "Hegyeshalom"
+},
+{
+"id": 19808,
+"name": "Hegykő"
+},
+{
+"id": 19809,
+"name": "Issimo"
+},
+{
+"id": 19810,
+"name": "Kecel"
+},
+{
+"id": 19811,
+"name": "Lajosmizse"
+},
+{
+"id": 19812,
+"name": "Mezőmegyer"
+},
+{
+"id": 19813,
+"name": "Mezőörs"
+},
+{
+"id": 19814,
+"name": "Mátraderecske"
+},
+{
+"id": 19815,
+"name": "Nyergesújfalu"
+},
+{
+"id": 19816,
+"name": "Pomáz"
+},
+{
+"id": 19817,
+"name": "Péceli Spartacus"
+},
+{
+"id": 19818,
+"name": "Rábaszentandrás"
+},
+{
+"id": 19819,
+"name": "Székkutas"
+},
+{
+"id": 19820,
+"name": "Söpte"
+},
+{
+"id": 19821,
+"name": "Ugod"
+},
+{
+"id": 19822,
+"name": "Vajta"
+},
+{
+"id": 19823,
+"name": "Ócsárd SE"
+},
+{
+"id": 20889,
+"name": "Dunaujvaros FC"
+},
+{
+"id": 21855,
+"name": "Dunaföldvár"
+},
+{
+"id": 21856,
+"name": "Martfűi LSE"
+},
+{
+"id": 21857,
+"name": "Szeged-Csanád II"
+},
+{
+"id": 21881,
+"name": "Apostag"
+},
+{
+"id": 21882,
+"name": "Balatonfüredi USC"
+},
+{
+"id": 21883,
+"name": "Baracs"
+},
+{
+"id": 21884,
+"name": "Biri"
+},
+{
+"id": 21885,
+"name": "Csep-Gól"
+},
+{
+"id": 21886,
+"name": "Csór"
+},
+{
+"id": 21887,
+"name": "Dombóvári"
+},
+{
+"id": 21888,
+"name": "Felsőpakony"
+},
+{
+"id": 21889,
+"name": "Hajdúsámsoni"
+},
+{
+"id": 21890,
+"name": "Kajárpéc SE"
+},
+{
+"id": 21891,
+"name": "Lábatlan"
+},
+{
+"id": 21892,
+"name": "Mezőcsát"
+},
+{
+"id": 21893,
+"name": "Murakeresztúr"
+},
+{
+"id": 21894,
+"name": "Nimród"
+},
+{
+"id": 21895,
+"name": "OMTK-Ule"
+},
+{
+"id": 21896,
+"name": "Szeged-Szeol"
+},
+{
+"id": 21897,
+"name": "Tát"
+},
+{
+"id": 21898,
+"name": "Ásványráró"
+},
+{
+"id": 22399,
+"name": "Puskás Akadémia U19"
+},
+{
+"id": 22498,
+"name": "Hungary U18"
+},
+{
+"id": 23032,
+"name": "Honvéd U18"
+},
+{
+"id": 24488,
+"name": "BSK Alsózsolca"
+},
+{
+"id": 24489,
+"name": "Bakonycsernye"
+},
+{
+"id": 24490,
+"name": "Böde"
+},
+{
+"id": 24491,
+"name": "Duna SK"
+},
+{
+"id": 24492,
+"name": "Fadd"
+},
+{
+"id": 24493,
+"name": "Füzesabony"
+},
+{
+"id": 24494,
+"name": "Gyomaendrőd"
+},
+{
+"id": 24495,
+"name": "Gyógyfürdő Harkányi"
+},
+{
+"id": 24496,
+"name": "Győrszentiván"
+},
+{
+"id": 24497,
+"name": "Hajdúnánás"
+},
+{
+"id": 24498,
+"name": "Héhalom"
+},
+{
+"id": 24499,
+"name": "Inter 04"
+},
+{
+"id": 24500,
+"name": "Kakasd"
+},
+{
+"id": 24501,
+"name": "Kunbaja"
+},
+{
+"id": 24502,
+"name": "Pátka"
+},
+{
+"id": 24503,
+"name": "Rábatótfalu"
+},
+{
+"id": 24504,
+"name": "Szakonyfalu"
+},
+{
+"id": 24505,
+"name": "Sándorfalva"
+},
+{
+"id": 24506,
+"name": "Sárospataki TC"
+},
+{
+"id": 24507,
+"name": "Vitnyéd"
+},
+{
+"id": 24508,
+"name": "Vizslás"
+},
+{
+"id": 24509,
+"name": "Zalalövő"
+},
+{
+"id": 24538,
+"name": "Nyiregyhaza II"
+},
+{
+"id": 26196,
+"name": "Ózd Sajóvölgye"
+},
+{
+"id": 26248,
+"name": "Hevesi"
+},
+{
+"id": 26305,
+"name": "Bordány"
+},
+{
+"id": 26306,
+"name": "Hódoscsépány"
+},
+{
+"id": 26307,
+"name": "KMSE"
+},
+{
+"id": 26431,
+"name": "Kapuvár"
+},
+{
+"id": 26432,
+"name": "Mórágy"
+},
+{
+"id": 26433,
+"name": "Rákóczifalva"
+},
+{
+"id": 26969,
+"name": "Airnergy FC"
+},
+{
+"id": 26970,
+"name": "Dombovari LK"
+},
+{
+"id": 26971,
+"name": "Ujperint SE"
+},
+{
+"id": 26972,
+"name": "Hodoscsepanyi SE"
+},
+{
+"id": 26973,
+"name": "Kapuvari SE"
+},
+{
+"id": 26974,
+"name": "Kiskunfelegyhaza"
+},
+{
+"id": 26975,
+"name": "Koppanymonostori SE"
+},
+{
+"id": 26976,
+"name": "Marshall-Andornaktalya"
+},
+{
+"id": 26977,
+"name": "Martely SK"
+},
+{
+"id": 26978,
+"name": "TFSE Budapest"
+},
+{
+"id": 26979,
+"name": "Mezoberenyi LE"
+},
+{
+"id": 26980,
+"name": "Mohora"
+},
+{
+"id": 26981,
+"name": "Nyirmeggyes SK"
+},
+{
+"id": 26982,
+"name": "Patak FC"
+},
+{
+"id": 26983,
+"name": "Moragyi SE"
+},
+{
+"id": 26984,
+"name": "Paszto SK"
+},
+{
+"id": 26985,
+"name": "Solti FC"
+},
+{
+"id": 26986,
+"name": "Soproni FAC"
+},
+{
+"id": 27121,
+"name": "Hungary U16 W"
+},
+{
+"id": 27122,
+"name": "Hungary U17 W"
+},
+{
+"id": 27123,
+"name": "Hungary U19 W"
+},
+{
+"id": 27549,
+"name": "Hungary U18 W"
+},
+{
+"id": 28086,
+"name": "Ujdombrad SE"
+},
+{
+"id": 28087,
+"name": "Albidok"
+},
+{
+"id": 28088,
+"name": "Csepel UFC"
+},
+{
+"id": 28089,
+"name": "Emodi"
+},
+{
+"id": 28090,
+"name": "Lebeny SE"
+},
+{
+"id": 28091,
+"name": "Nagykozar KSE"
+},
+{
+"id": 28092,
+"name": "Magnetic Andráshida TE"
+}
+]

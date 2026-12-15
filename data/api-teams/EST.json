@@ -1,0 +1,726 @@
+[
+{
+"id": 594,
+"name": "FC Infonet"
+},
+{
+"id": 662,
+"name": "Kalju Nomme"
+},
+{
+"id": 687,
+"name": "Flora Tallinn"
+},
+{
+"id": 706,
+"name": "Levadia Tallinn"
+},
+{
+"id": 1753,
+"name": "Estonia W"
+},
+{
+"id": 2273,
+"name": "FC Levadia Tallinn"
+},
+{
+"id": 2274,
+"name": "Trans Narva"
+},
+{
+"id": 3516,
+"name": "Elva"
+},
+{
+"id": 3517,
+"name": "FCI Levadia II"
+},
+{
+"id": 3518,
+"name": "Flora II"
+},
+{
+"id": 3519,
+"name": "K-Järve JK Järve"
+},
+{
+"id": 3521,
+"name": "Rakvere Tarvas"
+},
+{
+"id": 3522,
+"name": "Tallinna Kalev II"
+},
+{
+"id": 3523,
+"name": "Tammeka II"
+},
+{
+"id": 3524,
+"name": "Tartu Welco"
+},
+{
+"id": 3525,
+"name": "Vaprus"
+},
+{
+"id": 3526,
+"name": "Kuressaare"
+},
+{
+"id": 3527,
+"name": "Maardu"
+},
+{
+"id": 3528,
+"name": "Paide"
+},
+{
+"id": 3529,
+"name": "Tallinna Kalev"
+},
+{
+"id": 3530,
+"name": "Tammeka"
+},
+{
+"id": 3531,
+"name": "Tulevik"
+},
+{
+"id": 3883,
+"name": "FCI Tallinn"
+},
+{
+"id": 7906,
+"name": "Levadia U19"
+},
+{
+"id": 10059,
+"name": "Nõmme United"
+},
+{
+"id": 10060,
+"name": "Vändra"
+},
+{
+"id": 10061,
+"name": "Pärnu"
+},
+{
+"id": 10168,
+"name": "Luunja"
+},
+{
+"id": 10889,
+"name": "Flora W"
+},
+{
+"id": 13152,
+"name": "Legion"
+},
+{
+"id": 13825,
+"name": "Keila"
+},
+{
+"id": 13826,
+"name": "Nõmme Kalju II"
+},
+{
+"id": 13827,
+"name": "Tartu Santos"
+},
+{
+"id": 13828,
+"name": "FCI Tallinn II"
+},
+{
+"id": 13829,
+"name": "Kiviõli Irbis"
+},
+{
+"id": 13830,
+"name": "Puuma"
+},
+{
+"id": 13831,
+"name": "Tartu SK 10"
+},
+{
+"id": 13832,
+"name": "Orbiit"
+},
+{
+"id": 13833,
+"name": "Lootus"
+},
+{
+"id": 13834,
+"name": "Warrior"
+},
+{
+"id": 13835,
+"name": "Sillamäe Kalev"
+},
+{
+"id": 13836,
+"name": "Viljandi"
+},
+{
+"id": 13837,
+"name": "Ajax Lasnamäe"
+},
+{
+"id": 14282,
+"name": "Anija"
+},
+{
+"id": 14283,
+"name": "Eston Villa"
+},
+{
+"id": 14284,
+"name": "Eston Villa II"
+},
+{
+"id": 14285,
+"name": "Eyjafjallajökull"
+},
+{
+"id": 14286,
+"name": "FC Kohvile"
+},
+{
+"id": 14287,
+"name": "FC Tallinn"
+},
+{
+"id": 14288,
+"name": "Flora III"
+},
+{
+"id": 14289,
+"name": "Helios"
+},
+{
+"id": 14290,
+"name": "Hell Hunt"
+},
+{
+"id": 14291,
+"name": "Here for Beer"
+},
+{
+"id": 14292,
+"name": "Hiiumaa"
+},
+{
+"id": 14293,
+"name": "Igiliikur"
+},
+{
+"id": 14294,
+"name": "Imavere"
+},
+{
+"id": 14295,
+"name": "JK 32.KK"
+},
+{
+"id": 14296,
+"name": "Jalgpallihaigla"
+},
+{
+"id": 14297,
+"name": "Järva-Jaani"
+},
+{
+"id": 14298,
+"name": "Jõgeva Wolves"
+},
+{
+"id": 14299,
+"name": "K-Järve JK Järve II"
+},
+{
+"id": 14300,
+"name": "Kadakas"
+},
+{
+"id": 14301,
+"name": "Kohtla-Nõmme"
+},
+{
+"id": 14302,
+"name": "Kompanii Marjamaa"
+},
+{
+"id": 14303,
+"name": "Kose"
+},
+{
+"id": 14304,
+"name": "Kristiine JK"
+},
+{
+"id": 14305,
+"name": "Lelle"
+},
+{
+"id": 14306,
+"name": "Lilleküla Retro"
+},
+{
+"id": 14307,
+"name": "Loo"
+},
+{
+"id": 14308,
+"name": "Lootos"
+},
+{
+"id": 14309,
+"name": "Läänemaa Haapsalu"
+},
+{
+"id": 14310,
+"name": "Maardu Aliens"
+},
+{
+"id": 14311,
+"name": "Maksatransport"
+},
+{
+"id": 14312,
+"name": "Metsis"
+},
+{
+"id": 14313,
+"name": "Noorus-96"
+},
+{
+"id": 14314,
+"name": "Paide III"
+},
+{
+"id": 14315,
+"name": "Paide IV"
+},
+{
+"id": 14316,
+"name": "Piraaja"
+},
+{
+"id": 14317,
+"name": "Pocarr"
+},
+{
+"id": 14318,
+"name": "Poseidon"
+},
+{
+"id": 14319,
+"name": "Puhkus Mehhikos"
+},
+{
+"id": 14320,
+"name": "Pärnu Sadam"
+},
+{
+"id": 14321,
+"name": "Põhja-Sakala"
+},
+{
+"id": 14322,
+"name": "Põhja-Tallinna JK Volta"
+},
+{
+"id": 14323,
+"name": "Raplamaa"
+},
+{
+"id": 14324,
+"name": "Rasmus Värki"
+},
+{
+"id": 14325,
+"name": "ReUnited Tallinn"
+},
+{
+"id": 14326,
+"name": "Rummu Dünamo"
+},
+{
+"id": 14327,
+"name": "Rumori Calcio"
+},
+{
+"id": 14328,
+"name": "Rumori Calcio II"
+},
+{
+"id": 14329,
+"name": "Saku Sporting"
+},
+{
+"id": 14330,
+"name": "Soccernet"
+},
+{
+"id": 14331,
+"name": "Sssolutions"
+},
+{
+"id": 14332,
+"name": "TJK Legion II"
+},
+{
+"id": 14333,
+"name": "Tallinna FC Zapoos"
+},
+{
+"id": 14334,
+"name": "Tallinna Wolves"
+},
+{
+"id": 14335,
+"name": "Team Helm"
+},
+{
+"id": 14336,
+"name": "Teleios"
+},
+{
+"id": 14337,
+"name": "TransferWise"
+},
+{
+"id": 14338,
+"name": "Tulevik II"
+},
+{
+"id": 14339,
+"name": "Vastseliina"
+},
+{
+"id": 14340,
+"name": "Viimsi"
+},
+{
+"id": 14341,
+"name": "Zenit Tallinn"
+},
+{
+"id": 14342,
+"name": "Äksi Wolves"
+},
+{
+"id": 14343,
+"name": "Olympic"
+},
+{
+"id": 16402,
+"name": "Paide II"
+},
+{
+"id": 16716,
+"name": "Ajax Annelinn"
+},
+{
+"id": 16717,
+"name": "FCP Pärnu"
+},
+{
+"id": 16718,
+"name": "JK Tabasalu"
+},
+{
+"id": 16719,
+"name": "Karsklus"
+},
+{
+"id": 16720,
+"name": "Kusti"
+},
+{
+"id": 16721,
+"name": "Läänemaa JK II"
+},
+{
+"id": 16722,
+"name": "Mulgi"
+},
+{
+"id": 16723,
+"name": "Tartu Welco II"
+},
+{
+"id": 16724,
+"name": "Titans"
+},
+{
+"id": 16725,
+"name": "Vigri Maarjamäe"
+},
+{
+"id": 16726,
+"name": "Wolfram"
+},
+{
+"id": 16727,
+"name": "Young"
+},
+{
+"id": 16738,
+"name": "EstHam United"
+},
+{
+"id": 16837,
+"name": "Ararat"
+},
+{
+"id": 16848,
+"name": "Ganvix"
+},
+{
+"id": 16962,
+"name": "Tartu Kalev"
+},
+{
+"id": 17137,
+"name": "Tabasalu II"
+},
+{
+"id": 18657,
+"name": "Laagri"
+},
+{
+"id": 18993,
+"name": "Lääneranna"
+},
+{
+"id": 18994,
+"name": "Poseidon II"
+},
+{
+"id": 18995,
+"name": "Tabasalu Ulasabat"
+},
+{
+"id": 18996,
+"name": "Tallinna Wolves II"
+},
+{
+"id": 18997,
+"name": "Vana Hea Puur"
+},
+{
+"id": 19115,
+"name": "Jager"
+},
+{
+"id": 19161,
+"name": "Saare Latte"
+},
+{
+"id": 19464,
+"name": "Vändra Vaprus / Lelle"
+},
+{
+"id": 21391,
+"name": "Aruküla"
+},
+{
+"id": 21392,
+"name": "Drakon"
+},
+{
+"id": 21393,
+"name": "Flora IV"
+},
+{
+"id": 21394,
+"name": "NPM Silmet"
+},
+{
+"id": 21395,
+"name": "Pelgu City"
+},
+{
+"id": 21396,
+"name": "Saue"
+},
+{
+"id": 21397,
+"name": "Tallinna Gorillad"
+},
+{
+"id": 21398,
+"name": "Tallinna Kalev Juunior"
+},
+{
+"id": 21399,
+"name": "Tervis"
+},
+{
+"id": 23682,
+"name": "Kohtla-Järve"
+},
+{
+"id": 23683,
+"name": "Kose II"
+},
+{
+"id": 23684,
+"name": "Tamper"
+},
+{
+"id": 23685,
+"name": "Zealot Sporting"
+},
+{
+"id": 23713,
+"name": "GameSport"
+},
+{
+"id": 23714,
+"name": "Inter Tartu"
+},
+{
+"id": 23715,
+"name": "KUBIK"
+},
+{
+"id": 23716,
+"name": "Kuusalu Kalev"
+},
+{
+"id": 23717,
+"name": "Smsraha"
+},
+{
+"id": 23718,
+"name": "Starmedia"
+},
+{
+"id": 24089,
+"name": "Tallinna Kalev III"
+},
+{
+"id": 24110,
+"name": "Welco X"
+},
+{
+"id": 24235,
+"name": "Kuressaare II"
+},
+{
+"id": 24236,
+"name": "Narva U21"
+},
+{
+"id": 24237,
+"name": "Johvi Phoenix"
+},
+{
+"id": 24989,
+"name": "Tallinna Kalev U19"
+},
+{
+"id": 25403,
+"name": "Parnu JK Vaprus U21"
+},
+{
+"id": 25755,
+"name": "Nõmme United II"
+},
+{
+"id": 26073,
+"name": "Kallaste United"
+},
+{
+"id": 26074,
+"name": "Laagri III"
+},
+{
+"id": 26075,
+"name": "Rae Spordikool"
+},
+{
+"id": 26076,
+"name": "TalTech"
+},
+{
+"id": 26077,
+"name": "Volta II / Arsenal"
+},
+{
+"id": 26113,
+"name": "Lootus Järve"
+},
+{
+"id": 26139,
+"name": "Joker"
+},
+{
+"id": 26336,
+"name": "Viimsi Lovid"
+},
+{
+"id": 26816,
+"name": "Narva U19"
+},
+{
+"id": 27101,
+"name": "Estonia U16 W"
+},
+{
+"id": 27102,
+"name": "Estonia U19 W"
+},
+{
+"id": 27841,
+"name": "Deliirium"
+},
+{
+"id": 27842,
+"name": "Elva III"
+},
+{
+"id": 27843,
+"name": "Rakvere FC Freedom"
+},
+{
+"id": 27844,
+"name": "Kena"
+},
+{
+"id": 27845,
+"name": "Kummik"
+},
+{
+"id": 27846,
+"name": "Lahte United"
+},
+{
+"id": 27847,
+"name": "Tammeka Tartu U19"
+},
+{
+"id": 27848,
+"name": "Nomme Utd U19"
+},
+{
+"id": 27852,
+"name": "Harju JK Laagri U21"
+},
+{
+"id": 27854,
+"name": "Generation Tallinn"
+},
+{
+"id": 28722,
+"name": "Viimsi JK U21"
+}
+]

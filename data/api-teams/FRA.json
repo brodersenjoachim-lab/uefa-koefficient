@@ -1,0 +1,4186 @@
+[
+{
+"id": 77,
+"name": "Angers"
+},
+{
+"id": 78,
+"name": "Bordeaux"
+},
+{
+"id": 79,
+"name": "Lille"
+},
+{
+"id": 80,
+"name": "Lyon"
+},
+{
+"id": 81,
+"name": "Marseille"
+},
+{
+"id": 82,
+"name": "Montpellier"
+},
+{
+"id": 83,
+"name": "Nantes"
+},
+{
+"id": 84,
+"name": "Nice"
+},
+{
+"id": 85,
+"name": "Paris Saint Germain"
+},
+{
+"id": 86,
+"name": "ST Etienne"
+},
+{
+"id": 87,
+"name": "Amiens"
+},
+{
+"id": 88,
+"name": "Caen"
+},
+{
+"id": 89,
+"name": "Dijon"
+},
+{
+"id": 90,
+"name": "Guingamp"
+},
+{
+"id": 91,
+"name": "Monaco"
+},
+{
+"id": 92,
+"name": "Nimes"
+},
+{
+"id": 93,
+"name": "Reims"
+},
+{
+"id": 94,
+"name": "Rennes"
+},
+{
+"id": 95,
+"name": "Strasbourg"
+},
+{
+"id": 96,
+"name": "Toulouse"
+},
+{
+"id": 97,
+"name": "Lorient"
+},
+{
+"id": 98,
+"name": "Ajaccio"
+},
+{
+"id": 99,
+"name": "Clermont Foot"
+},
+{
+"id": 100,
+"name": "Gazelec FC Ajaccio"
+},
+{
+"id": 101,
+"name": "Grenoble"
+},
+{
+"id": 102,
+"name": "Nancy"
+},
+{
+"id": 103,
+"name": "Orleans"
+},
+{
+"id": 104,
+"name": "RED Star FC 93"
+},
+{
+"id": 105,
+"name": "Valenciennes"
+},
+{
+"id": 106,
+"name": "Stade Brestois 29"
+},
+{
+"id": 107,
+"name": "Chateauroux"
+},
+{
+"id": 108,
+"name": "Auxerre"
+},
+{
+"id": 109,
+"name": "Beziers"
+},
+{
+"id": 110,
+"name": "Estac Troyes"
+},
+{
+"id": 111,
+"name": "Le Havre"
+},
+{
+"id": 112,
+"name": "Metz"
+},
+{
+"id": 113,
+"name": "Niort"
+},
+{
+"id": 114,
+"name": "Paris FC"
+},
+{
+"id": 115,
+"name": "Sochaux"
+},
+{
+"id": 116,
+"name": "Lens"
+},
+{
+"id": 430,
+"name": "Bourg-en-bresse 01"
+},
+{
+"id": 431,
+"name": "Quevilly"
+},
+{
+"id": 432,
+"name": "Tours"
+},
+{
+"id": 433,
+"name": "Laval"
+},
+{
+"id": 1063,
+"name": "Saint Etienne"
+},
+{
+"id": 1291,
+"name": "Chambly Thelle FC"
+},
+{
+"id": 1292,
+"name": "Cholet"
+},
+{
+"id": 1293,
+"name": "Drancy"
+},
+{
+"id": 1294,
+"name": "Entente S St Gratien"
+},
+{
+"id": 1295,
+"name": "Lyon Duchere"
+},
+{
+"id": 1296,
+"name": "Marignane"
+},
+{
+"id": 1297,
+"name": "PAU"
+},
+{
+"id": 1298,
+"name": "Le Mans"
+},
+{
+"id": 1299,
+"name": "Boulogne"
+},
+{
+"id": 1300,
+"name": "Concarneau"
+},
+{
+"id": 1301,
+"name": "Rodez"
+},
+{
+"id": 1302,
+"name": "Villefranche"
+},
+{
+"id": 1303,
+"name": "Avranches"
+},
+{
+"id": 1304,
+"name": "Dunkerque"
+},
+{
+"id": 1305,
+"name": "Bastia"
+},
+{
+"id": 1306,
+"name": "Athletico Marseille"
+},
+{
+"id": 1307,
+"name": "Creteil"
+},
+{
+"id": 1308,
+"name": "Les Herbiers"
+},
+{
+"id": 1309,
+"name": "Epinal"
+},
+{
+"id": 1310,
+"name": "Sedan"
+},
+{
+"id": 1311,
+"name": "Belfort"
+},
+{
+"id": 1312,
+"name": "CA Bastia"
+},
+{
+"id": 1664,
+"name": "Metz W"
+},
+{
+"id": 1665,
+"name": "AS Saint-Etienne W"
+},
+{
+"id": 1666,
+"name": "Juvisy Sur Orge W"
+},
+{
+"id": 1667,
+"name": "Paris Saint Germain W"
+},
+{
+"id": 1668,
+"name": "Rodez W"
+},
+{
+"id": 1669,
+"name": "Soyaux W"
+},
+{
+"id": 1670,
+"name": "Asptt Albi W"
+},
+{
+"id": 1671,
+"name": "Bordeaux W"
+},
+{
+"id": 1672,
+"name": "Guingamp W"
+},
+{
+"id": 1673,
+"name": "Marseille W"
+},
+{
+"id": 1674,
+"name": "Lyon W"
+},
+{
+"id": 1675,
+"name": "Montpellier W"
+},
+{
+"id": 1676,
+"name": "Paris FC W"
+},
+{
+"id": 1677,
+"name": "FC Fleury 91 W"
+},
+{
+"id": 1678,
+"name": "Lille W"
+},
+{
+"id": 1679,
+"name": "Dijon W"
+},
+{
+"id": 3006,
+"name": "Evian TG"
+},
+{
+"id": 3007,
+"name": "AG Caennaise"
+},
+{
+"id": 3009,
+"name": "Andrézieux"
+},
+{
+"id": 3010,
+"name": "Anglet Genets"
+},
+{
+"id": 3011,
+"name": "Angoulême"
+},
+{
+"id": 3012,
+"name": "Annecy"
+},
+{
+"id": 3013,
+"name": "Annecy-le-Vieux"
+},
+{
+"id": 3014,
+"name": "Auch"
+},
+{
+"id": 3015,
+"name": "Aurillac Arpajon"
+},
+{
+"id": 3016,
+"name": "Avenir Foot Lozère"
+},
+{
+"id": 3017,
+"name": "Avion"
+},
+{
+"id": 3018,
+"name": "Avize-Grauves"
+},
+{
+"id": 3019,
+"name": "Bastia-Borgo"
+},
+{
+"id": 3020,
+"name": "Beaune"
+},
+{
+"id": 3021,
+"name": "Bellevue Nantes"
+},
+{
+"id": 3022,
+"name": "Bergerac"
+},
+{
+"id": 3023,
+"name": "Besançon"
+},
+{
+"id": 3024,
+"name": "Biars-Bretenoux"
+},
+{
+"id": 3025,
+"name": "Biesheim"
+},
+{
+"id": 3026,
+"name": "Blois"
+},
+{
+"id": 3027,
+"name": "Bobigny"
+},
+{
+"id": 3028,
+"name": "Bourges Foot"
+},
+{
+"id": 3029,
+"name": "Bourny Laval"
+},
+{
+"id": 3030,
+"name": "Canet Roussillon"
+},
+{
+"id": 3031,
+"name": "Carrières Grésillons"
+},
+{
+"id": 3032,
+"name": "Challans"
+},
+{
+"id": 3033,
+"name": "Chamalières"
+},
+{
+"id": 3034,
+"name": "Chapelle-des-Marais"
+},
+{
+"id": 3035,
+"name": "Charitoise"
+},
+{
+"id": 3036,
+"name": "Chassieu Décines"
+},
+{
+"id": 3037,
+"name": "Chauray"
+},
+{
+"id": 3038,
+"name": "Chauvigny"
+},
+{
+"id": 3039,
+"name": "Cheminots Paray"
+},
+{
+"id": 3040,
+"name": "Cherbourg"
+},
+{
+"id": 3041,
+"name": "Châtellerault"
+},
+{
+"id": 3042,
+"name": "Compiègne"
+},
+{
+"id": 3043,
+"name": "Croix Football IC"
+},
+{
+"id": 3044,
+"name": "Côte Bleue"
+},
+{
+"id": 3045,
+"name": "Dragon"
+},
+{
+"id": 3046,
+"name": "Entente Crest-Aouste"
+},
+{
+"id": 3047,
+"name": "Escaudœuvres"
+},
+{
+"id": 3048,
+"name": "Etoile Matoury"
+},
+{
+"id": 3049,
+"name": "FCA Troyes"
+},
+{
+"id": 3050,
+"name": "Feillens"
+},
+{
+"id": 3051,
+"name": "Fréjus St-Raphaël"
+},
+{
+"id": 3052,
+"name": "Gamaches"
+},
+{
+"id": 3053,
+"name": "Golden Lion"
+},
+{
+"id": 3054,
+"name": "Grand-Quevilly"
+},
+{
+"id": 3055,
+"name": "Gravelines"
+},
+{
+"id": 3056,
+"name": "Gueugnon"
+},
+{
+"id": 3057,
+"name": "Guipavas"
+},
+{
+"id": 3058,
+"name": "Haguenau"
+},
+{
+"id": 3059,
+"name": "Hazebrouck"
+},
+{
+"id": 3060,
+"name": "Heillecourt"
+},
+{
+"id": 3061,
+"name": "Hyères"
+},
+{
+"id": 3062,
+"name": "Illkirch Graffenstaden"
+},
+{
+"id": 3064,
+"name": "La Brède"
+},
+{
+"id": 3065,
+"name": "La Chapelle"
+},
+{
+"id": 3066,
+"name": "La Châtaigneraie"
+},
+{
+"id": 3067,
+"name": "Lannion"
+},
+{
+"id": 3068,
+"name": "Le Poiré sur Vie"
+},
+{
+"id": 3069,
+"name": "Le Puy Foot"
+},
+{
+"id": 3070,
+"name": "Limoges"
+},
+{
+"id": 3071,
+"name": "Limonest"
+},
+{
+"id": 3072,
+"name": "Longueau"
+},
+{
+"id": 3073,
+"name": "Louhans-Cuiseaux"
+},
+{
+"id": 3074,
+"name": "Luzenac"
+},
+{
+"id": 3075,
+"name": "Lège-Cap-Ferret"
+},
+{
+"id": 3077,
+"name": "Marck"
+},
+{
+"id": 3078,
+"name": "Matoury"
+},
+{
+"id": 3079,
+"name": "Melun"
+},
+{
+"id": 3080,
+"name": "Mondeville"
+},
+{
+"id": 3081,
+"name": "Montagnarde"
+},
+{
+"id": 3082,
+"name": "Montceau"
+},
+{
+"id": 3083,
+"name": "Montluçon"
+},
+{
+"id": 3084,
+"name": "Montélimar"
+},
+{
+"id": 3085,
+"name": "Morteau Montlebon"
+},
+{
+"id": 3086,
+"name": "Mtsapere"
+},
+{
+"id": 3087,
+"name": "Nogent"
+},
+{
+"id": 3088,
+"name": "Noisy-le-Grand"
+},
+{
+"id": 3089,
+"name": "Oissel"
+},
+{
+"id": 3090,
+"name": "Olympique Marcquois"
+},
+{
+"id": 3091,
+"name": "Olympique St Quentin"
+},
+{
+"id": 3092,
+"name": "Olympique Strasbourg"
+},
+{
+"id": 3093,
+"name": "Olympique d'Alès"
+},
+{
+"id": 3094,
+"name": "Olympique de Valence"
+},
+{
+"id": 3095,
+"name": "Pays Neslois"
+},
+{
+"id": 3096,
+"name": "Plouvorn"
+},
+{
+"id": 3097,
+"name": "Poitiers"
+},
+{
+"id": 3098,
+"name": "Pontivy GSI"
+},
+{
+"id": 3099,
+"name": "Prix-lès-Mézières"
+},
+{
+"id": 3100,
+"name": "Raon l'Etape"
+},
+{
+"id": 3101,
+"name": "Reipertswiller"
+},
+{
+"id": 3102,
+"name": "Riom"
+},
+{
+"id": 3103,
+"name": "Rossfeld"
+},
+{
+"id": 3104,
+"name": "Saint Avold Naborienne"
+},
+{
+"id": 3105,
+"name": "Saint-Amand"
+},
+{
+"id": 3106,
+"name": "Saint-Louis Neuweg"
+},
+{
+"id": 3107,
+"name": "Saint-Lô Manche"
+},
+{
+"id": 3108,
+"name": "Saint-Malo"
+},
+{
+"id": 3109,
+"name": "Saint-Omer"
+},
+{
+"id": 3110,
+"name": "Sainte Geneviève"
+},
+{
+"id": 3111,
+"name": "Sainte-Suzanne"
+},
+{
+"id": 3112,
+"name": "Salinieres Aigues Mortes"
+},
+{
+"id": 3113,
+"name": "Sarreguemines"
+},
+{
+"id": 3114,
+"name": "Schiltigheim"
+},
+{
+"id": 3115,
+"name": "St Maur Lusitanos"
+},
+{
+"id": 3116,
+"name": "St-Orens"
+},
+{
+"id": 3117,
+"name": "St-Pryvé St-Hilaire"
+},
+{
+"id": 3118,
+"name": "Stade Beaucairois"
+},
+{
+"id": 3119,
+"name": "Stade Pontivy"
+},
+{
+"id": 3120,
+"name": "Stella Maris Douarnenez"
+},
+{
+"id": 3121,
+"name": "Sète"
+},
+{
+"id": 3122,
+"name": "Tartas-St Yaguen"
+},
+{
+"id": 3123,
+"name": "Thaon"
+},
+{
+"id": 3124,
+"name": "Theix"
+},
+{
+"id": 3125,
+"name": "Toulon"
+},
+{
+"id": 3127,
+"name": "USSA Vertou"
+},
+{
+"id": 3128,
+"name": "Val Lyonnais"
+},
+{
+"id": 3129,
+"name": "Vannes"
+},
+{
+"id": 3130,
+"name": "Vendée Fontenay"
+},
+{
+"id": 3131,
+"name": "Versailles"
+},
+{
+"id": 3133,
+"name": "Vignoc Hédé Guipel"
+},
+{
+"id": 3134,
+"name": "Vilaine Atlantique"
+},
+{
+"id": 3135,
+"name": "Villers Houlgate CF"
+},
+{
+"id": 3136,
+"name": "Vimy"
+},
+{
+"id": 3137,
+"name": "Viry Châtillon"
+},
+{
+"id": 3138,
+"name": "Vitré"
+},
+{
+"id": 3139,
+"name": "Volvic"
+},
+{
+"id": 3140,
+"name": "Wasquehal"
+},
+{
+"id": 3141,
+"name": "Épernay"
+},
+{
+"id": 3142,
+"name": "4 Rivières 70"
+},
+{
+"id": 3143,
+"name": "Alberes Argelès"
+},
+{
+"id": 3144,
+"name": "Amnéville"
+},
+{
+"id": 3145,
+"name": "Ancienne Château-Gontier"
+},
+{
+"id": 3146,
+"name": "Anduzien"
+},
+{
+"id": 3147,
+"name": "Arras"
+},
+{
+"id": 3148,
+"name": "Aubervilliers"
+},
+{
+"id": 3149,
+"name": "Avallonnais"
+},
+{
+"id": 3150,
+"name": "Aviron Bayonnais"
+},
+{
+"id": 3151,
+"name": "Avoine OCC"
+},
+{
+"id": 3152,
+"name": "Balma"
+},
+{
+"id": 3153,
+"name": "Beauvais"
+},
+{
+"id": 3154,
+"name": "Blanc Mesnil"
+},
+{
+"id": 3155,
+"name": "Bressuire"
+},
+{
+"id": 3156,
+"name": "Bretteville-sur-Odon"
+},
+{
+"id": 3157,
+"name": "Bron Grand Lyon"
+},
+{
+"id": 3158,
+"name": "Caen PTT"
+},
+{
+"id": 3159,
+"name": "Cagnes-Le Cros"
+},
+{
+"id": 3160,
+"name": "Cambrai"
+},
+{
+"id": 3161,
+"name": "Changé"
+},
+{
+"id": 3162,
+"name": "Chantilly"
+},
+{
+"id": 3163,
+"name": "Chapelain Foot"
+},
+{
+"id": 3164,
+"name": "Chartres"
+},
+{
+"id": 3165,
+"name": "Chaumont"
+},
+{
+"id": 3166,
+"name": "Choisy au Bac"
+},
+{
+"id": 3167,
+"name": "Club Colonial"
+},
+{
+"id": 3168,
+"name": "Cluses-Scionzier"
+},
+{
+"id": 3169,
+"name": "Colomiers"
+},
+{
+"id": 3171,
+"name": "Entente Itancourt-Neu."
+},
+{
+"id": 3172,
+"name": "Essartais"
+},
+{
+"id": 3174,
+"name": "Excelsior St-Joseph"
+},
+{
+"id": 3175,
+"name": "Fabrègues"
+},
+{
+"id": 3176,
+"name": "Feignies-Aulnoye"
+},
+{
+"id": 3177,
+"name": "Feurs"
+},
+{
+"id": 3178,
+"name": "Feytiat"
+},
+{
+"id": 3179,
+"name": "Fleury 91"
+},
+{
+"id": 3180,
+"name": "Forbach"
+},
+{
+"id": 3181,
+"name": "Furiani-Agliani"
+},
+{
+"id": 3182,
+"name": "Gallia Lucciana"
+},
+{
+"id": 3183,
+"name": "Geispolsheim"
+},
+{
+"id": 3184,
+"name": "Grandvillars"
+},
+{
+"id": 3185,
+"name": "Granville"
+},
+{
+"id": 3186,
+"name": "Gémenos"
+},
+{
+"id": 3187,
+"name": "Hauts Lyonnais"
+},
+{
+"id": 3188,
+"name": "Houilles"
+},
+{
+"id": 3189,
+"name": "Hégenheim"
+},
+{
+"id": 3190,
+"name": "Ittenheim"
+},
+{
+"id": 3191,
+"name": "La Courneuve"
+},
+{
+"id": 3192,
+"name": "La Tour Saint Clair"
+},
+{
+"id": 3193,
+"name": "Langon-Castets"
+},
+{
+"id": 3194,
+"name": "Le Geldar"
+},
+{
+"id": 3195,
+"name": "Les Sables-d'Olonne"
+},
+{
+"id": 3196,
+"name": "Les Ulis"
+},
+{
+"id": 3197,
+"name": "Liffré"
+},
+{
+"id": 3198,
+"name": "Lössi"
+},
+{
+"id": 3199,
+"name": "Marseille Endoume"
+},
+{
+"id": 3200,
+"name": "Martigues"
+},
+{
+"id": 3201,
+"name": "Mont-Pilat"
+},
+{
+"id": 3202,
+"name": "Montauban TG"
+},
+{
+"id": 3204,
+"name": "Moulins-Yzeure Foot 03"
+},
+{
+"id": 3205,
+"name": "Mulhouse"
+},
+{
+"id": 3206,
+"name": "Mérignac-Arlac"
+},
+{
+"id": 3207,
+"name": "Nœux-les-Mines"
+},
+{
+"id": 3208,
+"name": "OS Fives"
+},
+{
+"id": 3209,
+"name": "Pays Argentonnais"
+},
+{
+"id": 3210,
+"name": "Petite-Île"
+},
+{
+"id": 3211,
+"name": "Plancoët-Arguenon"
+},
+{
+"id": 3212,
+"name": "Plomelin"
+},
+{
+"id": 3213,
+"name": "Plédran"
+},
+{
+"id": 3214,
+"name": "Pontarlier"
+},
+{
+"id": 3215,
+"name": "Porto Portugais Amiens"
+},
+{
+"id": 3216,
+"name": "Quarouble"
+},
+{
+"id": 3217,
+"name": "Quimperlé"
+},
+{
+"id": 3218,
+"name": "Racing Colombes 92"
+},
+{
+"id": 3219,
+"name": "Rombas"
+},
+{
+"id": 3220,
+"name": "Romorantin"
+},
+{
+"id": 3221,
+"name": "Rouen"
+},
+{
+"id": 3222,
+"name": "Rungis"
+},
+{
+"id": 3223,
+"name": "Saint-Brice"
+},
+{
+"id": 3224,
+"name": "Saint-Colomban Locminé"
+},
+{
+"id": 3225,
+"name": "Saumur"
+},
+{
+"id": 3226,
+"name": "Senlis"
+},
+{
+"id": 3227,
+"name": "Seyssinet-Pariset"
+},
+{
+"id": 3228,
+"name": "Stade Bordelais"
+},
+{
+"id": 3229,
+"name": "Stade Briochin"
+},
+{
+"id": 3230,
+"name": "Stade Ygossais"
+},
+{
+"id": 3231,
+"name": "Still"
+},
+{
+"id": 3232,
+"name": "Sud Ardèche"
+},
+{
+"id": 3233,
+"name": "Sud Nivernais"
+},
+{
+"id": 3234,
+"name": "Séné"
+},
+{
+"id": 3235,
+"name": "Tarbes"
+},
+{
+"id": 3236,
+"name": "Tarentaise"
+},
+{
+"id": 3238,
+"name": "Tournefeuille"
+},
+{
+"id": 3239,
+"name": "Trémery"
+},
+{
+"id": 3240,
+"name": "Valdaine"
+},
+{
+"id": 3241,
+"name": "Vallée de la Gresse"
+},
+{
+"id": 3242,
+"name": "Vierzon"
+},
+{
+"id": 3243,
+"name": "Vire"
+},
+{
+"id": 3244,
+"name": "Évreux"
+},
+{
+"id": 3245,
+"name": "APM Metz"
+},
+{
+"id": 3246,
+"name": "ASPTT Brest"
+},
+{
+"id": 3247,
+"name": "Aixoise"
+},
+{
+"id": 3248,
+"name": "Alençon"
+},
+{
+"id": 3249,
+"name": "Bassin d'Arcachon Sud"
+},
+{
+"id": 3250,
+"name": "Biarritz"
+},
+{
+"id": 3251,
+"name": "Blagnac"
+},
+{
+"id": 3252,
+"name": "Bonchamp"
+},
+{
+"id": 3253,
+"name": "Bords-de-Saône"
+},
+{
+"id": 3254,
+"name": "Borgo"
+},
+{
+"id": 3255,
+"name": "Champigny"
+},
+{
+"id": 3256,
+"name": "Chauny"
+},
+{
+"id": 3257,
+"name": "Claye-Souilly"
+},
+{
+"id": 3259,
+"name": "Côte Chaude"
+},
+{
+"id": 3260,
+"name": "Dahlenheim"
+},
+{
+"id": 3261,
+"name": "Dives-Cabourg"
+},
+{
+"id": 3262,
+"name": "Entente Centre Ornain"
+},
+{
+"id": 3263,
+"name": "Ernéenne"
+},
+{
+"id": 3264,
+"name": "Erstein"
+},
+{
+"id": 3265,
+"name": "Frontignan"
+},
+{
+"id": 3266,
+"name": "Homécourt"
+},
+{
+"id": 3267,
+"name": "Istres"
+},
+{
+"id": 3268,
+"name": "Jarville"
+},
+{
+"id": 3269,
+"name": "Kaysersberg"
+},
+{
+"id": 3270,
+"name": "Kronenbourg Strasbourg"
+},
+{
+"id": 3271,
+"name": "Le Cendre"
+},
+{
+"id": 3272,
+"name": "Le Mée"
+},
+{
+"id": 3273,
+"name": "Le Portel"
+},
+{
+"id": 3274,
+"name": "Luc Primaube"
+},
+{
+"id": 3275,
+"name": "Lunéville"
+},
+{
+"id": 3276,
+"name": "Misérieux-Trévoux"
+},
+{
+"id": 3277,
+"name": "Mâcon"
+},
+{
+"id": 3278,
+"name": "Niort St Florent"
+},
+{
+"id": 3279,
+"name": "Oberlauterbach"
+},
+{
+"id": 3280,
+"name": "Ol. Saint Marcellin"
+},
+{
+"id": 3281,
+"name": "Olympique Pavillais"
+},
+{
+"id": 3282,
+"name": "Palavas"
+},
+{
+"id": 3283,
+"name": "Parisienne"
+},
+{
+"id": 3284,
+"name": "Paulhan Pézenas"
+},
+{
+"id": 3286,
+"name": "Ploufragan"
+},
+{
+"id": 3287,
+"name": "Plouzané"
+},
+{
+"id": 3288,
+"name": "Pouzauges Réaumur"
+},
+{
+"id": 3289,
+"name": "Rannée-La Guerche"
+},
+{
+"id": 3290,
+"name": "Rhone-Vallee"
+},
+{
+"id": 3291,
+"name": "Rodéo"
+},
+{
+"id": 3292,
+"name": "Rousset-Ste Victoire"
+},
+{
+"id": 3293,
+"name": "Roye Noyon"
+},
+{
+"id": 3294,
+"name": "Saint-Maximin"
+},
+{
+"id": 3296,
+"name": "Saint-Priest"
+},
+{
+"id": 3297,
+"name": "Sarre Union"
+},
+{
+"id": 3298,
+"name": "Sarrebourg"
+},
+{
+"id": 3299,
+"name": "Savigneux Montbrison"
+},
+{
+"id": 3300,
+"name": "Selongey"
+},
+{
+"id": 3301,
+"name": "Soleil Bischheim"
+},
+{
+"id": 3302,
+"name": "St Liguaire Niort"
+},
+{
+"id": 3303,
+"name": "St Pantaleon"
+},
+{
+"id": 3304,
+"name": "St Sernin-du-Bois"
+},
+{
+"id": 3305,
+"name": "St-Jean-d'Ardière"
+},
+{
+"id": 3306,
+"name": "Stade Montois"
+},
+{
+"id": 3307,
+"name": "Steenvoorde"
+},
+{
+"id": 3308,
+"name": "Sénart Moissy"
+},
+{
+"id": 3309,
+"name": "Sézanne"
+},
+{
+"id": 3310,
+"name": "TA Rennes"
+},
+{
+"id": 3311,
+"name": "Thiers"
+},
+{
+"id": 3312,
+"name": "US Maubeuge"
+},
+{
+"id": 3313,
+"name": "Vaulx"
+},
+{
+"id": 3314,
+"name": "Villeneuve-d'Ascq"
+},
+{
+"id": 3315,
+"name": "Ytrac"
+},
+{
+"id": 3316,
+"name": "Étaples"
+},
+{
+"id": 4652,
+"name": "Arles"
+},
+{
+"id": 4911,
+"name": "Stade de Reims W"
+},
+{
+"id": 7908,
+"name": "Lille U19"
+},
+{
+"id": 7921,
+"name": "PSG U19"
+},
+{
+"id": 7936,
+"name": "Stade Rennes U19"
+},
+{
+"id": 7964,
+"name": "Montpellier U19"
+},
+{
+"id": 9233,
+"name": "Lens II"
+},
+{
+"id": 9234,
+"name": "Lille II"
+},
+{
+"id": 9235,
+"name": "Reims II"
+},
+{
+"id": 9236,
+"name": "Angers SCO II"
+},
+{
+"id": 9237,
+"name": "C' Chartres"
+},
+{
+"id": 9238,
+"name": "Gobelins"
+},
+{
+"id": 9239,
+"name": "Guingamp II"
+},
+{
+"id": 9240,
+"name": "Lorient II"
+},
+{
+"id": 9241,
+"name": "Mantes 78"
+},
+{
+"id": 9242,
+"name": "Poissy"
+},
+{
+"id": 9243,
+"name": "Montpellier II"
+},
+{
+"id": 9244,
+"name": "Nantes II"
+},
+{
+"id": 9245,
+"name": "Saint-Étienne II"
+},
+{
+"id": 9246,
+"name": "Trélissac"
+},
+{
+"id": 9247,
+"name": "Boulogne-Billancourt"
+},
+{
+"id": 9248,
+"name": "Le Havre II"
+},
+{
+"id": 9249,
+"name": "Rennes II"
+},
+{
+"id": 9250,
+"name": "PSG II"
+},
+{
+"id": 9251,
+"name": "Amiens AC"
+},
+{
+"id": 9252,
+"name": "Bordeaux  II"
+},
+{
+"id": 9253,
+"name": "Nîmes II"
+},
+{
+"id": 9254,
+"name": "Chasselay MDA"
+},
+{
+"id": 9255,
+"name": "Jura Sud Foot"
+},
+{
+"id": 9256,
+"name": "Olympique Lyonnais II"
+},
+{
+"id": 9257,
+"name": "Grasse"
+},
+{
+"id": 9258,
+"name": "Monaco II"
+},
+{
+"id": 9259,
+"name": "Nice II"
+},
+{
+"id": 9260,
+"name": "Olympique Marseille II"
+},
+{
+"id": 9263,
+"name": "Agde"
+},
+{
+"id": 9264,
+"name": "Ardziv"
+},
+{
+"id": 9265,
+"name": "Belfort Sud"
+},
+{
+"id": 9266,
+"name": "Betton"
+},
+{
+"id": 9267,
+"name": "Boulay"
+},
+{
+"id": 9268,
+"name": "Bourgoin-Jallieu"
+},
+{
+"id": 9269,
+"name": "CEP Lorient"
+},
+{
+"id": 9271,
+"name": "Chilly"
+},
+{
+"id": 9272,
+"name": "Châteaubriant"
+},
+{
+"id": 9273,
+"name": "Cournon"
+},
+{
+"id": 9274,
+"name": "Dieppe"
+},
+{
+"id": 9275,
+"name": "Dinan Léhon"
+},
+{
+"id": 9276,
+"name": "Gennevilliers"
+},
+{
+"id": 9277,
+"name": "Golden Star"
+},
+{
+"id": 9278,
+"name": "Gonfreville"
+},
+{
+"id": 9279,
+"name": "Grand Calais Pascal"
+},
+{
+"id": 9280,
+"name": "Grande-Synthe"
+},
+{
+"id": 9281,
+"name": "Guichen"
+},
+{
+"id": 9282,
+"name": "Hombourg-Haut"
+},
+{
+"id": 9283,
+"name": "La Baule-Le Pouliguen"
+},
+{
+"id": 9284,
+"name": "La Flèche RC"
+},
+{
+"id": 9285,
+"name": "Lattes"
+},
+{
+"id": 9286,
+"name": "Le Rheu"
+},
+{
+"id": 9287,
+"name": "Le Touquet"
+},
+{
+"id": 9288,
+"name": "Linas-Montlhery"
+},
+{
+"id": 9289,
+"name": "Lons"
+},
+{
+"id": 9290,
+"name": "MJEP Cormontreuil"
+},
+{
+"id": 9291,
+"name": "Marssac SRDT"
+},
+{
+"id": 9292,
+"name": "Meaux Academy"
+},
+{
+"id": 9293,
+"name": "Montlouis"
+},
+{
+"id": 9294,
+"name": "Mozac"
+},
+{
+"id": 9295,
+"name": "Mûrs-Erigné"
+},
+{
+"id": 9296,
+"name": "Nanterre"
+},
+{
+"id": 9297,
+"name": "Nueillaubiers"
+},
+{
+"id": 9298,
+"name": "Oberschaeffolsheim"
+},
+{
+"id": 9299,
+"name": "Olympique Adamois"
+},
+{
+"id": 9300,
+"name": "Olympique Lumbrois"
+},
+{
+"id": 9301,
+"name": "Paimpol"
+},
+{
+"id": 9302,
+"name": "Pont Saintte-Maxence"
+},
+{
+"id": 9303,
+"name": "Reims Sainte-Anne"
+},
+{
+"id": 9304,
+"name": "Sablé"
+},
+{
+"id": 9305,
+"name": "Saint-Flour"
+},
+{
+"id": 9306,
+"name": "Saint-Galmier-Chambœuf"
+},
+{
+"id": 9308,
+"name": "Saint-Médard-en-Jalles"
+},
+{
+"id": 9309,
+"name": "Saint-Pierre Milizac"
+},
+{
+"id": 9310,
+"name": "Sireuil"
+},
+{
+"id": 9311,
+"name": "Stade Plabennec"
+},
+{
+"id": 9312,
+"name": "Sundhoffen"
+},
+{
+"id": 9313,
+"name": "Thonon Évian"
+},
+{
+"id": 9314,
+"name": "Tourcoing"
+},
+{
+"id": 9315,
+"name": "Union Saint-Jean"
+},
+{
+"id": 9316,
+"name": "Vandœuvre"
+},
+{
+"id": 9317,
+"name": "Vauban Strasbourg"
+},
+{
+"id": 9318,
+"name": "Verton"
+},
+{
+"id": 9319,
+"name": "Villemomble Sports"
+},
+{
+"id": 9376,
+"name": "FC Lyon"
+},
+{
+"id": 9912,
+"name": "Cognac"
+},
+{
+"id": 9913,
+"name": "Niort II"
+},
+{
+"id": 9914,
+"name": "Pau II"
+},
+{
+"id": 9915,
+"name": "La Roche VF"
+},
+{
+"id": 9916,
+"name": "Laval II"
+},
+{
+"id": 9917,
+"name": "Le Mans II"
+},
+{
+"id": 9918,
+"name": "Les Herbiers II"
+},
+{
+"id": 9919,
+"name": "Bourges 18"
+},
+{
+"id": 9920,
+"name": "C' Chartres II"
+},
+{
+"id": 9921,
+"name": "Châteauneuf-sur-Loire"
+},
+{
+"id": 9922,
+"name": "Châteauroux II"
+},
+{
+"id": 9923,
+"name": "Drouais"
+},
+{
+"id": 9924,
+"name": "Montargis"
+},
+{
+"id": 9925,
+"name": "Orléans II"
+},
+{
+"id": 9926,
+"name": "UF Touraine"
+},
+{
+"id": 9927,
+"name": "Saran Municipal"
+},
+{
+"id": 9928,
+"name": "Étoile Bleue St Cyr"
+},
+{
+"id": 9929,
+"name": "Ajaccio II"
+},
+{
+"id": 9930,
+"name": "Aubagne"
+},
+{
+"id": 9931,
+"name": "Balagne"
+},
+{
+"id": 9932,
+"name": "Cannes"
+},
+{
+"id": 9933,
+"name": "Mandelieu LN"
+},
+{
+"id": 9934,
+"name": "Villefranche SJB"
+},
+{
+"id": 9935,
+"name": "Auxerre II"
+},
+{
+"id": 9936,
+"name": "Dijon II"
+},
+{
+"id": 9937,
+"name": "Jura Dolois"
+},
+{
+"id": 9938,
+"name": "Roche Novillars"
+},
+{
+"id": 9939,
+"name": "Sens"
+},
+{
+"id": 9940,
+"name": "Sochaux II"
+},
+{
+"id": 9941,
+"name": "Valdahon Vercel"
+},
+{
+"id": 9942,
+"name": "Metz II"
+},
+{
+"id": 9943,
+"name": "Métropole Troyenne"
+},
+{
+"id": 9944,
+"name": "Strasbourg II"
+},
+{
+"id": 9945,
+"name": "Troyes II"
+},
+{
+"id": 9946,
+"name": "Béziers II"
+},
+{
+"id": 9947,
+"name": "Muret"
+},
+{
+"id": 9948,
+"name": "Rodez II"
+},
+{
+"id": 9949,
+"name": "Toulouse II"
+},
+{
+"id": 9950,
+"name": "Amiens SC II"
+},
+{
+"id": 9951,
+"name": "Boulogne II"
+},
+{
+"id": 9952,
+"name": "Chambly II"
+},
+{
+"id": 9953,
+"name": "Valenciennes II"
+},
+{
+"id": 9954,
+"name": "Avranches II"
+},
+{
+"id": 9955,
+"name": "Caen II"
+},
+{
+"id": 9956,
+"name": "Pacy Ménilles"
+},
+{
+"id": 9957,
+"name": "Quevilly II"
+},
+{
+"id": 9958,
+"name": "Brest II"
+},
+{
+"id": 9959,
+"name": "Drapeau Fougères"
+},
+{
+"id": 9960,
+"name": "Ergué-Gaberic"
+},
+{
+"id": 9961,
+"name": "Trégunc"
+},
+{
+"id": 9962,
+"name": "Créteil II"
+},
+{
+"id": 9963,
+"name": "Ivry"
+},
+{
+"id": 9964,
+"name": "Les Mureaux"
+},
+{
+"id": 9965,
+"name": "Paris II"
+},
+{
+"id": 9966,
+"name": "Saint-Leu"
+},
+{
+"id": 9967,
+"name": "Torcy"
+},
+{
+"id": 9968,
+"name": "Ain Sud"
+},
+{
+"id": 9969,
+"name": "Chambéry"
+},
+{
+"id": 9970,
+"name": "Clermont II"
+},
+{
+"id": 9971,
+"name": "Le Puy Foot II"
+},
+{
+"id": 9972,
+"name": "Lyon Duchère II"
+},
+{
+"id": 9973,
+"name": "Rumilly Vallières"
+},
+{
+"id": 9974,
+"name": "Racing Besançon"
+},
+{
+"id": 10165,
+"name": "Mont-de-Marsan"
+},
+{
+"id": 10166,
+"name": "Bayonne"
+},
+{
+"id": 10167,
+"name": "Évreux 27"
+},
+{
+"id": 10684,
+"name": "La Roche sur Yon"
+},
+{
+"id": 13583,
+"name": "Colmar"
+},
+{
+"id": 13584,
+"name": "Luçon"
+},
+{
+"id": 13585,
+"name": "Carquefou"
+},
+{
+"id": 13586,
+"name": "Uzès Pont du Gard"
+},
+{
+"id": 13587,
+"name": "AS Frontignan AC"
+},
+{
+"id": 13588,
+"name": "ASPTT Cholet"
+},
+{
+"id": 13589,
+"name": "Agouado"
+},
+{
+"id": 13590,
+"name": "Ailly"
+},
+{
+"id": 13591,
+"name": "Berre"
+},
+{
+"id": 13592,
+"name": "Brétigny Foot"
+},
+{
+"id": 13593,
+"name": "Béthune"
+},
+{
+"id": 13594,
+"name": "CPBB Rennes"
+},
+{
+"id": 13595,
+"name": "Clouange"
+},
+{
+"id": 13596,
+"name": "Creil"
+},
+{
+"id": 13597,
+"name": "Dinsheim"
+},
+{
+"id": 13598,
+"name": "Douai"
+},
+{
+"id": 13599,
+"name": "EF Iracoubo"
+},
+{
+"id": 13600,
+"name": "Ebersheim"
+},
+{
+"id": 13601,
+"name": "Espaly-Saint-Marcel"
+},
+{
+"id": 13602,
+"name": "FC Nord 17"
+},
+{
+"id": 13603,
+"name": "Gieres"
+},
+{
+"id": 13604,
+"name": "Guéret"
+},
+{
+"id": 13605,
+"name": "La Gacilly"
+},
+{
+"id": 13606,
+"name": "La Rochelle"
+},
+{
+"id": 13607,
+"name": "La Suze"
+},
+{
+"id": 13608,
+"name": "Les Jumeaux M'Zouasia"
+},
+{
+"id": 13609,
+"name": "Libourne"
+},
+{
+"id": 13610,
+"name": "Maccabi Paris UJA"
+},
+{
+"id": 13611,
+"name": "Magny Renaissance"
+},
+{
+"id": 13612,
+"name": "Mainvilliers"
+},
+{
+"id": 13613,
+"name": "Mons en Baroeul"
+},
+{
+"id": 13614,
+"name": "Moulins"
+},
+{
+"id": 13615,
+"name": "Noisy-le-Sec"
+},
+{
+"id": 13616,
+"name": "Orvault SF"
+},
+{
+"id": 13617,
+"name": "Pagny Sur Moselle"
+},
+{
+"id": 13618,
+"name": "Panazol"
+},
+{
+"id": 13619,
+"name": "Perpignan"
+},
+{
+"id": 13620,
+"name": "Pontcharra-St Loup"
+},
+{
+"id": 13621,
+"name": "Reding"
+},
+{
+"id": 13622,
+"name": "Rostrenen"
+},
+{
+"id": 13623,
+"name": "Saint-Dié"
+},
+{
+"id": 13624,
+"name": "Saint-Jean Beaulieu"
+},
+{
+"id": 13625,
+"name": "Saint-Nazaire AF"
+},
+{
+"id": 13626,
+"name": "Saint-Renan"
+},
+{
+"id": 13627,
+"name": "Saint-Saturnin Arche"
+},
+{
+"id": 13628,
+"name": "Schirrhein"
+},
+{
+"id": 13629,
+"name": "St Malo US"
+},
+{
+"id": 13630,
+"name": "St Ouen l'Aumône"
+},
+{
+"id": 13631,
+"name": "Stade Balaruc"
+},
+{
+"id": 13632,
+"name": "Toulouse Saint Jo"
+},
+{
+"id": 13633,
+"name": "US Saint-Sauveur"
+},
+{
+"id": 13634,
+"name": "Veyle Saone"
+},
+{
+"id": 13635,
+"name": "Vic le Comte"
+},
+{
+"id": 13636,
+"name": "Yvetot"
+},
+{
+"id": 13637,
+"name": "Échirolles"
+},
+{
+"id": 13638,
+"name": "Aix les Bains"
+},
+{
+"id": 13639,
+"name": "Argentré-du-Plessis"
+},
+{
+"id": 13640,
+"name": "Bocognano Gravona"
+},
+{
+"id": 13641,
+"name": "Brive"
+},
+{
+"id": 13642,
+"name": "Calais"
+},
+{
+"id": 13643,
+"name": "Chalon-sur-Saône"
+},
+{
+"id": 13644,
+"name": "Clémenceau Besançon"
+},
+{
+"id": 13645,
+"name": "Dinan-Léhon"
+},
+{
+"id": 13646,
+"name": "Eglantine Vierzon"
+},
+{
+"id": 13647,
+"name": "FC des Graves"
+},
+{
+"id": 13648,
+"name": "Ginglin Cesson"
+},
+{
+"id": 13649,
+"name": "Girancourt Dommartin"
+},
+{
+"id": 13650,
+"name": "Grace"
+},
+{
+"id": 13651,
+"name": "Hérouville"
+},
+{
+"id": 13652,
+"name": "Lille Sud"
+},
+{
+"id": 13653,
+"name": "Lillebonne"
+},
+{
+"id": 13654,
+"name": "Loon-Plage"
+},
+{
+"id": 13655,
+"name": "Lormont"
+},
+{
+"id": 13656,
+"name": "MOS 3 Rivières"
+},
+{
+"id": 13657,
+"name": "Macouria"
+},
+{
+"id": 13658,
+"name": "Meymac"
+},
+{
+"id": 13659,
+"name": "Morhange"
+},
+{
+"id": 13660,
+"name": "Olympique Alès"
+},
+{
+"id": 13661,
+"name": "Petit-Bard Montpellier"
+},
+{
+"id": 13662,
+"name": "Plobannalec Lesconil"
+},
+{
+"id": 13663,
+"name": "RC Vichy"
+},
+{
+"id": 13664,
+"name": "Racing Clermontois"
+},
+{
+"id": 13665,
+"name": "Rivière-de-Corps"
+},
+{
+"id": 13666,
+"name": "Saint Etienne Seltz"
+},
+{
+"id": 13667,
+"name": "Saint Mihiel"
+},
+{
+"id": 13668,
+"name": "Saint-Berthevin"
+},
+{
+"id": 13669,
+"name": "Saint-Dizier"
+},
+{
+"id": 13670,
+"name": "Saint-Louisienne"
+},
+{
+"id": 13671,
+"name": "Saverne"
+},
+{
+"id": 13672,
+"name": "Séméac"
+},
+{
+"id": 13673,
+"name": "Trouville Deauville"
+},
+{
+"id": 13674,
+"name": "US Laon"
+},
+{
+"id": 13675,
+"name": "Villerupt Thil"
+},
+{
+"id": 13676,
+"name": "AM Neiges Le Havre"
+},
+{
+"id": 13677,
+"name": "Amicale Pascal Calais"
+},
+{
+"id": 13678,
+"name": "Auray"
+},
+{
+"id": 13679,
+"name": "Avenir Sportif de Gouzon"
+},
+{
+"id": 13680,
+"name": "Berck"
+},
+{
+"id": 13681,
+"name": "Biguglia"
+},
+{
+"id": 13682,
+"name": "Cayolle"
+},
+{
+"id": 13683,
+"name": "Chartres-de-Bretagne"
+},
+{
+"id": 13684,
+"name": "Charvieu-Chavagneux"
+},
+{
+"id": 13685,
+"name": "Elan Boucalais"
+},
+{
+"id": 13686,
+"name": "Foix"
+},
+{
+"id": 13687,
+"name": "Jarnac Sports"
+},
+{
+"id": 13688,
+"name": "Juventus Papus"
+},
+{
+"id": 13689,
+"name": "Jœuf"
+},
+{
+"id": 13690,
+"name": "Kani Keli"
+},
+{
+"id": 13691,
+"name": "Koetzingue"
+},
+{
+"id": 13692,
+"name": "La Chaize-le-Vicomte"
+},
+{
+"id": 13693,
+"name": "Lalevade-Prades"
+},
+{
+"id": 13694,
+"name": "Le Havre Frileuse"
+},
+{
+"id": 13695,
+"name": "Les Lilas"
+},
+{
+"id": 13696,
+"name": "Maintenon-Pierres"
+},
+{
+"id": 13697,
+"name": "Marboz"
+},
+{
+"id": 13698,
+"name": "Marquette"
+},
+{
+"id": 13699,
+"name": "Metare St-Etienne"
+},
+{
+"id": 13700,
+"name": "Mouilleron"
+},
+{
+"id": 13701,
+"name": "Mulsanne-Teloché"
+},
+{
+"id": 13702,
+"name": "Neufchâtel-en-Bray"
+},
+{
+"id": 13703,
+"name": "Nivolet"
+},
+{
+"id": 13704,
+"name": "Olympique de Neuilly"
+},
+{
+"id": 13705,
+"name": "Onet-le-Château"
+},
+{
+"id": 13706,
+"name": "Pacy Vallée-d'Eure"
+},
+{
+"id": 13707,
+"name": "Paron"
+},
+{
+"id": 13708,
+"name": "Plessis Robinson 92"
+},
+{
+"id": 13709,
+"name": "Roche Saint-Genest"
+},
+{
+"id": 13710,
+"name": "Saint-Brieuc"
+},
+{
+"id": 13711,
+"name": "Strasbourg Elsau"
+},
+{
+"id": 13712,
+"name": "Thouaré"
+},
+{
+"id": 13713,
+"name": "Tourlaville Foot"
+},
+{
+"id": 13714,
+"name": "Tremblay"
+},
+{
+"id": 13715,
+"name": "Veymerange Elange"
+},
+{
+"id": 13716,
+"name": "Villenave"
+},
+{
+"id": 13717,
+"name": "Ancenis"
+},
+{
+"id": 13718,
+"name": "Aulnay"
+},
+{
+"id": 13719,
+"name": "Bar-le-Duc"
+},
+{
+"id": 13720,
+"name": "Breteuil"
+},
+{
+"id": 13721,
+"name": "Camon"
+},
+{
+"id": 13722,
+"name": "Cesson"
+},
+{
+"id": 13723,
+"name": "Corte"
+},
+{
+"id": 13724,
+"name": "Courseulles"
+},
+{
+"id": 13725,
+"name": "Dijon Parc"
+},
+{
+"id": 13726,
+"name": "Dommartin Tour"
+},
+{
+"id": 13727,
+"name": "ES Metz"
+},
+{
+"id": 13728,
+"name": "Enquin les Mines"
+},
+{
+"id": 13729,
+"name": "Evry"
+},
+{
+"id": 13730,
+"name": "Feyzin CBE"
+},
+{
+"id": 13731,
+"name": "Illzach Modenheim"
+},
+{
+"id": 13732,
+"name": "JA Armentières"
+},
+{
+"id": 13733,
+"name": "La Vieille Lyre"
+},
+{
+"id": 13734,
+"name": "Lesquin"
+},
+{
+"id": 13735,
+"name": "Marly"
+},
+{
+"id": 13736,
+"name": "Marmande"
+},
+{
+"id": 13737,
+"name": "Millery Vourles"
+},
+{
+"id": 13738,
+"name": "Monce-en-Belin"
+},
+{
+"id": 13739,
+"name": "Montmorillon"
+},
+{
+"id": 13740,
+"name": "Narbonne"
+},
+{
+"id": 13741,
+"name": "Neuville"
+},
+{
+"id": 13742,
+"name": "Nord Lozère"
+},
+{
+"id": 13743,
+"name": "OS Aire-Sur-La-Lys"
+},
+{
+"id": 13744,
+"name": "Périgny"
+},
+{
+"id": 13745,
+"name": "Quetigny"
+},
+{
+"id": 13746,
+"name": "Raismes Vicoigne"
+},
+{
+"id": 13747,
+"name": "Saint-Léonard Kreisker"
+},
+{
+"id": 13749,
+"name": "Sainte-Marguerite"
+},
+{
+"id": 13750,
+"name": "Schirrheim"
+},
+{
+"id": 13751,
+"name": "Val d'Ize"
+},
+{
+"id": 13752,
+"name": "Vallières"
+},
+{
+"id": 13753,
+"name": "Vitry"
+},
+{
+"id": 13754,
+"name": "Vénissieux"
+},
+{
+"id": 13755,
+"name": "Wittemheim"
+},
+{
+"id": 13756,
+"name": "Abeilles Mtsamboro"
+},
+{
+"id": 13757,
+"name": "Adamswiller"
+},
+{
+"id": 13758,
+"name": "Auch-Gascogne"
+},
+{
+"id": 13759,
+"name": "Aulnoye"
+},
+{
+"id": 13760,
+"name": "Avrille"
+},
+{
+"id": 13761,
+"name": "Bourg de Péage"
+},
+{
+"id": 13762,
+"name": "Bélimois"
+},
+{
+"id": 13763,
+"name": "Calvi"
+},
+{
+"id": 13764,
+"name": "Canet"
+},
+{
+"id": 13765,
+"name": "Castelnau le Cres"
+},
+{
+"id": 13766,
+"name": "Cugnaux"
+},
+{
+"id": 13767,
+"name": "Deville Maromme"
+},
+{
+"id": 13768,
+"name": "Domerat"
+},
+{
+"id": 13769,
+"name": "ES Rachais"
+},
+{
+"id": 13771,
+"name": "Félix Pyat"
+},
+{
+"id": 13772,
+"name": "Holtzwihr Racing"
+},
+{
+"id": 13773,
+"name": "L'Etrat La Tour Sportif"
+},
+{
+"id": 13774,
+"name": "La Gorgue"
+},
+{
+"id": 13775,
+"name": "La Grande Motte"
+},
+{
+"id": 13776,
+"name": "La Seyne sur Mer Entente"
+},
+{
+"id": 13777,
+"name": "La Vitréenne"
+},
+{
+"id": 13778,
+"name": "Larmor Pl. Goelands"
+},
+{
+"id": 13779,
+"name": "Le Bouscat"
+},
+{
+"id": 13780,
+"name": "Longuenesse"
+},
+{
+"id": 13781,
+"name": "Lyon Décines"
+},
+{
+"id": 13782,
+"name": "Nouaille"
+},
+{
+"id": 13783,
+"name": "Olonne sur Mer Stade"
+},
+{
+"id": 13784,
+"name": "Ornans"
+},
+{
+"id": 13785,
+"name": "Plouhinec"
+},
+{
+"id": 13786,
+"name": "Saint Avold et Naborienne"
+},
+{
+"id": 13787,
+"name": "Saint Vit"
+},
+{
+"id": 13788,
+"name": "Sannois-St-Gratien"
+},
+{
+"id": 13789,
+"name": "Sarlat Marcillac"
+},
+{
+"id": 13791,
+"name": "Valence"
+},
+{
+"id": 13792,
+"name": "Verdun Belleville"
+},
+{
+"id": 13793,
+"name": "Villers-Outréaux"
+},
+{
+"id": 13794,
+"name": "Yutz"
+},
+{
+"id": 13795,
+"name": "Nimes W"
+},
+{
+"id": 13796,
+"name": "St Maur W"
+},
+{
+"id": 13797,
+"name": "La Roche/Yon W"
+},
+{
+"id": 13798,
+"name": "Arras W"
+},
+{
+"id": 13799,
+"name": "Issy W"
+},
+{
+"id": 13800,
+"name": "Muret W"
+},
+{
+"id": 13801,
+"name": "Henin-Beaumont W"
+},
+{
+"id": 13802,
+"name": "Yzeure Allier W"
+},
+{
+"id": 13803,
+"name": "Vesoul"
+},
+{
+"id": 13804,
+"name": "Nancy II"
+},
+{
+"id": 13805,
+"name": "Le Pontet US"
+},
+{
+"id": 13806,
+"name": "Marignane US"
+},
+{
+"id": 13807,
+"name": "Toulon Le Las"
+},
+{
+"id": 13808,
+"name": "Albi"
+},
+{
+"id": 13809,
+"name": "Gap"
+},
+{
+"id": 14006,
+"name": "Le Havre W"
+},
+{
+"id": 14775,
+"name": "Saint-Apollinaire"
+},
+{
+"id": 15108,
+"name": "CA Neuville"
+},
+{
+"id": 15109,
+"name": "Sautron"
+},
+{
+"id": 15110,
+"name": "St-Philbert Gd Lieu"
+},
+{
+"id": 15111,
+"name": "Déols"
+},
+{
+"id": 15112,
+"name": "J3 Amilly"
+},
+{
+"id": 15113,
+"name": "Saint-Jean-le-Blanc"
+},
+{
+"id": 15114,
+"name": "Cannet Rocheville"
+},
+{
+"id": 15115,
+"name": "Castanet"
+},
+{
+"id": 15116,
+"name": "Bayeux"
+},
+{
+"id": 15117,
+"name": "Romilly-Pt St Pierre"
+},
+{
+"id": 15118,
+"name": "Guipry-Messac"
+},
+{
+"id": 15119,
+"name": "Stade Briochin II"
+},
+{
+"id": 15120,
+"name": "Moulins Football"
+},
+{
+"id": 15121,
+"name": "Velay"
+},
+{
+"id": 15587,
+"name": "Grand Santi"
+},
+{
+"id": 15588,
+"name": "Pamandzi"
+},
+{
+"id": 15589,
+"name": "Sinnamary"
+},
+{
+"id": 15592,
+"name": "Samaritaine"
+},
+{
+"id": 16385,
+"name": "Angers U19"
+},
+{
+"id": 16394,
+"name": "Olympique Marseille U19"
+},
+{
+"id": 16403,
+"name": "Bailleulois"
+},
+{
+"id": 16404,
+"name": "Falaise"
+},
+{
+"id": 16405,
+"name": "Lambresienne"
+},
+{
+"id": 16406,
+"name": "Maximoise"
+},
+{
+"id": 16407,
+"name": "Nord Vignoble"
+},
+{
+"id": 16408,
+"name": "Obermodern"
+},
+{
+"id": 16409,
+"name": "Portugais Saint-Francois"
+},
+{
+"id": 16410,
+"name": "Ribeauvillé"
+},
+{
+"id": 16411,
+"name": "Saint-Laurent Billère"
+},
+{
+"id": 16412,
+"name": "Saint-Maurice Loos"
+},
+{
+"id": 16413,
+"name": "Saint-Meziery"
+},
+{
+"id": 16414,
+"name": "Saint-Zacharie"
+},
+{
+"id": 16415,
+"name": "St Clément Montferrier"
+},
+{
+"id": 16416,
+"name": "Strasbourg Koenigshoffen"
+},
+{
+"id": 16417,
+"name": "Union Cosnoise"
+},
+{
+"id": 16438,
+"name": "Élan de Gorges"
+},
+{
+"id": 17103,
+"name": "UNFP"
+},
+{
+"id": 17360,
+"name": "Bourges Foot 18"
+},
+{
+"id": 17376,
+"name": "Saint-Étienne W"
+},
+{
+"id": 18086,
+"name": "Bourges Foot 18 II"
+},
+{
+"id": 18123,
+"name": "Bresse Jura Foot"
+},
+{
+"id": 18124,
+"name": "Cergy-Pontoise"
+},
+{
+"id": 18125,
+"name": "Champigneulles"
+},
+{
+"id": 18126,
+"name": "Chatou"
+},
+{
+"id": 18127,
+"name": "Chemin Bas d'Avignon"
+},
+{
+"id": 18128,
+"name": "Chusclan-Laudun-l'Ardois"
+},
+{
+"id": 18129,
+"name": "Cite 6"
+},
+{
+"id": 18130,
+"name": "Dutemple"
+},
+{
+"id": 18131,
+"name": "ES Anzin-Saint-Aubin"
+},
+{
+"id": 18132,
+"name": "ES Bully-les-Mines"
+},
+{
+"id": 18133,
+"name": "Esperance Aulnay"
+},
+{
+"id": 18134,
+"name": "Esquelbecq"
+},
+{
+"id": 18135,
+"name": "FC 93 B-B-G"
+},
+{
+"id": 18136,
+"name": "Hamel"
+},
+{
+"id": 18137,
+"name": "Langlade"
+},
+{
+"id": 18138,
+"name": "Limens"
+},
+{
+"id": 18139,
+"name": "Lorraine de Plantières"
+},
+{
+"id": 18140,
+"name": "Makes"
+},
+{
+"id": 18141,
+"name": "Mineurs Waziers"
+},
+{
+"id": 18142,
+"name": "Molsheim Ernolsheim"
+},
+{
+"id": 18143,
+"name": "Montchat Lyon"
+},
+{
+"id": 18144,
+"name": "Nogentais"
+},
+{
+"id": 18145,
+"name": "Perros-Louannec"
+},
+{
+"id": 18146,
+"name": "Raismes"
+},
+{
+"id": 18147,
+"name": "SAG Cestas"
+},
+{
+"id": 18148,
+"name": "Saint-Cyr Collonges"
+},
+{
+"id": 18149,
+"name": "Saint-Denis"
+},
+{
+"id": 18150,
+"name": "Saint-Julien"
+},
+{
+"id": 18151,
+"name": "Saint-Marcel"
+},
+{
+"id": 18152,
+"name": "Salouël"
+},
+{
+"id": 18153,
+"name": "Stade Béthunois"
+},
+{
+"id": 18154,
+"name": "Thionville"
+},
+{
+"id": 18155,
+"name": "Toulouse Métropole"
+},
+{
+"id": 18156,
+"name": "US Blavozy"
+},
+{
+"id": 18157,
+"name": "Val de Reuil"
+},
+{
+"id": 18158,
+"name": "Éloyes"
+},
+{
+"id": 18160,
+"name": "ASC Ouest"
+},
+{
+"id": 19617,
+"name": "Vierzon FC"
+},
+{
+"id": 19913,
+"name": "Portes Entre Deux Mers"
+},
+{
+"id": 19914,
+"name": "Beaucouzé"
+},
+{
+"id": 19915,
+"name": "Chambray"
+},
+{
+"id": 19916,
+"name": "Carnoux"
+},
+{
+"id": 19917,
+"name": "Marignane Gignac CB II"
+},
+{
+"id": 19918,
+"name": "Bagnols-Pont"
+},
+{
+"id": 19919,
+"name": "ES du Mont-Gaillard"
+},
+{
+"id": 19920,
+"name": "ES Dol"
+},
+{
+"id": 19921,
+"name": "Montrouge"
+},
+{
+"id": 20234,
+"name": "Nantes U19"
+},
+{
+"id": 20567,
+"name": "AC Paris 15"
+},
+{
+"id": 20568,
+"name": "Basse Goulaine"
+},
+{
+"id": 20569,
+"name": "Boé Bon Encontre"
+},
+{
+"id": 20570,
+"name": "Escaudain"
+},
+{
+"id": 20571,
+"name": "Gandrange"
+},
+{
+"id": 20572,
+"name": "Havre Caucriauville"
+},
+{
+"id": 20574,
+"name": "Lescar"
+},
+{
+"id": 20575,
+"name": "Liancourt Clermont"
+},
+{
+"id": 20576,
+"name": "Mareuil"
+},
+{
+"id": 20577,
+"name": "Marnaval"
+},
+{
+"id": 20578,
+"name": "Merpins"
+},
+{
+"id": 20579,
+"name": "NDC Angers"
+},
+{
+"id": 20580,
+"name": "Pays de Cassel"
+},
+{
+"id": 20581,
+"name": "SA Mérignac"
+},
+{
+"id": 20582,
+"name": "Saint-Doulchard"
+},
+{
+"id": 20583,
+"name": "Saint-Grégoire"
+},
+{
+"id": 20584,
+"name": "Téteghem"
+},
+{
+"id": 20585,
+"name": "Villers-lès-Nancy"
+},
+{
+"id": 20586,
+"name": "Éperlecques"
+},
+{
+"id": 20599,
+"name": "Bondues"
+},
+{
+"id": 20600,
+"name": "Diables Noirs"
+},
+{
+"id": 20601,
+"name": "Le Pays du Valois"
+},
+{
+"id": 20602,
+"name": "Marcoussis Nozay"
+},
+{
+"id": 20603,
+"name": "Saint-Estève Perpignan"
+},
+{
+"id": 22030,
+"name": "Fos"
+},
+{
+"id": 22031,
+"name": "Saint-Paul Sport"
+},
+{
+"id": 22033,
+"name": "Bourges Moulon"
+},
+{
+"id": 22034,
+"name": "Vineuil"
+},
+{
+"id": 22035,
+"name": "Les Sables"
+},
+{
+"id": 22036,
+"name": "Flers"
+},
+{
+"id": 22037,
+"name": "Bastia II"
+},
+{
+"id": 22038,
+"name": "Neuilly sur Marne"
+},
+{
+"id": 22039,
+"name": "Thionville Lusitanos"
+},
+{
+"id": 22040,
+"name": "ASPTT Dijon"
+},
+{
+"id": 22372,
+"name": "Lens U19"
+},
+{
+"id": 22418,
+"name": "Lyon U21"
+},
+{
+"id": 22420,
+"name": "Nice U21"
+},
+{
+"id": 22723,
+"name": "France U16"
+},
+{
+"id": 22728,
+"name": "Blériot-Plage"
+},
+{
+"id": 22729,
+"name": "Brissac"
+},
+{
+"id": 22730,
+"name": "Chaponnay-Marennes"
+},
+{
+"id": 22731,
+"name": "Châteaugiron"
+},
+{
+"id": 22732,
+"name": "Coulaines"
+},
+{
+"id": 22733,
+"name": "Doullens"
+},
+{
+"id": 22734,
+"name": "FC Equeurdreville"
+},
+{
+"id": 22736,
+"name": "Gallia Uchaud"
+},
+{
+"id": 22737,
+"name": "Isle"
+},
+{
+"id": 22738,
+"name": "JS Douvres"
+},
+{
+"id": 22739,
+"name": "Le Quesnoy"
+},
+{
+"id": 22740,
+"name": "Montdidier"
+},
+{
+"id": 22741,
+"name": "Morlaas Est-Bearn"
+},
+{
+"id": 22742,
+"name": "Plougastel"
+},
+{
+"id": 22743,
+"name": "Provin"
+},
+{
+"id": 22744,
+"name": "RC Calais"
+},
+{
+"id": 22745,
+"name": "Revel"
+},
+{
+"id": 22746,
+"name": "Roannais Foot"
+},
+{
+"id": 22747,
+"name": "Rosador"
+},
+{
+"id": 22748,
+"name": "Schweighouse s/Moder"
+},
+{
+"id": 22749,
+"name": "Seyssins"
+},
+{
+"id": 22750,
+"name": "Squadra Valincu ARR"
+},
+{
+"id": 22751,
+"name": "St-Aubin Guérande"
+},
+{
+"id": 22752,
+"name": "Villejuif"
+},
+{
+"id": 22753,
+"name": "Étoile Maritime"
+},
+{
+"id": 22755,
+"name": "Saint-Michel 91"
+},
+{
+"id": 22756,
+"name": "Aunis Avenir"
+},
+{
+"id": 22757,
+"name": "Stade Mayennais"
+},
+{
+"id": 22806,
+"name": "Lavernose Lherm"
+},
+{
+"id": 24513,
+"name": "Nantes W"
+},
+{
+"id": 24514,
+"name": "Strasbourg W"
+},
+{
+"id": 24546,
+"name": "OCPAM"
+},
+{
+"id": 24547,
+"name": "Sud"
+},
+{
+"id": 24971,
+"name": "Brest U19"
+},
+{
+"id": 25194,
+"name": "Auxerre AJ U19"
+},
+{
+"id": 25324,
+"name": "ASS Still Mutzig"
+},
+{
+"id": 25325,
+"name": "Allobroges Asafia"
+},
+{
+"id": 25326,
+"name": "Beaumont Saint-Cyr"
+},
+{
+"id": 25327,
+"name": "Blenod"
+},
+{
+"id": 25328,
+"name": "Bolbec"
+},
+{
+"id": 25329,
+"name": "Calais Beau-Marais"
+},
+{
+"id": 25330,
+"name": "Comtal"
+},
+{
+"id": 25331,
+"name": "Couzeix-Chaptelat"
+},
+{
+"id": 25332,
+"name": "ETC Anstaing Chéreng"
+},
+{
+"id": 25333,
+"name": "FCSR Obernai"
+},
+{
+"id": 25334,
+"name": "Fief-Gesté"
+},
+{
+"id": 25335,
+"name": "Foron"
+},
+{
+"id": 25336,
+"name": "Freyming"
+},
+{
+"id": 25337,
+"name": "Guéreins Genouilleux"
+},
+{
+"id": 25338,
+"name": "Haubourdin"
+},
+{
+"id": 25339,
+"name": "Hettange-Grande"
+},
+{
+"id": 25340,
+"name": "Labourse"
+},
+{
+"id": 25341,
+"name": "Lempdes"
+},
+{
+"id": 25342,
+"name": "Maladrerie"
+},
+{
+"id": 25343,
+"name": "Monnaie"
+},
+{
+"id": 25344,
+"name": "Montferrand"
+},
+{
+"id": 25345,
+"name": "Nousseviller"
+},
+{
+"id": 25346,
+"name": "Noyelles sous Lens"
+},
+{
+"id": 25347,
+"name": "Olympique Cazaux"
+},
+{
+"id": 25348,
+"name": "Roubaix"
+},
+{
+"id": 25349,
+"name": "Ruffiac Malestroit"
+},
+{
+"id": 25350,
+"name": "Sauveteurs Brivois"
+},
+{
+"id": 25351,
+"name": "Serquigny Nassandres"
+},
+{
+"id": 25352,
+"name": "St-Just St-Rambert"
+},
+{
+"id": 25353,
+"name": "St-Philbert Réorthe JA"
+},
+{
+"id": 25354,
+"name": "Thouars"
+},
+{
+"id": 25355,
+"name": "Valence FC"
+},
+{
+"id": 25356,
+"name": "Avenir Mourenxois"
+},
+{
+"id": 25357,
+"name": "Crépy-en-Valois"
+},
+{
+"id": 25358,
+"name": "Grau-du-Roi"
+},
+{
+"id": 25369,
+"name": "Aigles d'Or de Mana"
+},
+{
+"id": 25370,
+"name": "RC Saint Joseph"
+},
+{
+"id": 26234,
+"name": "Lens W"
+},
+{
+"id": 26276,
+"name": "Touraine"
+},
+{
+"id": 26297,
+"name": "Versailles II"
+},
+{
+"id": 26595,
+"name": "Paris Saint-Germain U21"
+},
+{
+"id": 27014,
+"name": "Abbeville"
+},
+{
+"id": 27015,
+"name": "Abbeville"
+},
+{
+"id": 27016,
+"name": "Atlas Paillade"
+},
+{
+"id": 27017,
+"name": "Auby"
+},
+{
+"id": 27018,
+"name": "Bandrele"
+},
+{
+"id": 27019,
+"name": "Bogny"
+},
+{
+"id": 27020,
+"name": "Chalon"
+},
+{
+"id": 27021,
+"name": "Dominicaine"
+},
+{
+"id": 27022,
+"name": "ES Cappelle"
+},
+{
+"id": 27023,
+"name": "Ecotay Moingt"
+},
+{
+"id": 27024,
+"name": "Etoile Bobigny"
+},
+{
+"id": 27025,
+"name": "Eveil"
+},
+{
+"id": 27026,
+"name": "FC 2 Rives 82"
+},
+{
+"id": 27027,
+"name": "GSA Tomblaine"
+},
+{
+"id": 27028,
+"name": "L'Etrat La Tour"
+},
+{
+"id": 27029,
+"name": "Lapalisse"
+},
+{
+"id": 27030,
+"name": "Lavaur"
+},
+{
+"id": 27031,
+"name": "Le Cellier Mauves"
+},
+{
+"id": 27032,
+"name": "Le Poinconnet"
+},
+{
+"id": 27033,
+"name": "Les Bleuets"
+},
+{
+"id": 27034,
+"name": "Mauguio Carnon"
+},
+{
+"id": 27035,
+"name": "Mazeres"
+},
+{
+"id": 27036,
+"name": "Montreal-la-Cluse"
+},
+{
+"id": 27037,
+"name": "Montreuil"
+},
+{
+"id": 27038,
+"name": "Olympique de Villefontaine"
+},
+{
+"id": 27039,
+"name": "Pen Hir"
+},
+{
+"id": 27040,
+"name": "Pierrelatte"
+},
+{
+"id": 27041,
+"name": "Premontre"
+},
+{
+"id": 27042,
+"name": "SA Beaumont"
+},
+{
+"id": 27043,
+"name": "SS Allinges"
+},
+{
+"id": 27044,
+"name": "Saint-Brice Courcelles"
+},
+{
+"id": 27045,
+"name": "Seignosse Capbreton"
+},
+{
+"id": 27046,
+"name": "Stade Quimperlois"
+},
+{
+"id": 27047,
+"name": "US Chateau-Malo"
+},
+{
+"id": 27048,
+"name": "Villars-l'Isle"
+},
+{
+"id": 27049,
+"name": "Villeneuve-la-Garenne"
+},
+{
+"id": 27050,
+"name": "Wittenheim"
+},
+{
+"id": 27109,
+"name": "France U16 W"
+},
+{
+"id": 27110,
+"name": "France U23 W"
+},
+{
+"id": 27340,
+"name": "PSG U23"
+},
+{
+"id": 27349,
+"name": "Team France"
+},
+{
+"id": 27431,
+"name": "PSG U17"
+},
+{
+"id": 27932,
+"name": "Saint-Malo W"
+},
+{
+"id": 27933,
+"name": "Toulouse W"
+},
+{
+"id": 28402,
+"name": "Clermont U19"
+},
+{
+"id": 28617,
+"name": "Baume Dames"
+},
+{
+"id": 28618,
+"name": "Boulazac"
+},
+{
+"id": 28619,
+"name": "Buxerolles"
+},
+{
+"id": 28620,
+"name": "CPB Brequigny"
+},
+{
+"id": 28621,
+"name": "Castelbourgeois"
+},
+{
+"id": 28622,
+"name": "Cheruy"
+},
+{
+"id": 28623,
+"name": "Claira/Laurent"
+},
+{
+"id": 28624,
+"name": "Fecamp"
+},
+{
+"id": 28625,
+"name": "Contres"
+},
+{
+"id": 28626,
+"name": "Firminy"
+},
+{
+"id": 28627,
+"name": "Horizon Patho"
+},
+{
+"id": 28628,
+"name": "Kellermann"
+},
+{
+"id": 28629,
+"name": "La Neuvillette"
+},
+{
+"id": 28630,
+"name": "Macaire"
+},
+{
+"id": 28631,
+"name": "US Vermelles"
+},
+{
+"id": 28632,
+"name": "Violaines"
+},
+{
+"id": 28633,
+"name": "Tinteniac"
+},
+{
+"id": 28634,
+"name": "Yerres Crosne"
+},
+{
+"id": 28635,
+"name": "Verson"
+},
+{
+"id": 28636,
+"name": "Maisons Alfort"
+},
+{
+"id": 28637,
+"name": "Sottevillais"
+},
+{
+"id": 28638,
+"name": "Massay"
+},
+{
+"id": 28639,
+"name": "Veauche"
+},
+{
+"id": 28640,
+"name": "OM Cambrai"
+},
+{
+"id": 28641,
+"name": "Puissalicon"
+},
+{
+"id": 28642,
+"name": "Metz ESAP"
+},
+{
+"id": 28643,
+"name": "RC Chambery"
+},
+{
+"id": 28644,
+"name": "Rhone-Crussol"
+},
+{
+"id": 28645,
+"name": "Talange"
+},
+{
+"id": 28646,
+"name": "Saint Paul en Jarez"
+},
+{
+"id": 28647,
+"name": "Riviera"
+},
+{
+"id": 28648,
+"name": "St Sebastien"
+},
+{
+"id": 28653,
+"name": "Tatinghem"
+},
+{
+"id": 28654,
+"name": "US Montreuil-sur-Mer"
+}
+]

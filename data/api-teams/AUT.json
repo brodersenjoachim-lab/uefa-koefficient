@@ -1,0 +1,1670 @@
+[
+{
+"id": 571,
+"name": "Red Bull Salzburg"
+},
+{
+"id": 601,
+"name": "Austria Vienna"
+},
+{
+"id": 618,
+"name": "SCR Altach"
+},
+{
+"id": 637,
+"name": "Sturm Graz"
+},
+{
+"id": 781,
+"name": "Rapid Vienna"
+},
+{
+"id": 1023,
+"name": "Admira Wacker"
+},
+{
+"id": 1024,
+"name": "SV Mattersburg"
+},
+{
+"id": 1025,
+"name": "Wolfsberger AC"
+},
+{
+"id": 1026,
+"name": "Lask Linz"
+},
+{
+"id": 1027,
+"name": "SKN ST. Polten"
+},
+{
+"id": 1028,
+"name": "Ried"
+},
+{
+"id": 1072,
+"name": "TSV Hartberg"
+},
+{
+"id": 1073,
+"name": "Wacker Innsbruck"
+},
+{
+"id": 1394,
+"name": "FC BW Linz"
+},
+{
+"id": 1395,
+"name": "Floridsdorfer AC"
+},
+{
+"id": 1396,
+"name": "SC Wiener Neustadt"
+},
+{
+"id": 1397,
+"name": "SV Horn"
+},
+{
+"id": 1398,
+"name": "WSG Wattens"
+},
+{
+"id": 1399,
+"name": "Austria Lustenau"
+},
+{
+"id": 1400,
+"name": "FC Liefering"
+},
+{
+"id": 1401,
+"name": "SV Kapfenberg"
+},
+{
+"id": 1402,
+"name": "SV Lafnitz"
+},
+{
+"id": 1403,
+"name": "Lask Juniors Linz"
+},
+{
+"id": 1404,
+"name": "SKU Amstetten"
+},
+{
+"id": 1405,
+"name": "Austria Klagenfurt"
+},
+{
+"id": 1406,
+"name": "SK Vorwarts Steyr"
+},
+{
+"id": 2860,
+"name": "Austria Vienna (Am)"
+},
+{
+"id": 2861,
+"name": "Wacker Innsbruck (Am)"
+},
+{
+"id": 4255,
+"name": "Dornbirn"
+},
+{
+"id": 4256,
+"name": "Grazer AK"
+},
+{
+"id": 4934,
+"name": "Allerheiligen"
+},
+{
+"id": 4935,
+"name": "Bad Gleichenberg"
+},
+{
+"id": 4936,
+"name": "Bruck/Leitha"
+},
+{
+"id": 4937,
+"name": "Draßburg"
+},
+{
+"id": 4938,
+"name": "Ebreichsdorf"
+},
+{
+"id": 4939,
+"name": "Elektra"
+},
+{
+"id": 4940,
+"name": "Gleisdorf 09"
+},
+{
+"id": 4941,
+"name": "Gloggnitz"
+},
+{
+"id": 4942,
+"name": "Gurten"
+},
+{
+"id": 4943,
+"name": "Hall"
+},
+{
+"id": 4944,
+"name": "Hertha"
+},
+{
+"id": 4945,
+"name": "Hohenems"
+},
+{
+"id": 4946,
+"name": "Kalsdorf"
+},
+{
+"id": 4947,
+"name": "Kitzbühel"
+},
+{
+"id": 4948,
+"name": "Kufstein"
+},
+{
+"id": 4949,
+"name": "Köttmannsdorf"
+},
+{
+"id": 4950,
+"name": "Langenegg"
+},
+{
+"id": 4951,
+"name": "Leobendorf"
+},
+{
+"id": 4952,
+"name": "Mannsdorf-Großenzersdorf"
+},
+{
+"id": 4953,
+"name": "Mauerwerk"
+},
+{
+"id": 4954,
+"name": "Neusiedl"
+},
+{
+"id": 4955,
+"name": "Parndorf"
+},
+{
+"id": 4956,
+"name": "Pinkafeld"
+},
+{
+"id": 4957,
+"name": "Schwaz"
+},
+{
+"id": 4958,
+"name": "Seekirchen"
+},
+{
+"id": 4959,
+"name": "St. Anna"
+},
+{
+"id": 4960,
+"name": "Stadl-Paura"
+},
+{
+"id": 4961,
+"name": "Traiskirchen"
+},
+{
+"id": 4962,
+"name": "Treibach"
+},
+{
+"id": 4963,
+"name": "Union Edelweiß"
+},
+{
+"id": 4964,
+"name": "Union Vöcklamarkt"
+},
+{
+"id": 4965,
+"name": "Wiener SC"
+},
+{
+"id": 4966,
+"name": "Wiener Viktoria"
+},
+{
+"id": 4967,
+"name": "Wolfsberg"
+},
+{
+"id": 4968,
+"name": "Wolfurt"
+},
+{
+"id": 4969,
+"name": "Zell am See"
+},
+{
+"id": 4970,
+"name": "Alberschwende"
+},
+{
+"id": 4971,
+"name": "Austria XIII"
+},
+{
+"id": 4972,
+"name": "Deutschlandsberger SC"
+},
+{
+"id": 4973,
+"name": "Dornbirner SV"
+},
+{
+"id": 4974,
+"name": "Grödig"
+},
+{
+"id": 4975,
+"name": "Lendorf"
+},
+{
+"id": 4976,
+"name": "Maria Saal"
+},
+{
+"id": 4977,
+"name": "Mettersdorf"
+},
+{
+"id": 4978,
+"name": "Neuberg"
+},
+{
+"id": 4979,
+"name": "Oedt"
+},
+{
+"id": 4980,
+"name": "Pinzgau Saalfelden"
+},
+{
+"id": 4981,
+"name": "SVG Reichenau"
+},
+{
+"id": 4982,
+"name": "Scheiblingkirchen"
+},
+{
+"id": 4983,
+"name": "Siegendorf"
+},
+{
+"id": 4984,
+"name": "Stadlau"
+},
+{
+"id": 4985,
+"name": "Straßwalchen"
+},
+{
+"id": 4986,
+"name": "Team Wiener Linien"
+},
+{
+"id": 4987,
+"name": "Völkermarkt"
+},
+{
+"id": 4988,
+"name": "Bad Sauerbrunn"
+},
+{
+"id": 4989,
+"name": "Ferlach"
+},
+{
+"id": 4990,
+"name": "First Vienna"
+},
+{
+"id": 4991,
+"name": "Hard"
+},
+{
+"id": 4992,
+"name": "Schwarzach"
+},
+{
+"id": 4993,
+"name": "Stripfing"
+},
+{
+"id": 4994,
+"name": "TSV St. Johann"
+},
+{
+"id": 4995,
+"name": "Union St. Florian"
+},
+{
+"id": 4996,
+"name": "Weiz"
+},
+{
+"id": 4997,
+"name": "Wiener SK"
+},
+{
+"id": 4998,
+"name": "Wimpassing"
+},
+{
+"id": 4999,
+"name": "Wörgl"
+},
+{
+"id": 5000,
+"name": "Austria Salzburg"
+},
+{
+"id": 5001,
+"name": "Bad Wimsbach"
+},
+{
+"id": 5002,
+"name": "Bergheim"
+},
+{
+"id": 5003,
+"name": "Grieskirchen"
+},
+{
+"id": 5004,
+"name": "Krems"
+},
+{
+"id": 5005,
+"name": "Purgstall"
+},
+{
+"id": 5006,
+"name": "Ritzing"
+},
+{
+"id": 5007,
+"name": "Rudersdorf"
+},
+{
+"id": 5008,
+"name": "Wienerberg"
+},
+{
+"id": 7946,
+"name": "Admira U19"
+},
+{
+"id": 8245,
+"name": "Admira II"
+},
+{
+"id": 8246,
+"name": "Mattersburg II"
+},
+{
+"id": 8247,
+"name": "Rapid Wien II"
+},
+{
+"id": 8248,
+"name": "Schwechat"
+},
+{
+"id": 8249,
+"name": "St. Pölten II"
+},
+{
+"id": 8250,
+"name": "Ried II"
+},
+{
+"id": 8251,
+"name": "Sturm Graz II"
+},
+{
+"id": 8252,
+"name": "Wels"
+},
+{
+"id": 8253,
+"name": "Wolfsberger AC II"
+},
+{
+"id": 8254,
+"name": "Austria Lustenau II"
+},
+{
+"id": 8255,
+"name": "Lauterach"
+},
+{
+"id": 8256,
+"name": "Rheindorf Altach II"
+},
+{
+"id": 8257,
+"name": "Rot-Weiß Rankweil"
+},
+{
+"id": 8258,
+"name": "Röthis"
+},
+{
+"id": 8259,
+"name": "Schwarz-Weiß Bregenz"
+},
+{
+"id": 8260,
+"name": "Bischofshofen"
+},
+{
+"id": 8261,
+"name": "Wals-Grünau"
+},
+{
+"id": 8262,
+"name": "Deutschkreutz"
+},
+{
+"id": 8263,
+"name": "Eltendorf"
+},
+{
+"id": 8264,
+"name": "Güssing"
+},
+{
+"id": 8265,
+"name": "Horitschon"
+},
+{
+"id": 8266,
+"name": "Klingenbach"
+},
+{
+"id": 8267,
+"name": "Kohfidisch"
+},
+{
+"id": 8268,
+"name": "Leithaprodersdorf"
+},
+{
+"id": 8269,
+"name": "Markt Allhau"
+},
+{
+"id": 8270,
+"name": "Oberpetersdorf"
+},
+{
+"id": 8271,
+"name": "Oberwart / Rotenturm"
+},
+{
+"id": 8272,
+"name": "St. Margarethen / Bur"
+},
+{
+"id": 8273,
+"name": "Bleiburg"
+},
+{
+"id": 8274,
+"name": "Dellach im Gailtal"
+},
+{
+"id": 8275,
+"name": "Feldkirchen Kärnten"
+},
+{
+"id": 8276,
+"name": "Gmünd"
+},
+{
+"id": 8277,
+"name": "Kraig"
+},
+{
+"id": 8278,
+"name": "Spittal"
+},
+{
+"id": 8279,
+"name": "St. Jakob Rosental"
+},
+{
+"id": 8280,
+"name": "St. Michael Bleiburg"
+},
+{
+"id": 8281,
+"name": "Ardagger"
+},
+{
+"id": 8282,
+"name": "Gaflenz"
+},
+{
+"id": 8283,
+"name": "Kilb"
+},
+{
+"id": 8284,
+"name": "Kottingbrunn"
+},
+{
+"id": 8285,
+"name": "Langenrohr"
+},
+{
+"id": 8286,
+"name": "Mannersdorf"
+},
+{
+"id": 8287,
+"name": "Ortmann"
+},
+{
+"id": 8288,
+"name": "Retz"
+},
+{
+"id": 8289,
+"name": "Schrems"
+},
+{
+"id": 8290,
+"name": "Spratzern"
+},
+{
+"id": 8291,
+"name": "USC Rohrbach"
+},
+{
+"id": 8292,
+"name": "Waidhofen / Thaya"
+},
+{
+"id": 8293,
+"name": "Zwettl"
+},
+{
+"id": 8294,
+"name": "Bad Schallerbach"
+},
+{
+"id": 8295,
+"name": "Donau Linz"
+},
+{
+"id": 8296,
+"name": "Friedburg / Pöndorf"
+},
+{
+"id": 8297,
+"name": "Grün Weiß Micheldorf"
+},
+{
+"id": 8298,
+"name": "Mondsee"
+},
+{
+"id": 8299,
+"name": "Pregarten"
+},
+{
+"id": 8300,
+"name": "Pöttinger Grieskirchen"
+},
+{
+"id": 8301,
+"name": "SV Wallern"
+},
+{
+"id": 8302,
+"name": "St. Martin i.M."
+},
+{
+"id": 8303,
+"name": "St. Valentin"
+},
+{
+"id": 8304,
+"name": "Union Perg"
+},
+{
+"id": 8305,
+"name": "Weißkirchen / Allhaming"
+},
+{
+"id": 8306,
+"name": "Zebau Bad Ischl"
+},
+{
+"id": 8307,
+"name": "Adnet"
+},
+{
+"id": 8308,
+"name": "Altenmarkt"
+},
+{
+"id": 8309,
+"name": "Bramberg"
+},
+{
+"id": 8310,
+"name": "Bürmoos"
+},
+{
+"id": 8311,
+"name": "Eugendorf"
+},
+{
+"id": 8312,
+"name": "Golling"
+},
+{
+"id": 8313,
+"name": "Hallwang"
+},
+{
+"id": 8314,
+"name": "Neumarkt"
+},
+{
+"id": 8315,
+"name": "Puch"
+},
+{
+"id": 8316,
+"name": "Thalgau"
+},
+{
+"id": 8317,
+"name": "ÖTSU Hallein"
+},
+{
+"id": 8318,
+"name": "Bruck an der Mur"
+},
+{
+"id": 8319,
+"name": "Frauental"
+},
+{
+"id": 8320,
+"name": "Fürstenfeld"
+},
+{
+"id": 8321,
+"name": "Gnas"
+},
+{
+"id": 8322,
+"name": "Hitthaller St. Michael"
+},
+{
+"id": 8323,
+"name": "Ilz"
+},
+{
+"id": 8324,
+"name": "Lafnitz II"
+},
+{
+"id": 8325,
+"name": "Lebring"
+},
+{
+"id": 8326,
+"name": "Leoben"
+},
+{
+"id": 8327,
+"name": "Liezen"
+},
+{
+"id": 8328,
+"name": "Rottenmann"
+},
+{
+"id": 8329,
+"name": "TuS Heiligenkreuz"
+},
+{
+"id": 8330,
+"name": "Union Gamlit"
+},
+{
+"id": 8331,
+"name": "Union RB Weinland Gamlit"
+},
+{
+"id": 8332,
+"name": "Voitsberg"
+},
+{
+"id": 8333,
+"name": "Wildon"
+},
+{
+"id": 8334,
+"name": "Ebbs"
+},
+{
+"id": 8335,
+"name": "Fügen"
+},
+{
+"id": 8336,
+"name": "Kematen"
+},
+{
+"id": 8337,
+"name": "Kirchbichl"
+},
+{
+"id": 8338,
+"name": "Kundl"
+},
+{
+"id": 8339,
+"name": "Mils"
+},
+{
+"id": 8340,
+"name": "Natters"
+},
+{
+"id": 8341,
+"name": "SV Innsbruck"
+},
+{
+"id": 8342,
+"name": "Silz / Mötz"
+},
+{
+"id": 8343,
+"name": "St. Johann in Tirol"
+},
+{
+"id": 8344,
+"name": "Swarovski Tirol II"
+},
+{
+"id": 8345,
+"name": "Söll"
+},
+{
+"id": 8346,
+"name": "Union Innsbruck"
+},
+{
+"id": 8347,
+"name": "Volders"
+},
+{
+"id": 8348,
+"name": "Völs"
+},
+{
+"id": 8349,
+"name": "Zams"
+},
+{
+"id": 8350,
+"name": "Admira Dornbirn"
+},
+{
+"id": 8351,
+"name": "Andelsbuch"
+},
+{
+"id": 8352,
+"name": "Bezau"
+},
+{
+"id": 8353,
+"name": "Bizau"
+},
+{
+"id": 8354,
+"name": "Blau-Weiß Feldkirch"
+},
+{
+"id": 8355,
+"name": "FC Egg"
+},
+{
+"id": 8356,
+"name": "Fussach"
+},
+{
+"id": 8357,
+"name": "Göfis"
+},
+{
+"id": 8358,
+"name": "Höchst"
+},
+{
+"id": 8359,
+"name": "Lochau"
+},
+{
+"id": 8360,
+"name": "Ludesch"
+},
+{
+"id": 8361,
+"name": "Lustenau"
+},
+{
+"id": 8362,
+"name": "Nenzing"
+},
+{
+"id": 8363,
+"name": "Schruns"
+},
+{
+"id": 8364,
+"name": "ASV 13"
+},
+{
+"id": 8365,
+"name": "Donau"
+},
+{
+"id": 8366,
+"name": "Fach-Donaufeld"
+},
+{
+"id": 8367,
+"name": "Favoritner AC"
+},
+{
+"id": 8368,
+"name": "Gerasdorf Stammersdorf"
+},
+{
+"id": 8369,
+"name": "Mannswörth"
+},
+{
+"id": 8370,
+"name": "Post"
+},
+{
+"id": 8371,
+"name": "Slovan HAC"
+},
+{
+"id": 8372,
+"name": "Union Mauer"
+},
+{
+"id": 8373,
+"name": "Vorwärts Brigittenau"
+},
+{
+"id": 10164,
+"name": "Anif"
+},
+{
+"id": 10224,
+"name": "Horn W"
+},
+{
+"id": 10225,
+"name": "Landhaus W"
+},
+{
+"id": 10226,
+"name": "Neulengbach W"
+},
+{
+"id": 10227,
+"name": "St. Pölten W"
+},
+{
+"id": 10228,
+"name": "Südburgenland W"
+},
+{
+"id": 10229,
+"name": "Vorderland W"
+},
+{
+"id": 10230,
+"name": "Altenmarkt W"
+},
+{
+"id": 10231,
+"name": "Bergheim W"
+},
+{
+"id": 10232,
+"name": "Sturm Graz W"
+},
+{
+"id": 10233,
+"name": "Wacker Innsbruck W"
+},
+{
+"id": 11198,
+"name": "Annabichl / Austria II"
+},
+{
+"id": 11199,
+"name": "Lankowitz"
+},
+{
+"id": 11200,
+"name": "Oberwart"
+},
+{
+"id": 11201,
+"name": "Red Star Penzing"
+},
+{
+"id": 11202,
+"name": "Sollenau"
+},
+{
+"id": 11203,
+"name": "Trausdorf"
+},
+{
+"id": 11204,
+"name": "Admira Landhaus"
+},
+{
+"id": 11205,
+"name": "Ober-Grafendorf"
+},
+{
+"id": 11206,
+"name": "Bad Vöslau"
+},
+{
+"id": 11207,
+"name": "Gratkorn"
+},
+{
+"id": 11208,
+"name": "Leopoldsdorf"
+},
+{
+"id": 11209,
+"name": "St. Veit / Glan"
+},
+{
+"id": 11210,
+"name": "Stegersbach"
+},
+{
+"id": 11211,
+"name": "Villach"
+},
+{
+"id": 11212,
+"name": "Ostbahn XI"
+},
+{
+"id": 11213,
+"name": "Reutte"
+},
+{
+"id": 11214,
+"name": "Rohrendorf/Gedersdorf"
+},
+{
+"id": 11215,
+"name": "Salzburger AK"
+},
+{
+"id": 11216,
+"name": "Baumgarten"
+},
+{
+"id": 11217,
+"name": "Brunn am Gebirge"
+},
+{
+"id": 11218,
+"name": "Drautal"
+},
+{
+"id": 11219,
+"name": "Frohnleiten"
+},
+{
+"id": 11220,
+"name": "Gleinstätten"
+},
+{
+"id": 11221,
+"name": "Grödig II"
+},
+{
+"id": 11222,
+"name": "Götzendorf"
+},
+{
+"id": 11223,
+"name": "Hellas Kagran"
+},
+{
+"id": 11224,
+"name": "Kapfenberger SV II"
+},
+{
+"id": 11225,
+"name": "LASK Juniors"
+},
+{
+"id": 11226,
+"name": "Mistelbach"
+},
+{
+"id": 11227,
+"name": "Schwadorf"
+},
+{
+"id": 11228,
+"name": "Sierning"
+},
+{
+"id": 11229,
+"name": "Simmeringer SC"
+},
+{
+"id": 11230,
+"name": "St. Margarethen"
+},
+{
+"id": 11231,
+"name": "Stinatz"
+},
+{
+"id": 11232,
+"name": "WAC / St. Andrä"
+},
+{
+"id": 11246,
+"name": "Columbia Floridsdorf"
+},
+{
+"id": 12875,
+"name": "Telfs"
+},
+{
+"id": 14475,
+"name": "Burgdorf"
+},
+{
+"id": 14480,
+"name": "ESV St.Michael"
+},
+{
+"id": 14487,
+"name": "Flavia Solva"
+},
+{
+"id": 14493,
+"name": "Herzogenburg"
+},
+{
+"id": 14534,
+"name": "VfR Neuburg"
+},
+{
+"id": 14637,
+"name": "Blau-Weiß Linz II"
+},
+{
+"id": 14691,
+"name": "Gersthofer SV"
+},
+{
+"id": 14709,
+"name": "Imst"
+},
+{
+"id": 14714,
+"name": "Kuchl"
+},
+{
+"id": 14752,
+"name": "Porz"
+},
+{
+"id": 14792,
+"name": "Stockerau"
+},
+{
+"id": 15137,
+"name": "Rotenberg"
+},
+{
+"id": 15138,
+"name": "Siezenheim"
+},
+{
+"id": 15139,
+"name": "Zirl"
+},
+{
+"id": 15565,
+"name": "GR / SIAF"
+},
+{
+"id": 16999,
+"name": "TWL Elektra"
+},
+{
+"id": 17001,
+"name": "1980 Wien"
+},
+{
+"id": 17033,
+"name": "Draxler Mooskirchen"
+},
+{
+"id": 17054,
+"name": "Judenburg"
+},
+{
+"id": 17057,
+"name": "Kirchberg"
+},
+{
+"id": 17059,
+"name": "Langenfeld"
+},
+{
+"id": 17066,
+"name": "Matrei"
+},
+{
+"id": 17067,
+"name": "Meiningen"
+},
+{
+"id": 17090,
+"name": "SV Admira Villach"
+},
+{
+"id": 17095,
+"name": "Schifferstadt"
+},
+{
+"id": 17197,
+"name": "ASK Klagenfurt"
+},
+{
+"id": 17198,
+"name": "Admira Villach"
+},
+{
+"id": 17199,
+"name": "St. Andrä"
+},
+{
+"id": 17203,
+"name": "Innsbrucker AC"
+},
+{
+"id": 17204,
+"name": "Münster"
+},
+{
+"id": 17205,
+"name": "Prutz / Serfaus"
+},
+{
+"id": 17206,
+"name": "Hörbranz"
+},
+{
+"id": 17207,
+"name": "SAK Klagenfurt"
+},
+{
+"id": 17208,
+"name": "KAC"
+},
+{
+"id": 17304,
+"name": "Dinamo Helfort"
+},
+{
+"id": 17574,
+"name": "Altach / Vorderland W"
+},
+{
+"id": 17575,
+"name": "Austria Wien W"
+},
+{
+"id": 17576,
+"name": "First Vienna W"
+},
+{
+"id": 18388,
+"name": "Schattendorf"
+},
+{
+"id": 18409,
+"name": "UFC Fehring"
+},
+{
+"id": 18410,
+"name": "WAF Brigittenau"
+},
+{
+"id": 19165,
+"name": "Kleinmünchen / BW Linz W"
+},
+{
+"id": 19189,
+"name": "ASV Salzburg"
+},
+{
+"id": 19190,
+"name": "SV Schwarzach"
+},
+{
+"id": 19191,
+"name": "Bad Ischl"
+},
+{
+"id": 19192,
+"name": "Ostermiething"
+},
+{
+"id": 19193,
+"name": "Wohnbau Dietach"
+},
+{
+"id": 19204,
+"name": "Ahrweiler"
+},
+{
+"id": 19208,
+"name": "Bad St. Leonhard"
+},
+{
+"id": 19219,
+"name": "Enns"
+},
+{
+"id": 19243,
+"name": "Jenbach"
+},
+{
+"id": 19273,
+"name": "SC Landskron"
+},
+{
+"id": 19275,
+"name": "SV 1890 Westerhausen"
+},
+{
+"id": 19306,
+"name": "Haitzendorf"
+},
+{
+"id": 19307,
+"name": "Mayrhofen"
+},
+{
+"id": 19308,
+"name": "Oberperfuss"
+},
+{
+"id": 19309,
+"name": "Austria Klagenfurt II"
+},
+{
+"id": 19310,
+"name": "Köflach"
+},
+{
+"id": 19311,
+"name": "Brederis"
+},
+{
+"id": 19312,
+"name": "Hittisau"
+},
+{
+"id": 19313,
+"name": "Koblach"
+},
+{
+"id": 19314,
+"name": "Andau"
+},
+{
+"id": 19315,
+"name": "UFC Hallein"
+},
+{
+"id": 19472,
+"name": "GW Siebenbäumen"
+},
+{
+"id": 19647,
+"name": "Almenland"
+},
+{
+"id": 19672,
+"name": "Feldbach"
+},
+{
+"id": 19684,
+"name": "Jennersdorf"
+},
+{
+"id": 19700,
+"name": "Oberwinter"
+},
+{
+"id": 19702,
+"name": "Pachern"
+},
+{
+"id": 19707,
+"name": "Pöllau"
+},
+{
+"id": 20399,
+"name": "Kramsach / Brandenberg"
+},
+{
+"id": 20829,
+"name": "Fortuna 05"
+},
+{
+"id": 20858,
+"name": "Frannach"
+},
+{
+"id": 20859,
+"name": "KAC 1909"
+},
+{
+"id": 21037,
+"name": "Vosendorf"
+},
+{
+"id": 21270,
+"name": "Austria U19 W"
+},
+{
+"id": 21390,
+"name": "Velden"
+},
+{
+"id": 21533,
+"name": "Tillmitsch"
+},
+{
+"id": 21534,
+"name": "Wallern / Marienkirchen"
+},
+{
+"id": 21687,
+"name": "Lustenau / Dornbirn W"
+},
+{
+"id": 21721,
+"name": "Korneuburg"
+},
+{
+"id": 21722,
+"name": "St. Peter"
+},
+{
+"id": 21723,
+"name": "Donau Klagenfurt"
+},
+{
+"id": 21724,
+"name": "Edelserpentin"
+},
+{
+"id": 21725,
+"name": "Halbturn"
+},
+{
+"id": 21726,
+"name": "Marz"
+},
+{
+"id": 21727,
+"name": "Union Henndorf"
+},
+{
+"id": 21728,
+"name": "Vortuna Bad Leonfelden"
+},
+{
+"id": 21729,
+"name": "FSC Hochegger Dächer"
+},
+{
+"id": 21730,
+"name": "Schladming"
+},
+{
+"id": 21899,
+"name": "ASKO Wolfnitz"
+},
+{
+"id": 21908,
+"name": "Eberstein"
+},
+{
+"id": 21909,
+"name": "Gralla"
+},
+{
+"id": 22111,
+"name": "Mooskirchen"
+},
+{
+"id": 22213,
+"name": "WSPG Wels"
+},
+{
+"id": 24031,
+"name": "Austria U20"
+},
+{
+"id": 24440,
+"name": "LASK W"
+},
+{
+"id": 24441,
+"name": "Rheindorf Altach W"
+},
+{
+"id": 24454,
+"name": "Bad Waltersdorf"
+},
+{
+"id": 24455,
+"name": "Kindberg-Mürzhofen"
+},
+{
+"id": 24459,
+"name": "First Vienna II"
+},
+{
+"id": 24460,
+"name": "LAC-Inter"
+},
+{
+"id": 24461,
+"name": "Ybbs"
+},
+{
+"id": 24462,
+"name": "Wolfsberger AC III"
+},
+{
+"id": 24463,
+"name": "Mattersburg 2020"
+},
+{
+"id": 24464,
+"name": "SK Pama"
+},
+{
+"id": 24465,
+"name": "Gmunden"
+},
+{
+"id": 24466,
+"name": "Union Rohrbach Berg"
+},
+{
+"id": 24985,
+"name": "Rapid Wien U19"
+},
+{
+"id": 24988,
+"name": "Sturm Graz U19"
+},
+{
+"id": 25119,
+"name": "Krems / Rehberg"
+},
+{
+"id": 26141,
+"name": "Hirschwang"
+},
+{
+"id": 26239,
+"name": "Salzburg W"
+},
+{
+"id": 26240,
+"name": "Südburgenland W"
+},
+{
+"id": 26566,
+"name": "Eberau"
+},
+{
+"id": 26567,
+"name": "Neudorf / Parn"
+},
+{
+"id": 26568,
+"name": "Oberpullendorf"
+},
+{
+"id": 26569,
+"name": "Grafenstein"
+},
+{
+"id": 26570,
+"name": "Nußdorf"
+},
+{
+"id": 26571,
+"name": "TSU Matrei"
+},
+{
+"id": 26572,
+"name": "Wieselburg"
+},
+{
+"id": 26573,
+"name": "Gschwandt"
+},
+{
+"id": 26574,
+"name": "Anthering"
+},
+{
+"id": 26575,
+"name": "FAC Wien"
+},
+{
+"id": 27076,
+"name": "Austria U16 W"
+},
+{
+"id": 27330,
+"name": "ASK Ybbs"
+},
+{
+"id": 27385,
+"name": "Grazer (Am) (Aut)"
+},
+{
+"id": 27391,
+"name": "Wiener Neudorf"
+},
+{
+"id": 27885,
+"name": "Leonfelden"
+},
+{
+"id": 27886,
+"name": "Mattersburg SV 2020"
+},
+{
+"id": 27905,
+"name": "SK St. Johann"
+},
+{
+"id": 27906,
+"name": "SK Rapid W"
+},
+{
+"id": 28052,
+"name": "Hartberg (Am)"
+},
+{
+"id": 28370,
+"name": "LASK U19"
+}
+]

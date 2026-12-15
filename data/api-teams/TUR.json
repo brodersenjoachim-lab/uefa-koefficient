@@ -1,0 +1,1586 @@
+[
+{
+"id": 549,
+"name": "Beşiktaş"
+},
+{
+"id": 564,
+"name": "Başakşehir"
+},
+{
+"id": 607,
+"name": "Konyaspor"
+},
+{
+"id": 611,
+"name": "Fenerbahçe"
+},
+{
+"id": 645,
+"name": "Galatasaray"
+},
+{
+"id": 780,
+"name": "Ankaraspor"
+},
+{
+"id": 994,
+"name": "Göztepe"
+},
+{
+"id": 995,
+"name": "Akhisarspor"
+},
+{
+"id": 996,
+"name": "Alanyaspor"
+},
+{
+"id": 997,
+"name": "Gençlerbirliği S.K."
+},
+{
+"id": 998,
+"name": "Trabzonspor"
+},
+{
+"id": 999,
+"name": "Yeni Malatyaspor"
+},
+{
+"id": 1000,
+"name": "Kardemir Karabukspor"
+},
+{
+"id": 1001,
+"name": "Kayserispor"
+},
+{
+"id": 1002,
+"name": "Sivasspor"
+},
+{
+"id": 1003,
+"name": "Bursaspor"
+},
+{
+"id": 1004,
+"name": "Kasımpaşa"
+},
+{
+"id": 1005,
+"name": "Antalyaspor"
+},
+{
+"id": 1007,
+"name": "Rizespor"
+},
+{
+"id": 1008,
+"name": "Gaziantepspor"
+},
+{
+"id": 1009,
+"name": "Erzurumspor FK"
+},
+{
+"id": 1010,
+"name": "Ankaragücü"
+},
+{
+"id": 3563,
+"name": "Adana Demirspor"
+},
+{
+"id": 3564,
+"name": "Adanaspor"
+},
+{
+"id": 3565,
+"name": "Afjet Afyonspor"
+},
+{
+"id": 3566,
+"name": "Altay"
+},
+{
+"id": 3567,
+"name": "Altınordu"
+},
+{
+"id": 3568,
+"name": "Balıkesirspor"
+},
+{
+"id": 3569,
+"name": "Boluspor"
+},
+{
+"id": 3570,
+"name": "Denizlispor"
+},
+{
+"id": 3571,
+"name": "Elazığspor"
+},
+{
+"id": 3572,
+"name": "Eskişehirspor"
+},
+{
+"id": 3573,
+"name": "Gaziantep FK"
+},
+{
+"id": 3574,
+"name": "Giresunspor"
+},
+{
+"id": 3575,
+"name": "Hatayspor"
+},
+{
+"id": 3576,
+"name": "Osmanlıspor"
+},
+{
+"id": 3577,
+"name": "Ümraniyespor"
+},
+{
+"id": 3578,
+"name": "İstanbulspor"
+},
+{
+"id": 3579,
+"name": "Amed"
+},
+{
+"id": 3580,
+"name": "Anadolu Selçukspor"
+},
+{
+"id": 3581,
+"name": "Ankara Demirspor"
+},
+{
+"id": 3582,
+"name": "BAK"
+},
+{
+"id": 3583,
+"name": "Bodrum FK"
+},
+{
+"id": 3584,
+"name": "Bandırmaspor"
+},
+{
+"id": 3585,
+"name": "Bayrampaşaspor"
+},
+{
+"id": 3586,
+"name": "Darıca Gençlerbirliği"
+},
+{
+"id": 3587,
+"name": "Etimesgut SK"
+},
+{
+"id": 3588,
+"name": "Eyüpspor"
+},
+{
+"id": 3589,
+"name": "Fatih Karagümrük"
+},
+{
+"id": 3590,
+"name": "Fethiyespor"
+},
+{
+"id": 3591,
+"name": "Gümüşhanespor"
+},
+{
+"id": 3592,
+"name": "Hacettepe Spor"
+},
+{
+"id": 3593,
+"name": "Kahramanmaraşspor"
+},
+{
+"id": 3594,
+"name": "Kastamonuspor"
+},
+{
+"id": 3595,
+"name": "Keçiörengücü"
+},
+{
+"id": 3596,
+"name": "Kırklarelispor"
+},
+{
+"id": 3597,
+"name": "Manisa F.K."
+},
+{
+"id": 3598,
+"name": "Manisaspor"
+},
+{
+"id": 3599,
+"name": "Menemen FK"
+},
+{
+"id": 3600,
+"name": "Niğde Anadolu"
+},
+{
+"id": 3601,
+"name": "Pendikspor"
+},
+{
+"id": 3602,
+"name": "Sakaryaspor"
+},
+{
+"id": 3603,
+"name": "Samsunspor"
+},
+{
+"id": 3604,
+"name": "Sancaktepe Belediyespor"
+},
+{
+"id": 3605,
+"name": "Sarıyer"
+},
+{
+"id": 3606,
+"name": "Sivas Belediyespor"
+},
+{
+"id": 3607,
+"name": "Tarsus İdman Yurdu"
+},
+{
+"id": 3608,
+"name": "Tokatspor"
+},
+{
+"id": 3609,
+"name": "Beykoz Anadolu"
+},
+{
+"id": 3610,
+"name": "Uşak Spor"
+},
+{
+"id": 3611,
+"name": "Zonguldak Kömürspor"
+},
+{
+"id": 3612,
+"name": "İnegölspor"
+},
+{
+"id": 3613,
+"name": "Şanlıurfaspor"
+},
+{
+"id": 6338,
+"name": "Bayburt İÖİ"
+},
+{
+"id": 6339,
+"name": "Ergene Velimeşespor"
+},
+{
+"id": 6340,
+"name": "1461 Trabzon FK"
+},
+{
+"id": 6341,
+"name": "Kırşehir Belediyespor"
+},
+{
+"id": 6342,
+"name": "Vanspor FK"
+},
+{
+"id": 6343,
+"name": "Çorum FK"
+},
+{
+"id": 6503,
+"name": "1074 Çankırıspor"
+},
+{
+"id": 6504,
+"name": "12 Bingölspor"
+},
+{
+"id": 6505,
+"name": "1877 Alemdağspor"
+},
+{
+"id": 6506,
+"name": "1954 Kelkit Belediyespor"
+},
+{
+"id": 6507,
+"name": "68 Aksaray Belediyespor"
+},
+{
+"id": 6508,
+"name": "Akşehirspor"
+},
+{
+"id": 6509,
+"name": "Ağrı 1970"
+},
+{
+"id": 6510,
+"name": "Bartınspor"
+},
+{
+"id": 6511,
+"name": "Güzide Gebzespor"
+},
+{
+"id": 6512,
+"name": "Bigaspor"
+},
+{
+"id": 6513,
+"name": "Bitlis Özgüzelderespor"
+},
+{
+"id": 6514,
+"name": "Boyabat 1868 Spor"
+},
+{
+"id": 6515,
+"name": "Bozüyük Vitraspor"
+},
+{
+"id": 6516,
+"name": "Bucak Oğuzhanspor"
+},
+{
+"id": 6517,
+"name": "Bursa Yıldırımspor"
+},
+{
+"id": 6518,
+"name": "Dersimspor"
+},
+{
+"id": 6519,
+"name": "Edirnespor"
+},
+{
+"id": 6520,
+"name": "Görelespor"
+},
+{
+"id": 6521,
+"name": "Hendek Spor"
+},
+{
+"id": 6522,
+"name": "Hoçvan Spor"
+},
+{
+"id": 6523,
+"name": "Isparta 32 Spor"
+},
+{
+"id": 6524,
+"name": "Iğdır Es"
+},
+{
+"id": 6525,
+"name": "Kahta 02 Spor"
+},
+{
+"id": 6526,
+"name": "Karaman FK"
+},
+{
+"id": 6527,
+"name": "Kars 36"
+},
+{
+"id": 6528,
+"name": "Kastamonu Özel İdare KHS"
+},
+{
+"id": 6529,
+"name": "Kepezspor"
+},
+{
+"id": 6530,
+"name": "Kilis Belediyespor"
+},
+{
+"id": 6531,
+"name": "Kırıkkale Büyük Anadolu"
+},
+{
+"id": 6532,
+"name": "Maltepespor"
+},
+{
+"id": 6533,
+"name": "Mardin 1969"
+},
+{
+"id": 6534,
+"name": "Merzifonspor"
+},
+{
+"id": 6535,
+"name": "Modafen"
+},
+{
+"id": 6536,
+"name": "Muş Sport Klübü"
+},
+{
+"id": 6537,
+"name": "Siirt İl Özel İdaresi"
+},
+{
+"id": 6538,
+"name": "Somaspor"
+},
+{
+"id": 6539,
+"name": "Tavşanlı Linyitspor"
+},
+{
+"id": 6540,
+"name": "Yalova Kadıköy"
+},
+{
+"id": 6541,
+"name": "Yeşilyurt Belediyespor"
+},
+{
+"id": 6542,
+"name": "Yozgatspor 1959"
+},
+{
+"id": 6543,
+"name": "Yüksekova Belediyespor"
+},
+{
+"id": 6544,
+"name": "Çarşambaspor"
+},
+{
+"id": 6545,
+"name": "Çubukspor"
+},
+{
+"id": 6546,
+"name": "Yeni Mersin Idmanyurdu"
+},
+{
+"id": 7392,
+"name": "24 Erzincanspor"
+},
+{
+"id": 7393,
+"name": "Altındağ Belediyesispor"
+},
+{
+"id": 7394,
+"name": "Artvin Hopaspor"
+},
+{
+"id": 7395,
+"name": "Batman Petrolspor"
+},
+{
+"id": 7396,
+"name": "Bucaspor 1928"
+},
+{
+"id": 7397,
+"name": "Cizrespor"
+},
+{
+"id": 7398,
+"name": "Diyarbekirspor"
+},
+{
+"id": 7399,
+"name": "Düzcespor"
+},
+{
+"id": 7400,
+"name": "Elazığ Belediyespor FK"
+},
+{
+"id": 7401,
+"name": "Erbaaspor"
+},
+{
+"id": 7402,
+"name": "Esenler Erokspor"
+},
+{
+"id": 7403,
+"name": "İskenderunspor"
+},
+{
+"id": 7404,
+"name": "Fatsa Belediyespor"
+},
+{
+"id": 7405,
+"name": "Gölcükspor"
+},
+{
+"id": 7406,
+"name": "Beyoğlu Yeni Çarşı"
+},
+{
+"id": 7407,
+"name": "Karacabey Belediyespor"
+},
+{
+"id": 7408,
+"name": "Karaköprü Belediyespor"
+},
+{
+"id": 7409,
+"name": "Karsiyaka"
+},
+{
+"id": 7410,
+"name": "Kemerspor 2003"
+},
+{
+"id": 7411,
+"name": "Kocaelispor"
+},
+{
+"id": 7412,
+"name": "Kozan Spor FK"
+},
+{
+"id": 7413,
+"name": "Kızılcabölükspor"
+},
+{
+"id": 7414,
+"name": "Muğlaspor"
+},
+{
+"id": 7415,
+"name": "Nazilli Spor"
+},
+{
+"id": 7416,
+"name": "Nevşehir Belediyespor"
+},
+{
+"id": 7417,
+"name": "Ofspor"
+},
+{
+"id": 7418,
+"name": "Osmaniyespor"
+},
+{
+"id": 7419,
+"name": "Payasspor"
+},
+{
+"id": 7420,
+"name": "Pazarspor"
+},
+{
+"id": 7421,
+"name": "Serik Spor"
+},
+{
+"id": 7422,
+"name": "Silivrispor"
+},
+{
+"id": 7423,
+"name": "Sultanbeyli Belediyespor"
+},
+{
+"id": 7424,
+"name": "Tepecikspor"
+},
+{
+"id": 7425,
+"name": "Turgutluspor"
+},
+{
+"id": 7426,
+"name": "Yeni Orduspor"
+},
+{
+"id": 7427,
+"name": "Yomraspor"
+},
+{
+"id": 7428,
+"name": "Çankaya FK"
+},
+{
+"id": 7429,
+"name": "Çatalcaspor"
+},
+{
+"id": 7430,
+"name": "Şile Yıldızspor"
+},
+{
+"id": 7900,
+"name": "Galatasaray U19"
+},
+{
+"id": 7947,
+"name": "Altınordu U19"
+},
+{
+"id": 7973,
+"name": "Beşiktaş U19"
+},
+{
+"id": 7976,
+"name": "Bursaspor U19"
+},
+{
+"id": 10912,
+"name": "Beşiktaş W"
+},
+{
+"id": 11085,
+"name": "Gebzespor"
+},
+{
+"id": 11086,
+"name": "Körfez Spor"
+},
+{
+"id": 11087,
+"name": "İzmir Çoruhlu FK"
+},
+{
+"id": 11088,
+"name": "Orhangazispor"
+},
+{
+"id": 11089,
+"name": "Çanakkale Dardanel"
+},
+{
+"id": 11090,
+"name": "Beylerbeyispor"
+},
+{
+"id": 11091,
+"name": "Kartalspor"
+},
+{
+"id": 11092,
+"name": "Kütahyaspor"
+},
+{
+"id": 11093,
+"name": "Manavgatspor"
+},
+{
+"id": 11094,
+"name": "Tekirdağspor"
+},
+{
+"id": 11095,
+"name": "Adıyaman 1954"
+},
+{
+"id": 11096,
+"name": "Alibeyköyspor"
+},
+{
+"id": 11097,
+"name": "1461 Trabzon"
+},
+{
+"id": 11098,
+"name": "Anadolu Bağcılar"
+},
+{
+"id": 11099,
+"name": "Kayseri Erciyesspor"
+},
+{
+"id": 11100,
+"name": "Kırıkhanspor"
+},
+{
+"id": 11101,
+"name": "Yeşil Bursa"
+},
+{
+"id": 11102,
+"name": "Denizli BB"
+},
+{
+"id": 11103,
+"name": "Düzyurtspor"
+},
+{
+"id": 11104,
+"name": "Orduspor"
+},
+{
+"id": 11105,
+"name": "Bucaspor"
+},
+{
+"id": 11106,
+"name": "Arsinspor"
+},
+{
+"id": 11107,
+"name": "Aydınspor"
+},
+{
+"id": 11108,
+"name": "Aydınspor 1923"
+},
+{
+"id": 13364,
+"name": "1955 Batman Belediyespor"
+},
+{
+"id": 13365,
+"name": "Altınova Belediyespor"
+},
+{
+"id": 13366,
+"name": "Diyarbakır Yolspor"
+},
+{
+"id": 13367,
+"name": "Gaziosmanpaşaspor"
+},
+{
+"id": 13368,
+"name": "Kale Belediyespor"
+},
+{
+"id": 13369,
+"name": "Karadeniz Ereğli BSK"
+},
+{
+"id": 13370,
+"name": "Karlıova Yıldırım"
+},
+{
+"id": 13371,
+"name": "Mut İdmanyurdu Belediye"
+},
+{
+"id": 13372,
+"name": "Sarıkamış Gençlerbirliği"
+},
+{
+"id": 13373,
+"name": "Serhat Ardahanspor"
+},
+{
+"id": 13374,
+"name": "Sinopspor"
+},
+{
+"id": 13375,
+"name": "Yeni Amasyaspor"
+},
+{
+"id": 13376,
+"name": "Yeniçağaspor"
+},
+{
+"id": 13377,
+"name": "Çayırovaspor"
+},
+{
+"id": 13378,
+"name": "Çengelköyspor"
+},
+{
+"id": 13379,
+"name": "Çerkezköy 1911"
+},
+{
+"id": 13380,
+"name": "Ödemişspor"
+},
+{
+"id": 13381,
+"name": "Ünye 1957"
+},
+{
+"id": 13382,
+"name": "Mersin Talimyurdu SK"
+},
+{
+"id": 13383,
+"name": "İstanbul Güngörenspor"
+},
+{
+"id": 13384,
+"name": "Anadolu Üsküdar"
+},
+{
+"id": 13385,
+"name": "Kocaeli Birlikspor"
+},
+{
+"id": 13386,
+"name": "Körfez İskenderunspor"
+},
+{
+"id": 13387,
+"name": "Çankırıspor"
+},
+{
+"id": 13388,
+"name": "Beypazari Sekerspor"
+},
+{
+"id": 13389,
+"name": "Bozüyükspor"
+},
+{
+"id": 13390,
+"name": "Diyarbakirspor"
+},
+{
+"id": 13391,
+"name": "Çorumspor"
+},
+{
+"id": 13392,
+"name": "MKE Kırıkkalespor"
+},
+{
+"id": 13393,
+"name": "Mardin 47 Spor"
+},
+{
+"id": 13394,
+"name": "Muşspor"
+},
+{
+"id": 13395,
+"name": "Tatvan Gençlerbirliği"
+},
+{
+"id": 13396,
+"name": "Araklıspor"
+},
+{
+"id": 13397,
+"name": "Ayancık Belediyespor"
+},
+{
+"id": 13398,
+"name": "Eğirdirspor"
+},
+{
+"id": 13399,
+"name": "Hakkarispor"
+},
+{
+"id": 13400,
+"name": "Kurtalanspor"
+},
+{
+"id": 13401,
+"name": "Sarayönü Belediyespor"
+},
+{
+"id": 13402,
+"name": "Sarıkamış Belediyespor"
+},
+{
+"id": 13403,
+"name": "Sultangazispor"
+},
+{
+"id": 13404,
+"name": "Yapraklı Belediyespor"
+},
+{
+"id": 13405,
+"name": "1920 Maraşspor"
+},
+{
+"id": 13406,
+"name": "Arhavispor"
+},
+{
+"id": 13407,
+"name": "Ayvalikgucu"
+},
+{
+"id": 13408,
+"name": "Ağrı Gençlerbirliği"
+},
+{
+"id": 13409,
+"name": "Bilecik İl Özel İdaresi"
+},
+{
+"id": 13410,
+"name": "Edirnespor Gençlik"
+},
+{
+"id": 13411,
+"name": "Kızıltepe Fıratspor"
+},
+{
+"id": 13412,
+"name": "Muş Demirspor"
+},
+{
+"id": 13413,
+"name": "Sandıklıspor"
+},
+{
+"id": 13414,
+"name": "Zara Belediyespor"
+},
+{
+"id": 13415,
+"name": "Çankırı Belediye Gençlik"
+},
+{
+"id": 13416,
+"name": "Çine Madranspor"
+},
+{
+"id": 13417,
+"name": "Adıyaman İl Özel İdare"
+},
+{
+"id": 13418,
+"name": "Balçova Yaşamspor"
+},
+{
+"id": 13419,
+"name": "Beyköy Belediyespor"
+},
+{
+"id": 13420,
+"name": "Hasköy Yildizspor"
+},
+{
+"id": 13421,
+"name": "Karsspor"
+},
+{
+"id": 13422,
+"name": "Kayseri Şekerspor"
+},
+{
+"id": 13423,
+"name": "Mardinspor"
+},
+{
+"id": 13424,
+"name": "Patnos Gençlikspor"
+},
+{
+"id": 13425,
+"name": "Sorgun Belediyespor"
+},
+{
+"id": 13426,
+"name": "Trabzon Kanuni"
+},
+{
+"id": 13427,
+"name": "1930 Bafraspor"
+},
+{
+"id": 13428,
+"name": "Adıyamanspor"
+},
+{
+"id": 13429,
+"name": "Armutlu Belediyespor"
+},
+{
+"id": 13430,
+"name": "Belediye Bingölspor"
+},
+{
+"id": 13431,
+"name": "Elazığ Belediyespor SK"
+},
+{
+"id": 13432,
+"name": "Elazığ Belediyespor SK"
+},
+{
+"id": 13433,
+"name": "Girmeli Belediyespor"
+},
+{
+"id": 13434,
+"name": "Göle Belediyespor"
+},
+{
+"id": 13435,
+"name": "Ispartaspor"
+},
+{
+"id": 13436,
+"name": "Iğdır Gençlerbirliğispor"
+},
+{
+"id": 13437,
+"name": "Muş Ovasıspor"
+},
+{
+"id": 13438,
+"name": "Siirtspor"
+},
+{
+"id": 13439,
+"name": "Tosya Belediyespor"
+},
+{
+"id": 13440,
+"name": "Çıksalınspor"
+},
+{
+"id": 13441,
+"name": "Ünyespor"
+},
+{
+"id": 13442,
+"name": "Afyonkarahisarspor"
+},
+{
+"id": 13443,
+"name": "Ayancıkspor"
+},
+{
+"id": 13444,
+"name": "Beşikdüzüspor"
+},
+{
+"id": 13445,
+"name": "Emrespor"
+},
+{
+"id": 13446,
+"name": "Hakkari Zapspor"
+},
+{
+"id": 13447,
+"name": "Iğdır Üniversitesi"
+},
+{
+"id": 13448,
+"name": "Kadirlispor"
+},
+{
+"id": 13449,
+"name": "Kilimli Belediyespor"
+},
+{
+"id": 13450,
+"name": "Uşak Belediyespor"
+},
+{
+"id": 13451,
+"name": "Yozgatspor AŞ"
+},
+{
+"id": 13452,
+"name": "Çerkezköyspor"
+},
+{
+"id": 13453,
+"name": "İskenderunspor 1967"
+},
+{
+"id": 13454,
+"name": "OYAK-Renaultspor"
+},
+{
+"id": 13455,
+"name": "Sivas 4 Eylül"
+},
+{
+"id": 13456,
+"name": "Akçaabat Sebatspor"
+},
+{
+"id": 13457,
+"name": "Keçiören Sportif"
+},
+{
+"id": 13458,
+"name": "Lüleburgazspor"
+},
+{
+"id": 13459,
+"name": "Erzincan Refahiyespor"
+},
+{
+"id": 13460,
+"name": "Erganispor"
+},
+{
+"id": 13461,
+"name": "Küçükçekmecespor"
+},
+{
+"id": 13462,
+"name": "Yeni Iskenderunspor"
+},
+{
+"id": 13463,
+"name": "Kayapinar Belediyespor"
+},
+{
+"id": 13464,
+"name": "Yimpas Yozgatspor"
+},
+{
+"id": 15100,
+"name": "Ceyhanspor"
+},
+{
+"id": 15101,
+"name": "Arnavutköy Belediyespor"
+},
+{
+"id": 15102,
+"name": "Yalovaspor"
+},
+{
+"id": 15360,
+"name": "Altındağ"
+},
+{
+"id": 15361,
+"name": "Alanya 1221 FK"
+},
+{
+"id": 15489,
+"name": "ALG Spor W"
+},
+{
+"id": 16397,
+"name": "İstanbul Başakşehir U19"
+},
+{
+"id": 17020,
+"name": "Burdur MAKÜ Spor"
+},
+{
+"id": 17259,
+"name": "Iğdır FK"
+},
+{
+"id": 17260,
+"name": "Kuşadasıspor"
+},
+{
+"id": 17261,
+"name": "Orduspor 1967"
+},
+{
+"id": 17685,
+"name": "Yevpatoriya"
+},
+{
+"id": 17701,
+"name": "Trabzonspor U19"
+},
+{
+"id": 19209,
+"name": "Beykoz"
+},
+{
+"id": 19299,
+"name": "Amasyaspor 1968"
+},
+{
+"id": 19300,
+"name": "Eynesil Belediyespor"
+},
+{
+"id": 19301,
+"name": "Kartal Bulvarspor"
+},
+{
+"id": 19302,
+"name": "Arguvan Belediyespor"
+},
+{
+"id": 19303,
+"name": "Söke 1970"
+},
+{
+"id": 19304,
+"name": "Sapanca Gençlikspor"
+},
+{
+"id": 19676,
+"name": "Genc Osman"
+},
+{
+"id": 20292,
+"name": "Bilecik 1969 Spor"
+},
+{
+"id": 20293,
+"name": "Cizre Serhatspor"
+},
+{
+"id": 20294,
+"name": "Karabük İdman Yurdu"
+},
+{
+"id": 20295,
+"name": "Mazıdağı Fosfatspor"
+},
+{
+"id": 21035,
+"name": "Tokat Bld Plevnespor"
+},
+{
+"id": 21582,
+"name": "Fomget Gençlik W"
+},
+{
+"id": 21993,
+"name": "Aliağa FAŞ"
+},
+{
+"id": 21994,
+"name": "Küçükçekmece Sinopspor"
+},
+{
+"id": 21995,
+"name": "Talasgücü Belediyespor"
+},
+{
+"id": 21996,
+"name": "İnegöl Kafkas Gençlik"
+},
+{
+"id": 21997,
+"name": "Anadolu Üniversitesi"
+},
+{
+"id": 21998,
+"name": "Silifke Belediyespor"
+},
+{
+"id": 21999,
+"name": "Bornova 1877"
+},
+{
+"id": 22009,
+"name": "Adana 01 FK"
+},
+{
+"id": 22010,
+"name": "Sebat Gençlikspor"
+},
+{
+"id": 22442,
+"name": "Burhaniye Belediyespor"
+},
+{
+"id": 22443,
+"name": "Doğubayazıt FK"
+},
+{
+"id": 22444,
+"name": "Kumluca Belediyespor"
+},
+{
+"id": 22445,
+"name": "Niğde Belediyesispor"
+},
+{
+"id": 22446,
+"name": "Sincan Belediyespor"
+},
+{
+"id": 22447,
+"name": "Sökespor"
+},
+{
+"id": 22448,
+"name": "Yozgat Bld Bozokspor"
+},
+{
+"id": 22449,
+"name": "Yunus Emre Belediyespor"
+},
+{
+"id": 22450,
+"name": "Çankırı Saray 18"
+},
+{
+"id": 22451,
+"name": "Çorluspor 1947"
+},
+{
+"id": 22452,
+"name": "Şırnak İdmanyurdu"
+},
+{
+"id": 22501,
+"name": "Turkey U16"
+},
+{
+"id": 23031,
+"name": "Galatasaray U18"
+},
+{
+"id": 24209,
+"name": "Galatasaray W"
+},
+{
+"id": 24600,
+"name": "1926 Polatlı Belediye"
+},
+{
+"id": 24601,
+"name": " Kahramanmaraş İstiklal Spor"
+},
+{
+"id": 24602,
+"name": "Nilüfer Belediye"
+},
+{
+"id": 24603,
+"name": "Beykoz İshaklıspor"
+},
+{
+"id": 24604,
+"name": "Tire 2021 FK"
+},
+{
+"id": 24605,
+"name": "Türk Metal 1963"
+},
+{
+"id": 24606,
+"name": "Çayelispor"
+},
+{
+"id": 24607,
+"name": "Viranşehir Belediyespor"
+},
+{
+"id": 24957,
+"name": "Yalova Yeşilovaspor"
+},
+{
+"id": 24958,
+"name": "Yeni Çanspor"
+},
+{
+"id": 26465,
+"name": "Galata"
+},
+{
+"id": 26466,
+"name": "Kestel Çilek"
+},
+{
+"id": 26467,
+"name": "İnkılapspor"
+},
+{
+"id": 26468,
+"name": "Kapadokyaspor"
+},
+{
+"id": 26469,
+"name": "1926 Bulancak"
+},
+{
+"id": 26470,
+"name": "Denizli İYG"
+},
+{
+"id": 26491,
+"name": "Ezinespor"
+},
+{
+"id": 26493,
+"name": "Bilecik Sogut"
+},
+{
+"id": 26494,
+"name": "Şiran"
+},
+{
+"id": 27202,
+"name": "Turkey U16 W"
+},
+{
+"id": 27203,
+"name": "Turkey U17 W"
+},
+{
+"id": 27204,
+"name": "Turkey U18 W"
+},
+{
+"id": 27205,
+"name": "Turkey U19 W"
+},
+{
+"id": 27868,
+"name": "Fenerbahce W"
+},
+{
+"id": 27999,
+"name": "Adana Adaletgucu"
+},
+{
+"id": 28240,
+"name": "Alanyaspor U19"
+},
+{
+"id": 28241,
+"name": "Amedspor U19"
+},
+{
+"id": 28242,
+"name": "Corum U19"
+},
+{
+"id": 28243,
+"name": "Erzurumspor U19"
+},
+{
+"id": 28244,
+"name": "Eyupspor U19"
+},
+{
+"id": 28245,
+"name": "Fenerbahce U19"
+},
+{
+"id": 28246,
+"name": "Gaziantep U19"
+},
+{
+"id": 28247,
+"name": "Genclerbirligi U19"
+},
+{
+"id": 28248,
+"name": "Goztepe U19"
+},
+{
+"id": 28249,
+"name": "Kasimpasa U19"
+},
+{
+"id": 28250,
+"name": "Kocaelispor U19"
+},
+{
+"id": 28251,
+"name": "Konyaspor U19"
+},
+{
+"id": 28252,
+"name": "Rizespor U19"
+},
+{
+"id": 28253,
+"name": "Samsunspor U19"
+},
+{
+"id": 28377,
+"name": "Arit Kayadibi"
+},
+{
+"id": 28378,
+"name": "Bayburtspor"
+},
+{
+"id": 28379,
+"name": "Uzunkopruspor"
+},
+{
+"id": 28380,
+"name": "Urgupspor"
+},
+{
+"id": 28381,
+"name": "Borcka Spor"
+},
+{
+"id": 28382,
+"name": "Cankirigucu"
+},
+{
+"id": 28383,
+"name": "Osmaneli Belediyespor"
+},
+{
+"id": 28384,
+"name": "Torul Belediye Genclik"
+},
+{
+"id": 28385,
+"name": "Kilis Birlikgucu"
+},
+{
+"id": 28386,
+"name": "Cizre Belediyesi"
+},
+{
+"id": 28387,
+"name": "Kesap"
+},
+{
+"id": 28388,
+"name": "Gaziemirspor"
+},
+{
+"id": 28389,
+"name": "Gelecek Siirt"
+},
+{
+"id": 28390,
+"name": "Gole Spor"
+},
+{
+"id": 28696,
+"name": "Pertekspor"
+}
+]

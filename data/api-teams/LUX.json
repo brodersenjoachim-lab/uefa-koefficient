@@ -1,0 +1,438 @@
+[
+{
+"id": 578,
+"name": "F91 Dudelange"
+},
+{
+"id": 626,
+"name": "Fola Esch"
+},
+{
+"id": 658,
+"name": "Progres Niederkorn"
+},
+{
+"id": 684,
+"name": "FC Differdange 03"
+},
+{
+"id": 2029,
+"name": "Jeunesse Canach"
+},
+{
+"id": 2030,
+"name": "Racing FC Union Luxembourg"
+},
+{
+"id": 2031,
+"name": "RM Hamm Benfica"
+},
+{
+"id": 2032,
+"name": "Union Titus Petange"
+},
+{
+"id": 2033,
+"name": "US Rumelange"
+},
+{
+"id": 2034,
+"name": "AS Jeunesse Esch"
+},
+{
+"id": 2035,
+"name": "UN Kaerjeng 97"
+},
+{
+"id": 2036,
+"name": "UNA Strassen"
+},
+{
+"id": 2037,
+"name": "US Mondorf-les-bains"
+},
+{
+"id": 2038,
+"name": "Victoria Rosport"
+},
+{
+"id": 2039,
+"name": "Rodange 91"
+},
+{
+"id": 2040,
+"name": "US Hostert"
+},
+{
+"id": 2041,
+"name": "US Esch"
+},
+{
+"id": 2042,
+"name": "Etzella Ettelbruck"
+},
+{
+"id": 10319,
+"name": "Blue Boys Muhlenbach"
+},
+{
+"id": 10881,
+"name": "Bettembourg"
+},
+{
+"id": 11905,
+"name": "Grevenmacher"
+},
+{
+"id": 11906,
+"name": "Wiltz"
+},
+{
+"id": 11907,
+"name": "Swift Hesperange"
+},
+{
+"id": 11908,
+"name": "Union Kayl-Tétange"
+},
+{
+"id": 15536,
+"name": "Racing W"
+},
+{
+"id": 15845,
+"name": "Alisontia Steinsel"
+},
+{
+"id": 15846,
+"name": "Alliance Aischdall"
+},
+{
+"id": 15847,
+"name": "Atert Bissen"
+},
+{
+"id": 15848,
+"name": "Avenir Beggen"
+},
+{
+"id": 15849,
+"name": "Bastendorf"
+},
+{
+"id": 15850,
+"name": "Berdenia Berbourg"
+},
+{
+"id": 15851,
+"name": "Berdorf Consdorf"
+},
+{
+"id": 15852,
+"name": "Blo-Wäiss Izeg"
+},
+{
+"id": 15853,
+"name": "Blô-Weiss Medernach"
+},
+{
+"id": 15854,
+"name": "Boevange / Attert"
+},
+{
+"id": 15855,
+"name": "Bourscheid"
+},
+{
+"id": 15856,
+"name": "Brouch"
+},
+{
+"id": 15857,
+"name": "CeBra 01"
+},
+{
+"id": 15858,
+"name": "Claravallis Clervaux"
+},
+{
+"id": 15859,
+"name": "Clemency"
+},
+{
+"id": 15860,
+"name": "Colmarberg"
+},
+{
+"id": 15861,
+"name": "Daring Echternach"
+},
+{
+"id": 15862,
+"name": "Ehlerange"
+},
+{
+"id": 15863,
+"name": "Erpeldange"
+},
+{
+"id": 15864,
+"name": "Feulen"
+},
+{
+"id": 15865,
+"name": "Folschette"
+},
+{
+"id": 15866,
+"name": "Green Boys"
+},
+{
+"id": 15867,
+"name": "Hosingen"
+},
+{
+"id": 15868,
+"name": "Jeunesse Gilsdorf"
+},
+{
+"id": 15869,
+"name": "Jeunesse Junglinster"
+},
+{
+"id": 15870,
+"name": "Jeunesse Schieren"
+},
+{
+"id": 15871,
+"name": "Jeunesse Useldange"
+},
+{
+"id": 15872,
+"name": "Kehlen"
+},
+{
+"id": 15873,
+"name": "Kischpelt Wilwerwiltz"
+},
+{
+"id": 15874,
+"name": "Koeppchen"
+},
+{
+"id": 15875,
+"name": "Koerich"
+},
+{
+"id": 15876,
+"name": "Kopstal 33"
+},
+{
+"id": 15877,
+"name": "Les Aiglons Dalheim"
+},
+{
+"id": 15878,
+"name": "Les Ardoisiers Perlé"
+},
+{
+"id": 15879,
+"name": "Lorentzweiler"
+},
+{
+"id": 15880,
+"name": "Luna Obercorn"
+},
+{
+"id": 15882,
+"name": "Mamer"
+},
+{
+"id": 15883,
+"name": "Marisca Mersch"
+},
+{
+"id": 15884,
+"name": "Minerva Lintgen"
+},
+{
+"id": 15885,
+"name": "Minière Lasauvage"
+},
+{
+"id": 15886,
+"name": "Mondercange"
+},
+{
+"id": 15887,
+"name": "Moutfort / Medingen"
+},
+{
+"id": 15888,
+"name": "Munsbach"
+},
+{
+"id": 15889,
+"name": "Noertzange"
+},
+{
+"id": 15890,
+"name": "Norden"
+},
+{
+"id": 15891,
+"name": "Obercorn"
+},
+{
+"id": 15892,
+"name": "Olympia Christnach"
+},
+{
+"id": 15893,
+"name": "Pratzerthal-Redange"
+},
+{
+"id": 15894,
+"name": "Racing Troisvierges"
+},
+{
+"id": 15895,
+"name": "Rambrouch"
+},
+{
+"id": 15896,
+"name": "Red Black Egalité"
+},
+{
+"id": 15897,
+"name": "Red Boys Aspelt"
+},
+{
+"id": 15898,
+"name": "Reisdorf"
+},
+{
+"id": 15899,
+"name": "Rupensia Lusitanos"
+},
+{
+"id": 15900,
+"name": "Résidence Walferdange"
+},
+{
+"id": 15901,
+"name": "SC Ell"
+},
+{
+"id": 15902,
+"name": "Sandweiler"
+},
+{
+"id": 15903,
+"name": "Sanem"
+},
+{
+"id": 15904,
+"name": "Schengen"
+},
+{
+"id": 15905,
+"name": "Schifflange"
+},
+{
+"id": 15906,
+"name": "Schouweiler"
+},
+{
+"id": 15907,
+"name": "Sporting Bertrange"
+},
+{
+"id": 15908,
+"name": "Sporting Mertzig"
+},
+{
+"id": 15909,
+"name": "Stengefort"
+},
+{
+"id": 15910,
+"name": "Syra Mensdorf"
+},
+{
+"id": 15911,
+"name": "The Belval Belvaux"
+},
+{
+"id": 15912,
+"name": "Tricolore Gasperich"
+},
+{
+"id": 15913,
+"name": "URB"
+},
+{
+"id": 15914,
+"name": "Union Mertert"
+},
+{
+"id": 15915,
+"name": "Wincrange"
+},
+{
+"id": 15916,
+"name": "Yellow Boys Weiler"
+},
+{
+"id": 15917,
+"name": "Young Boys"
+},
+{
+"id": 17687,
+"name": "Biekerech"
+},
+{
+"id": 17688,
+"name": "Excelsior Grevels"
+},
+{
+"id": 17689,
+"name": "Heiderscheid / Eschdorf"
+},
+{
+"id": 17690,
+"name": "Jeunesse Biwer"
+},
+{
+"id": 17691,
+"name": "Orania Vianden"
+},
+{
+"id": 20004,
+"name": "Red Star Merl-Belair"
+},
+{
+"id": 20005,
+"name": "Vinesca Ehnen"
+},
+{
+"id": 20239,
+"name": "Racing Union U19"
+},
+{
+"id": 24984,
+"name": "Progrès Niederkorn U19"
+},
+{
+"id": 27062,
+"name": "Luxembourg U18"
+},
+{
+"id": 27998,
+"name": "Bettembourg W"
+},
+{
+"id": 28400,
+"name": "UNA Strassen U19"
+}
+]

@@ -1,0 +1,342 @@
+[
+{
+"id": 562,
+"name": "FC Astana"
+},
+{
+"id": 664,
+"name": "Kairat Almaty"
+},
+{
+"id": 692,
+"name": "Ordabasy"
+},
+{
+"id": 2259,
+"name": "FK Tobol Kostanay"
+},
+{
+"id": 4544,
+"name": "Altay"
+},
+{
+"id": 4545,
+"name": "Akademiya Ontustik"
+},
+{
+"id": 4546,
+"name": "Aktobe Jas"
+},
+{
+"id": 4547,
+"name": "Akzhayik"
+},
+{
+"id": 4548,
+"name": "Astana II"
+},
+{
+"id": 4549,
+"name": "Baykonur"
+},
+{
+"id": 4550,
+"name": "Bulat"
+},
+{
+"id": 4551,
+"name": "Ekibastuz"
+},
+{
+"id": 4552,
+"name": "Kaspiy"
+},
+{
+"id": 4553,
+"name": "Kyran"
+},
+{
+"id": 4554,
+"name": "Kyzyl-Zhar"
+},
+{
+"id": 4555,
+"name": "Maqtaaral"
+},
+{
+"id": 4556,
+"name": "Sport Academy Kairat"
+},
+{
+"id": 4557,
+"name": "Zhetysu II"
+},
+{
+"id": 4558,
+"name": "Okzhetpes"
+},
+{
+"id": 4559,
+"name": "Taraz"
+},
+{
+"id": 4560,
+"name": "Zhetysu"
+},
+{
+"id": 4561,
+"name": "Bayterek"
+},
+{
+"id": 4562,
+"name": "Kaisar"
+},
+{
+"id": 4563,
+"name": "Aktobe"
+},
+{
+"id": 4564,
+"name": "Atyrau"
+},
+{
+"id": 4565,
+"name": "Irtysh"
+},
+{
+"id": 4566,
+"name": "Shakhter Karagandy"
+},
+{
+"id": 7984,
+"name": "Kairat U19"
+},
+{
+"id": 10414,
+"name": "Arys"
+},
+{
+"id": 10415,
+"name": "Didara Sıdıkbeka"
+},
+{
+"id": 10416,
+"name": "FK Aksu"
+},
+{
+"id": 10417,
+"name": "Igilik"
+},
+{
+"id": 10418,
+"name": "Ruzaevka"
+},
+{
+"id": 10419,
+"name": "SDYuShOR 8"
+},
+{
+"id": 10420,
+"name": "Temirlan FK"
+},
+{
+"id": 10421,
+"name": "Ak-Bet"
+},
+{
+"id": 10422,
+"name": "CSKA Almaty"
+},
+{
+"id": 10423,
+"name": "OSDYuSŞOR Zhas Ulan"
+},
+{
+"id": 10424,
+"name": "SDYuShOR 7"
+},
+{
+"id": 10880,
+"name": "BIIK Kazygurt W"
+},
+{
+"id": 11475,
+"name": "Lashyn"
+},
+{
+"id": 11476,
+"name": "Spartak Semey"
+},
+{
+"id": 11477,
+"name": "Vostok"
+},
+{
+"id": 11478,
+"name": "Astana-64"
+},
+{
+"id": 11479,
+"name": "Gefest"
+},
+{
+"id": 11480,
+"name": "Zhetysu-Sunkar"
+},
+{
+"id": 11481,
+"name": "Ak-Bulak"
+},
+{
+"id": 11482,
+"name": "BIIK"
+},
+{
+"id": 11483,
+"name": "Ile-Saulet"
+},
+{
+"id": 11484,
+"name": "Kyzylzhar"
+},
+{
+"id": 11485,
+"name": "Sunkar"
+},
+{
+"id": 11486,
+"name": "Cesna"
+},
+{
+"id": 11487,
+"name": "Tarlan"
+},
+{
+"id": 15534,
+"name": "Okzhetpes W"
+},
+{
+"id": 16607,
+"name": "Aksu Stepnogorsk"
+},
+{
+"id": 16608,
+"name": "Jas Qyran"
+},
+{
+"id": 16609,
+"name": "SD Family"
+},
+{
+"id": 16610,
+"name": "Yassy Turkistan"
+},
+{
+"id": 16611,
+"name": "Zhenys"
+},
+{
+"id": 16613,
+"name": "Kyzyl-Zhar II"
+},
+{
+"id": 16614,
+"name": "Taraz Karatau"
+},
+{
+"id": 18803,
+"name": "Aqtobe City"
+},
+{
+"id": 18804,
+"name": "Jas Sunkar"
+},
+{
+"id": 18805,
+"name": "Khan Tengri"
+},
+{
+"id": 19052,
+"name": "Tomiris Turan W"
+},
+{
+"id": 21009,
+"name": "AKAS"
+},
+{
+"id": 21010,
+"name": "Ulytau"
+},
+{
+"id": 21011,
+"name": "Yelimay Semey"
+},
+{
+"id": 21012,
+"name": "Zhetisay"
+},
+{
+"id": 21502,
+"name": "Turan Turkistan"
+},
+{
+"id": 23398,
+"name": "Kaisar II"
+},
+{
+"id": 23595,
+"name": "Kazakhstan U16"
+},
+{
+"id": 25826,
+"name": "Talas Karatau"
+},
+{
+"id": 26159,
+"name": "Aktobe W"
+},
+{
+"id": 26624,
+"name": "Ordabasy U19"
+},
+{
+"id": 27137,
+"name": "Kazakhstan U19 W"
+},
+{
+"id": 27558,
+"name": "Ansat"
+},
+{
+"id": 27559,
+"name": "BKS"
+},
+{
+"id": 27560,
+"name": "Chromtau"
+},
+{
+"id": 27561,
+"name": "Jaiyq"
+},
+{
+"id": 27562,
+"name": "Jelaev Nan"
+},
+{
+"id": 27563,
+"name": "Karshiga Almaty"
+},
+{
+"id": 27633,
+"name": "Kaspij Aktau 2"
+},
+{
+"id": 27634,
+"name": "Tobol 2"
+},
+{
+"id": 27635,
+"name": "Yelimay Semey 2"
+}
+]

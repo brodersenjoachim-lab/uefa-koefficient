@@ -1,0 +1,1862 @@
+[
+{
+"id": 211,
+"name": "Benfica"
+},
+{
+"id": 212,
+"name": "FC Porto"
+},
+{
+"id": 213,
+"name": "Feirense"
+},
+{
+"id": 214,
+"name": "Maritimo"
+},
+{
+"id": 215,
+"name": "Moreirense"
+},
+{
+"id": 216,
+"name": "Portimonense"
+},
+{
+"id": 217,
+"name": "SC Braga"
+},
+{
+"id": 218,
+"name": "Tondela"
+},
+{
+"id": 219,
+"name": "Vitoria Setubal"
+},
+{
+"id": 220,
+"name": "Aves"
+},
+{
+"id": 221,
+"name": "Belenenses"
+},
+{
+"id": 222,
+"name": "Boavista"
+},
+{
+"id": 223,
+"name": "Chaves"
+},
+{
+"id": 224,
+"name": "Vitória SC"
+},
+{
+"id": 225,
+"name": "Nacional"
+},
+{
+"id": 226,
+"name": "Rio Ave"
+},
+{
+"id": 227,
+"name": "Santa Clara"
+},
+{
+"id": 228,
+"name": "Sporting CP"
+},
+{
+"id": 229,
+"name": "Benfica B"
+},
+{
+"id": 230,
+"name": "Estoril"
+},
+{
+"id": 231,
+"name": "Farense"
+},
+{
+"id": 232,
+"name": "Guimaraes B"
+},
+{
+"id": 233,
+"name": "Oliveirense"
+},
+{
+"id": 234,
+"name": "Pacos Ferreira"
+},
+{
+"id": 235,
+"name": "Penafiel"
+},
+{
+"id": 236,
+"name": "SC Covilha"
+},
+{
+"id": 237,
+"name": "Varzim"
+},
+{
+"id": 238,
+"name": "Academico Viseu"
+},
+{
+"id": 239,
+"name": "Academica"
+},
+{
+"id": 240,
+"name": "Arouca"
+},
+{
+"id": 241,
+"name": "Cova De Piedade"
+},
+{
+"id": 242,
+"name": "Famalicao"
+},
+{
+"id": 243,
+"name": "FC Porto B"
+},
+{
+"id": 244,
+"name": "Leixoes"
+},
+{
+"id": 245,
+"name": "Mafra"
+},
+{
+"id": 246,
+"name": "SC Braga B"
+},
+{
+"id": 761,
+"name": "Sporting CP B"
+},
+{
+"id": 762,
+"name": "GIL Vicente"
+},
+{
+"id": 763,
+"name": "U. Madeira"
+},
+{
+"id": 807,
+"name": "Olhanense"
+},
+{
+"id": 808,
+"name": "Freamunde"
+},
+{
+"id": 809,
+"name": "Fafe"
+},
+{
+"id": 810,
+"name": "Vizela"
+},
+{
+"id": 4661,
+"name": "Beira-Mar"
+},
+{
+"id": 4662,
+"name": "União de Leiria"
+},
+{
+"id": 4664,
+"name": "Naval 1893"
+},
+{
+"id": 4716,
+"name": "Casa Pia"
+},
+{
+"id": 4717,
+"name": "Vilafranquense"
+},
+{
+"id": 4718,
+"name": "1º Dezembro"
+},
+{
+"id": 4719,
+"name": "AD Nogueirense"
+},
+{
+"id": 4720,
+"name": "AR São Martinho"
+},
+{
+"id": 4721,
+"name": "Alcains"
+},
+{
+"id": 4722,
+"name": "Aljustrelense"
+},
+{
+"id": 4723,
+"name": "Almancilense"
+},
+{
+"id": 4724,
+"name": "Alverca"
+},
+{
+"id": 4725,
+"name": "Amarante"
+},
+{
+"id": 4726,
+"name": "Amora"
+},
+{
+"id": 4727,
+"name": "Anadia"
+},
+{
+"id": 4728,
+"name": "Angrense"
+},
+{
+"id": 4729,
+"name": "Armacenenses"
+},
+{
+"id": 4730,
+"name": "Beneditense"
+},
+{
+"id": 4731,
+"name": "Benfica Castelo Branco"
+},
+{
+"id": 4732,
+"name": "CD Torres Novas"
+},
+{
+"id": 4733,
+"name": "Caldas"
+},
+{
+"id": 4734,
+"name": "Caçadores das Taipas"
+},
+{
+"id": 4735,
+"name": "Cesarense"
+},
+{
+"id": 4736,
+"name": "Chaves II"
+},
+{
+"id": 4737,
+"name": "Cinfães"
+},
+{
+"id": 4738,
+"name": "Coimbrões"
+},
+{
+"id": 4739,
+"name": "Condeixa"
+},
+{
+"id": 4740,
+"name": "Coutada"
+},
+{
+"id": 4741,
+"name": "Eirense"
+},
+{
+"id": 4742,
+"name": "Espinho"
+},
+{
+"id": 4743,
+"name": "FC Barreirense"
+},
+{
+"id": 4744,
+"name": "Felgueiras 1932"
+},
+{
+"id": 4745,
+"name": "Ferreiras"
+},
+{
+"id": 4746,
+"name": "Fátima"
+},
+{
+"id": 4747,
+"name": "GRAP"
+},
+{
+"id": 4748,
+"name": "Gafanha"
+},
+{
+"id": 4749,
+"name": "Gafetense"
+},
+{
+"id": 4750,
+"name": "Gondomar"
+},
+{
+"id": 4751,
+"name": "Gouveia"
+},
+{
+"id": 4752,
+"name": "Graciosa"
+},
+{
+"id": 4753,
+"name": "Ideal"
+},
+{
+"id": 4754,
+"name": "Joane"
+},
+{
+"id": 4755,
+"name": "Juventude Évora"
+},
+{
+"id": 4756,
+"name": "Lamego"
+},
+{
+"id": 4757,
+"name": "Leça"
+},
+{
+"id": 4758,
+"name": "Louletano"
+},
+{
+"id": 4759,
+"name": "Loures"
+},
+{
+"id": 4760,
+"name": "Lourinhanense"
+},
+{
+"id": 4761,
+"name": "Lusitano FCV"
+},
+{
+"id": 4762,
+"name": "Lusitano GC Évora"
+},
+{
+"id": 4763,
+"name": "Lusitânia"
+},
+{
+"id": 4764,
+"name": "Machico"
+},
+{
+"id": 4765,
+"name": "Maria da Fonte"
+},
+{
+"id": 4766,
+"name": "Marítimo Graciosa"
+},
+{
+"id": 4768,
+"name": "Merelinense"
+},
+{
+"id": 4769,
+"name": "Mirandela"
+},
+{
+"id": 4770,
+"name": "Montalegre"
+},
+{
+"id": 4771,
+"name": "Moura"
+},
+{
+"id": 4772,
+"name": "Oleiros"
+},
+{
+"id": 4773,
+"name": "Oliveira Hospital"
+},
+{
+"id": 4774,
+"name": "Olímpico do Montijo"
+},
+{
+"id": 4775,
+"name": "Oriental Lisboa"
+},
+{
+"id": 4776,
+"name": "Os Limianos"
+},
+{
+"id": 4777,
+"name": "Pampilhosa"
+},
+{
+"id": 4778,
+"name": "Paredes"
+},
+{
+"id": 4779,
+"name": "Pedras Rubras"
+},
+{
+"id": 4780,
+"name": "Pedras Salgadas"
+},
+{
+"id": 4781,
+"name": "Penalva Castelo"
+},
+{
+"id": 4782,
+"name": "Peniche"
+},
+{
+"id": 4783,
+"name": "Pinhalnovense"
+},
+{
+"id": 4784,
+"name": "Portalegrense"
+},
+{
+"id": 4785,
+"name": "Praia Milfontes"
+},
+{
+"id": 4786,
+"name": "Praiense"
+},
+{
+"id": 4787,
+"name": "Rabo Peixe"
+},
+{
+"id": 4788,
+"name": "Redondense"
+},
+{
+"id": 4789,
+"name": "Rio Tinto"
+},
+{
+"id": 4790,
+"name": "Régua"
+},
+{
+"id": 4791,
+"name": "Sacavenense"
+},
+{
+"id": 4792,
+"name": "Sanjoanense"
+},
+{
+"id": 4793,
+"name": "Santa Iria"
+},
+{
+"id": 4794,
+"name": "Sertanense"
+},
+{
+"id": 4795,
+"name": "Silves"
+},
+{
+"id": 4796,
+"name": "Sintrense"
+},
+{
+"id": 4797,
+"name": "Sporting Mêda"
+},
+{
+"id": 4798,
+"name": "Torcatense"
+},
+{
+"id": 4799,
+"name": "Torreense"
+},
+{
+"id": 4800,
+"name": "Trancoso"
+},
+{
+"id": 4801,
+"name": "Trofense"
+},
+{
+"id": 4802,
+"name": "União Idanhense"
+},
+{
+"id": 4803,
+"name": "União Santiago"
+},
+{
+"id": 4804,
+"name": "União de Tomar"
+},
+{
+"id": 4805,
+"name": "Valadares Gaia"
+},
+{
+"id": 4806,
+"name": "Vale Formoso"
+},
+{
+"id": 4807,
+"name": "Valenciano"
+},
+{
+"id": 4808,
+"name": "Vasco da Gama Vidigueira"
+},
+{
+"id": 4809,
+"name": "Vianense"
+},
+{
+"id": 4810,
+"name": "Vieira"
+},
+{
+"id": 4811,
+"name": "Vila Flor"
+},
+{
+"id": 4812,
+"name": "Vila Real"
+},
+{
+"id": 4813,
+"name": "Vila Silgueiros"
+},
+{
+"id": 4814,
+"name": "Vilaverdense"
+},
+{
+"id": 4815,
+"name": "Vinhais"
+},
+{
+"id": 4816,
+"name": "Vitória de Sernache"
+},
+{
+"id": 4817,
+"name": "Águeda"
+},
+{
+"id": 4818,
+"name": "Vasco da Gama"
+},
+{
+"id": 4819,
+"name": "AD Fornos Algodres"
+},
+{
+"id": 4820,
+"name": "Alcanenense"
+},
+{
+"id": 4821,
+"name": "Aliança de Gandra"
+},
+{
+"id": 4822,
+"name": "Almodôvar"
+},
+{
+"id": 4823,
+"name": "Alta Lisboa"
+},
+{
+"id": 4824,
+"name": "Arões"
+},
+{
+"id": 4825,
+"name": "Atlético Arcos"
+},
+{
+"id": 4826,
+"name": "Atlético Riachense"
+},
+{
+"id": 4827,
+"name": "Bragança"
+},
+{
+"id": 4828,
+"name": "Camacha"
+},
+{
+"id": 4829,
+"name": "Canelas 2010"
+},
+{
+"id": 4830,
+"name": "Castrense"
+},
+{
+"id": 4831,
+"name": "Cerveira"
+},
+{
+"id": 4832,
+"name": "Charneca Caparica"
+},
+{
+"id": 4833,
+"name": "Coruchense"
+},
+{
+"id": 4834,
+"name": "Crato"
+},
+{
+"id": 4835,
+"name": "Câmara de Lobos"
+},
+{
+"id": 4836,
+"name": "Eléctrico"
+},
+{
+"id": 4837,
+"name": "Esmoriz"
+},
+{
+"id": 4838,
+"name": "Esposende"
+},
+{
+"id": 4839,
+"name": "Estrela Vendas Novas"
+},
+{
+"id": 4840,
+"name": "Ferreira de Aves"
+},
+{
+"id": 4841,
+"name": "Flamengos"
+},
+{
+"id": 4842,
+"name": "Guadalupe"
+},
+{
+"id": 4843,
+"name": "Leiria e Marrazes"
+},
+{
+"id": 4844,
+"name": "Lusitano VRSA"
+},
+{
+"id": 4845,
+"name": "Marinhense"
+},
+{
+"id": 4846,
+"name": "Minas de Argozelo"
+},
+{
+"id": 4847,
+"name": "Moncarapachense"
+},
+{
+"id": 4848,
+"name": "Mondinense"
+},
+{
+"id": 4849,
+"name": "Monção"
+},
+{
+"id": 4850,
+"name": "Mortágua"
+},
+{
+"id": 4851,
+"name": "Mosteirense"
+},
+{
+"id": 4852,
+"name": "Operário"
+},
+{
+"id": 4853,
+"name": "Pombal"
+},
+{
+"id": 4854,
+"name": "Pêro Pinheiro"
+},
+{
+"id": 4855,
+"name": "Quarteirense"
+},
+{
+"id": 4856,
+"name": "Recreativo Canaviais"
+},
+{
+"id": 4858,
+"name": "Sabugal"
+},
+{
+"id": 4859,
+"name": "Salgueiros"
+},
+{
+"id": 4860,
+"name": "Sendim"
+},
+{
+"id": 4861,
+"name": "Sourense"
+},
+{
+"id": 4862,
+"name": "Sousense"
+},
+{
+"id": 4863,
+"name": "Tocha"
+},
+{
+"id": 4864,
+"name": "União Lamas"
+},
+{
+"id": 4865,
+"name": "Vitória Horta"
+},
+{
+"id": 4866,
+"name": "Águia FC Vimioso"
+},
+{
+"id": 4867,
+"name": "Águias do Moradal"
+},
+{
+"id": 4868,
+"name": "AD Satao"
+},
+{
+"id": 4869,
+"name": "Acad. Coimbra/S.Futebol"
+},
+{
+"id": 4870,
+"name": "Académico do Fundão"
+},
+{
+"id": 4871,
+"name": "Aguiar da Beira"
+},
+{
+"id": 4872,
+"name": "Atlético CP"
+},
+{
+"id": 4873,
+"name": "Atlético Malveira"
+},
+{
+"id": 4874,
+"name": "Barrosas"
+},
+{
+"id": 4875,
+"name": "Beira-Mar Almada"
+},
+{
+"id": 4876,
+"name": "Caniçal"
+},
+{
+"id": 4877,
+"name": "Carapinheirense"
+},
+{
+"id": 4878,
+"name": "Cartaxo"
+},
+{
+"id": 4879,
+"name": "Cerva"
+},
+{
+"id": 4880,
+"name": "Cruzado Canicense"
+},
+{
+"id": 4881,
+"name": "Estarreja"
+},
+{
+"id": 4882,
+"name": "Fabril Barreiro"
+},
+{
+"id": 4883,
+"name": "Fazendense"
+},
+{
+"id": 4884,
+"name": "Gavionenses"
+},
+{
+"id": 4885,
+"name": "Ginásio de Alcobaça"
+},
+{
+"id": 4886,
+"name": "Lagoa"
+},
+{
+"id": 4887,
+"name": "Moimenta da Beira"
+},
+{
+"id": 4888,
+"name": "Ponte da Barca"
+},
+{
+"id": 4889,
+"name": "Raimonda"
+},
+{
+"id": 4891,
+"name": "Sporting de Lourel"
+},
+{
+"id": 4892,
+"name": "São Roque (Açores)"
+},
+{
+"id": 4893,
+"name": "Torre de Moncorvo"
+},
+{
+"id": 4894,
+"name": "Tourizense"
+},
+{
+"id": 4895,
+"name": "Viana Alentejo"
+},
+{
+"id": 4896,
+"name": "Vilar de Perdizes"
+},
+{
+"id": 4897,
+"name": "Vinha da Rainha"
+},
+{
+"id": 6347,
+"name": "AD Portomosense"
+},
+{
+"id": 6348,
+"name": "Alcochetense"
+},
+{
+"id": 6349,
+"name": "Ançã"
+},
+{
+"id": 6350,
+"name": "Berço"
+},
+{
+"id": 6351,
+"name": "Bustelo"
+},
+{
+"id": 6352,
+"name": "Carção"
+},
+{
+"id": 6353,
+"name": "Castro Daire"
+},
+{
+"id": 6354,
+"name": "Fayal"
+},
+{
+"id": 6355,
+"name": "Fontinhas"
+},
+{
+"id": 6356,
+"name": "GD Prado"
+},
+{
+"id": 6357,
+"name": "Lagos"
+},
+{
+"id": 6358,
+"name": "Lusitânia Lourosa"
+},
+{
+"id": 6359,
+"name": "Manteigas"
+},
+{
+"id": 6360,
+"name": "Pampilhosense"
+},
+{
+"id": 6361,
+"name": "Penedo Gordo"
+},
+{
+"id": 6362,
+"name": "Pevidem"
+},
+{
+"id": 6363,
+"name": "Porto Cruz"
+},
+{
+"id": 6364,
+"name": "Rebordelo"
+},
+{
+"id": 6365,
+"name": "Rebordosa"
+},
+{
+"id": 6366,
+"name": "Sintra"
+},
+{
+"id": 6367,
+"name": "São João Ver"
+},
+{
+"id": 6368,
+"name": "União Almeirim"
+},
+{
+"id": 6369,
+"name": "União Santarém"
+},
+{
+"id": 6371,
+"name": "Velense"
+},
+{
+"id": 6372,
+"name": "Vila Cortez"
+},
+{
+"id": 6373,
+"name": "Vila Pouca"
+},
+{
+"id": 6374,
+"name": "Vila Velha de Ródão"
+},
+{
+"id": 6375,
+"name": "Vilarinho"
+},
+{
+"id": 7888,
+"name": "Benfica U19"
+},
+{
+"id": 7922,
+"name": "Porto U19"
+},
+{
+"id": 7997,
+"name": "Sporting CP U19"
+},
+{
+"id": 9911,
+"name": "Marítimo II"
+},
+{
+"id": 10122,
+"name": "Ginásio Figueirense"
+},
+{
+"id": 10144,
+"name": "Mação"
+},
+{
+"id": 10148,
+"name": "Mirandês"
+},
+{
+"id": 10149,
+"name": "Real"
+},
+{
+"id": 10905,
+"name": "Sporting Braga W"
+},
+{
+"id": 13162,
+"name": "Resende"
+},
+{
+"id": 13163,
+"name": "Santa Eulália"
+},
+{
+"id": 13164,
+"name": "Vasco da Gama AC"
+},
+{
+"id": 15125,
+"name": "Vidago"
+},
+{
+"id": 15126,
+"name": "Brito"
+},
+{
+"id": 15127,
+"name": "Rio Ave II"
+},
+{
+"id": 15128,
+"name": "Tirsense"
+},
+{
+"id": 15129,
+"name": "Belenenses II"
+},
+{
+"id": 15130,
+"name": "Estrela"
+},
+{
+"id": 15131,
+"name": "Oriental Dragon"
+},
+{
+"id": 15202,
+"name": "Alqueidão da Serra"
+},
+{
+"id": 15203,
+"name": "Amares"
+},
+{
+"id": 15204,
+"name": "Calvão"
+},
+{
+"id": 15205,
+"name": "Culatrense"
+},
+{
+"id": 15206,
+"name": "Foz"
+},
+{
+"id": 15207,
+"name": "Lusitano Évora 1911"
+},
+{
+"id": 15208,
+"name": "Madalena"
+},
+{
+"id": 15209,
+"name": "Santa Marta Penaguião"
+},
+{
+"id": 15210,
+"name": "União Ericeirense"
+},
+{
+"id": 15211,
+"name": "Vila Meã"
+},
+{
+"id": 15297,
+"name": "Estudantes Africanos"
+},
+{
+"id": 15298,
+"name": "Sesimbra"
+},
+{
+"id": 15299,
+"name": "União Montemor"
+},
+{
+"id": 15363,
+"name": "Ovarense"
+},
+{
+"id": 15458,
+"name": "Académica U23"
+},
+{
+"id": 15459,
+"name": "Belenenses U23"
+},
+{
+"id": 15460,
+"name": "Benfica U23"
+},
+{
+"id": 15461,
+"name": "Boavista U23"
+},
+{
+"id": 15462,
+"name": "Cova da Piedade U23"
+},
+{
+"id": 15463,
+"name": "Estoril U23"
+},
+{
+"id": 15464,
+"name": "Famalicão U23"
+},
+{
+"id": 15465,
+"name": "Leixões U23"
+},
+{
+"id": 15466,
+"name": "Marítimo U23"
+},
+{
+"id": 15467,
+"name": "Portimonense U23"
+},
+{
+"id": 15468,
+"name": "Rio Ave U23"
+},
+{
+"id": 15469,
+"name": "Sporting Braga U23"
+},
+{
+"id": 15470,
+"name": "Sporting CP U23"
+},
+{
+"id": 15471,
+"name": "Vitória Guimarães U23"
+},
+{
+"id": 15495,
+"name": "SL Benfica W"
+},
+{
+"id": 17378,
+"name": "Abrantes e Benfica"
+},
+{
+"id": 17379,
+"name": "Arronches e Benfica"
+},
+{
+"id": 17380,
+"name": "Damaiense"
+},
+{
+"id": 17381,
+"name": "Desportos de Glória"
+},
+{
+"id": 17382,
+"name": "Forjães SC"
+},
+{
+"id": 17383,
+"name": "GR Vigor Mocidade"
+},
+{
+"id": 17384,
+"name": "Guarda Desportiva"
+},
+{
+"id": 17385,
+"name": "Imortal Albufeira"
+},
+{
+"id": 17386,
+"name": "Macedo Cavaleiros"
+},
+{
+"id": 17387,
+"name": "Matamourisquense"
+},
+{
+"id": 17388,
+"name": "O Elvas"
+},
+{
+"id": 17389,
+"name": "Pedroso"
+},
+{
+"id": 17390,
+"name": "Santa Cruz de Alvarenga"
+},
+{
+"id": 17391,
+"name": "União de Coimbra"
+},
+{
+"id": 17392,
+"name": "Vasco Gama VF do Campo"
+},
+{
+"id": 17393,
+"name": "Âncora Praia"
+},
+{
+"id": 17442,
+"name": "FC Serpa"
+},
+{
+"id": 17474,
+"name": "Farense U23"
+},
+{
+"id": 17475,
+"name": "Vizela U23"
+},
+{
+"id": 17692,
+"name": "CF Os Belenenses"
+},
+{
+"id": 17775,
+"name": "Alpendorada"
+},
+{
+"id": 17776,
+"name": "CD Olivais e Moscavide"
+},
+{
+"id": 17777,
+"name": "Moitense"
+},
+{
+"id": 17778,
+"name": "Ribeirão"
+},
+{
+"id": 17779,
+"name": "São Roque"
+},
+{
+"id": 17985,
+"name": "Comércio Indústria"
+},
+{
+"id": 19824,
+"name": "Estrela U23"
+},
+{
+"id": 19825,
+"name": "Gil Vicente U23"
+},
+{
+"id": 19826,
+"name": "Mafra U23"
+},
+{
+"id": 20035,
+"name": "Atlético Reguengos"
+},
+{
+"id": 20036,
+"name": "Dumiense"
+},
+{
+"id": 20037,
+"name": "Lajense"
+},
+{
+"id": 20038,
+"name": "Os Marialvas"
+},
+{
+"id": 20039,
+"name": "Pedrógão São Pedro"
+},
+{
+"id": 20040,
+"name": "Ribeira Brava"
+},
+{
+"id": 20041,
+"name": "UD Rio Maior"
+},
+{
+"id": 20042,
+"name": "UD da Serra"
+},
+{
+"id": 20350,
+"name": "1º Maio Funchal"
+},
+{
+"id": 20351,
+"name": "Courense"
+},
+{
+"id": 20352,
+"name": "Monte Trigo"
+},
+{
+"id": 20353,
+"name": "Recreativa de Lamelas"
+},
+{
+"id": 20355,
+"name": "SC Paivense"
+},
+{
+"id": 20356,
+"name": "Vila Caíz"
+},
+{
+"id": 20505,
+"name": "Albergaria W"
+},
+{
+"id": 20506,
+"name": "Ouriense W"
+},
+{
+"id": 20507,
+"name": "Amora W"
+},
+{
+"id": 20508,
+"name": "Damaiense W"
+},
+{
+"id": 20509,
+"name": "Famalicão W"
+},
+{
+"id": 20510,
+"name": "Marítimo W"
+},
+{
+"id": 20511,
+"name": "Sporting CP W"
+},
+{
+"id": 20512,
+"name": "Torreense W"
+},
+{
+"id": 20513,
+"name": "Valadares Gaia W"
+},
+{
+"id": 20514,
+"name": "Vilaverdense W"
+},
+{
+"id": 21595,
+"name": "AVS"
+},
+{
+"id": 21653,
+"name": "Racing Seixal W"
+},
+{
+"id": 21718,
+"name": "Academico Viseu U23"
+},
+{
+"id": 21719,
+"name": "Santa Clara U23"
+},
+{
+"id": 21720,
+"name": "Torreense U23"
+},
+{
+"id": 22087,
+"name": "Portosantense"
+},
+{
+"id": 22088,
+"name": "Sandinenses"
+},
+{
+"id": 22089,
+"name": "AD Marco 09"
+},
+{
+"id": 22090,
+"name": "CF Oliveira Douro"
+},
+{
+"id": 22091,
+"name": "Florgrade"
+},
+{
+"id": 22092,
+"name": "FC Alverca II"
+},
+{
+"id": 22102,
+"name": "Alba"
+},
+{
+"id": 22158,
+"name": "Aliados Lordelo"
+},
+{
+"id": 22159,
+"name": "Amiense"
+},
+{
+"id": 22160,
+"name": "Lanheses"
+},
+{
+"id": 22161,
+"name": "Lobão"
+},
+{
+"id": 22162,
+"name": "Luzense"
+},
+{
+"id": 22163,
+"name": "Os Vilanovenses"
+},
+{
+"id": 22164,
+"name": "Padernense"
+},
+{
+"id": 22165,
+"name": "Ponte"
+},
+{
+"id": 22166,
+"name": "Portel"
+},
+{
+"id": 22167,
+"name": "Proença-a-Nova"
+},
+{
+"id": 22168,
+"name": "Quarteirense SAD"
+},
+{
+"id": 22169,
+"name": "União Micaelense"
+},
+{
+"id": 22170,
+"name": "Vitória do Pico"
+},
+{
+"id": 22375,
+"name": "Sporting Braga U19"
+},
+{
+"id": 22394,
+"name": "Famalicão U19"
+},
+{
+"id": 22415,
+"name": "Benfica U21"
+},
+{
+"id": 22495,
+"name": "Santa Maria FC"
+},
+{
+"id": 22499,
+"name": "Portugal U16"
+},
+{
+"id": 22504,
+"name": "Academica U19"
+},
+{
+"id": 22505,
+"name": "Academico Viseu U19"
+},
+{
+"id": 22506,
+"name": "Alverca U19"
+},
+{
+"id": 22507,
+"name": "Beira Mar U19"
+},
+{
+"id": 22508,
+"name": "Belenenses U19"
+},
+{
+"id": 22509,
+"name": "Boavista U19"
+},
+{
+"id": 22510,
+"name": "Chaves U19"
+},
+{
+"id": 22511,
+"name": "Estoril U19"
+},
+{
+"id": 22512,
+"name": "Gil Vicente U19"
+},
+{
+"id": 22513,
+"name": "Lusitania FC U19"
+},
+{
+"id": 22514,
+"name": "Lusitânia U19"
+},
+{
+"id": 22515,
+"name": "Maritimo U19"
+},
+{
+"id": 22516,
+"name": "Pacos Ferreira U19"
+},
+{
+"id": 22517,
+"name": "Rio Ave U19"
+},
+{
+"id": 22518,
+"name": "SC Farense U19"
+},
+{
+"id": 22519,
+"name": "Torreense U19"
+},
+{
+"id": 22520,
+"name": "Vitoria Guimaraes U19"
+},
+{
+"id": 22521,
+"name": "Vitoria Setubal U19"
+},
+{
+"id": 22522,
+"name": "Vizela U19"
+},
+{
+"id": 24442,
+"name": "Casa Pia U19"
+},
+{
+"id": 24443,
+"name": "Feirense U19"
+},
+{
+"id": 24444,
+"name": "Mafra U19"
+},
+{
+"id": 24445,
+"name": "Oliveirense U19"
+},
+{
+"id": 24446,
+"name": "Tondela U19"
+},
+{
+"id": 24447,
+"name": "União Nogueirense U19"
+},
+{
+"id": 24458,
+"name": "Estoril Praia W"
+},
+{
+"id": 24535,
+"name": "Guarda"
+},
+{
+"id": 24536,
+"name": "Estrela II"
+},
+{
+"id": 24637,
+"name": "CF Benfica"
+},
+{
+"id": 24638,
+"name": "Cardielense"
+},
+{
+"id": 24639,
+"name": "Ferreira Zêzere"
+},
+{
+"id": 24640,
+"name": "Juventude Gaula"
+},
+{
+"id": 24641,
+"name": "Maia Lidador"
+},
+{
+"id": 24642,
+"name": "O Grandolense"
+},
+{
+"id": 24643,
+"name": "Oliveira de Frades"
+},
+{
+"id": 24644,
+"name": "Valpaços"
+},
+{
+"id": 24645,
+"name": "Vieirense"
+},
+{
+"id": 26193,
+"name": "Celoricense"
+},
+{
+"id": 26194,
+"name": "Aparecida"
+},
+{
+"id": 26195,
+"name": "Samora Correir"
+},
+{
+"id": 26257,
+"name": "União Leiria U23"
+},
+{
+"id": 26300,
+"name": "Moreirense U19"
+},
+{
+"id": 26301,
+"name": "Santa Clara U19"
+},
+{
+"id": 26302,
+"name": "União Leiria U19"
+},
+{
+"id": 26476,
+"name": "Carregal"
+},
+{
+"id": 26477,
+"name": "Celeirós"
+},
+{
+"id": 26478,
+"name": "Ch. Caparica"
+},
+{
+"id": 26479,
+"name": "Correlhã"
+},
+{
+"id": 26480,
+"name": "Nazarenos"
+},
+{
+"id": 26481,
+"name": "Pontassolense"
+},
+{
+"id": 26482,
+"name": "SC Celoricense"
+},
+{
+"id": 26483,
+"name": "Urzelinense"
+},
+{
+"id": 26671,
+"name": "Uniao Nogueirense"
+},
+{
+"id": 26782,
+"name": "Racing Power W"
+},
+{
+"id": 26783,
+"name": "Rio Ave W"
+},
+{
+"id": 26784,
+"name": "Vitoria Guimaraes W"
+},
+{
+"id": 26823,
+"name": "Portimonense B"
+},
+{
+"id": 27166,
+"name": "Portugal U16 W"
+},
+{
+"id": 27167,
+"name": "Portugal U18 W"
+},
+{
+"id": 27168,
+"name": "Portugal U23 W"
+},
+{
+"id": 27745,
+"name": "Gil Vicente W"
+},
+{
+"id": 27746,
+"name": "Albergaria/Durit W"
+},
+{
+"id": 28000,
+"name": "Oriental U19"
+},
+{
+"id": 28013,
+"name": "Felgueiras U23"
+},
+{
+"id": 28014,
+"name": "Moreirense U23"
+},
+{
+"id": 28015,
+"name": "Penafiel U23"
+},
+{
+"id": 28044,
+"name": "Santa Clara B"
+},
+{
+"id": 28053,
+"name": "Estrela Calheta"
+},
+{
+"id": 28057,
+"name": "Porto W"
+},
+{
+"id": 28132,
+"name": "Bombarralense"
+},
+{
+"id": 28133,
+"name": "Ermesinde"
+},
+{
+"id": 28134,
+"name": "Messejanense"
+},
+{
+"id": 28135,
+"name": "Mocarriense"
+},
+{
+"id": 28136,
+"name": "Pacos de Brandao"
+},
+{
+"id": 28137,
+"name": "SC Barreiro"
+},
+{
+"id": 28138,
+"name": "Santo Antonio"
+},
+{
+"id": 28139,
+"name": "Uniao de Pombal"
+},
+{
+"id": 28185,
+"name": "FC Porto U21"
+},
+{
+"id": 28368,
+"name": "Portugal U20 W"
+},
+{
+"id": 28445,
+"name": "AD Oliveirense"
+},
+{
+"id": 28657,
+"name": "CD Lajense"
+}
+]

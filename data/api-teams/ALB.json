@@ -1,0 +1,374 @@
+[
+{
+"id": 577,
+"name": "FK Kukesi"
+},
+{
+"id": 605,
+"name": "Skenderbeu Korce"
+},
+{
+"id": 694,
+"name": "Tirana"
+},
+{
+"id": 708,
+"name": "Partizani"
+},
+{
+"id": 2256,
+"name": "Laci"
+},
+{
+"id": 2261,
+"name": "Luftetari Gjirokaster"
+},
+{
+"id": 3317,
+"name": "Flamurtari"
+},
+{
+"id": 3318,
+"name": "Kamza"
+},
+{
+"id": 3319,
+"name": "Kastrioti Krujë"
+},
+{
+"id": 3320,
+"name": "Teuta Durrës"
+},
+{
+"id": 3321,
+"name": "Apolonia Fier"
+},
+{
+"id": 3322,
+"name": "Besa Kavajë"
+},
+{
+"id": 3323,
+"name": "Besëlidhja Lezhë"
+},
+{
+"id": 3324,
+"name": "Burreli"
+},
+{
+"id": 3325,
+"name": "Bylis"
+},
+{
+"id": 3326,
+"name": "Dinamo Tirana"
+},
+{
+"id": 3327,
+"name": "Egnatia Rrogozhinë"
+},
+{
+"id": 3328,
+"name": "Elbasani"
+},
+{
+"id": 3329,
+"name": "Erzeni Shijak"
+},
+{
+"id": 3330,
+"name": "Iliria Fushë-Krujë"
+},
+{
+"id": 3331,
+"name": "Korabi Peshkopi"
+},
+{
+"id": 3332,
+"name": "Lushnja"
+},
+{
+"id": 3333,
+"name": "Oriku"
+},
+{
+"id": 3334,
+"name": "Pogradeci"
+},
+{
+"id": 3335,
+"name": "Shënkolli"
+},
+{
+"id": 3336,
+"name": "Tomori Berat"
+},
+{
+"id": 3337,
+"name": "Turbina Cërrik"
+},
+{
+"id": 3338,
+"name": "Veleçiku Koplik"
+},
+{
+"id": 3339,
+"name": "Vllaznia Shkodër"
+},
+{
+"id": 3340,
+"name": "Vora"
+},
+{
+"id": 3834,
+"name": "Naftëtari Kuçovë"
+},
+{
+"id": 3835,
+"name": "Shkumbini Peqin"
+},
+{
+"id": 3836,
+"name": "Tërbuni Pukë"
+},
+{
+"id": 3837,
+"name": "Vllaznia Shkodër II"
+},
+{
+"id": 3838,
+"name": "Mamurrasi"
+},
+{
+"id": 3839,
+"name": "Sopoti Librazhd"
+},
+{
+"id": 4670,
+"name": "Ada Velipojë"
+},
+{
+"id": 4671,
+"name": "Butrinti Sarandë"
+},
+{
+"id": 7507,
+"name": "Devolli"
+},
+{
+"id": 7932,
+"name": "Shkëndija Tiranë U19"
+},
+{
+"id": 9379,
+"name": "Morocco A'"
+},
+{
+"id": 10702,
+"name": "Albpetrol Patos"
+},
+{
+"id": 10703,
+"name": "Himara"
+},
+{
+"id": 10704,
+"name": "Gramshi"
+},
+{
+"id": 10705,
+"name": "Gramozi Ersekë"
+},
+{
+"id": 10706,
+"name": "Skrapari"
+},
+{
+"id": 10707,
+"name": "Vlora"
+},
+{
+"id": 10716,
+"name": "Internacional Tirana"
+},
+{
+"id": 10717,
+"name": "Kevitan"
+},
+{
+"id": 10718,
+"name": "Klosi"
+},
+{
+"id": 10719,
+"name": "Kukësi II"
+},
+{
+"id": 10720,
+"name": "Luzi 2008"
+},
+{
+"id": 10721,
+"name": "Partizani Tirana II"
+},
+{
+"id": 10722,
+"name": "Spartaku Tiranë"
+},
+{
+"id": 10723,
+"name": "Tirana II"
+},
+{
+"id": 10724,
+"name": "Delvina"
+},
+{
+"id": 10725,
+"name": "Këlcyra"
+},
+{
+"id": 10726,
+"name": "Maliqi"
+},
+{
+"id": 10727,
+"name": "Memaliaj"
+},
+{
+"id": 10728,
+"name": "Përmeti"
+},
+{
+"id": 10729,
+"name": "Tepelena"
+},
+{
+"id": 10730,
+"name": "Term"
+},
+{
+"id": 10731,
+"name": "Domosdova Prrenjas"
+},
+{
+"id": 10906,
+"name": "Vllaznia W"
+},
+{
+"id": 11143,
+"name": "Sukthi"
+},
+{
+"id": 11144,
+"name": "Olimpiku Tiranë"
+},
+{
+"id": 11145,
+"name": "Teuta Durrës II"
+},
+{
+"id": 11146,
+"name": "Pashtriku Has"
+},
+{
+"id": 11147,
+"name": "Bilisht Sporti"
+},
+{
+"id": 14611,
+"name": "Mirdita"
+},
+{
+"id": 14612,
+"name": "Selenicë"
+},
+{
+"id": 15510,
+"name": "Bulqiza"
+},
+{
+"id": 15511,
+"name": "Valbona"
+},
+{
+"id": 15512,
+"name": "Labëria"
+},
+{
+"id": 16386,
+"name": "Apolonia U19"
+},
+{
+"id": 17693,
+"name": "Akademia Futbollit U19"
+},
+{
+"id": 17739,
+"name": "Murlani"
+},
+{
+"id": 17740,
+"name": "Luftëtari"
+},
+{
+"id": 20406,
+"name": "AF Elbasani"
+},
+{
+"id": 22351,
+"name": "Adriatiku"
+},
+{
+"id": 22352,
+"name": "Albanët"
+},
+{
+"id": 24973,
+"name": "Bylis U19"
+},
+{
+"id": 25021,
+"name": "Basania"
+},
+{
+"id": 26628,
+"name": "Skënderbeu U19"
+},
+{
+"id": 26638,
+"name": "Partizani W"
+},
+{
+"id": 27073,
+"name": "Albania U16 W"
+},
+{
+"id": 27074,
+"name": "Albania U19 W"
+},
+{
+"id": 27602,
+"name": "Vllaznia U18"
+},
+{
+"id": 27735,
+"name": "Bylis B"
+},
+{
+"id": 27867,
+"name": "Apolonia Fier W"
+},
+{
+"id": 28405,
+"name": "Partizani U19"
+},
+{
+"id": 28449,
+"name": "Eagle FA"
+},
+{
+"id": 28450,
+"name": "Shiroka"
+}
+]

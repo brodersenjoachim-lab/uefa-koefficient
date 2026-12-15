@@ -1,0 +1,994 @@
+[
+{
+"id": 379,
+"name": "FC Slutsk"
+},
+{
+"id": 380,
+"name": "FC Minsk"
+},
+{
+"id": 381,
+"name": "Smolevichi-Sti"
+},
+{
+"id": 382,
+"name": "FC Vitebsk"
+},
+{
+"id": 383,
+"name": "Torpedo Minsk"
+},
+{
+"id": 384,
+"name": "FC Dnepr Mogilev"
+},
+{
+"id": 385,
+"name": "Torpedo Zhodino"
+},
+{
+"id": 386,
+"name": "Dinamo Brest"
+},
+{
+"id": 387,
+"name": "Neman"
+},
+{
+"id": 388,
+"name": "Bate Borisov"
+},
+{
+"id": 389,
+"name": "FC Gomel"
+},
+{
+"id": 390,
+"name": "Gorodeya"
+},
+{
+"id": 391,
+"name": "FC Isloch Minsk R."
+},
+{
+"id": 392,
+"name": "Shakhter Soligorsk"
+},
+{
+"id": 393,
+"name": "Fc Luch Minsk"
+},
+{
+"id": 394,
+"name": "Dinamo Minsk"
+},
+{
+"id": 749,
+"name": "FC Krumkachy"
+},
+{
+"id": 750,
+"name": "Naftan"
+},
+{
+"id": 751,
+"name": "Slavia Mozyr"
+},
+{
+"id": 792,
+"name": "FC Belshina Bobruisk"
+},
+{
+"id": 793,
+"name": "Granit Mikashevichy"
+},
+{
+"id": 2433,
+"name": "FC Energetik-Bgu Minsk"
+},
+{
+"id": 3383,
+"name": "Baranovichi"
+},
+{
+"id": 3384,
+"name": "Belshina"
+},
+{
+"id": 3385,
+"name": "Granit"
+},
+{
+"id": 3386,
+"name": "Khimik Svetlogorsk"
+},
+{
+"id": 3387,
+"name": "Lida"
+},
+{
+"id": 3388,
+"name": "Lokomotiv Gomel"
+},
+{
+"id": 3389,
+"name": "NFK Minsk"
+},
+{
+"id": 3390,
+"name": "Orsha"
+},
+{
+"id": 3391,
+"name": "Ruh Brest"
+},
+{
+"id": 3392,
+"name": "Slonim"
+},
+{
+"id": 3393,
+"name": "Smorgon"
+},
+{
+"id": 3394,
+"name": "Sputnik"
+},
+{
+"id": 3395,
+"name": "Volna"
+},
+{
+"id": 4270,
+"name": "YuA-Stroy-DYuSSh"
+},
+{
+"id": 4271,
+"name": "Čist́"
+},
+{
+"id": 4272,
+"name": "Neman-Agro"
+},
+{
+"id": 4273,
+"name": "Osipovichy"
+},
+{
+"id": 4274,
+"name": "Ynergetyk-BDU"
+},
+{
+"id": 4275,
+"name": "Oshmyany"
+},
+{
+"id": 4276,
+"name": "Zorka-BDU"
+},
+{
+"id": 7792,
+"name": "Belshina II"
+},
+{
+"id": 7793,
+"name": "DYuSSh-3 Pinsk"
+},
+{
+"id": 7794,
+"name": "Energosbyt-BSATU"
+},
+{
+"id": 7795,
+"name": "Gorki"
+},
+{
+"id": 7796,
+"name": "Ivatsevichi"
+},
+{
+"id": 7797,
+"name": "Kletsk"
+},
+{
+"id": 7798,
+"name": "Molodechno-DYuSSh 4"
+},
+{
+"id": 7799,
+"name": "SMI Autotrans"
+},
+{
+"id": 7800,
+"name": "Uzda"
+},
+{
+"id": 7801,
+"name": "Viktoriya Maryina Horka"
+},
+{
+"id": 7802,
+"name": "Bumprom"
+},
+{
+"id": 7803,
+"name": "Lyuban'"
+},
+{
+"id": 7804,
+"name": "SDJuShOR-3"
+},
+{
+"id": 7805,
+"name": "SDJuShOR-8"
+},
+{
+"id": 7806,
+"name": "Sbornaya TF"
+},
+{
+"id": 7807,
+"name": "Dyussh-DSK"
+},
+{
+"id": 7808,
+"name": "ML Vitebsk"
+},
+{
+"id": 7809,
+"name": "Montazhnik"
+},
+{
+"id": 7810,
+"name": "Torpedo Mogilev"
+},
+{
+"id": 7811,
+"name": "Vertykal"
+},
+{
+"id": 7812,
+"name": "Victoria Maryina Gorka"
+},
+{
+"id": 7813,
+"name": "Zabudova-2007"
+},
+{
+"id": 9419,
+"name": "Arsenal"
+},
+{
+"id": 10239,
+"name": "DYuSSh Pinskiy rayon"
+},
+{
+"id": 10240,
+"name": "Detskosel'skiy"
+},
+{
+"id": 10241,
+"name": "Feniks"
+},
+{
+"id": 10242,
+"name": "PK imya Kremko"
+},
+{
+"id": 10243,
+"name": "Servolyuks"
+},
+{
+"id": 10895,
+"name": "Minsk W"
+},
+{
+"id": 11247,
+"name": "Byaroza 2010"
+},
+{
+"id": 11248,
+"name": "Kobrin"
+},
+{
+"id": 11249,
+"name": "Minsk II"
+},
+{
+"id": 11250,
+"name": "Polotsk"
+},
+{
+"id": 11251,
+"name": "SKVICH"
+},
+{
+"id": 11252,
+"name": "DSK Gomel"
+},
+{
+"id": 11253,
+"name": "Rudensk"
+},
+{
+"id": 11254,
+"name": "Kolos-Druzhba"
+},
+{
+"id": 11255,
+"name": "Krutogorye"
+},
+{
+"id": 11256,
+"name": "Priozerie"
+},
+{
+"id": 11257,
+"name": "Spartak"
+},
+{
+"id": 11258,
+"name": "Zhlobin"
+},
+{
+"id": 11259,
+"name": "Livadyya"
+},
+{
+"id": 11260,
+"name": "Neman Mosty"
+},
+{
+"id": 11261,
+"name": "Partizan Minsk"
+},
+{
+"id": 11262,
+"name": "Slavianin"
+},
+{
+"id": 11263,
+"name": "Vitebsk II"
+},
+{
+"id": 11264,
+"name": "BelCard"
+},
+{
+"id": 11265,
+"name": "Beltransgaz"
+},
+{
+"id": 11266,
+"name": "Dinamo Minsk II"
+},
+{
+"id": 11267,
+"name": "Dnepr Mogilev II"
+},
+{
+"id": 11268,
+"name": "MOFK"
+},
+{
+"id": 11269,
+"name": "Miory"
+},
+{
+"id": 11270,
+"name": "Smolevichy"
+},
+{
+"id": 11643,
+"name": "BATE Res."
+},
+{
+"id": 11644,
+"name": "Belshina Res."
+},
+{
+"id": 11645,
+"name": "Dinamo Brest Res."
+},
+{
+"id": 11646,
+"name": "Dinamo Minsk Res."
+},
+{
+"id": 11647,
+"name": "Energetyk-BGU Res."
+},
+{
+"id": 11648,
+"name": "FK Ruh Brest Res."
+},
+{
+"id": 11649,
+"name": "Gorodeya Res."
+},
+{
+"id": 11650,
+"name": "Isloch Res."
+},
+{
+"id": 11651,
+"name": "Minsk Res."
+},
+{
+"id": 11652,
+"name": "Neman Grodno Res."
+},
+{
+"id": 11653,
+"name": "Shakhtyor Res."
+},
+{
+"id": 11654,
+"name": "Slavia Res."
+},
+{
+"id": 11655,
+"name": "Slutsk Res."
+},
+{
+"id": 11656,
+"name": "Smolevichy-STI Res."
+},
+{
+"id": 11657,
+"name": "Torpedo Zhodino Res."
+},
+{
+"id": 11658,
+"name": "Vitebsk Res."
+},
+{
+"id": 13144,
+"name": "BGU Minsk"
+},
+{
+"id": 13145,
+"name": "Chayka Zelva"
+},
+{
+"id": 13146,
+"name": "Dinamo Malorita"
+},
+{
+"id": 13147,
+"name": "Kronon"
+},
+{
+"id": 13148,
+"name": "Meliorator Zhitkovichi"
+},
+{
+"id": 13149,
+"name": "Ostrovets FC"
+},
+{
+"id": 13150,
+"name": "Pershiy Regien"
+},
+{
+"id": 13151,
+"name": "Shakhtyor Petrikov"
+},
+{
+"id": 13967,
+"name": "Alfa"
+},
+{
+"id": 13968,
+"name": "Novaya Pripyat"
+},
+{
+"id": 13969,
+"name": "Sparta Volkovysk"
+},
+{
+"id": 13970,
+"name": "Stroitel Kapyl"
+},
+{
+"id": 16388,
+"name": "Dinamo Minsk U19"
+},
+{
+"id": 16484,
+"name": "Gomel Res."
+},
+{
+"id": 16485,
+"name": "Smorgon Res."
+},
+{
+"id": 16486,
+"name": "Sputnik Res."
+},
+{
+"id": 16625,
+"name": "BC Maxline"
+},
+{
+"id": 16626,
+"name": "Belaya Rus"
+},
+{
+"id": 16627,
+"name": "Berezino"
+},
+{
+"id": 16628,
+"name": "Brestzhilstroy"
+},
+{
+"id": 16629,
+"name": "Cementnik"
+},
+{
+"id": 16630,
+"name": "DYUSSH Stolin"
+},
+{
+"id": 16631,
+"name": "Drogichin"
+},
+{
+"id": 16632,
+"name": "Euroexport"
+},
+{
+"id": 16633,
+"name": "FC Chashniki"
+},
+{
+"id": 16634,
+"name": "FK Glubokoe"
+},
+{
+"id": 16635,
+"name": "FK Viliya"
+},
+{
+"id": 16636,
+"name": "Falko"
+},
+{
+"id": 16637,
+"name": "Gaina"
+},
+{
+"id": 16638,
+"name": "Gazovik"
+},
+{
+"id": 16639,
+"name": "Gorodok lions"
+},
+{
+"id": 16640,
+"name": "Grodnensky"
+},
+{
+"id": 16641,
+"name": "HCS-Olympia"
+},
+{
+"id": 16642,
+"name": "Ivanovo"
+},
+{
+"id": 16643,
+"name": "Kolos Cherven"
+},
+{
+"id": 16644,
+"name": "Kostyukovichy"
+},
+{
+"id": 16645,
+"name": "Krasnopole"
+},
+{
+"id": 16646,
+"name": "Krechet"
+},
+{
+"id": 16647,
+"name": "Krupki"
+},
+{
+"id": 16648,
+"name": "Lepel"
+},
+{
+"id": 16649,
+"name": "Leskhoz"
+},
+{
+"id": 16650,
+"name": "Lida II"
+},
+{
+"id": 16651,
+"name": "Livadija"
+},
+{
+"id": 16652,
+"name": "Luninets"
+},
+{
+"id": 16653,
+"name": "Mozyr NPZ"
+},
+{
+"id": 16654,
+"name": "Myasokombinat"
+},
+{
+"id": 16655,
+"name": "Nadezhda"
+},
+{
+"id": 16656,
+"name": "Niva"
+},
+{
+"id": 16657,
+"name": "Niva Tolochin"
+},
+{
+"id": 16658,
+"name": "PMTs Postavy"
+},
+{
+"id": 16659,
+"name": "Prodcenter"
+},
+{
+"id": 16660,
+"name": "Pruzhany"
+},
+{
+"id": 16661,
+"name": "SMIavtotrans"
+},
+{
+"id": 16662,
+"name": "Schuchin"
+},
+{
+"id": 16663,
+"name": "Senno"
+},
+{
+"id": 16664,
+"name": "Slonim City"
+},
+{
+"id": 16665,
+"name": "Smena Vawkavysk"
+},
+{
+"id": 16666,
+"name": "Starye Dorogi"
+},
+{
+"id": 16667,
+"name": "Svislach"
+},
+{
+"id": 16668,
+"name": "Veras"
+},
+{
+"id": 16677,
+"name": "Spartak Slutsk"
+},
+{
+"id": 16708,
+"name": "AviaDor Orsha"
+},
+{
+"id": 16709,
+"name": "Partizan Salihorsk"
+},
+{
+"id": 16710,
+"name": "Postavy"
+},
+{
+"id": 16711,
+"name": "Svetlogorsk"
+},
+{
+"id": 16712,
+"name": "Tsementnik"
+},
+{
+"id": 16729,
+"name": "Urozhaynaya"
+},
+{
+"id": 16839,
+"name": "Dinamo-BGU W"
+},
+{
+"id": 17941,
+"name": "Belarus U17"
+},
+{
+"id": 18842,
+"name": "Bobovnya"
+},
+{
+"id": 18843,
+"name": "DYuSSh Orsha"
+},
+{
+"id": 18844,
+"name": "DYuSSh-2 Rechitsa"
+},
+{
+"id": 18845,
+"name": "Dnepr Rogachev"
+},
+{
+"id": 18846,
+"name": "FSK Dyatlovo"
+},
+{
+"id": 18847,
+"name": "Fakel Novogrudok"
+},
+{
+"id": 18848,
+"name": "Favorit"
+},
+{
+"id": 18849,
+"name": "Iput DYuSSh"
+},
+{
+"id": 18850,
+"name": "Kirovsk"
+},
+{
+"id": 18851,
+"name": "Neman Belkard"
+},
+{
+"id": 18852,
+"name": "Niva Chausy"
+},
+{
+"id": 18853,
+"name": "Orientir"
+},
+{
+"id": 18854,
+"name": "SOZh Krichev"
+},
+{
+"id": 18855,
+"name": "Serebryanka"
+},
+{
+"id": 18856,
+"name": "Traktor Minsk"
+},
+{
+"id": 18857,
+"name": "Uni Minsk"
+},
+{
+"id": 18858,
+"name": "Veles 2020"
+},
+{
+"id": 18859,
+"name": "Vetka DYuSSh"
+},
+{
+"id": 18860,
+"name": "Zarya Krugloe"
+},
+{
+"id": 18861,
+"name": "Zhodino Yuzhnoe"
+},
+{
+"id": 18980,
+"name": "Tekhnolog"
+},
+{
+"id": 19663,
+"name": "Dinamo Brest II"
+},
+{
+"id": 21039,
+"name": "Naftan Res."
+},
+{
+"id": 21238,
+"name": "Agro-Pelishche"
+},
+{
+"id": 21239,
+"name": "BFSO Dinamo"
+},
+{
+"id": 21240,
+"name": "Bykhov"
+},
+{
+"id": 21241,
+"name": "Drut Belynichi"
+},
+{
+"id": 21242,
+"name": "Gantsevichi"
+},
+{
+"id": 21243,
+"name": "Klimovichy"
+},
+{
+"id": 21244,
+"name": "Kolos Kirovsk"
+},
+{
+"id": 21245,
+"name": "Kommunalnik Beloozersk"
+},
+{
+"id": 21246,
+"name": "Lyakhavitski Volat"
+},
+{
+"id": 21247,
+"name": "Mikashevichi"
+},
+{
+"id": 21248,
+"name": "Molodechno-2018 II"
+},
+{
+"id": 21249,
+"name": "Port SK"
+},
+{
+"id": 21250,
+"name": "Ptich"
+},
+{
+"id": 21251,
+"name": "Slavgorod"
+},
+{
+"id": 21252,
+"name": "Smorgon II"
+},
+{
+"id": 21253,
+"name": "Stroitel Slutsk"
+},
+{
+"id": 21254,
+"name": "Torpeda"
+},
+{
+"id": 21255,
+"name": "Tsentr Futbola"
+},
+{
+"id": 21256,
+"name": "Vikhra"
+},
+{
+"id": 21257,
+"name": "Volna Pinsk II"
+},
+{
+"id": 21294,
+"name": "Dribin"
+},
+{
+"id": 21307,
+"name": "FSK Ostrovets"
+},
+{
+"id": 21308,
+"name": "Olsa Klichev"
+},
+{
+"id": 23152,
+"name": "Dnepr Mogilev Res."
+},
+{
+"id": 23153,
+"name": "Arsenal Res."
+},
+{
+"id": 23271,
+"name": "ABFF U17"
+},
+{
+"id": 23272,
+"name": "BATE II"
+},
+{
+"id": 23273,
+"name": "Torpedo BelAZ II"
+},
+{
+"id": 23432,
+"name": "Arsenal II"
+},
+{
+"id": 23433,
+"name": "Gomel II"
+},
+{
+"id": 23434,
+"name": "Isloch II"
+},
+{
+"id": 23435,
+"name": "Naftan II"
+},
+{
+"id": 23436,
+"name": "Neman Grodno II"
+},
+{
+"id": 23437,
+"name": "Slavia II"
+},
+{
+"id": 23438,
+"name": "Slutsk II"
+},
+{
+"id": 23680,
+"name": "DMedia"
+},
+{
+"id": 23681,
+"name": "Inform"
+},
+{
+"id": 25809,
+"name": "ABFF U19"
+},
+{
+"id": 26072,
+"name": "Atom Mogilev"
+},
+{
+"id": 27079,
+"name": "Belarus U16 W"
+},
+{
+"id": 27080,
+"name": "Belarus U19 W"
+},
+{
+"id": 27765,
+"name": "Minskoe More"
+},
+{
+"id": 27766,
+"name": "Shchuchyn"
+},
+{
+"id": 27767,
+"name": "Vertical"
+},
+{
+"id": 28539,
+"name": "Respekt"
+}
+]

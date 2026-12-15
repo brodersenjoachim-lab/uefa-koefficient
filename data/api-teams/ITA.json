@@ -1,0 +1,2634 @@
+[
+{
+"id": 487,
+"name": "Lazio"
+},
+{
+"id": 488,
+"name": "Sassuolo"
+},
+{
+"id": 489,
+"name": "AC Milan"
+},
+{
+"id": 490,
+"name": "Cagliari"
+},
+{
+"id": 491,
+"name": "Chievo"
+},
+{
+"id": 492,
+"name": "Napoli"
+},
+{
+"id": 493,
+"name": "Spal"
+},
+{
+"id": 494,
+"name": "Udinese"
+},
+{
+"id": 495,
+"name": "Genoa"
+},
+{
+"id": 496,
+"name": "Juventus"
+},
+{
+"id": 497,
+"name": "AS Roma"
+},
+{
+"id": 498,
+"name": "Sampdoria"
+},
+{
+"id": 499,
+"name": "Atalanta"
+},
+{
+"id": 500,
+"name": "Bologna"
+},
+{
+"id": 501,
+"name": "Crotone"
+},
+{
+"id": 502,
+"name": "Fiorentina"
+},
+{
+"id": 503,
+"name": "Torino"
+},
+{
+"id": 504,
+"name": "Hellas Verona"
+},
+{
+"id": 505,
+"name": "Inter"
+},
+{
+"id": 506,
+"name": "Benevento"
+},
+{
+"id": 507,
+"name": "Ascoli"
+},
+{
+"id": 508,
+"name": "Bari"
+},
+{
+"id": 509,
+"name": "Cesena"
+},
+{
+"id": 510,
+"name": "Cittadella"
+},
+{
+"id": 511,
+"name": "Empoli"
+},
+{
+"id": 512,
+"name": "Frosinone"
+},
+{
+"id": 513,
+"name": "Novara"
+},
+{
+"id": 514,
+"name": "Salernitana"
+},
+{
+"id": 515,
+"name": "Spezia"
+},
+{
+"id": 516,
+"name": "Ternana"
+},
+{
+"id": 517,
+"name": "Venezia"
+},
+{
+"id": 518,
+"name": "Brescia"
+},
+{
+"id": 519,
+"name": "Carpi"
+},
+{
+"id": 520,
+"name": "Cremonese"
+},
+{
+"id": 521,
+"name": "Foggia"
+},
+{
+"id": 522,
+"name": "Palermo"
+},
+{
+"id": 523,
+"name": "Parma"
+},
+{
+"id": 524,
+"name": "Perugia"
+},
+{
+"id": 525,
+"name": "Pescara"
+},
+{
+"id": 526,
+"name": "PRO Vercelli"
+},
+{
+"id": 527,
+"name": "Virtus Entella"
+},
+{
+"id": 528,
+"name": "Avellino"
+},
+{
+"id": 801,
+"name": "Pisa"
+},
+{
+"id": 803,
+"name": "Trapani"
+},
+{
+"id": 804,
+"name": "Latina"
+},
+{
+"id": 862,
+"name": "Pordenone"
+},
+{
+"id": 863,
+"name": "Juve Stabia"
+},
+{
+"id": 864,
+"name": "Cosenza"
+},
+{
+"id": 865,
+"name": "Giana Erminio"
+},
+{
+"id": 866,
+"name": "Gubbio"
+},
+{
+"id": 867,
+"name": "Lecce"
+},
+{
+"id": 868,
+"name": "Livorno"
+},
+{
+"id": 869,
+"name": "Matera"
+},
+{
+"id": 870,
+"name": "Padova"
+},
+{
+"id": 871,
+"name": "Sambenedettese"
+},
+{
+"id": 872,
+"name": "Piacenza"
+},
+{
+"id": 873,
+"name": "Virtus Francavilla"
+},
+{
+"id": 874,
+"name": "Trastevere"
+},
+{
+"id": 875,
+"name": "Renate"
+},
+{
+"id": 876,
+"name": "Arezzo"
+},
+{
+"id": 877,
+"name": "Triestina"
+},
+{
+"id": 878,
+"name": "Alessandria"
+},
+{
+"id": 879,
+"name": "Albinoleffe"
+},
+{
+"id": 880,
+"name": "Reggiana"
+},
+{
+"id": 881,
+"name": "Bassano Virtus"
+},
+{
+"id": 882,
+"name": "Guidonia Montecelio 1937"
+},
+{
+"id": 883,
+"name": "Ciliverghe"
+},
+{
+"id": 884,
+"name": "Feralpisalo"
+},
+{
+"id": 885,
+"name": "Casertana"
+},
+{
+"id": 886,
+"name": "Rende"
+},
+{
+"id": 887,
+"name": "Varese"
+},
+{
+"id": 888,
+"name": "Matelica"
+},
+{
+"id": 889,
+"name": "Lucchese"
+},
+{
+"id": 890,
+"name": "Paganese"
+},
+{
+"id": 891,
+"name": "Massese"
+},
+{
+"id": 892,
+"name": "PRO Piacenza"
+},
+{
+"id": 893,
+"name": "Imolese"
+},
+{
+"id": 894,
+"name": "Siracusa"
+},
+{
+"id": 895,
+"name": "Como"
+},
+{
+"id": 896,
+"name": "Seregno"
+},
+{
+"id": 897,
+"name": "Ancona"
+},
+{
+"id": 898,
+"name": "Messina"
+},
+{
+"id": 899,
+"name": "Modena"
+},
+{
+"id": 900,
+"name": "Maceratese"
+},
+{
+"id": 1578,
+"name": "Sudtirol"
+},
+{
+"id": 1579,
+"name": "Monza"
+},
+{
+"id": 1580,
+"name": "Catania"
+},
+{
+"id": 1581,
+"name": "Carrarese"
+},
+{
+"id": 1582,
+"name": "Monopoli"
+},
+{
+"id": 1583,
+"name": "Robur Siena"
+},
+{
+"id": 1584,
+"name": "Vicenza Virtus"
+},
+{
+"id": 1585,
+"name": "Viterbese"
+},
+{
+"id": 1586,
+"name": "Albalonga"
+},
+{
+"id": 1587,
+"name": "AZ Picerno"
+},
+{
+"id": 1588,
+"name": "Rezzato"
+},
+{
+"id": 1589,
+"name": "Pistoiese"
+},
+{
+"id": 1590,
+"name": "Sicula Leonzio"
+},
+{
+"id": 1591,
+"name": "Pontedera"
+},
+{
+"id": 1592,
+"name": "Campodarsego"
+},
+{
+"id": 1593,
+"name": "S.S.D. Unione Sanremo"
+},
+{
+"id": 1594,
+"name": "Chieri"
+},
+{
+"id": 1680,
+"name": "Prato"
+},
+{
+"id": 1681,
+"name": "Vibonese"
+},
+{
+"id": 1682,
+"name": "AJ Fano"
+},
+{
+"id": 1683,
+"name": "Teramo"
+},
+{
+"id": 1684,
+"name": "Akragas"
+},
+{
+"id": 1685,
+"name": "Lupa Roma"
+},
+{
+"id": 1686,
+"name": "Tuttocuoio"
+},
+{
+"id": 1687,
+"name": "Catanzaro"
+},
+{
+"id": 1688,
+"name": "Forli"
+},
+{
+"id": 1689,
+"name": "Lumezzane"
+},
+{
+"id": 1690,
+"name": "Melfi"
+},
+{
+"id": 1691,
+"name": "Fondi"
+},
+{
+"id": 1692,
+"name": "Reggina"
+},
+{
+"id": 1693,
+"name": "Mantova"
+},
+{
+"id": 1694,
+"name": "Santarcangelo"
+},
+{
+"id": 1695,
+"name": "Fidelis Andria"
+},
+{
+"id": 1696,
+"name": "Taranto"
+},
+{
+"id": 1697,
+"name": "Olbia"
+},
+{
+"id": 1698,
+"name": "Racing Roma"
+},
+{
+"id": 1699,
+"name": "Gavorrano"
+},
+{
+"id": 1700,
+"name": "Cuneo"
+},
+{
+"id": 1701,
+"name": "Fermana"
+},
+{
+"id": 1702,
+"name": "Arzachena"
+},
+{
+"id": 1703,
+"name": "Bisceglie"
+},
+{
+"id": 1704,
+"name": "Mestre"
+},
+{
+"id": 1705,
+"name": "Ravenna"
+},
+{
+"id": 1706,
+"name": "Pro Patria"
+},
+{
+"id": 1707,
+"name": "Virtus Verona"
+},
+{
+"id": 1708,
+"name": "Vis Pesaro"
+},
+{
+"id": 1709,
+"name": "Rimini"
+},
+{
+"id": 1710,
+"name": "Potenza"
+},
+{
+"id": 1711,
+"name": "Rieti"
+},
+{
+"id": 1712,
+"name": "Cavese"
+},
+{
+"id": 1713,
+"name": "Albissola"
+},
+{
+"id": 1714,
+"name": "Gozzano"
+},
+{
+"id": 1715,
+"name": "Juventus U23"
+},
+{
+"id": 1872,
+"name": "RES Roma W"
+},
+{
+"id": 1873,
+"name": "Brescia W"
+},
+{
+"id": 1874,
+"name": "Cuneo W"
+},
+{
+"id": 1875,
+"name": "Jesina W"
+},
+{
+"id": 1876,
+"name": "Tavagnacco W"
+},
+{
+"id": 1877,
+"name": "Zaccaria W"
+},
+{
+"id": 1878,
+"name": "Chieti W"
+},
+{
+"id": 1879,
+"name": "Como 2000 W"
+},
+{
+"id": 1880,
+"name": "Fiorentina W"
+},
+{
+"id": 1881,
+"name": "Luserna W"
+},
+{
+"id": 1882,
+"name": "Mozzanica W"
+},
+{
+"id": 1883,
+"name": "Verona W"
+},
+{
+"id": 1884,
+"name": "Bari Pink W"
+},
+{
+"id": 1885,
+"name": "Empoli W"
+},
+{
+"id": 1886,
+"name": "Juventus W"
+},
+{
+"id": 1887,
+"name": "Chievo Verona W"
+},
+{
+"id": 1888,
+"name": "Ravenna W"
+},
+{
+"id": 1889,
+"name": "Sassuolo W"
+},
+{
+"id": 1890,
+"name": "Florentia W"
+},
+{
+"id": 1891,
+"name": "Orobica W"
+},
+{
+"id": 1892,
+"name": "Roma W"
+},
+{
+"id": 1893,
+"name": "AC Milan W"
+},
+{
+"id": 5603,
+"name": "Adriese"
+},
+{
+"id": 5604,
+"name": "Città di Fasano"
+},
+{
+"id": 5605,
+"name": "Fanfulla"
+},
+{
+"id": 5606,
+"name": "Lanusei"
+},
+{
+"id": 5607,
+"name": "Ponsacco"
+},
+{
+"id": 5608,
+"name": "Turris"
+},
+{
+"id": 6378,
+"name": "Arzignano Valchiampo"
+},
+{
+"id": 6379,
+"name": "Lecco"
+},
+{
+"id": 6380,
+"name": "Pergolettese"
+},
+{
+"id": 6381,
+"name": "Pianese"
+},
+{
+"id": 7533,
+"name": "Inter Milano W"
+},
+{
+"id": 7883,
+"name": "Atalanta U19"
+},
+{
+"id": 7903,
+"name": "Internazionale U19"
+},
+{
+"id": 7904,
+"name": "Juventus U19"
+},
+{
+"id": 7917,
+"name": "Napoli U19"
+},
+{
+"id": 7966,
+"name": "Roma U19"
+},
+{
+"id": 7971,
+"name": "Vllaznia Shkodër U19"
+},
+{
+"id": 7978,
+"name": "Dinamo Bucureşti U19"
+},
+{
+"id": 9429,
+"name": "Borgosesia"
+},
+{
+"id": 9430,
+"name": "Bra"
+},
+{
+"id": 9431,
+"name": "Caronnese"
+},
+{
+"id": 9432,
+"name": "Casale"
+},
+{
+"id": 9433,
+"name": "Fezzanese"
+},
+{
+"id": 9434,
+"name": "Fossano"
+},
+{
+"id": 9435,
+"name": "Ghivizzano Borgo Mozzano"
+},
+{
+"id": 9436,
+"name": "Lavagnese"
+},
+{
+"id": 9437,
+"name": "Ligorna"
+},
+{
+"id": 9438,
+"name": "Real Forte Querceta"
+},
+{
+"id": 9439,
+"name": "Sanremese"
+},
+{
+"id": 9440,
+"name": "Savona"
+},
+{
+"id": 9441,
+"name": "Seravezza"
+},
+{
+"id": 9442,
+"name": "Vado"
+},
+{
+"id": 9443,
+"name": "Verbania"
+},
+{
+"id": 9444,
+"name": "Arconatese"
+},
+{
+"id": 9445,
+"name": "Brusaporto"
+},
+{
+"id": 9446,
+"name": "Bustese Milano City"
+},
+{
+"id": 9447,
+"name": "Caravaggio"
+},
+{
+"id": 9448,
+"name": "Castellanzese"
+},
+{
+"id": 9449,
+"name": "Dro Alto Garda"
+},
+{
+"id": 9450,
+"name": "Folgore Caratese"
+},
+{
+"id": 9451,
+"name": "Inveruno"
+},
+{
+"id": 9452,
+"name": "Legnano"
+},
+{
+"id": 9453,
+"name": "Levico"
+},
+{
+"id": 9454,
+"name": "Nibionnoggiono"
+},
+{
+"id": 9455,
+"name": "Ponte San Pietro"
+},
+{
+"id": 9456,
+"name": "Pro Sesto"
+},
+{
+"id": 9457,
+"name": "Scanzorosciate"
+},
+{
+"id": 9458,
+"name": "Sondrio"
+},
+{
+"id": 9459,
+"name": "Tritium"
+},
+{
+"id": 9460,
+"name": "Villa Valle"
+},
+{
+"id": 9461,
+"name": "Virtus Bolzano"
+},
+{
+"id": 9462,
+"name": "Virtus Ciserano Bergamo"
+},
+{
+"id": 9463,
+"name": "Ambrosiana"
+},
+{
+"id": 9464,
+"name": "Belluno"
+},
+{
+"id": 9465,
+"name": "Caldiero Terme"
+},
+{
+"id": 9466,
+"name": "Cartigliano"
+},
+{
+"id": 9467,
+"name": "Chions"
+},
+{
+"id": 9468,
+"name": "Cjarlins Muzane"
+},
+{
+"id": 9469,
+"name": "Clodiense"
+},
+{
+"id": 9470,
+"name": "Delta Porto Tolle"
+},
+{
+"id": 9471,
+"name": "Este"
+},
+{
+"id": 9472,
+"name": "Legnago Salus"
+},
+{
+"id": 9473,
+"name": "Luparense"
+},
+{
+"id": 9474,
+"name": "Montebelluna"
+},
+{
+"id": 9475,
+"name": "San Luigi"
+},
+{
+"id": 9476,
+"name": "Tamai"
+},
+{
+"id": 9477,
+"name": "Union Feltre"
+},
+{
+"id": 9478,
+"name": "Vigasio"
+},
+{
+"id": 9480,
+"name": "Alfonsine"
+},
+{
+"id": 9481,
+"name": "Breno"
+},
+{
+"id": 9482,
+"name": "Calvina"
+},
+{
+"id": 9483,
+"name": "Correggese"
+},
+{
+"id": 9484,
+"name": "Crema"
+},
+{
+"id": 9485,
+"name": "Fiorenzuola"
+},
+{
+"id": 9486,
+"name": "Franciacorta"
+},
+{
+"id": 9487,
+"name": "Lentigione"
+},
+{
+"id": 9488,
+"name": "Mezzolara"
+},
+{
+"id": 9489,
+"name": "Sammaurese"
+},
+{
+"id": 9490,
+"name": "Sasso Marconi Zola"
+},
+{
+"id": 9491,
+"name": "Savignanese"
+},
+{
+"id": 9492,
+"name": "Vigor Carpaneto"
+},
+{
+"id": 9493,
+"name": "Aglianese"
+},
+{
+"id": 9494,
+"name": "Bastia Calcio"
+},
+{
+"id": 9495,
+"name": "Cannara"
+},
+{
+"id": 9496,
+"name": "Foligno Calcio"
+},
+{
+"id": 9497,
+"name": "Flaminia"
+},
+{
+"id": 9498,
+"name": "Grassina"
+},
+{
+"id": 9499,
+"name": "Grosseto"
+},
+{
+"id": 9500,
+"name": "Montevarchi Calcio"
+},
+{
+"id": 9501,
+"name": "Pomezia"
+},
+{
+"id": 9502,
+"name": "San Donato Tavarnelle"
+},
+{
+"id": 9503,
+"name": "Sangiovannese"
+},
+{
+"id": 9504,
+"name": "Scandicci"
+},
+{
+"id": 9505,
+"name": "Sporting Trestina"
+},
+{
+"id": 9506,
+"name": "Atletico Terme Fiuggi"
+},
+{
+"id": 9507,
+"name": "Avezzano"
+},
+{
+"id": 9508,
+"name": "Cattolica"
+},
+{
+"id": 9509,
+"name": "Chieti"
+},
+{
+"id": 9510,
+"name": "Campobasso FC"
+},
+{
+"id": 9511,
+"name": "Jesina"
+},
+{
+"id": 9512,
+"name": "Montegiorgio"
+},
+{
+"id": 9513,
+"name": "Olympia Agnonese"
+},
+{
+"id": 9514,
+"name": "Pineto"
+},
+{
+"id": 9515,
+"name": "Porto Sant'Elpidio"
+},
+{
+"id": 9516,
+"name": "Real Giulianova"
+},
+{
+"id": 9517,
+"name": "Recanatese"
+},
+{
+"id": 9518,
+"name": "Notaresco"
+},
+{
+"id": 9519,
+"name": "Sangiustese"
+},
+{
+"id": 9520,
+"name": "Tolentino"
+},
+{
+"id": 9521,
+"name": "Vastese"
+},
+{
+"id": 9522,
+"name": "Vastogirardi"
+},
+{
+"id": 9523,
+"name": "Aprilia"
+},
+{
+"id": 9524,
+"name": "Budoni"
+},
+{
+"id": 9525,
+"name": "Cassino"
+},
+{
+"id": 9526,
+"name": "Città di Anagni"
+},
+{
+"id": 9527,
+"name": "Ladispoli"
+},
+{
+"id": 9528,
+"name": "Latte Dolce"
+},
+{
+"id": 9529,
+"name": "Muravera"
+},
+{
+"id": 9530,
+"name": "Ostia Mare"
+},
+{
+"id": 9531,
+"name": "Portici"
+},
+{
+"id": 9532,
+"name": "Pro Calcio Tor Sapienza"
+},
+{
+"id": 9533,
+"name": "Team Nuova Florida"
+},
+{
+"id": 9534,
+"name": "Torres"
+},
+{
+"id": 9535,
+"name": "Vis Artena"
+},
+{
+"id": 9536,
+"name": "Nardò"
+},
+{
+"id": 9537,
+"name": "Sorrento"
+},
+{
+"id": 9538,
+"name": "Agropoli"
+},
+{
+"id": 9539,
+"name": "Audace Cerignola"
+},
+{
+"id": 9540,
+"name": "Bitonto"
+},
+{
+"id": 9541,
+"name": "Brindisi"
+},
+{
+"id": 9542,
+"name": "Casarano"
+},
+{
+"id": 9543,
+"name": "Francavilla"
+},
+{
+"id": 9544,
+"name": "Gelbison"
+},
+{
+"id": 9545,
+"name": "Gladiator"
+},
+{
+"id": 9546,
+"name": "Gravina"
+},
+{
+"id": 9547,
+"name": "Grumentum"
+},
+{
+"id": 9548,
+"name": "Nocerina"
+},
+{
+"id": 9549,
+"name": "Team Altamura"
+},
+{
+"id": 9550,
+"name": "Acireale"
+},
+{
+"id": 9551,
+"name": "Biancavilla"
+},
+{
+"id": 9552,
+"name": "Castrovillari"
+},
+{
+"id": 9553,
+"name": "Cittanovese"
+},
+{
+"id": 9554,
+"name": "Corigliano Calabro"
+},
+{
+"id": 9555,
+"name": "FC Messina"
+},
+{
+"id": 9556,
+"name": "Giugliano"
+},
+{
+"id": 9557,
+"name": "Licata"
+},
+{
+"id": 9558,
+"name": "Marina di Ragusa"
+},
+{
+"id": 9559,
+"name": "Marsala"
+},
+{
+"id": 9560,
+"name": "Nola 1925"
+},
+{
+"id": 9561,
+"name": "Palmese"
+},
+{
+"id": 9562,
+"name": "Roccella"
+},
+{
+"id": 9563,
+"name": "San Tommaso"
+},
+{
+"id": 9564,
+"name": "Savoia"
+},
+{
+"id": 9565,
+"name": "Troina"
+},
+{
+"id": 10137,
+"name": "Cosenza"
+},
+{
+"id": 10138,
+"name": "SS Monopoli"
+},
+{
+"id": 10681,
+"name": "Villafranca"
+},
+{
+"id": 10691,
+"name": "San Bonifacio W"
+},
+{
+"id": 13168,
+"name": "Progresso"
+},
+{
+"id": 14432,
+"name": "Napoli W"
+},
+{
+"id": 15623,
+"name": "San Marino Calcio W "
+},
+{
+"id": 15654,
+"name": "Ascoli U19"
+},
+{
+"id": 15655,
+"name": "Benevento U19"
+},
+{
+"id": 15656,
+"name": "Bologna U19"
+},
+{
+"id": 15657,
+"name": "Brescia U19"
+},
+{
+"id": 15658,
+"name": "Cagliari U19"
+},
+{
+"id": 15659,
+"name": "Chievo Verona U19"
+},
+{
+"id": 15660,
+"name": "Cittadella U19"
+},
+{
+"id": 15661,
+"name": "Cosenza U19"
+},
+{
+"id": 15662,
+"name": "Cremonese U19"
+},
+{
+"id": 15663,
+"name": "Crotone U19"
+},
+{
+"id": 15664,
+"name": "Empoli U19"
+},
+{
+"id": 15665,
+"name": "Fiorentina U19"
+},
+{
+"id": 15666,
+"name": "Frosinone U19"
+},
+{
+"id": 15667,
+"name": "Genoa U19"
+},
+{
+"id": 15668,
+"name": "Lazio U19"
+},
+{
+"id": 15669,
+"name": "Lecce U19"
+},
+{
+"id": 15670,
+"name": "Milan U19"
+},
+{
+"id": 15671,
+"name": "Monza U19"
+},
+{
+"id": 15672,
+"name": "Parma U19"
+},
+{
+"id": 15673,
+"name": "Pescara U19"
+},
+{
+"id": 15674,
+"name": "Pisa U19"
+},
+{
+"id": 15675,
+"name": "Pordenone U19"
+},
+{
+"id": 15676,
+"name": "Reggiana U19"
+},
+{
+"id": 15677,
+"name": "Reggina U19"
+},
+{
+"id": 15678,
+"name": "SPAL U19"
+},
+{
+"id": 15679,
+"name": "Salernitana U19"
+},
+{
+"id": 15680,
+"name": "Sampdoria U19"
+},
+{
+"id": 15681,
+"name": "Sassuolo U19"
+},
+{
+"id": 15682,
+"name": "Spezia U19"
+},
+{
+"id": 15683,
+"name": "Torino U19"
+},
+{
+"id": 15684,
+"name": "Udinese U19"
+},
+{
+"id": 15685,
+"name": "Venezia U19"
+},
+{
+"id": 15686,
+"name": "Verona U19"
+},
+{
+"id": 15687,
+"name": "Vicenza U19"
+},
+{
+"id": 15688,
+"name": "Virtus Entella U19"
+},
+{
+"id": 17006,
+"name": "Bagnolese BM"
+},
+{
+"id": 17079,
+"name": "Real Fondo Gesu"
+},
+{
+"id": 17105,
+"name": "Valdinievole Montecatini"
+},
+{
+"id": 17130,
+"name": "Anaunia"
+},
+{
+"id": 17133,
+"name": "FC Obermais"
+},
+{
+"id": 17140,
+"name": "Real Calepina"
+},
+{
+"id": 17147,
+"name": "Trento"
+},
+{
+"id": 17368,
+"name": "Pomigliano W"
+},
+{
+"id": 17369,
+"name": "Lazio W"
+},
+{
+"id": 17370,
+"name": "Sampdoria W"
+},
+{
+"id": 17496,
+"name": "Alatri"
+},
+{
+"id": 17506,
+"name": "Calcio Castelfiorentino"
+},
+{
+"id": 17508,
+"name": "Cotronei"
+},
+{
+"id": 17509,
+"name": "Cuoiopelli"
+},
+{
+"id": 17536,
+"name": "Olginatese"
+},
+{
+"id": 17542,
+"name": "Puteolana"
+},
+{
+"id": 17550,
+"name": "Sansepolcro"
+},
+{
+"id": 17563,
+"name": "USD Casatese"
+},
+{
+"id": 17726,
+"name": "Alessandria U19"
+},
+{
+"id": 17727,
+"name": "Cesena U19"
+},
+{
+"id": 17728,
+"name": "Como U19"
+},
+{
+"id": 17729,
+"name": "Perugia U19"
+},
+{
+"id": 17730,
+"name": "Ternana U19"
+},
+{
+"id": 17808,
+"name": "Asti"
+},
+{
+"id": 17809,
+"name": "Città di Varese"
+},
+{
+"id": 17810,
+"name": "Derthona"
+},
+{
+"id": 17811,
+"name": "Imperia"
+},
+{
+"id": 17812,
+"name": "PDHAE"
+},
+{
+"id": 17813,
+"name": "RG Ticino"
+},
+{
+"id": 17814,
+"name": "Saluzzo"
+},
+{
+"id": 17815,
+"name": "Sestri Levante"
+},
+{
+"id": 17816,
+"name": "Desenzano Calvina"
+},
+{
+"id": 17817,
+"name": "Sangiuliano City"
+},
+{
+"id": 17818,
+"name": "Sona"
+},
+{
+"id": 17819,
+"name": "Vis Nova Giussano"
+},
+{
+"id": 17820,
+"name": "Dolomiti Bellunesi"
+},
+{
+"id": 17821,
+"name": "San Martino Speme"
+},
+{
+"id": 17822,
+"name": "Spinea"
+},
+{
+"id": 17823,
+"name": "ASD Sasso Marconi"
+},
+{
+"id": 17824,
+"name": "Alcione"
+},
+{
+"id": 17825,
+"name": "Athletic Carpi"
+},
+{
+"id": 17826,
+"name": "Bagnolese BP"
+},
+{
+"id": 17827,
+"name": "Borgo San Donnino"
+},
+{
+"id": 17828,
+"name": "Cascina"
+},
+{
+"id": 17829,
+"name": "Lornano Badesse"
+},
+{
+"id": 17830,
+"name": "Montespaccato"
+},
+{
+"id": 17831,
+"name": "Poggibonsi"
+},
+{
+"id": 17832,
+"name": "Pro Livorno"
+},
+{
+"id": 17833,
+"name": "Tiferno Lerchi"
+},
+{
+"id": 17834,
+"name": "Unipomezia"
+},
+{
+"id": 17835,
+"name": "Aurora Alto Casertano"
+},
+{
+"id": 17836,
+"name": "Castelfidardo Calcio"
+},
+{
+"id": 17837,
+"name": "Castelnuovo Vomano"
+},
+{
+"id": 17838,
+"name": "Matese"
+},
+{
+"id": 17839,
+"name": "Nereto"
+},
+{
+"id": 17840,
+"name": "Porto D' Ascoli"
+},
+{
+"id": 17841,
+"name": "Afragolese"
+},
+{
+"id": 17842,
+"name": "Atletico Uri"
+},
+{
+"id": 17843,
+"name": "Carbonia"
+},
+{
+"id": 17844,
+"name": "Albalonga"
+},
+{
+"id": 17845,
+"name": "Insieme Formia"
+},
+{
+"id": 17846,
+"name": "Real Monterotondo"
+},
+{
+"id": 17847,
+"name": "Lavello"
+},
+{
+"id": 17848,
+"name": "Mariglianese"
+},
+{
+"id": 17849,
+"name": "Molfetta Calcio"
+},
+{
+"id": 17850,
+"name": "Rotonda"
+},
+{
+"id": 17851,
+"name": "San Giorgio"
+},
+{
+"id": 17852,
+"name": "Virtus Matino"
+},
+{
+"id": 17853,
+"name": "Cittanova Interpiana"
+},
+{
+"id": 17854,
+"name": "Città Di Sant’Agata"
+},
+{
+"id": 17855,
+"name": "Giarre"
+},
+{
+"id": 17856,
+"name": "Lamezia Terme"
+},
+{
+"id": 17857,
+"name": "Paternò"
+},
+{
+"id": 17858,
+"name": "Real Aversa"
+},
+{
+"id": 17859,
+"name": "San Luca"
+},
+{
+"id": 17860,
+"name": "Sancataldese"
+},
+{
+"id": 17861,
+"name": "Santa Maria Cilento"
+},
+{
+"id": 17862,
+"name": "Trapani 1905"
+},
+{
+"id": 17904,
+"name": "Leon Monza e Brianza"
+},
+{
+"id": 18089,
+"name": "CFI Alicante"
+},
+{
+"id": 18175,
+"name": "US Russi"
+},
+{
+"id": 18176,
+"name": "US Sestese"
+},
+{
+"id": 18177,
+"name": "Varesina"
+},
+{
+"id": 18256,
+"name": "Cattolica Calcio 1923"
+},
+{
+"id": 18819,
+"name": "Carrarese U18"
+},
+{
+"id": 18821,
+"name": "Garden City Panthers U18"
+},
+{
+"id": 18823,
+"name": "Monterosi Tuscia U18"
+},
+{
+"id": 19264,
+"name": "Real Vicenza"
+},
+{
+"id": 19648,
+"name": "Anaune"
+},
+{
+"id": 19659,
+"name": "Castelvetro"
+},
+{
+"id": 19673,
+"name": "Formigine"
+},
+{
+"id": 19747,
+"name": "Como W"
+},
+{
+"id": 19748,
+"name": "Parma W"
+},
+{
+"id": 19852,
+"name": "AlbinoLeffe U19"
+},
+{
+"id": 19853,
+"name": "FeralpiSalò U19"
+},
+{
+"id": 19854,
+"name": "Imolese U19"
+},
+{
+"id": 19855,
+"name": "Monopoli U19"
+},
+{
+"id": 19856,
+"name": "Padova U19"
+},
+{
+"id": 19857,
+"name": "Viterbese Castrense U19"
+},
+{
+"id": 19967,
+"name": "Angri Calcio"
+},
+{
+"id": 19968,
+"name": "Barletta"
+},
+{
+"id": 19969,
+"name": "Castanese"
+},
+{
+"id": 19970,
+"name": "Chisola"
+},
+{
+"id": 19971,
+"name": "Città di Castello"
+},
+{
+"id": 19972,
+"name": "Corticella"
+},
+{
+"id": 19973,
+"name": "Ilvamaddalena"
+},
+{
+"id": 19974,
+"name": "Locri 1909"
+},
+{
+"id": 19975,
+"name": "Martina Franca"
+},
+{
+"id": 19976,
+"name": "Montecchio Maggiore"
+},
+{
+"id": 19977,
+"name": "Orvietana Calcio"
+},
+{
+"id": 19978,
+"name": "Pinerolo"
+},
+{
+"id": 19979,
+"name": "Portogruaro"
+},
+{
+"id": 19980,
+"name": "Riccione"
+},
+{
+"id": 19981,
+"name": "Roma City"
+},
+{
+"id": 19982,
+"name": "Salsomaggiore"
+},
+{
+"id": 19983,
+"name": "Sant'Angelo"
+},
+{
+"id": 19984,
+"name": "Sarrabus Ogliastra"
+},
+{
+"id": 19985,
+"name": "Stresa"
+},
+{
+"id": 19986,
+"name": "Tau Altopascio"
+},
+{
+"id": 19987,
+"name": "Termoli Calcio"
+},
+{
+"id": 19988,
+"name": "Terranuova Traiana"
+},
+{
+"id": 19989,
+"name": "Tivoli"
+},
+{
+"id": 19990,
+"name": "Torviscosa"
+},
+{
+"id": 19991,
+"name": "USD Palmese"
+},
+{
+"id": 19992,
+"name": "Vigor Senigallia"
+},
+{
+"id": 20111,
+"name": "United Riccione"
+},
+{
+"id": 20302,
+"name": "Canicattì"
+},
+{
+"id": 20303,
+"name": "Ragusa"
+},
+{
+"id": 20345,
+"name": "Mura veterani"
+},
+{
+"id": 20394,
+"name": "Bozner"
+},
+{
+"id": 21142,
+"name": "Arezzo U19"
+},
+{
+"id": 21151,
+"name": "Monterosi Tuscia U19"
+},
+{
+"id": 21172,
+"name": "Grosseto U19"
+},
+{
+"id": 22103,
+"name": "Alba Calcio"
+},
+{
+"id": 22104,
+"name": "Atalanta II"
+},
+{
+"id": 22108,
+"name": "Figline"
+},
+{
+"id": 22109,
+"name": "Il Delfino"
+},
+{
+"id": 22124,
+"name": "Victor San Marino"
+},
+{
+"id": 22181,
+"name": "Atletico Castegnato"
+},
+{
+"id": 22299,
+"name": "Albenga"
+},
+{
+"id": 22300,
+"name": "Anzio"
+},
+{
+"id": 22301,
+"name": "Ardea"
+},
+{
+"id": 22302,
+"name": "Atletico Ascoli"
+},
+{
+"id": 22303,
+"name": "Boreale"
+},
+{
+"id": 22304,
+"name": "Calcio Certaldo"
+},
+{
+"id": 22305,
+"name": "Cenaia"
+},
+{
+"id": 22306,
+"name": "Clivense"
+},
+{
+"id": 22307,
+"name": "Club Milano"
+},
+{
+"id": 22308,
+"name": "Fossombrone"
+},
+{
+"id": 22309,
+"name": "Gallipoli"
+},
+{
+"id": 22310,
+"name": "Igea Virtus"
+},
+{
+"id": 22311,
+"name": "Ischia"
+},
+{
+"id": 22312,
+"name": "L'Aquila"
+},
+{
+"id": 22313,
+"name": "Manfredonia"
+},
+{
+"id": 22314,
+"name": "Mori Santo Stefano"
+},
+{
+"id": 22315,
+"name": "Nuova Gioiese"
+},
+{
+"id": 22316,
+"name": "Romana"
+},
+{
+"id": 22317,
+"name": "San Marzano"
+},
+{
+"id": 22318,
+"name": "Sora"
+},
+{
+"id": 22319,
+"name": "Treviso"
+},
+{
+"id": 22320,
+"name": "Vogherese"
+},
+{
+"id": 22329,
+"name": "Pro Palazzolo"
+},
+{
+"id": 22403,
+"name": "Bari U19"
+},
+{
+"id": 22404,
+"name": "Palermo U19"
+},
+{
+"id": 22405,
+"name": "Renate U19"
+},
+{
+"id": 22406,
+"name": "Sudtirol U19"
+},
+{
+"id": 22441,
+"name": "La Fenice Amaranto"
+},
+{
+"id": 23027,
+"name": "Avellino U18"
+},
+{
+"id": 23034,
+"name": "Imolese U18"
+},
+{
+"id": 23040,
+"name": "Torino U18"
+},
+{
+"id": 23071,
+"name": "Lucchese U18"
+},
+{
+"id": 23669,
+"name": "Ternana W"
+},
+{
+"id": 24075,
+"name": "Castellana"
+},
+{
+"id": 24205,
+"name": "Milan II"
+},
+{
+"id": 24356,
+"name": "Avellino U19"
+},
+{
+"id": 24357,
+"name": "Modena U19"
+},
+{
+"id": 24358,
+"name": "Pro Vercelli U19"
+},
+{
+"id": 24682,
+"name": "Borgaro Nobis"
+},
+{
+"id": 24683,
+"name": "Brian Lignano"
+},
+{
+"id": 24684,
+"name": "Cairese"
+},
+{
+"id": 24685,
+"name": "Calvi Noale"
+},
+{
+"id": 24686,
+"name": "Cittadella Vis Modena"
+},
+{
+"id": 24687,
+"name": "Città di Isernia"
+},
+{
+"id": 24688,
+"name": "Civitanovese"
+},
+{
+"id": 24689,
+"name": "Costa D’Amalfi"
+},
+{
+"id": 24690,
+"name": "Enna"
+},
+{
+"id": 24691,
+"name": "FC Siena"
+},
+{
+"id": 24692,
+"name": "Fulgens Foligno"
+},
+{
+"id": 24693,
+"name": "Lavis"
+},
+{
+"id": 24694,
+"name": "Nissa"
+},
+{
+"id": 24695,
+"name": "Oltrepò"
+},
+{
+"id": 24696,
+"name": "Ospitaletto"
+},
+{
+"id": 24697,
+"name": "Pompei"
+},
+{
+"id": 24698,
+"name": "Real Acerrana"
+},
+{
+"id": 24699,
+"name": "Sambiase"
+},
+{
+"id": 24700,
+"name": "Sarnese"
+},
+{
+"id": 24701,
+"name": "Scafatese"
+},
+{
+"id": 24702,
+"name": "Terracina Calcio"
+},
+{
+"id": 24703,
+"name": "Ugento"
+},
+{
+"id": 24704,
+"name": "Zenith Prato"
+},
+{
+"id": 24725,
+"name": "Atalanta U20"
+},
+{
+"id": 24726,
+"name": "Bologna U20"
+},
+{
+"id": 24727,
+"name": "Cagliari U20"
+},
+{
+"id": 24728,
+"name": "Cesena U20"
+},
+{
+"id": 24729,
+"name": "Cremonese U20"
+},
+{
+"id": 24730,
+"name": "Empoli U20"
+},
+{
+"id": 24731,
+"name": "Fiorentina U20"
+},
+{
+"id": 24732,
+"name": "Genoa U20"
+},
+{
+"id": 24733,
+"name": "Hellas Verona U20"
+},
+{
+"id": 24734,
+"name": "Internazionale U20"
+},
+{
+"id": 24735,
+"name": "Lazio U20"
+},
+{
+"id": 24736,
+"name": "Lecce U20"
+},
+{
+"id": 24737,
+"name": "Milan U20"
+},
+{
+"id": 24738,
+"name": "Monza U20"
+},
+{
+"id": 24739,
+"name": "Roma U20"
+},
+{
+"id": 24740,
+"name": "Sampdoria U20"
+},
+{
+"id": 24741,
+"name": "Sassuolo U20"
+},
+{
+"id": 24742,
+"name": "Torino U20"
+},
+{
+"id": 24743,
+"name": "Udinese U20"
+},
+{
+"id": 24744,
+"name": "Juventus U20"
+},
+{
+"id": 24761,
+"name": "NovaRomentin"
+},
+{
+"id": 24762,
+"name": "Atletico Lodigiani"
+},
+{
+"id": 24763,
+"name": "CastrumFavara"
+},
+{
+"id": 24775,
+"name": "AC Magenta"
+},
+{
+"id": 25578,
+"name": "Arezzo W"
+},
+{
+"id": 25579,
+"name": "Bologna W"
+},
+{
+"id": 25580,
+"name": "Freedom W"
+},
+{
+"id": 25581,
+"name": "Pavia Academy W"
+},
+{
+"id": 25582,
+"name": "Res Roma W"
+},
+{
+"id": 25583,
+"name": "Vis Mediterranea W"
+},
+{
+"id": 25584,
+"name": "Cesena W"
+},
+{
+"id": 25585,
+"name": "Genoa W"
+},
+{
+"id": 25586,
+"name": "Lumezzane W"
+},
+{
+"id": 25829,
+"name": "Casarano U18"
+},
+{
+"id": 25835,
+"name": "Sampdoria U18"
+},
+{
+"id": 26355,
+"name": "Inter U23"
+},
+{
+"id": 26356,
+"name": "Union Brescia"
+},
+{
+"id": 26372,
+"name": "Lecco U19"
+},
+{
+"id": 26373,
+"name": "Catanzaro U19"
+},
+{
+"id": 26435,
+"name": "Frosinone U20"
+},
+{
+"id": 26436,
+"name": "Napoli U20"
+},
+{
+"id": 26437,
+"name": "Parma U20"
+},
+{
+"id": 26504,
+"name": "Altavilla"
+},
+{
+"id": 26505,
+"name": "Biellese"
+},
+{
+"id": 26506,
+"name": "Camaiore"
+},
+{
+"id": 26507,
+"name": "Celle Varazze"
+},
+{
+"id": 26508,
+"name": "Conegliano"
+},
+{
+"id": 26509,
+"name": "Ferrandina"
+},
+{
+"id": 26510,
+"name": "Gela"
+},
+{
+"id": 26511,
+"name": "Heraclea"
+},
+{
+"id": 26512,
+"name": "Pavia"
+},
+{
+"id": 26513,
+"name": "Trevigliese"
+},
+{
+"id": 26514,
+"name": "Valenzana"
+},
+{
+"id": 26515,
+"name": "Valmontone"
+},
+{
+"id": 26516,
+"name": "Vigor Lamezia"
+},
+{
+"id": 26517,
+"name": "Obermais"
+},
+{
+"id": 26518,
+"name": "Coriano"
+},
+{
+"id": 26519,
+"name": "Rovato Vertovese"
+},
+{
+"id": 26520,
+"name": "ACD Maceratese"
+},
+{
+"id": 26521,
+"name": "AC Palermo"
+},
+{
+"id": 26522,
+"name": "Milazzo"
+},
+{
+"id": 26523,
+"name": "Monastir"
+},
+{
+"id": 26593,
+"name": "Juventus U21"
+},
+{
+"id": 26853,
+"name": "Venezia W"
+},
+{
+"id": 26854,
+"name": "Vicenza Calcio Femminile"
+},
+{
+"id": 27131,
+"name": "Italy U16 W"
+},
+{
+"id": 27132,
+"name": "Italy U23 W"
+},
+{
+"id": 27353,
+"name": "Team Italy"
+},
+{
+"id": 27589,
+"name": "AS Police Viareggio Team"
+},
+{
+"id": 27598,
+"name": "Serie D Viareggio Team"
+},
+{
+"id": 27600,
+"name": "Sassuolo U18"
+},
+{
+"id": 27601,
+"name": "Palermo U18"
+},
+{
+"id": 27603,
+"name": "Viareggio U20"
+},
+{
+"id": 27607,
+"name": "Spezia U18"
+},
+{
+"id": 27903,
+"name": "Albinoleffe U20"
+},
+{
+"id": 27904,
+"name": "Como U20"
+},
+{
+"id": 27960,
+"name": "Como 1907 W"
+},
+{
+"id": 27996,
+"name": "Mantova U19"
+},
+{
+"id": 27997,
+"name": "Latina U19"
+},
+{
+"id": 28191,
+"name": "Lascaris"
+},
+{
+"id": 28192,
+"name": "Millesimo"
+},
+{
+"id": 28193,
+"name": "Nibbiano & Valtidone"
+},
+{
+"id": 28194,
+"name": "Pavonese"
+},
+{
+"id": 28195,
+"name": "LME"
+},
+{
+"id": 28196,
+"name": "Sandona"
+},
+{
+"id": 28197,
+"name": "Schio"
+},
+{
+"id": 28198,
+"name": "Calcio Avola"
+},
+{
+"id": 28199,
+"name": "Digiesse PraiaTortora"
+},
+{
+"id": 28200,
+"name": "Modica"
+},
+{
+"id": 28201,
+"name": "Solbiatese"
+},
+{
+"id": 28202,
+"name": "Rondinella"
+},
+{
+"id": 28203,
+"name": "Ebolitana"
+},
+{
+"id": 28204,
+"name": "Angelana"
+},
+{
+"id": 28205,
+"name": "Lanciano FC"
+},
+{
+"id": 28206,
+"name": "Montecchio Gallo"
+},
+{
+"id": 28207,
+"name": "Pietralunga"
+},
+{
+"id": 28208,
+"name": "Real Forio 2014"
+},
+{
+"id": 28209,
+"name": "Santegidiese"
+},
+{
+"id": 28210,
+"name": "Aranova"
+},
+{
+"id": 28211,
+"name": "Certosa V. Campagnano"
+},
+{
+"id": 28212,
+"name": "Ossese"
+},
+{
+"id": 28213,
+"name": "Venafro"
+},
+{
+"id": 28365,
+"name": "Italy U20 W"
+}
+]

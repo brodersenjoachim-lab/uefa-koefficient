@@ -1,0 +1,522 @@
+[
+{
+"id": 267,
+"name": "Fylkir"
+},
+{
+"id": 268,
+"name": "IBV Vestmannaeyjar"
+},
+{
+"id": 269,
+"name": "Keflavik"
+},
+{
+"id": 270,
+"name": "FH hafnarfjordur"
+},
+{
+"id": 271,
+"name": "KR Reykjavik"
+},
+{
+"id": 272,
+"name": "KA Akureyri"
+},
+{
+"id": 273,
+"name": "Fjolnir"
+},
+{
+"id": 274,
+"name": "Valur Reykjavik"
+},
+{
+"id": 275,
+"name": "Stjarnan"
+},
+{
+"id": 276,
+"name": "Breidablik"
+},
+{
+"id": 277,
+"name": "Grindavik"
+},
+{
+"id": 278,
+"name": "Vikingur Reykjavik"
+},
+{
+"id": 827,
+"name": "IA Akranes"
+},
+{
+"id": 828,
+"name": "Vikingur Olafsiik"
+},
+{
+"id": 829,
+"name": "Throttur Reykjavik"
+},
+{
+"id": 2112,
+"name": "Fjardabyggd"
+},
+{
+"id": 2113,
+"name": "HK Kopavogur"
+},
+{
+"id": 2114,
+"name": "Leiknir R."
+},
+{
+"id": 2115,
+"name": "Selfoss"
+},
+{
+"id": 2116,
+"name": "Thor Akureyri"
+},
+{
+"id": 2117,
+"name": "Fram Reykjavik"
+},
+{
+"id": 2118,
+"name": "Haukar"
+},
+{
+"id": 2119,
+"name": "Huginn"
+},
+{
+"id": 2120,
+"name": "Leiknir F."
+},
+{
+"id": 2121,
+"name": "Grotta"
+},
+{
+"id": 2122,
+"name": "IR Reykjavik"
+},
+{
+"id": 2123,
+"name": "Njardvik"
+},
+{
+"id": 2124,
+"name": "Magni"
+},
+{
+"id": 3514,
+"name": "Afturelding"
+},
+{
+"id": 4161,
+"name": "Höttur"
+},
+{
+"id": 4162,
+"name": "KF"
+},
+{
+"id": 4163,
+"name": "KV"
+},
+{
+"id": 4164,
+"name": "Sindri"
+},
+{
+"id": 4165,
+"name": "Vestri"
+},
+{
+"id": 4166,
+"name": "Völsungur"
+},
+{
+"id": 4167,
+"name": "Ægir"
+},
+{
+"id": 4168,
+"name": "Tindastóll"
+},
+{
+"id": 4169,
+"name": "Vídir"
+},
+{
+"id": 4170,
+"name": "Kári"
+},
+{
+"id": 4171,
+"name": "Thróttur Vogar"
+},
+{
+"id": 4172,
+"name": "Dalvík / Reynir"
+},
+{
+"id": 4173,
+"name": "KFG"
+},
+{
+"id": 6076,
+"name": "Afríka"
+},
+{
+"id": 6077,
+"name": "Augnablik"
+},
+{
+"id": 6078,
+"name": "Berserkir"
+},
+{
+"id": 6079,
+"name": "Björninn"
+},
+{
+"id": 6080,
+"name": "Einherji"
+},
+{
+"id": 6081,
+"name": "Ellidi"
+},
+{
+"id": 6082,
+"name": "Fenrir"
+},
+{
+"id": 6083,
+"name": "GG"
+},
+{
+"id": 6084,
+"name": "Hamar"
+},
+{
+"id": 6085,
+"name": "Hvíti riddarinn"
+},
+{
+"id": 6086,
+"name": "Hörður Í."
+},
+{
+"id": 6087,
+"name": "Höttur / Huginn"
+},
+{
+"id": 6088,
+"name": "KB"
+},
+{
+"id": 6089,
+"name": "KFR"
+},
+{
+"id": 6090,
+"name": "KFS"
+},
+{
+"id": 6091,
+"name": "KH"
+},
+{
+"id": 6092,
+"name": "KM"
+},
+{
+"id": 6093,
+"name": "Kormákur / Hvöt"
+},
+{
+"id": 6094,
+"name": "Kría"
+},
+{
+"id": 6095,
+"name": "KÁ Hafnarfjördur"
+},
+{
+"id": 6096,
+"name": "Kóngarnir"
+},
+{
+"id": 6097,
+"name": "Kórdrengir"
+},
+{
+"id": 6098,
+"name": "Léttir"
+},
+{
+"id": 6099,
+"name": "Mídas"
+},
+{
+"id": 6100,
+"name": "Nökkvi"
+},
+{
+"id": 6101,
+"name": "Reynir"
+},
+{
+"id": 6102,
+"name": "SR"
+},
+{
+"id": 6103,
+"name": "Samherjar"
+},
+{
+"id": 6104,
+"name": "Skallagrímur"
+},
+{
+"id": 6105,
+"name": "Snæfell"
+},
+{
+"id": 6106,
+"name": "Vatnaliljur"
+},
+{
+"id": 6107,
+"name": "Vængir Júpiters"
+},
+{
+"id": 6108,
+"name": "Álafoss"
+},
+{
+"id": 6109,
+"name": "Álftanes"
+},
+{
+"id": 6110,
+"name": "Árborg"
+},
+{
+"id": 6111,
+"name": "Æskan"
+},
+{
+"id": 6112,
+"name": "ÍH"
+},
+{
+"id": 6113,
+"name": "Ísbjörninn"
+},
+{
+"id": 6114,
+"name": "Úlfarnir"
+},
+{
+"id": 6115,
+"name": "Ýmir"
+},
+{
+"id": 7943,
+"name": "ÍA U19"
+},
+{
+"id": 7957,
+"name": "KR U19"
+},
+{
+"id": 7975,
+"name": "Breidablik U19"
+},
+{
+"id": 10116,
+"name": "Smári"
+},
+{
+"id": 10117,
+"name": "KFB"
+},
+{
+"id": 10118,
+"name": "Skandinavía"
+},
+{
+"id": 10119,
+"name": "Stokkseyri"
+},
+{
+"id": 10120,
+"name": "ÍBU"
+},
+{
+"id": 10914,
+"name": "Breidablik W"
+},
+{
+"id": 14848,
+"name": "FH W"
+},
+{
+"id": 14849,
+"name": "KR W"
+},
+{
+"id": 14850,
+"name": "Thór / KA W"
+},
+{
+"id": 14851,
+"name": "Valur W"
+},
+{
+"id": 14852,
+"name": "ÍBV W"
+},
+{
+"id": 14853,
+"name": "Fylkir W"
+},
+{
+"id": 14854,
+"name": "Selfoss W"
+},
+{
+"id": 14855,
+"name": "Stjarnan W"
+},
+{
+"id": 14856,
+"name": "Thróttur Reykjavík W"
+},
+{
+"id": 16440,
+"name": "Keflavík W"
+},
+{
+"id": 16441,
+"name": "Tindastóll W"
+},
+{
+"id": 16442,
+"name": "Gullfálkinn"
+},
+{
+"id": 16443,
+"name": "RB"
+},
+{
+"id": 16444,
+"name": "Reynir Hellissandur"
+},
+{
+"id": 16624,
+"name": "Hamrarnir"
+},
+{
+"id": 18366,
+"name": "Fjardabyggd / Leiknir"
+},
+{
+"id": 18474,
+"name": "Berserkir / Mídas"
+},
+{
+"id": 18475,
+"name": "Boltafélag Norðfjarðar"
+},
+{
+"id": 18476,
+"name": "Hafnir"
+},
+{
+"id": 18477,
+"name": "KFK Kópavogur"
+},
+{
+"id": 18478,
+"name": "Spyrnir"
+},
+{
+"id": 18479,
+"name": "Árbær"
+},
+{
+"id": 18661,
+"name": "Afturelding W"
+},
+{
+"id": 21272,
+"name": "Iceland U19 W"
+},
+{
+"id": 22857,
+"name": "Víkingur Reykjavík W"
+},
+{
+"id": 22959,
+"name": "Thorlákur"
+},
+{
+"id": 25517,
+"name": "Fjard / Hött / Leiknir W"
+},
+{
+"id": 25518,
+"name": "Fram W"
+},
+{
+"id": 25566,
+"name": "BF 108"
+},
+{
+"id": 25567,
+"name": "Fálkar"
+},
+{
+"id": 25568,
+"name": "Neisti D."
+},
+{
+"id": 26621,
+"name": "Akureyri U19"
+},
+{
+"id": 27124,
+"name": "Iceland U16 W"
+},
+{
+"id": 27125,
+"name": "Iceland U17 W"
+},
+{
+"id": 27126,
+"name": "Iceland U23 W"
+},
+{
+"id": 27604,
+"name": "KB FC"
+},
+{
+"id": 27605,
+"name": "Reynir Hnifsdal"
+},
+{
+"id": 28407,
+"name": "Thor Akureyri U19"
+},
+{
+"id": 28616,
+"name": "Njardvik Grindavik W"
+}
+]

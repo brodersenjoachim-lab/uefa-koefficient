@@ -1,0 +1,1230 @@
+[
+{
+"id": 551,
+"name": "FC Basel 1893"
+},
+{
+"id": 565,
+"name": "BSC Young Boys"
+},
+{
+"id": 606,
+"name": "FC Lugano"
+},
+{
+"id": 630,
+"name": "FC Sion"
+},
+{
+"id": 644,
+"name": "FC Luzern"
+},
+{
+"id": 783,
+"name": "FC Zurich"
+},
+{
+"id": 1011,
+"name": "FC ST. Gallen"
+},
+{
+"id": 1012,
+"name": "FC Thun"
+},
+{
+"id": 1013,
+"name": "Grasshoppers"
+},
+{
+"id": 1014,
+"name": "Lausanne"
+},
+{
+"id": 1015,
+"name": "Neuchatel Xamax FC"
+},
+{
+"id": 2177,
+"name": "FC Aarau"
+},
+{
+"id": 2178,
+"name": "FC Le Mont"
+},
+{
+"id": 2179,
+"name": "FC WIL 1900"
+},
+{
+"id": 2180,
+"name": "FC Winterthur"
+},
+{
+"id": 2181,
+"name": "FC Chiasso"
+},
+{
+"id": 2182,
+"name": "FC Schaffhausen"
+},
+{
+"id": 2183,
+"name": "FC Wohlen"
+},
+{
+"id": 2184,
+"name": "Servette FC"
+},
+{
+"id": 2185,
+"name": "Rapperswil"
+},
+{
+"id": 2186,
+"name": "SC Kriens"
+},
+{
+"id": 4269,
+"name": "Stade Lausanne-Ouchy"
+},
+{
+"id": 6612,
+"name": "Allschwil"
+},
+{
+"id": 6613,
+"name": "Altstätten"
+},
+{
+"id": 6614,
+"name": "Bassecourt"
+},
+{
+"id": 6615,
+"name": "Bavois"
+},
+{
+"id": 6616,
+"name": "Bellinzona"
+},
+{
+"id": 6617,
+"name": "Black Stars"
+},
+{
+"id": 6618,
+"name": "Bulle"
+},
+{
+"id": 6619,
+"name": "Béroche-Gorgier"
+},
+{
+"id": 6620,
+"name": "Calcio Kreuzlingen"
+},
+{
+"id": 6621,
+"name": "Cham"
+},
+{
+"id": 6622,
+"name": "Concordia Basel"
+},
+{
+"id": 6623,
+"name": "Echallens"
+},
+{
+"id": 6624,
+"name": "Escholzmatt-Marbach"
+},
+{
+"id": 6625,
+"name": "Freienbach"
+},
+{
+"id": 6626,
+"name": "Gambarogno - Contone"
+},
+{
+"id": 6627,
+"name": "Iliria"
+},
+{
+"id": 6628,
+"name": "Lancy"
+},
+{
+"id": 6629,
+"name": "Linth"
+},
+{
+"id": 6630,
+"name": "Meyrin"
+},
+{
+"id": 6631,
+"name": "Monthey"
+},
+{
+"id": 6632,
+"name": "Muri"
+},
+{
+"id": 6633,
+"name": "Mutschellen"
+},
+{
+"id": 6634,
+"name": "Olten"
+},
+{
+"id": 6635,
+"name": "Olympique de Genève"
+},
+{
+"id": 6636,
+"name": "Perly-Certoux"
+},
+{
+"id": 6637,
+"name": "Pully Football"
+},
+{
+"id": 6638,
+"name": "Red Star Zürich"
+},
+{
+"id": 6639,
+"name": "Rothorn"
+},
+{
+"id": 6640,
+"name": "Rotkreuz"
+},
+{
+"id": 6641,
+"name": "Saxon Sports"
+},
+{
+"id": 6642,
+"name": "Schoenberg"
+},
+{
+"id": 6643,
+"name": "Seefeld"
+},
+{
+"id": 6644,
+"name": "Signal"
+},
+{
+"id": 6645,
+"name": "Spiez"
+},
+{
+"id": 6646,
+"name": "Stade Nyonnais"
+},
+{
+"id": 6647,
+"name": "Sursee"
+},
+{
+"id": 6648,
+"name": "Taverne"
+},
+{
+"id": 6649,
+"name": "Uster"
+},
+{
+"id": 6650,
+"name": "Wettswil-Bonstetten"
+},
+{
+"id": 6651,
+"name": "Wetzikon"
+},
+{
+"id": 6652,
+"name": "YF Juventus"
+},
+{
+"id": 6653,
+"name": "Yverdon Sport"
+},
+{
+"id": 6654,
+"name": "Étoile Carouge"
+},
+{
+"id": 7940,
+"name": "Young Boys U19"
+},
+{
+"id": 7950,
+"name": "Basel U19"
+},
+{
+"id": 10585,
+"name": "Basel II"
+},
+{
+"id": 10586,
+"name": "Breitenrain"
+},
+{
+"id": 10587,
+"name": "Brühl"
+},
+{
+"id": 10588,
+"name": "Köniz"
+},
+{
+"id": 10589,
+"name": "Münsingen"
+},
+{
+"id": 10590,
+"name": "Sion II"
+},
+{
+"id": 10591,
+"name": "Zürich II"
+},
+{
+"id": 10592,
+"name": "La Chaux-de-Fonds"
+},
+{
+"id": 10593,
+"name": "Old Boys"
+},
+{
+"id": 10594,
+"name": "United Zürich"
+},
+{
+"id": 10909,
+"name": "Zürich W"
+},
+{
+"id": 10919,
+"name": "Lugano W"
+},
+{
+"id": 12691,
+"name": "Azzurri 90"
+},
+{
+"id": 12692,
+"name": "Chênois"
+},
+{
+"id": 12693,
+"name": "Lausanne Sport II"
+},
+{
+"id": 12694,
+"name": "Martigny Sports"
+},
+{
+"id": 12695,
+"name": "Naters"
+},
+{
+"id": 12696,
+"name": "Terre Sainte"
+},
+{
+"id": 12697,
+"name": "Vevey Sports"
+},
+{
+"id": 12698,
+"name": "Young Boys II"
+},
+{
+"id": 12699,
+"name": "Baden"
+},
+{
+"id": 12700,
+"name": "Biel-Bienne"
+},
+{
+"id": 12701,
+"name": "Buochs"
+},
+{
+"id": 12702,
+"name": "Delémont"
+},
+{
+"id": 12703,
+"name": "Goldau"
+},
+{
+"id": 12704,
+"name": "Grasshopper II"
+},
+{
+"id": 12705,
+"name": "Langenthal"
+},
+{
+"id": 12706,
+"name": "Luzern II"
+},
+{
+"id": 12707,
+"name": "Muttenz"
+},
+{
+"id": 12708,
+"name": "Schötz"
+},
+{
+"id": 12709,
+"name": "Solothurn"
+},
+{
+"id": 12710,
+"name": "Zug"
+},
+{
+"id": 12712,
+"name": "Dietikon"
+},
+{
+"id": 12714,
+"name": "Gossau"
+},
+{
+"id": 12715,
+"name": "Höngg"
+},
+{
+"id": 12716,
+"name": "Kosova"
+},
+{
+"id": 12717,
+"name": "Paradiso"
+},
+{
+"id": 12718,
+"name": "St. Gallen II"
+},
+{
+"id": 12719,
+"name": "Thalwil"
+},
+{
+"id": 12720,
+"name": "Tuggen"
+},
+{
+"id": 12721,
+"name": "Winterthur II"
+},
+{
+"id": 12753,
+"name": "Dornach"
+},
+{
+"id": 14504,
+"name": "Kreuzlingen"
+},
+{
+"id": 14525,
+"name": "Sementina"
+},
+{
+"id": 14601,
+"name": "Ajoie-Monterri"
+},
+{
+"id": 14602,
+"name": "Balerna"
+},
+{
+"id": 14603,
+"name": "Dübendorf"
+},
+{
+"id": 14604,
+"name": "FC Savièse"
+},
+{
+"id": 14605,
+"name": "Haute-Broye"
+},
+{
+"id": 14606,
+"name": "Laufen"
+},
+{
+"id": 14607,
+"name": "Schöftland"
+},
+{
+"id": 14608,
+"name": "Sierre"
+},
+{
+"id": 14609,
+"name": "Zollbrück"
+},
+{
+"id": 14614,
+"name": "Dürrenast"
+},
+{
+"id": 15548,
+"name": "Servette Chênois W"
+},
+{
+"id": 16038,
+"name": "Basel W"
+},
+{
+"id": 16039,
+"name": "Grasshopper W"
+},
+{
+"id": 16040,
+"name": "Luzern W"
+},
+{
+"id": 16041,
+"name": "St. Gallen W"
+},
+{
+"id": 16064,
+"name": "BSC Young Boys W"
+},
+{
+"id": 16316,
+"name": "Amical Saint-Prex"
+},
+{
+"id": 16317,
+"name": "Collex-Bossy"
+},
+{
+"id": 16318,
+"name": "Conthey"
+},
+{
+"id": 16319,
+"name": "Genolier-Begnins"
+},
+{
+"id": 16320,
+"name": "Italien"
+},
+{
+"id": 16321,
+"name": "Renens"
+},
+{
+"id": 16322,
+"name": "Saint-Maurice"
+},
+{
+"id": 16323,
+"name": "Servette II"
+},
+{
+"id": 16324,
+"name": "UGS"
+},
+{
+"id": 16325,
+"name": "Veyrier Sports"
+},
+{
+"id": 16326,
+"name": "Forward"
+},
+{
+"id": 16327,
+"name": "Colombier"
+},
+{
+"id": 16328,
+"name": "Düdingen"
+},
+{
+"id": 16329,
+"name": "Echichens"
+},
+{
+"id": 16330,
+"name": "Farvagny / Ogoz"
+},
+{
+"id": 16331,
+"name": "Fribourg"
+},
+{
+"id": 16332,
+"name": "La Sarraz-Eclépens"
+},
+{
+"id": 16333,
+"name": "La Tour / Le Pâquier"
+},
+{
+"id": 16334,
+"name": "Le Locle Sports"
+},
+{
+"id": 16335,
+"name": "Neuchâtel Xamax II"
+},
+{
+"id": 16336,
+"name": "Piamont"
+},
+{
+"id": 16337,
+"name": "Portalban / Gletterens"
+},
+{
+"id": 16338,
+"name": "Romontois"
+},
+{
+"id": 16339,
+"name": "Stade Payerne"
+},
+{
+"id": 16340,
+"name": "Binningen"
+},
+{
+"id": 16341,
+"name": "Bubendorf"
+},
+{
+"id": 16342,
+"name": "Konolfingen"
+},
+{
+"id": 16343,
+"name": "Köniz II"
+},
+{
+"id": 16344,
+"name": "Lerchenfeld"
+},
+{
+"id": 16345,
+"name": "Liestal"
+},
+{
+"id": 16346,
+"name": "Moutier"
+},
+{
+"id": 16347,
+"name": "Tavannes / Tramelan"
+},
+{
+"id": 16348,
+"name": "Thun II"
+},
+{
+"id": 16349,
+"name": "Brunnen"
+},
+{
+"id": 16350,
+"name": "Emmenbrücke"
+},
+{
+"id": 16351,
+"name": "Hergiswil"
+},
+{
+"id": 16352,
+"name": "Ibach"
+},
+{
+"id": 16353,
+"name": "Kickers Luzern"
+},
+{
+"id": 16354,
+"name": "Mendrisio"
+},
+{
+"id": 16355,
+"name": "Novazzano"
+},
+{
+"id": 16356,
+"name": "Perlen-Buchrain"
+},
+{
+"id": 16357,
+"name": "Sarnen"
+},
+{
+"id": 16358,
+"name": "Team Ticino"
+},
+{
+"id": 16359,
+"name": "Willisau"
+},
+{
+"id": 16360,
+"name": "Adliswil"
+},
+{
+"id": 16361,
+"name": "Aegeri"
+},
+{
+"id": 16362,
+"name": "Blue Stars Zürich"
+},
+{
+"id": 16363,
+"name": "Einsiedeln"
+},
+{
+"id": 16364,
+"name": "Grenchen"
+},
+{
+"id": 16365,
+"name": "Klingnau"
+},
+{
+"id": 16366,
+"name": "Lachen / Altendorf"
+},
+{
+"id": 16367,
+"name": "Pajde"
+},
+{
+"id": 16368,
+"name": "Zofingen"
+},
+{
+"id": 16369,
+"name": "Amriswil"
+},
+{
+"id": 16370,
+"name": "Bassersdorf"
+},
+{
+"id": 16371,
+"name": "Bazenheid"
+},
+{
+"id": 16372,
+"name": "Chur 97"
+},
+{
+"id": 16373,
+"name": "Rüti"
+},
+{
+"id": 16374,
+"name": "Seuzach"
+},
+{
+"id": 16375,
+"name": "Uzwil"
+},
+{
+"id": 16376,
+"name": "Weesen"
+},
+{
+"id": 16377,
+"name": "Widnau"
+},
+{
+"id": 16378,
+"name": "Wil II"
+},
+{
+"id": 17365,
+"name": "Aarau W"
+},
+{
+"id": 17366,
+"name": "Yverdon W"
+},
+{
+"id": 17367,
+"name": "Young Boys W"
+},
+{
+"id": 17411,
+"name": "Bosporus"
+},
+{
+"id": 17412,
+"name": "Châtel-St-Denis"
+},
+{
+"id": 17413,
+"name": "Coffrane"
+},
+{
+"id": 17414,
+"name": "Dardania Lausanne"
+},
+{
+"id": 17415,
+"name": "Grand-Saconnex"
+},
+{
+"id": 17416,
+"name": "Hausen am Albis"
+},
+{
+"id": 17417,
+"name": "Littau"
+},
+{
+"id": 17418,
+"name": "Porrentruy"
+},
+{
+"id": 17419,
+"name": "Rorschach"
+},
+{
+"id": 17420,
+"name": "Saint-Léonard"
+},
+{
+"id": 17421,
+"name": "Schönenwerd-Niedergösgen"
+},
+{
+"id": 17422,
+"name": "Someo"
+},
+{
+"id": 17423,
+"name": "Unterstrass"
+},
+{
+"id": 17424,
+"name": "Winkeln St. Gallen"
+},
+{
+"id": 17441,
+"name": "Lugano II"
+},
+{
+"id": 17480,
+"name": "Courtételle"
+},
+{
+"id": 17481,
+"name": "Wangen"
+},
+{
+"id": 17482,
+"name": "Frauenfeld"
+},
+{
+"id": 17483,
+"name": "SV Schaffhausen"
+},
+{
+"id": 17484,
+"name": "Prishtina Bern"
+},
+{
+"id": 17485,
+"name": "Ascona"
+},
+{
+"id": 17486,
+"name": "Eschenbach"
+},
+{
+"id": 17487,
+"name": "Schattdorf"
+},
+{
+"id": 17488,
+"name": "Concordia Lausanne"
+},
+{
+"id": 17489,
+"name": "Yverdon Sport II"
+},
+{
+"id": 18162,
+"name": "Collina d'Oro"
+},
+{
+"id": 19194,
+"name": "Rapperswil Jona W"
+},
+{
+"id": 19254,
+"name": "Morbio"
+},
+{
+"id": 19590,
+"name": "ASI Audax-Friul"
+},
+{
+"id": 19591,
+"name": "Affoltern am Albis"
+},
+{
+"id": 19592,
+"name": "Arbedo-Castione"
+},
+{
+"id": 19593,
+"name": "Bischofszell"
+},
+{
+"id": 19594,
+"name": "Compesières"
+},
+{
+"id": 19595,
+"name": "Gland"
+},
+{
+"id": 19596,
+"name": "Goldstern"
+},
+{
+"id": 19597,
+"name": "Sarmenstorf"
+},
+{
+"id": 19598,
+"name": "Sternenberg"
+},
+{
+"id": 19599,
+"name": "Subingen"
+},
+{
+"id": 19600,
+"name": "Wiedikon"
+},
+{
+"id": 19601,
+"name": "Wittenbach"
+},
+{
+"id": 19602,
+"name": "Plan-les-Ouates"
+},
+{
+"id": 19603,
+"name": "Printse-Nendaz"
+},
+{
+"id": 19604,
+"name": "Thierrens"
+},
+{
+"id": 19605,
+"name": "Besa Biel/Bienne"
+},
+{
+"id": 19606,
+"name": "Erguël"
+},
+{
+"id": 19607,
+"name": "Matran"
+},
+{
+"id": 19608,
+"name": "Muri-Gümligen"
+},
+{
+"id": 19609,
+"name": "FC Windisch"
+},
+{
+"id": 19610,
+"name": "Pratteln"
+},
+{
+"id": 19611,
+"name": "Regensdorf"
+},
+{
+"id": 19612,
+"name": "Cham II"
+},
+{
+"id": 19613,
+"name": "Dardania St. Gallen"
+},
+{
+"id": 19614,
+"name": "Rapperswil-Jona II"
+},
+{
+"id": 19615,
+"name": "Emmen"
+},
+{
+"id": 21024,
+"name": "AC Malcantone"
+},
+{
+"id": 21587,
+"name": "Buchs"
+},
+{
+"id": 21588,
+"name": "Frutigen"
+},
+{
+"id": 21589,
+"name": "Greifensee"
+},
+{
+"id": 21590,
+"name": "Gunzwil"
+},
+{
+"id": 21591,
+"name": "Haute-Gruyère"
+},
+{
+"id": 21592,
+"name": "Kleinhüningen"
+},
+{
+"id": 21593,
+"name": "Onex"
+},
+{
+"id": 21594,
+"name": "Saint-Blaise"
+},
+{
+"id": 21689,
+"name": "Thun W"
+},
+{
+"id": 21865,
+"name": "Ueberstorf"
+},
+{
+"id": 21866,
+"name": "Locarno"
+},
+{
+"id": 21867,
+"name": "Bülach"
+},
+{
+"id": 21868,
+"name": "Tägerwilen"
+},
+{
+"id": 22438,
+"name": "Switzerland U16"
+},
+{
+"id": 23672,
+"name": "Sion W"
+},
+{
+"id": 23673,
+"name": "Wil W"
+},
+{
+"id": 24178,
+"name": "Aemme"
+},
+{
+"id": 24179,
+"name": "Besa St. Gallen"
+},
+{
+"id": 24180,
+"name": "Champel"
+},
+{
+"id": 24181,
+"name": "Haute-Ajoie"
+},
+{
+"id": 24182,
+"name": "Schwyz"
+},
+{
+"id": 24183,
+"name": "Suhr"
+},
+{
+"id": 24184,
+"name": "Ursy"
+},
+{
+"id": 24185,
+"name": "Wallbach"
+},
+{
+"id": 24186,
+"name": "Zürich City"
+},
+{
+"id": 24225,
+"name": "Arbon"
+},
+{
+"id": 24226,
+"name": "Schaffhausen II"
+},
+{
+"id": 24227,
+"name": "Rothrist"
+},
+{
+"id": 24228,
+"name": "Bosna Neuchâtel"
+},
+{
+"id": 24229,
+"name": "Lommiswil"
+},
+{
+"id": 24230,
+"name": "Lyss"
+},
+{
+"id": 24231,
+"name": "Stade-Lausanne-Ouchy II"
+},
+{
+"id": 24232,
+"name": "Collombey-Muraz"
+},
+{
+"id": 24233,
+"name": "Stade-Lausanne-Ouchy III"
+},
+{
+"id": 24234,
+"name": "Vernier"
+},
+{
+"id": 25281,
+"name": "Switzerland U20"
+},
+{
+"id": 26308,
+"name": "Härkingen"
+},
+{
+"id": 26337,
+"name": "Communal Sport"
+},
+{
+"id": 26338,
+"name": "Volketswil"
+},
+{
+"id": 26346,
+"name": "Azzurri Bienne"
+},
+{
+"id": 26347,
+"name": "Breitenbach"
+},
+{
+"id": 26348,
+"name": "Diaspora"
+},
+{
+"id": 26349,
+"name": "Romanshorn"
+},
+{
+"id": 26353,
+"name": "Nebikon"
+},
+{
+"id": 26354,
+"name": "Walenstadt"
+},
+{
+"id": 27194,
+"name": "Switzerland U16 W"
+},
+{
+"id": 27195,
+"name": "Switzerland U17 W"
+},
+{
+"id": 27196,
+"name": "Switzerland U19 W"
+},
+{
+"id": 27402,
+"name": "Schlieren W"
+},
+{
+"id": 27951,
+"name": "Wiesendangen"
+},
+{
+"id": 27952,
+"name": "Courrendlin-Courroux"
+},
+{
+"id": 27953,
+"name": "FC Aesch"
+},
+{
+"id": 27954,
+"name": "Interlaken"
+},
+{
+"id": 27955,
+"name": "Kaufdorf"
+},
+{
+"id": 27956,
+"name": "Kerzers"
+},
+{
+"id": 27957,
+"name": "Kosova Neuchatel"
+},
+{
+"id": 27958,
+"name": "Rebstein"
+},
+{
+"id": 27959,
+"name": "Vedeggio"
+},
+{
+"id": 28399,
+"name": "Zurich U19"
+}
+]

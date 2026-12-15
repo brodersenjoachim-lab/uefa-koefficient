@@ -1,0 +1,1114 @@
+[
+{
+"id": 43,
+"name": "Cardiff"
+},
+{
+"id": 76,
+"name": "Swansea"
+},
+{
+"id": 351,
+"name": "Aberystwyth Town"
+},
+{
+"id": 352,
+"name": "Bala Town"
+},
+{
+"id": 353,
+"name": "Cardiff MET"
+},
+{
+"id": 354,
+"name": "The New Saints"
+},
+{
+"id": 355,
+"name": "llanelli AFC"
+},
+{
+"id": 356,
+"name": "Caernarfon Town"
+},
+{
+"id": 357,
+"name": "GAP Connah S Quay FC"
+},
+{
+"id": 358,
+"name": "Newtown AFC"
+},
+{
+"id": 359,
+"name": "Carmarthen Town"
+},
+{
+"id": 360,
+"name": "Cefn Druids AFC"
+},
+{
+"id": 361,
+"name": "Barry Town"
+},
+{
+"id": 362,
+"name": "Llandudno"
+},
+{
+"id": 681,
+"name": "Bangor City"
+},
+{
+"id": 1367,
+"name": "Newport County"
+},
+{
+"id": 1837,
+"name": "Wrexham"
+},
+{
+"id": 2187,
+"name": "Goytre United"
+},
+{
+"id": 2188,
+"name": "Ammanford AFC"
+},
+{
+"id": 2189,
+"name": "Cwmamman United FC"
+},
+{
+"id": 2190,
+"name": "Cwmbran Celtic"
+},
+{
+"id": 2191,
+"name": "Penybont"
+},
+{
+"id": 2192,
+"name": "Pontypridd Town"
+},
+{
+"id": 2193,
+"name": "Undy Athletic"
+},
+{
+"id": 2194,
+"name": "Haverfordwest County AFC"
+},
+{
+"id": 2195,
+"name": "Goytre AFC"
+},
+{
+"id": 2196,
+"name": "Llantwit Major"
+},
+{
+"id": 2197,
+"name": "Port Talbot Town"
+},
+{
+"id": 2198,
+"name": "Ton Pentre"
+},
+{
+"id": 2199,
+"name": "Taffs Well"
+},
+{
+"id": 2200,
+"name": "Afan Lido"
+},
+{
+"id": 2201,
+"name": "Briton Ferry"
+},
+{
+"id": 2202,
+"name": "Cambrian & Clydach"
+},
+{
+"id": 4909,
+"name": "Airbus UK"
+},
+{
+"id": 5609,
+"name": "Buckley Town"
+},
+{
+"id": 5610,
+"name": "Caerau (Ely)"
+},
+{
+"id": 5611,
+"name": "Colwyn Bay"
+},
+{
+"id": 5612,
+"name": "Conwy Borough"
+},
+{
+"id": 5613,
+"name": "Corwen"
+},
+{
+"id": 5614,
+"name": "Flint Town United"
+},
+{
+"id": 5615,
+"name": "Gresford Athletic"
+},
+{
+"id": 5616,
+"name": "Guilsfield"
+},
+{
+"id": 5617,
+"name": "Llanfair United"
+},
+{
+"id": 5618,
+"name": "Llangefni Town"
+},
+{
+"id": 5619,
+"name": "Llanrhaeadr"
+},
+{
+"id": 5620,
+"name": "Penrhyncoch"
+},
+{
+"id": 5621,
+"name": "Porthmadog"
+},
+{
+"id": 5622,
+"name": "Prestatyn Town"
+},
+{
+"id": 5623,
+"name": "Rhyl"
+},
+{
+"id": 5624,
+"name": "Ruthin Town"
+},
+{
+"id": 5625,
+"name": "STM Sports"
+},
+{
+"id": 5626,
+"name": "Swansea University"
+},
+{
+"id": 6438,
+"name": "Aberbargoed Buds"
+},
+{
+"id": 6439,
+"name": "Berriew"
+},
+{
+"id": 6440,
+"name": "Blaenrhondda"
+},
+{
+"id": 6441,
+"name": "Borth United"
+},
+{
+"id": 6442,
+"name": "Brecon Corinthians"
+},
+{
+"id": 6443,
+"name": "Brickfield Rangers"
+},
+{
+"id": 6444,
+"name": "Brymbo"
+},
+{
+"id": 6445,
+"name": "Caersws"
+},
+{
+"id": 6446,
+"name": "Caldicot Town"
+},
+{
+"id": 6447,
+"name": "Cefn Albion"
+},
+{
+"id": 6448,
+"name": "Coedpoeth United"
+},
+{
+"id": 6449,
+"name": "Cornelly United"
+},
+{
+"id": 6450,
+"name": "Cwmbran Town"
+},
+{
+"id": 6451,
+"name": "Denbigh Town"
+},
+{
+"id": 6452,
+"name": "Dinas Powys"
+},
+{
+"id": 6453,
+"name": "Dolgellau Athletic"
+},
+{
+"id": 6454,
+"name": "Dyffryn Nantlle Vale"
+},
+{
+"id": 6455,
+"name": "Garden Village"
+},
+{
+"id": 6456,
+"name": "Hawarden Rangers"
+},
+{
+"id": 6457,
+"name": "Holyhead Hotspur"
+},
+{
+"id": 6458,
+"name": "Holyhead Town"
+},
+{
+"id": 6459,
+"name": "Holywell"
+},
+{
+"id": 6460,
+"name": "Llandrindod Wells"
+},
+{
+"id": 6461,
+"name": "Llandudno Albion"
+},
+{
+"id": 6462,
+"name": "Llandudno Amateurs"
+},
+{
+"id": 6463,
+"name": "Llanidloes Town"
+},
+{
+"id": 6464,
+"name": "Llay Miners Welfare"
+},
+{
+"id": 6465,
+"name": "Mold Alexandra"
+},
+{
+"id": 6466,
+"name": "Monmouth Town"
+},
+{
+"id": 6467,
+"name": "New Brighton Villa"
+},
+{
+"id": 6468,
+"name": "Panteg"
+},
+{
+"id": 6469,
+"name": "Pencoed Athletic Amateur"
+},
+{
+"id": 6470,
+"name": "Penlan Club"
+},
+{
+"id": 6471,
+"name": "Penycae"
+},
+{
+"id": 6472,
+"name": "Pontyclun"
+},
+{
+"id": 6473,
+"name": "Pwllheli"
+},
+{
+"id": 6474,
+"name": "Radnor Valley"
+},
+{
+"id": 6475,
+"name": "Rhostyllen"
+},
+{
+"id": 6476,
+"name": "Rhydymwyn"
+},
+{
+"id": 6477,
+"name": "St Asaph City"
+},
+{
+"id": 6478,
+"name": "Sully Sports"
+},
+{
+"id": 6479,
+"name": "Trefelin"
+},
+{
+"id": 6480,
+"name": "Treharris Athl. Western"
+},
+{
+"id": 6481,
+"name": "West End"
+},
+{
+"id": 6482,
+"name": "Ynysddu Welfare"
+},
+{
+"id": 7578,
+"name": "Aberffraw"
+},
+{
+"id": 7579,
+"name": "Abergavenny Town"
+},
+{
+"id": 7580,
+"name": "Abertillery Bluebirds"
+},
+{
+"id": 7581,
+"name": "Bangor City 1876 FC"
+},
+{
+"id": 7582,
+"name": "Blaenau Ffestiniog Amat."
+},
+{
+"id": 7583,
+"name": "Builth Wells"
+},
+{
+"id": 7584,
+"name": "Caerleon"
+},
+{
+"id": 7585,
+"name": "Cardiff Corinthians"
+},
+{
+"id": 7586,
+"name": "Cardiff Draconians"
+},
+{
+"id": 7587,
+"name": "Cefn Cribwr"
+},
+{
+"id": 7588,
+"name": "Chepstow Town"
+},
+{
+"id": 7589,
+"name": "Croesyceiliog AFC"
+},
+{
+"id": 7590,
+"name": "Four Crosses"
+},
+{
+"id": 7591,
+"name": "Greenfield"
+},
+{
+"id": 7592,
+"name": "Llanberis"
+},
+{
+"id": 7593,
+"name": "Llanrug United"
+},
+{
+"id": 7594,
+"name": "Montgomery Town"
+},
+{
+"id": 7595,
+"name": "Mynydd Isa"
+},
+{
+"id": 7596,
+"name": "Nefyn United"
+},
+{
+"id": 7597,
+"name": "Penparcau"
+},
+{
+"id": 7598,
+"name": "Pontardawe Town"
+},
+{
+"id": 7599,
+"name": "Tredegar Town"
+},
+{
+"id": 7600,
+"name": "Waterloo Rovers"
+},
+{
+"id": 7601,
+"name": "Ynyshir Albions"
+},
+{
+"id": 7684,
+"name": "Aberaeron"
+},
+{
+"id": 7685,
+"name": "Chirk AAA"
+},
+{
+"id": 7686,
+"name": "FC Cwmaman"
+},
+{
+"id": 7687,
+"name": "Llanefydd"
+},
+{
+"id": 7688,
+"name": "Prestatyn Sports"
+},
+{
+"id": 7689,
+"name": "Queens Park"
+},
+{
+"id": 7732,
+"name": "Merthyr Town"
+},
+{
+"id": 10884,
+"name": "Cardiff Metropolitan W"
+},
+{
+"id": 11276,
+"name": "Llanelli"
+},
+{
+"id": 11277,
+"name": "Neath"
+},
+{
+"id": 11278,
+"name": "Aberdare Town"
+},
+{
+"id": 11279,
+"name": "Abermule"
+},
+{
+"id": 11280,
+"name": "Bodedern"
+},
+{
+"id": 11281,
+"name": "Bow Street"
+},
+{
+"id": 11282,
+"name": "Bridgend Street"
+},
+{
+"id": 11283,
+"name": "Caerphilly Athletic"
+},
+{
+"id": 11284,
+"name": "Carmarthen Stars"
+},
+{
+"id": 11285,
+"name": "Carno"
+},
+{
+"id": 11286,
+"name": "Gaerwen"
+},
+{
+"id": 11287,
+"name": "Lex XI"
+},
+{
+"id": 11288,
+"name": "Llandudno Junction"
+},
+{
+"id": 11289,
+"name": "Llanrwst United"
+},
+{
+"id": 11290,
+"name": "Machen"
+},
+{
+"id": 11291,
+"name": "Meliden"
+},
+{
+"id": 11292,
+"name": "Mochdre Sports"
+},
+{
+"id": 11293,
+"name": "Penley"
+},
+{
+"id": 11294,
+"name": "Penydarren BGC"
+},
+{
+"id": 11295,
+"name": "Penyffordd"
+},
+{
+"id": 11296,
+"name": "Rhayader Town"
+},
+{
+"id": 11297,
+"name": "Saltney Town"
+},
+{
+"id": 11298,
+"name": "Ynysygerwn"
+},
+{
+"id": 11299,
+"name": "Abergele Town"
+},
+{
+"id": 11300,
+"name": "Barmouth & Dyffryn Utd."
+},
+{
+"id": 11301,
+"name": "Ebbw Vale"
+},
+{
+"id": 11302,
+"name": "Glantraeth"
+},
+{
+"id": 11303,
+"name": "Llanuwchllyn"
+},
+{
+"id": 11304,
+"name": "Merthyr Saints"
+},
+{
+"id": 11305,
+"name": "Mynydd Llandegai"
+},
+{
+"id": 11306,
+"name": "Newport YMCA AFC"
+},
+{
+"id": 11307,
+"name": "Porth"
+},
+{
+"id": 11308,
+"name": "Risca United"
+},
+{
+"id": 11309,
+"name": "Treowen Stars"
+},
+{
+"id": 11310,
+"name": "Trethomas Bluebirds"
+},
+{
+"id": 11311,
+"name": "Welshpool Town"
+},
+{
+"id": 11312,
+"name": "Ynysgerwn"
+},
+{
+"id": 11313,
+"name": "Butetown"
+},
+{
+"id": 11314,
+"name": "Cwmbach Royal Stars"
+},
+{
+"id": 11315,
+"name": "Gwalchmai"
+},
+{
+"id": 11316,
+"name": "Knighton Town"
+},
+{
+"id": 11317,
+"name": "Llantwit Fardre"
+},
+{
+"id": 11318,
+"name": "Llwydcoed"
+},
+{
+"id": 11319,
+"name": "Penmaenmawr Phoenix"
+},
+{
+"id": 11320,
+"name": "Penrhyndeudraeth"
+},
+{
+"id": 11321,
+"name": "Pentraeth"
+},
+{
+"id": 11322,
+"name": "Treaddur Bay United"
+},
+{
+"id": 11323,
+"name": "Brynford"
+},
+{
+"id": 11324,
+"name": "Canton Liberal"
+},
+{
+"id": 11325,
+"name": "Dynamo Aber"
+},
+{
+"id": 11326,
+"name": "Glan Conwy"
+},
+{
+"id": 11327,
+"name": "Hay Saint Marys"
+},
+{
+"id": 11328,
+"name": "Kerry"
+},
+{
+"id": 11329,
+"name": "Llangollen Town"
+},
+{
+"id": 11330,
+"name": "Marshfield AFC"
+},
+{
+"id": 11331,
+"name": "Tata Steel"
+},
+{
+"id": 11332,
+"name": "Tiger Bay"
+},
+{
+"id": 11333,
+"name": "Caerwys"
+},
+{
+"id": 11334,
+"name": "Cardiff Hibernian"
+},
+{
+"id": 11335,
+"name": "Fairfield United"
+},
+{
+"id": 11336,
+"name": "Machynlleth"
+},
+{
+"id": 11337,
+"name": "Newcastle Emlyn"
+},
+{
+"id": 11338,
+"name": "Newport Civil Service"
+},
+{
+"id": 11339,
+"name": "Presteigne St Andrews"
+},
+{
+"id": 11340,
+"name": "Rhoose"
+},
+{
+"id": 11341,
+"name": "Splott Albion"
+},
+{
+"id": 11342,
+"name": "Tywyn Bryncrug"
+},
+{
+"id": 11343,
+"name": "Bridgend Town"
+},
+{
+"id": 11344,
+"name": "Bryntirion Athletic"
+},
+{
+"id": 11345,
+"name": "Ely Rangers"
+},
+{
+"id": 11346,
+"name": "Grange Harlequins"
+},
+{
+"id": 11347,
+"name": "Halkyn"
+},
+{
+"id": 11348,
+"name": "Llanllyfni"
+},
+{
+"id": 11349,
+"name": "Llansantffraid"
+},
+{
+"id": 11350,
+"name": "Llanwern"
+},
+{
+"id": 11351,
+"name": "Newbridge on Wye"
+},
+{
+"id": 11352,
+"name": "Treforest"
+},
+{
+"id": 11353,
+"name": "Venture Community"
+},
+{
+"id": 15496,
+"name": "Swansea City W"
+},
+{
+"id": 17342,
+"name": "AC Pontymister"
+},
+{
+"id": 17343,
+"name": "Aber Valley"
+},
+{
+"id": 17344,
+"name": "CPD Llannerch-Y-Medd"
+},
+{
+"id": 17345,
+"name": "Caergybi"
+},
+{
+"id": 17346,
+"name": "Cardiff Airport"
+},
+{
+"id": 17347,
+"name": "Fairwater"
+},
+{
+"id": 17348,
+"name": "Llandyrnog United"
+},
+{
+"id": 17349,
+"name": "Llanelwy Athletic"
+},
+{
+"id": 17350,
+"name": "Llanfairfechan Town"
+},
+{
+"id": 17351,
+"name": "Penrhiwceiber Rangers"
+},
+{
+"id": 17352,
+"name": "Porthcawl Town Athletic"
+},
+{
+"id": 17353,
+"name": "Rhos Aelwyd"
+},
+{
+"id": 17354,
+"name": "Y Felinheli"
+},
+{
+"id": 17355,
+"name": "Y Rhyl 1879"
+},
+{
+"id": 20357,
+"name": "Aberfan"
+},
+{
+"id": 20358,
+"name": "Baglan Dragons"
+},
+{
+"id": 20359,
+"name": "Calsonic Kansei SV"
+},
+{
+"id": 20360,
+"name": "Flint Mountain"
+},
+{
+"id": 20361,
+"name": "Hakin United"
+},
+{
+"id": 20362,
+"name": "Kinmel Bay"
+},
+{
+"id": 20363,
+"name": "Llansannan"
+},
+{
+"id": 20364,
+"name": "Newport City"
+},
+{
+"id": 20365,
+"name": "Pill AFC"
+},
+{
+"id": 20366,
+"name": "Rockspur"
+},
+{
+"id": 20367,
+"name": "Talysarn Celts"
+},
+{
+"id": 20368,
+"name": "Trearddur Bay"
+},
+{
+"id": 20369,
+"name": "Y Glannau"
+},
+{
+"id": 21481,
+"name": "Wales U18"
+},
+{
+"id": 22282,
+"name": "Abercarn United"
+},
+{
+"id": 22283,
+"name": "Afan United"
+},
+{
+"id": 22284,
+"name": "Cefn Fforest"
+},
+{
+"id": 22285,
+"name": "Cerrigydrudion"
+},
+{
+"id": 22286,
+"name": "Evans & Williams"
+},
+{
+"id": 22287,
+"name": "Menai Bridge Tigers"
+},
+{
+"id": 22288,
+"name": "Mumbles Rangers"
+},
+{
+"id": 22289,
+"name": "South Gower"
+},
+{
+"id": 22290,
+"name": "St Albans"
+},
+{
+"id": 22291,
+"name": "Tregaron Turfs"
+},
+{
+"id": 22350,
+"name": "NFA"
+},
+{
+"id": 24942,
+"name": "Cardiff Bay Warriors"
+},
+{
+"id": 24943,
+"name": "Clwb Cymric"
+},
+{
+"id": 24944,
+"name": "Morriston Town"
+},
+{
+"id": 24945,
+"name": "New Inn"
+},
+{
+"id": 24946,
+"name": "Newport Corinthians"
+},
+{
+"id": 24947,
+"name": "Rogerstone"
+},
+{
+"id": 24948,
+"name": "Treherbert"
+},
+{
+"id": 24990,
+"name": "The New Saints U19"
+},
+{
+"id": 25283,
+"name": "Wales U16"
+},
+{
+"id": 26619,
+"name": "Haverfordwest U19"
+},
+{
+"id": 26650,
+"name": "Abertillery Excelsiors AFC"
+},
+{
+"id": 26651,
+"name": "Seven Sisters Onllwyn"
+},
+{
+"id": 26652,
+"name": "Blaenavon Blues"
+},
+{
+"id": 26653,
+"name": "Broughton United FC"
+},
+{
+"id": 26654,
+"name": "CPD Sychdyn United"
+},
+{
+"id": 26655,
+"name": "Penygraig United FC"
+},
+{
+"id": 26656,
+"name": "Pentwynmawr Athletic"
+},
+{
+"id": 26657,
+"name": "Glynneath Town"
+},
+{
+"id": 26658,
+"name": "Forden United"
+},
+{
+"id": 26659,
+"name": "Lliswerry"
+},
+{
+"id": 26660,
+"name": "Cwm Welfare AFC"
+},
+{
+"id": 27214,
+"name": "Wales U16 W"
+},
+{
+"id": 27215,
+"name": "Wales U17 W"
+},
+{
+"id": 27216,
+"name": "Wales U19 W"
+},
+{
+"id": 28401,
+"name": "Cardiff Metropolitan U19"
+},
+{
+"id": 28467,
+"name": "Blaen-y-Maes"
+},
+{
+"id": 28468,
+"name": "Llangennech"
+},
+{
+"id": 28469,
+"name": "Llysfaen"
+},
+{
+"id": 28470,
+"name": "Pontarddulais"
+},
+{
+"id": 28675,
+"name": "Caerau"
+},
+{
+"id": 28677,
+"name": "FC Nomads"
+}
+]

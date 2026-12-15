@@ -1,0 +1,1810 @@
+[
+{
+"id": 559,
+"name": "FCSB"
+},
+{
+"id": 570,
+"name": "Viitorul Constanta"
+},
+{
+"id": 632,
+"name": "Universitatea Craiova"
+},
+{
+"id": 635,
+"name": "Dinamo Bucuresti"
+},
+{
+"id": 636,
+"name": "FC Astra Giurgiu"
+},
+{
+"id": 2246,
+"name": "CFR 1907 Cluj"
+},
+{
+"id": 2577,
+"name": "GAZ Metan Medias"
+},
+{
+"id": 2578,
+"name": "FC Voluntari"
+},
+{
+"id": 2579,
+"name": "AFC Hermannstadt"
+},
+{
+"id": 2580,
+"name": "Concordia"
+},
+{
+"id": 2581,
+"name": "FC Botosani"
+},
+{
+"id": 2582,
+"name": "Dunarea Calarasi"
+},
+{
+"id": 2583,
+"name": "Politehnica Iasi"
+},
+{
+"id": 2584,
+"name": "FC Astra II Giurgiu"
+},
+{
+"id": 2585,
+"name": "Sepsi OSK Sfantu Gheorghe"
+},
+{
+"id": 2586,
+"name": "Chindia Targoviste"
+},
+{
+"id": 2587,
+"name": "Juventus Bucuresti"
+},
+{
+"id": 2588,
+"name": "ACS Poli Timisoara"
+},
+{
+"id": 2589,
+"name": "Uta Arad"
+},
+{
+"id": 2590,
+"name": "ASA Targu Mures"
+},
+{
+"id": 2591,
+"name": "Pandurii TG JIU"
+},
+{
+"id": 2592,
+"name": "Arges Pitesti"
+},
+{
+"id": 2593,
+"name": "Aerostar Bacau"
+},
+{
+"id": 2594,
+"name": "CS Mioveni"
+},
+{
+"id": 2595,
+"name": "Dacia Unirea Braila"
+},
+{
+"id": 2596,
+"name": "Farul Constanta"
+},
+{
+"id": 2597,
+"name": "Ripensia Timisoara"
+},
+{
+"id": 2598,
+"name": "Petrolul Ploiesti"
+},
+{
+"id": 2599,
+"name": "Universitatea Cluj"
+},
+{
+"id": 2600,
+"name": "ACS Sirineasa"
+},
+{
+"id": 2601,
+"name": "CS Balotesti"
+},
+{
+"id": 2602,
+"name": "CS Luceafarul Oradea"
+},
+{
+"id": 2603,
+"name": "FC Clinceni"
+},
+{
+"id": 2604,
+"name": "Metaloglobus"
+},
+{
+"id": 2605,
+"name": "Sportul Snagov"
+},
+{
+"id": 2606,
+"name": "FC Politehnica Timisoara"
+},
+{
+"id": 2607,
+"name": "ACS Foresta Suceava"
+},
+{
+"id": 2608,
+"name": "CS Afumati"
+},
+{
+"id": 2609,
+"name": "Olimpia Satu Mare"
+},
+{
+"id": 2610,
+"name": "Stiinta Miroslava"
+},
+{
+"id": 2612,
+"name": "CS Unirea Tarlungeni"
+},
+{
+"id": 2613,
+"name": "FC Brasov"
+},
+{
+"id": 2614,
+"name": "ACS Berceni"
+},
+{
+"id": 2615,
+"name": "Cs Soimii Pancota"
+},
+{
+"id": 2616,
+"name": "CSM Ramnicu Valcea"
+},
+{
+"id": 6229,
+"name": "CSM Reşiţa"
+},
+{
+"id": 6230,
+"name": "Csikszereda"
+},
+{
+"id": 6231,
+"name": "Rapid"
+},
+{
+"id": 6232,
+"name": "SCM Gloria Buzău"
+},
+{
+"id": 6233,
+"name": "SSC Farul"
+},
+{
+"id": 6234,
+"name": "Turris-Oltul T. Măgurele"
+},
+{
+"id": 6841,
+"name": "Agricola Borcea"
+},
+{
+"id": 6842,
+"name": "Alexandria"
+},
+{
+"id": 6843,
+"name": "Argeşul Mihăileşti"
+},
+{
+"id": 6844,
+"name": "Atletic Bradu"
+},
+{
+"id": 6845,
+"name": "Avrig"
+},
+{
+"id": 6846,
+"name": "Avântul Reghin"
+},
+{
+"id": 6847,
+"name": "Axiopolis"
+},
+{
+"id": 6848,
+"name": "Becicherecu Mic"
+},
+{
+"id": 6849,
+"name": "Bragadiru"
+},
+{
+"id": 6850,
+"name": "Bucovina Rădăuţi"
+},
+{
+"id": 6851,
+"name": "CSM Lugoj"
+},
+{
+"id": 6852,
+"name": "Ceahlăul Piatra Neamţ"
+},
+{
+"id": 6853,
+"name": "Cetate Deva"
+},
+{
+"id": 6854,
+"name": "Comuna Recea"
+},
+{
+"id": 6855,
+"name": "Cozia Călimăneşti"
+},
+{
+"id": 6856,
+"name": "Crasna Moftinu Mic"
+},
+{
+"id": 6857,
+"name": "Croaţia Clocotici"
+},
+{
+"id": 6858,
+"name": "Dacia Gepiu"
+},
+{
+"id": 6859,
+"name": "Delta Dobrogea"
+},
+{
+"id": 6860,
+"name": "Drăgăneşti-Vlaşca"
+},
+{
+"id": 6861,
+"name": "Filiaşi"
+},
+{
+"id": 6862,
+"name": "Flacăra Moreni"
+},
+{
+"id": 6863,
+"name": "Focşani"
+},
+{
+"id": 6864,
+"name": "Fortuna Becicherecu Mic"
+},
+{
+"id": 6865,
+"name": "Ghiroda şi Giarmata Vii"
+},
+{
+"id": 6866,
+"name": "Gloria Buzău"
+},
+{
+"id": 6867,
+"name": "Gloria Corneşti"
+},
+{
+"id": 6868,
+"name": "Gloria Lunca Teuz Cermei"
+},
+{
+"id": 6869,
+"name": "Hunedoara"
+},
+{
+"id": 6870,
+"name": "Hărman"
+},
+{
+"id": 6871,
+"name": "Iernut"
+},
+{
+"id": 6872,
+"name": "Industria Galda de Jos"
+},
+{
+"id": 6873,
+"name": "Internaţional Băleşti"
+},
+{
+"id": 6874,
+"name": "Izbânda Hagilarea"
+},
+{
+"id": 6875,
+"name": "Metalul Buzău"
+},
+{
+"id": 6876,
+"name": "Metalurgistul Cugir"
+},
+{
+"id": 6877,
+"name": "Millenium Giarmata"
+},
+{
+"id": 6878,
+"name": "Minaur Baia Mare"
+},
+{
+"id": 6879,
+"name": "Mostiştea Ulmu"
+},
+{
+"id": 6880,
+"name": "Mureşul Ruşii-Munţi"
+},
+{
+"id": 6881,
+"name": "Naţional Sebiş"
+},
+{
+"id": 6882,
+"name": "Nemere Ghelinţa"
+},
+{
+"id": 6883,
+"name": "Odorheiu Secuiesc"
+},
+{
+"id": 6884,
+"name": "Olimpic Cetate"
+},
+{
+"id": 6885,
+"name": "Olteniţa"
+},
+{
+"id": 6886,
+"name": "Oţelul"
+},
+{
+"id": 6887,
+"name": "Paşcani"
+},
+{
+"id": 6888,
+"name": "Performanța Ighiu"
+},
+{
+"id": 6889,
+"name": "Pescăruşul Sarichioi"
+},
+{
+"id": 6890,
+"name": "Petrofac Ţicleni"
+},
+{
+"id": 6891,
+"name": "Popești-Leordeni"
+},
+{
+"id": 6892,
+"name": "Progresul Spartac"
+},
+{
+"id": 6893,
+"name": "Pucioasa"
+},
+{
+"id": 6894,
+"name": "Păuleşti"
+},
+{
+"id": 6895,
+"name": "Rapid Jibou"
+},
+{
+"id": 6896,
+"name": "Roman"
+},
+{
+"id": 6897,
+"name": "Râmnicu Sărat"
+},
+{
+"id": 6898,
+"name": "Slatina"
+},
+{
+"id": 6899,
+"name": "Sporting Lieşti"
+},
+{
+"id": 6900,
+"name": "Sporting Roşiori"
+},
+{
+"id": 6901,
+"name": "Sportul Chiscani"
+},
+{
+"id": 6902,
+"name": "Sportul Ciorăşti"
+},
+{
+"id": 6903,
+"name": "Sportul Petreşti"
+},
+{
+"id": 6904,
+"name": "Sticla Arieşul Turda"
+},
+{
+"id": 6905,
+"name": "Săcele"
+},
+{
+"id": 6906,
+"name": "Sănătatea Cluj"
+},
+{
+"id": 6907,
+"name": "Sănătatea Darabani"
+},
+{
+"id": 6908,
+"name": "Tunari"
+},
+{
+"id": 6909,
+"name": "Târgu Secuiesc"
+},
+{
+"id": 6910,
+"name": "U Craiova 1948"
+},
+{
+"id": 6911,
+"name": "Unirea Alba Iulia"
+},
+{
+"id": 6912,
+"name": "Unirea Bascov"
+},
+{
+"id": 6913,
+"name": "Unirea Cristuru Secuiesc"
+},
+{
+"id": 6914,
+"name": "Unirea Dej"
+},
+{
+"id": 6915,
+"name": "Unirea Mirceşti"
+},
+{
+"id": 6916,
+"name": "Unirea Slobozia"
+},
+{
+"id": 6917,
+"name": "Unirea Tășnad"
+},
+{
+"id": 6918,
+"name": "Universitatea Galaţi"
+},
+{
+"id": 6919,
+"name": "Victoria Traian"
+},
+{
+"id": 6920,
+"name": "Victoria Zăbrani"
+},
+{
+"id": 6921,
+"name": "Viitorul Albeşti"
+},
+{
+"id": 6922,
+"name": "Viitorul Axintele"
+},
+{
+"id": 6923,
+"name": "Viitorul Onesti"
+},
+{
+"id": 6924,
+"name": "Viitorul Domneşti"
+},
+{
+"id": 6925,
+"name": "Viitorul Ianca"
+},
+{
+"id": 6926,
+"name": "Viitorul Liteni"
+},
+{
+"id": 6927,
+"name": "Viitorul Şelimbăr"
+},
+{
+"id": 6928,
+"name": "Viitorul Şimian"
+},
+{
+"id": 6929,
+"name": "Voinţa Lanurile"
+},
+{
+"id": 6930,
+"name": "Voinţa Turnu Măgurele"
+},
+{
+"id": 6931,
+"name": "Vultureşti"
+},
+{
+"id": 6932,
+"name": "Înainte Modelu"
+},
+{
+"id": 6933,
+"name": "Șoimii Lipova"
+},
+{
+"id": 7457,
+"name": "Ajax Botoroaga"
+},
+{
+"id": 7458,
+"name": "Arieşul Turda"
+},
+{
+"id": 7459,
+"name": "Avântul Periam"
+},
+{
+"id": 7460,
+"name": "Avântul Zărneşti"
+},
+{
+"id": 7461,
+"name": "Blejoi"
+},
+{
+"id": 7462,
+"name": "Bradu Borca"
+},
+{
+"id": 7463,
+"name": "Bărăganul Ciulniţa"
+},
+{
+"id": 7464,
+"name": "CS Cârcea"
+},
+{
+"id": 7465,
+"name": "CS Floreşti"
+},
+{
+"id": 7466,
+"name": "CSA Steaua Bucureşti"
+},
+{
+"id": 7467,
+"name": "CSM FC Vaslui"
+},
+{
+"id": 7468,
+"name": "Crişul Chişineu Criş"
+},
+{
+"id": 7469,
+"name": "Dumbrăviţa"
+},
+{
+"id": 7470,
+"name": "Dumitra"
+},
+{
+"id": 7471,
+"name": "Flacăra Horezu"
+},
+{
+"id": 7472,
+"name": "Făurei"
+},
+{
+"id": 7473,
+"name": "Gheorgheni"
+},
+{
+"id": 7474,
+"name": "Inter Petrila"
+},
+{
+"id": 7475,
+"name": "MSE Târgu Mureş"
+},
+{
+"id": 7476,
+"name": "Mausoleul Mărăşeşti"
+},
+{
+"id": 7477,
+"name": "Medgidia"
+},
+{
+"id": 7478,
+"name": "Mihai Bravu"
+},
+{
+"id": 7479,
+"name": "Minerul Costeşti"
+},
+{
+"id": 7480,
+"name": "Municipal Braşov"
+},
+{
+"id": 7481,
+"name": "Măgura Cisnădie"
+},
+{
+"id": 7482,
+"name": "Ocna Mureș"
+},
+{
+"id": 7483,
+"name": "Progresul Pecica"
+},
+{
+"id": 7484,
+"name": "Progresul Şomcuţa Mare"
+},
+{
+"id": 7485,
+"name": "Păpăuţi"
+},
+{
+"id": 7486,
+"name": "Real Bradu"
+},
+{
+"id": 7487,
+"name": "Recolta Gura Şuţii"
+},
+{
+"id": 7488,
+"name": "SCM Zalău"
+},
+{
+"id": 7489,
+"name": "Strehaia"
+},
+{
+"id": 7490,
+"name": "Sânmartin"
+},
+{
+"id": 7491,
+"name": "Unirea Cruşeţ"
+},
+{
+"id": 7492,
+"name": "Unirea Ungheni"
+},
+{
+"id": 7493,
+"name": "Vediţa Coloneşti"
+},
+{
+"id": 7494,
+"name": "Victoria Cumpăna"
+},
+{
+"id": 7495,
+"name": "Voinţa Lupac"
+},
+{
+"id": 7496,
+"name": "Voinţa Stremţ"
+},
+{
+"id": 7497,
+"name": "Vulturii Pasărea"
+},
+{
+"id": 7498,
+"name": "Şomuz Fălticeni"
+},
+{
+"id": 10142,
+"name": "CSMS Iasi"
+},
+{
+"id": 10163,
+"name": "Braila"
+},
+{
+"id": 10699,
+"name": "Vaslui"
+},
+{
+"id": 10897,
+"name": "NSA Sofia W"
+},
+{
+"id": 10899,
+"name": "Olimpia Cluj W"
+},
+{
+"id": 14472,
+"name": "Bistrita"
+},
+{
+"id": 14541,
+"name": "Zalau"
+},
+{
+"id": 14578,
+"name": "Arieşul Mihai Viteazu"
+},
+{
+"id": 14579,
+"name": "CSM Bacău"
+},
+{
+"id": 14580,
+"name": "CSM Deva"
+},
+{
+"id": 14581,
+"name": "Dante Botoşani"
+},
+{
+"id": 14582,
+"name": "Dunărea 2020 Giurgiu"
+},
+{
+"id": 14583,
+"name": "Flacăra M. Kogălniceanu"
+},
+{
+"id": 14584,
+"name": "Gilortul"
+},
+{
+"id": 14585,
+"name": "Hușana Huși"
+},
+{
+"id": 14586,
+"name": "Jiul Petroşani"
+},
+{
+"id": 14587,
+"name": "Jiul Rovinari"
+},
+{
+"id": 14588,
+"name": "Olimpic Zărneşti"
+},
+{
+"id": 14589,
+"name": "Ozana Târgu Neamţ"
+},
+{
+"id": 14590,
+"name": "Pobeda Stár Bišnov"
+},
+{
+"id": 14591,
+"name": "Poseidon 2 Mai"
+},
+{
+"id": 14592,
+"name": "Recolta Gheorghe Doja"
+},
+{
+"id": 14593,
+"name": "Sighetu Marmaţiei"
+},
+{
+"id": 14594,
+"name": "Sportul Şimleu"
+},
+{
+"id": 14595,
+"name": "Unirea Urziceni"
+},
+{
+"id": 14596,
+"name": "Universitatea Alba Iulia"
+},
+{
+"id": 14597,
+"name": "Victoria Gugeşti"
+},
+{
+"id": 14598,
+"name": "Viitorul Dăești"
+},
+{
+"id": 14599,
+"name": "Înfrăţirea Jilavele"
+},
+{
+"id": 15963,
+"name": "Banat Girls W"
+},
+{
+"id": 15964,
+"name": "Carmen București W"
+},
+{
+"id": 15965,
+"name": "FF Baia Mare W"
+},
+{
+"id": 15966,
+"name": "Fairplay Bucureşti W"
+},
+{
+"id": 15967,
+"name": "Heniu Prundu Bârgăului W"
+},
+{
+"id": 15968,
+"name": "Selena Constanţa W"
+},
+{
+"id": 15969,
+"name": "Universitatea Alexandria W"
+},
+{
+"id": 15970,
+"name": "Vasas Femina W"
+},
+{
+"id": 15971,
+"name": "Arad W"
+},
+{
+"id": 15972,
+"name": "Fortuna Becicherecu Mic W"
+},
+{
+"id": 15973,
+"name": "Universitatea Galaţi W"
+},
+{
+"id": 16278,
+"name": "1910 Oradea"
+},
+{
+"id": 16279,
+"name": "CSM Satu Mare"
+},
+{
+"id": 16280,
+"name": "SJ Vaslui"
+},
+{
+"id": 16281,
+"name": "Someşul Dej"
+},
+{
+"id": 16282,
+"name": "Avântul Valea Mărului"
+},
+{
+"id": 16283,
+"name": "Gloria Albeşti"
+},
+{
+"id": 16284,
+"name": "Viitorul Constanţa II"
+},
+{
+"id": 16285,
+"name": "Concordia Chiajna II"
+},
+{
+"id": 16286,
+"name": "Dinamo Bucureşti II"
+},
+{
+"id": 16287,
+"name": "FCSB II"
+},
+{
+"id": 16288,
+"name": "Rapid II"
+},
+{
+"id": 16289,
+"name": "Voluntari II"
+},
+{
+"id": 16290,
+"name": "Astra II"
+},
+{
+"id": 16291,
+"name": "Corona Braşov"
+},
+{
+"id": 16292,
+"name": "Kids Tâmpa Braşov"
+},
+{
+"id": 16293,
+"name": "Plopeni"
+},
+{
+"id": 16294,
+"name": "Sepsi II"
+},
+{
+"id": 16295,
+"name": "Academica Clinceni II"
+},
+{
+"id": 16296,
+"name": "CS U Craiova II"
+},
+{
+"id": 16297,
+"name": "Petrolul Potcoava"
+},
+{
+"id": 16298,
+"name": "Gaz Metan Mediaş II"
+},
+{
+"id": 16299,
+"name": "Hermannstadt II"
+},
+{
+"id": 16300,
+"name": "Progresul Ezeriș"
+},
+{
+"id": 16622,
+"name": "Romania U23"
+},
+{
+"id": 17022,
+"name": "Buzau"
+},
+{
+"id": 17136,
+"name": "Unirea Constanța"
+},
+{
+"id": 17145,
+"name": "Progresul Bucuresti"
+},
+{
+"id": 17200,
+"name": "Gloria Bistrita"
+},
+{
+"id": 17209,
+"name": "Armata Aurul Brad"
+},
+{
+"id": 17210,
+"name": "Asalt Bucureşti"
+},
+{
+"id": 17211,
+"name": "Brăneşti"
+},
+{
+"id": 17212,
+"name": "Dunărea Ciocăneşti"
+},
+{
+"id": 17213,
+"name": "Foresta Tileagd"
+},
+{
+"id": 17214,
+"name": "Golimpiakosz Odorheiu"
+},
+{
+"id": 17215,
+"name": "Inizio Focşani"
+},
+{
+"id": 17216,
+"name": "Inter Aninoasa"
+},
+{
+"id": 17217,
+"name": "Juniorul Suceava"
+},
+{
+"id": 17218,
+"name": "Kinder Sângeorgiu de Mur"
+},
+{
+"id": 17219,
+"name": "Luceafarul Lotus"
+},
+{
+"id": 17220,
+"name": "Lăpuş R"
+},
+{
+"id": 17221,
+"name": "Maxima Hobaia"
+},
+{
+"id": 17222,
+"name": "Moldova Cristești"
+},
+{
+"id": 17223,
+"name": "Nera Bozovici"
+},
+{
+"id": 17224,
+"name": "Năvodari"
+},
+{
+"id": 17225,
+"name": "Petrolul 95"
+},
+{
+"id": 17226,
+"name": "Phoenix Poşta Câlnău"
+},
+{
+"id": 17227,
+"name": "Sparta Râmnicu Vâlcea"
+},
+{
+"id": 17228,
+"name": "Sportul Beclean"
+},
+{
+"id": 17229,
+"name": "Steagu Roşu Braşov"
+},
+{
+"id": 17230,
+"name": "Universitatea de Vest"
+},
+{
+"id": 17231,
+"name": "Zimbrul Slobozia Conachi"
+},
+{
+"id": 17232,
+"name": "Ştiinţa Beltiug"
+},
+{
+"id": 17358,
+"name": "Brașov Steagul Renaște"
+},
+{
+"id": 17657,
+"name": "CSS Târgovişte W"
+},
+{
+"id": 17658,
+"name": "Ladies Târgu Mureş W"
+},
+{
+"id": 17659,
+"name": "SSU Poli Timişoara W"
+},
+{
+"id": 17695,
+"name": "Csikszereda U19"
+},
+{
+"id": 19049,
+"name": "Hajvalia W"
+},
+{
+"id": 19130,
+"name": "Unirea Bacău"
+},
+{
+"id": 19131,
+"name": "Victoria Horia"
+},
+{
+"id": 19132,
+"name": "Victoria Leţcani"
+},
+{
+"id": 19133,
+"name": "Viitorul Darabani"
+},
+{
+"id": 19134,
+"name": "Someşul Feldru"
+},
+{
+"id": 19167,
+"name": "ACS Târgu Mureș 1898"
+},
+{
+"id": 19168,
+"name": "ARD Snagov"
+},
+{
+"id": 19169,
+"name": "Atletic United Ploiesti"
+},
+{
+"id": 19170,
+"name": "CS Dinamo București"
+},
+{
+"id": 19171,
+"name": "Codlea"
+},
+{
+"id": 19172,
+"name": "Crişul Sântandrei"
+},
+{
+"id": 19173,
+"name": "Dunarea Calafat"
+},
+{
+"id": 19174,
+"name": "Cetatea"
+},
+{
+"id": 19175,
+"name": "Gloria al Oraşului Geoag"
+},
+{
+"id": 19176,
+"name": "Iazu"
+},
+{
+"id": 19177,
+"name": "Inter Câmpulung"
+},
+{
+"id": 19178,
+"name": "Nera Bogodinţi"
+},
+{
+"id": 19179,
+"name": "Oltul Curtişoara"
+},
+{
+"id": 19180,
+"name": "Progresul Fundulea"
+},
+{
+"id": 19181,
+"name": "Recolta Danceu"
+},
+{
+"id": 19182,
+"name": "Recolta Dorolț"
+},
+{
+"id": 19183,
+"name": "Roberto Ziduri"
+},
+{
+"id": 19184,
+"name": "Supporter"
+},
+{
+"id": 19185,
+"name": "Turceni"
+},
+{
+"id": 19186,
+"name": "Unirea Braniştea"
+},
+{
+"id": 19187,
+"name": "Victoria Felnac"
+},
+{
+"id": 19658,
+"name": "CFR Cluj II"
+},
+{
+"id": 19847,
+"name": "CSM Fetești"
+},
+{
+"id": 19848,
+"name": "Dinamo Bacău"
+},
+{
+"id": 19849,
+"name": "Frontiera Curtici"
+},
+{
+"id": 19850,
+"name": "Minerul Ocna Dej"
+},
+{
+"id": 19851,
+"name": "Viitorul Cluj"
+},
+{
+"id": 19903,
+"name": "Csikszereda MC W"
+},
+{
+"id": 20033,
+"name": "Bihor Oradea"
+},
+{
+"id": 20034,
+"name": "Corvinul Hunedoara"
+},
+{
+"id": 20831,
+"name": "Muscelul Câmpulung Elite"
+},
+{
+"id": 21424,
+"name": "Csikszereda II"
+},
+{
+"id": 21425,
+"name": "Rapid Brodoc"
+},
+{
+"id": 21426,
+"name": "Victoria Carei"
+},
+{
+"id": 21427,
+"name": "Voința Limpeziș"
+},
+{
+"id": 21428,
+"name": "Amara"
+},
+{
+"id": 21429,
+"name": "FCV Farul Constanţa II"
+},
+{
+"id": 21430,
+"name": "Gloria Băneasa"
+},
+{
+"id": 21431,
+"name": "Retezatul Haţeg"
+},
+{
+"id": 21432,
+"name": "Viitorul Târgu Jiu II"
+},
+{
+"id": 21433,
+"name": "Ineu"
+},
+{
+"id": 21434,
+"name": "Phoenix Buziaș"
+},
+{
+"id": 21512,
+"name": "Cristian"
+},
+{
+"id": 21662,
+"name": "Academica Recea"
+},
+{
+"id": 21663,
+"name": "Ardealul Crişeni"
+},
+{
+"id": 21664,
+"name": "Avântul Pieleşti"
+},
+{
+"id": 21665,
+"name": "CSM Adjud"
+},
+{
+"id": 21666,
+"name": "CSO Boldeşti-Scăeni"
+},
+{
+"id": 21667,
+"name": "Diosig-Bihardiószeg"
+},
+{
+"id": 21668,
+"name": "Gauss Bacău"
+},
+{
+"id": 21669,
+"name": "Hamangia Baia"
+},
+{
+"id": 21670,
+"name": "Iris Titulescu"
+},
+{
+"id": 21671,
+"name": "Luceafărul Trestieni"
+},
+{
+"id": 21672,
+"name": "Magica Balta"
+},
+{
+"id": 21673,
+"name": "Minerul Rodna"
+},
+{
+"id": 21674,
+"name": "Rapid Buzescu"
+},
+{
+"id": 21675,
+"name": "Speed Academy"
+},
+{
+"id": 21676,
+"name": "Stăruința Zagon"
+},
+{
+"id": 21677,
+"name": "Team Săgeata"
+},
+{
+"id": 21678,
+"name": "USV Iaşi"
+},
+{
+"id": 21679,
+"name": "Unirea Curteşti"
+},
+{
+"id": 21680,
+"name": "Viitorul Arad"
+},
+{
+"id": 21681,
+"name": "Viitorul Ileana"
+},
+{
+"id": 21682,
+"name": "Voinţa Cudalbi"
+},
+{
+"id": 21683,
+"name": "Voinţa Maşloc"
+},
+{
+"id": 21684,
+"name": "Vulturii Fărcăşeşti"
+},
+{
+"id": 21685,
+"name": "Vulturul Mintiu Gherlii"
+},
+{
+"id": 21686,
+"name": "Ştefăneşti"
+},
+{
+"id": 22000,
+"name": "FC Bacau"
+},
+{
+"id": 22191,
+"name": "Gloria Bistrița-Năsăud W"
+},
+{
+"id": 22192,
+"name": "Farul Constanţa W"
+},
+{
+"id": 22201,
+"name": "Viitorul Şuţeşti"
+},
+{
+"id": 22202,
+"name": "ARO Muscelul Câmpulung"
+},
+{
+"id": 22203,
+"name": "Tricolorul Breaza"
+},
+{
+"id": 22204,
+"name": "Ciucaş Tărlungeni"
+},
+{
+"id": 22205,
+"name": "U Craiova 1948 II"
+},
+{
+"id": 22206,
+"name": "Peciu Nou"
+},
+{
+"id": 22207,
+"name": "Socodor"
+},
+{
+"id": 22208,
+"name": "ACS Mediaş 2022"
+},
+{
+"id": 22209,
+"name": "Olimpia MCMXXI"
+},
+{
+"id": 22725,
+"name": "Romania U16"
+},
+{
+"id": 22824,
+"name": "Gloria Bistriţa"
+},
+{
+"id": 23382,
+"name": "LPS HD Clinceni"
+},
+{
+"id": 24359,
+"name": "Agigea"
+},
+{
+"id": 24360,
+"name": "Arcuş"
+},
+{
+"id": 24361,
+"name": "Axi Adunații-Copăceni"
+},
+{
+"id": 24362,
+"name": "Bihorul Beiuş"
+},
+{
+"id": 24363,
+"name": "CSL Nanov"
+},
+{
+"id": 24364,
+"name": "Chimia 1973 R.Vâlcea"
+},
+{
+"id": 24365,
+"name": "Comstar Vaslui"
+},
+{
+"id": 24366,
+"name": "Domnești AG"
+},
+{
+"id": 24367,
+"name": "Gloria Fundeni"
+},
+{
+"id": 24368,
+"name": "Gloria Moşniţa Nouă"
+},
+{
+"id": 24369,
+"name": "LSS Voința Sibiu"
+},
+{
+"id": 24370,
+"name": "Lupii Profa"
+},
+{
+"id": 24371,
+"name": "Minerul Lupeni"
+},
+{
+"id": 24372,
+"name": "Pogăceaua"
+},
+{
+"id": 24373,
+"name": "Progresul Isaccea"
+},
+{
+"id": 24374,
+"name": "Păulişana Păuliş"
+},
+{
+"id": 24375,
+"name": "Rovine"
+},
+{
+"id": 24376,
+"name": "Silvicultorul Maieru"
+},
+{
+"id": 24377,
+"name": "Someşul Someş-Odorhei"
+},
+{
+"id": 24378,
+"name": "Tâlna Oraşul Nou"
+},
+{
+"id": 24379,
+"name": "Urban Titu"
+},
+{
+"id": 24380,
+"name": "Viitorul Severin"
+},
+{
+"id": 24381,
+"name": "Viitorul Sântimbru"
+},
+{
+"id": 24382,
+"name": "Voinţa Ion Creangă"
+},
+{
+"id": 24383,
+"name": "Vulturul Măgireşti"
+},
+{
+"id": 24384,
+"name": "Vârfu Câmpului"
+},
+{
+"id": 24385,
+"name": "Știința București"
+},
+{
+"id": 24582,
+"name": "Atletic Olimpia Gherla W"
+},
+{
+"id": 24583,
+"name": "Hermannstadt W"
+},
+{
+"id": 24584,
+"name": "Unirea Alba Iulia W"
+},
+{
+"id": 24838,
+"name": "ACS FC Dinamo Bucuresti"
+},
+{
+"id": 24839,
+"name": "Baicoi"
+},
+{
+"id": 24840,
+"name": "Soimii Gura Humorului"
+},
+{
+"id": 24841,
+"name": "CIL Blaj"
+},
+{
+"id": 24842,
+"name": "Timişul Şag"
+},
+{
+"id": 24843,
+"name": "Ceahlăul II"
+},
+{
+"id": 24844,
+"name": "Petrolul 52 II"
+},
+{
+"id": 24845,
+"name": "Sport Team Bucureşti"
+},
+{
+"id": 24978,
+"name": "FCV Farul U19"
+},
+{
+"id": 26201,
+"name": "Păușești"
+},
+{
+"id": 26202,
+"name": "Sânandrei"
+},
+{
+"id": 26203,
+"name": "Voinţa Livezile"
+},
+{
+"id": 26204,
+"name": "Academica Balș"
+},
+{
+"id": 26205,
+"name": "Covurluiul"
+},
+{
+"id": 26206,
+"name": "Prima"
+},
+{
+"id": 26207,
+"name": "Răuceşti"
+},
+{
+"id": 26208,
+"name": "Valenii de Munte"
+},
+{
+"id": 26674,
+"name": "Cetatea Suceava"
+},
+{
+"id": 26675,
+"name": "FC Bacău II"
+},
+{
+"id": 26676,
+"name": "FC Oţelul II"
+},
+{
+"id": 26677,
+"name": "Progresul Mogosoaia"
+},
+{
+"id": 26678,
+"name": "Voința Crevedia"
+},
+{
+"id": 26679,
+"name": "CSM Targu Jiu"
+},
+{
+"id": 26680,
+"name": "Hidro Mecanica Sugag"
+},
+{
+"id": 26681,
+"name": "Unirea DMO"
+},
+{
+"id": 26682,
+"name": "Unirea Sântana"
+},
+{
+"id": 26817,
+"name": "FCSB U19"
+},
+{
+"id": 26845,
+"name": "Inter Sibiu"
+},
+{
+"id": 27169,
+"name": "Romania U16 W"
+},
+{
+"id": 27170,
+"name": "Romania U19 W"
+},
+{
+"id": 27171,
+"name": "Romania U23 W"
+},
+{
+"id": 27325,
+"name": "Bals"
+},
+{
+"id": 28037,
+"name": "Domnesti IF"
+},
+{
+"id": 28038,
+"name": "Bradul Putna"
+},
+{
+"id": 28039,
+"name": "Bolintin Vale"
+},
+{
+"id": 28040,
+"name": "Berca"
+},
+{
+"id": 28041,
+"name": "Caransebes"
+},
+{
+"id": 28042,
+"name": "Chiesd"
+},
+{
+"id": 28170,
+"name": "FC Rapid Bucuresti W"
+},
+{
+"id": 28171,
+"name": "Univ. Craiova W"
+},
+{
+"id": 28322,
+"name": "CS Drobeta-Turnu Severin"
+},
+{
+"id": 28323,
+"name": "Carpati Covasna"
+},
+{
+"id": 28324,
+"name": "Viitorul Corbeanca"
+},
+{
+"id": 28325,
+"name": "Transilvania Sport Academy"
+},
+{
+"id": 28326,
+"name": "Omega Sport"
+},
+{
+"id": 28327,
+"name": "Oxigen Bucuresti"
+},
+{
+"id": 28328,
+"name": "Petrolul Hartiesti"
+},
+{
+"id": 28329,
+"name": "Poli Timisoara 2"
+},
+{
+"id": 28330,
+"name": "Portul Constanta"
+},
+{
+"id": 28331,
+"name": "Progresul Draganesti"
+}
+]

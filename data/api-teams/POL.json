@@ -1,0 +1,1274 @@
+[
+{
+"id": 335,
+"name": "Miedz Legnica"
+},
+{
+"id": 336,
+"name": "Jagiellonia"
+},
+{
+"id": 337,
+"name": "Slask Wroclaw"
+},
+{
+"id": 338,
+"name": "Wisla Krakow"
+},
+{
+"id": 339,
+"name": "Legia Warszawa"
+},
+{
+"id": 340,
+"name": "Gornik Zabrze"
+},
+{
+"id": 341,
+"name": "Wisla Plock"
+},
+{
+"id": 342,
+"name": "Zaglebie Sosnowiec"
+},
+{
+"id": 343,
+"name": "Lechia Gdansk"
+},
+{
+"id": 344,
+"name": "Arka Gdynia"
+},
+{
+"id": 345,
+"name": "Zaglebie Lubin"
+},
+{
+"id": 346,
+"name": "Korona Kielce"
+},
+{
+"id": 347,
+"name": "Lech Poznan"
+},
+{
+"id": 348,
+"name": "Pogon Szczecin"
+},
+{
+"id": 349,
+"name": "Piast Gliwice"
+},
+{
+"id": 350,
+"name": "Cracovia Krakow"
+},
+{
+"id": 3481,
+"name": "Bytovia Bytów"
+},
+{
+"id": 3482,
+"name": "Chojniczanka Chojnice"
+},
+{
+"id": 3483,
+"name": "Chrobry Głogów"
+},
+{
+"id": 3484,
+"name": "GKS Katowice"
+},
+{
+"id": 3485,
+"name": "Garbarnia Kraków"
+},
+{
+"id": 3486,
+"name": "Jastrzębie"
+},
+{
+"id": 3487,
+"name": "Nieciecza"
+},
+{
+"id": 3488,
+"name": "Odra Opole"
+},
+{
+"id": 3489,
+"name": "Podbeskidzie"
+},
+{
+"id": 3490,
+"name": "Puszcza Niepołomice"
+},
+{
+"id": 3491,
+"name": "Raków Częstochowa"
+},
+{
+"id": 3492,
+"name": "Sandecja Nowy Sącz"
+},
+{
+"id": 3493,
+"name": "Stal Mielec"
+},
+{
+"id": 3494,
+"name": "Stomil Olsztyn"
+},
+{
+"id": 3495,
+"name": "Tychy 71"
+},
+{
+"id": 3496,
+"name": "Warta Poznań"
+},
+{
+"id": 3497,
+"name": "Wigry Suwałki"
+},
+{
+"id": 3498,
+"name": "ŁKS Łódź"
+},
+{
+"id": 4246,
+"name": "Bełchatów"
+},
+{
+"id": 4247,
+"name": "Olimpia Grudziądz"
+},
+{
+"id": 4248,
+"name": "Radomiak Radom"
+},
+{
+"id": 6934,
+"name": "Chemik Bydgoszcz"
+},
+{
+"id": 6935,
+"name": "Chemik Police"
+},
+{
+"id": 6936,
+"name": "Chełmianka Chełm"
+},
+{
+"id": 6937,
+"name": "Concordia Elbląg"
+},
+{
+"id": 6938,
+"name": "Elana Toruń"
+},
+{
+"id": 6939,
+"name": "Gryf Słupsk"
+},
+{
+"id": 6940,
+"name": "Gryf Wejherowo"
+},
+{
+"id": 6941,
+"name": "Górnik Łęczna"
+},
+{
+"id": 6942,
+"name": "Hutnik Kraków"
+},
+{
+"id": 6943,
+"name": "KSZO 1929"
+},
+{
+"id": 6944,
+"name": "Legia Warszawa II"
+},
+{
+"id": 6945,
+"name": "Olimpia Elbląg"
+},
+{
+"id": 6946,
+"name": "Olimpia Zambrów"
+},
+{
+"id": 6947,
+"name": "Pogoń Siedlce"
+},
+{
+"id": 6948,
+"name": "Polonia Środa"
+},
+{
+"id": 6949,
+"name": "ROW Rybnik"
+},
+{
+"id": 6950,
+"name": "Rekord Bielsko-Biała"
+},
+{
+"id": 6951,
+"name": "Resovia Rzeszów"
+},
+{
+"id": 6952,
+"name": "Rozwój Katowice"
+},
+{
+"id": 6953,
+"name": "Ruch Chorzów"
+},
+{
+"id": 6954,
+"name": "SKRA Częstochowa"
+},
+{
+"id": 6955,
+"name": "Siarka Tarnobrzeg"
+},
+{
+"id": 6956,
+"name": "Stal Brzeg"
+},
+{
+"id": 6957,
+"name": "Stal Rzeszów"
+},
+{
+"id": 6958,
+"name": "Stal Stalowa Wola"
+},
+{
+"id": 6959,
+"name": "Stargard Szczeciński"
+},
+{
+"id": 6960,
+"name": "Stilon Gorzów"
+},
+{
+"id": 6961,
+"name": "Unia Skierniewice"
+},
+{
+"id": 6962,
+"name": "Widzew Łódź"
+},
+{
+"id": 6963,
+"name": "Zagłębie Lubin II"
+},
+{
+"id": 6964,
+"name": "Znicz Pruszków"
+},
+{
+"id": 7905,
+"name": "Korona Kielce U19"
+},
+{
+"id": 7958,
+"name": "Lech Poznań U19"
+},
+{
+"id": 7987,
+"name": "Legia Warszawa U19"
+},
+{
+"id": 9132,
+"name": "Górnik Polkowice"
+},
+{
+"id": 9133,
+"name": "Lech Poznań II"
+},
+{
+"id": 9134,
+"name": "Legionovia Legionowo"
+},
+{
+"id": 10916,
+"name": "Górnik Łęczna W"
+},
+{
+"id": 12775,
+"name": "Górnik Konin"
+},
+{
+"id": 12776,
+"name": "Górnik Zabrze II"
+},
+{
+"id": 12789,
+"name": "Hetman Zamosc"
+},
+{
+"id": 12801,
+"name": "Kalisz"
+},
+{
+"id": 12806,
+"name": "Kluczbork"
+},
+{
+"id": 12815,
+"name": "Miedź Legnica II"
+},
+{
+"id": 12829,
+"name": "Pelikan Łowicz"
+},
+{
+"id": 12834,
+"name": "Podhale Nowy Targ"
+},
+{
+"id": 12835,
+"name": "Polonia Bytom"
+},
+{
+"id": 12837,
+"name": "Radunia Stężyca"
+},
+{
+"id": 12841,
+"name": "Ruch Wysokie Mazowieckie"
+},
+{
+"id": 12842,
+"name": "Ruch Zdzieszowice"
+},
+{
+"id": 12856,
+"name": "Sokół Aleksandrów"
+},
+{
+"id": 12857,
+"name": "Sokół Ostróda"
+},
+{
+"id": 12869,
+"name": "Swit"
+},
+{
+"id": 12884,
+"name": "Unia Janikowo"
+},
+{
+"id": 12899,
+"name": "Znicz Biała Piska"
+},
+{
+"id": 12900,
+"name": "Śląsk Wrocław II"
+},
+{
+"id": 12901,
+"name": "Ślęza Wrocław"
+},
+{
+"id": 12902,
+"name": "Świt Skolwin"
+},
+{
+"id": 13843,
+"name": "Zawisza Bydgoszcz"
+},
+{
+"id": 14142,
+"name": "Jaguar Gdańsk"
+},
+{
+"id": 14143,
+"name": "Lechia Zielona Góra"
+},
+{
+"id": 14144,
+"name": "Orlęta Radzyń Podlaski"
+},
+{
+"id": 14145,
+"name": "Polonia Nysa"
+},
+{
+"id": 14266,
+"name": "Karpaty Krosno"
+},
+{
+"id": 14267,
+"name": "Pawłowice Śląskie"
+},
+{
+"id": 14562,
+"name": "Motor Lublin"
+},
+{
+"id": 14656,
+"name": "Dinslaken"
+},
+{
+"id": 14750,
+"name": "Pogoń Grod. Mazowiecki"
+},
+{
+"id": 14910,
+"name": "Arka Gdynia U18"
+},
+{
+"id": 14911,
+"name": "Cracovia U18"
+},
+{
+"id": 14912,
+"name": "Escola Varsovia U18"
+},
+{
+"id": 14913,
+"name": "Gwarek Zabrze U18"
+},
+{
+"id": 14914,
+"name": "Górnik Zabrze U18"
+},
+{
+"id": 14915,
+"name": "Hutnik Kraków U18"
+},
+{
+"id": 14916,
+"name": "Jagiellonia U18"
+},
+{
+"id": 14917,
+"name": "Korona Kielce U18"
+},
+{
+"id": 14918,
+"name": "Lech Poznań U18"
+},
+{
+"id": 14919,
+"name": "Lechia Gdańsk U18"
+},
+{
+"id": 14920,
+"name": "Legia Warszawa U18"
+},
+{
+"id": 14921,
+"name": "Pogoń Szczecin U18"
+},
+{
+"id": 14922,
+"name": "SMS Łódź U18"
+},
+{
+"id": 14923,
+"name": "Wisła Kraków U18"
+},
+{
+"id": 14924,
+"name": "Zagłębie Lubin U18"
+},
+{
+"id": 14925,
+"name": "Śląsk Wrocław U18"
+},
+{
+"id": 16233,
+"name": "Broń Radom"
+},
+{
+"id": 16234,
+"name": "Błonianka Błonie"
+},
+{
+"id": 16235,
+"name": "Huragan Morąg"
+},
+{
+"id": 16236,
+"name": "Jagiellonia II"
+},
+{
+"id": 16237,
+"name": "Kutno"
+},
+{
+"id": 16238,
+"name": "Lechia T. Mazowiecki"
+},
+{
+"id": 16239,
+"name": "Polonia Warszawa"
+},
+{
+"id": 16240,
+"name": "Radomsko"
+},
+{
+"id": 16241,
+"name": "Ursus Warszawa"
+},
+{
+"id": 16242,
+"name": "Wasilków"
+},
+{
+"id": 16243,
+"name": "Wikielec"
+},
+{
+"id": 16244,
+"name": "Bałtyk Gdynia"
+},
+{
+"id": 16245,
+"name": "Bałtyk Koszalin"
+},
+{
+"id": 16246,
+"name": "Flota Świnoujście"
+},
+{
+"id": 16247,
+"name": "Gwardia Koszalin"
+},
+{
+"id": 16248,
+"name": "Jarota Jarocin"
+},
+{
+"id": 16249,
+"name": "Kotwica Kołobrzeg"
+},
+{
+"id": 16250,
+"name": "Mieszko Gniezno"
+},
+{
+"id": 16251,
+"name": "Nielba Wągrowiec"
+},
+{
+"id": 16252,
+"name": "Pogoń Szczecin II"
+},
+{
+"id": 16253,
+"name": "Pomorzanin Toruń"
+},
+{
+"id": 16254,
+"name": "Przodkowo"
+},
+{
+"id": 16255,
+"name": "Sokół Kleczew"
+},
+{
+"id": 16256,
+"name": "Starogard Gdański"
+},
+{
+"id": 16257,
+"name": "Unia Swarzędz"
+},
+{
+"id": 16258,
+"name": "Gać Oława"
+},
+{
+"id": 16259,
+"name": "Goczałkowice Zdrój"
+},
+{
+"id": 16260,
+"name": "Gwarek Tarnowskie Góry"
+},
+{
+"id": 16261,
+"name": "Piast Żmigród"
+},
+{
+"id": 16262,
+"name": "Polonia-Stal Świdnica"
+},
+{
+"id": 16263,
+"name": "Warta Gorzów"
+},
+{
+"id": 16264,
+"name": "Avia Świdnik"
+},
+{
+"id": 16265,
+"name": "Cracovia Kraków II"
+},
+{
+"id": 16266,
+"name": "Jutrzenka Giebułtów"
+},
+{
+"id": 16267,
+"name": "Korona Kielce II"
+},
+{
+"id": 16268,
+"name": "Lewart"
+},
+{
+"id": 16269,
+"name": "Podlasie Biała Podlaska"
+},
+{
+"id": 16270,
+"name": "Sokół Sieniawa"
+},
+{
+"id": 16271,
+"name": "Stal Kraśnik"
+},
+{
+"id": 16272,
+"name": "Wisła Puławy"
+},
+{
+"id": 16273,
+"name": "Wisła Sandomierz"
+},
+{
+"id": 16274,
+"name": "Wisłoka Dębica"
+},
+{
+"id": 16275,
+"name": "Wiązownica"
+},
+{
+"id": 16276,
+"name": "Wólczanka W. Pełkińska"
+},
+{
+"id": 16277,
+"name": "Łagów"
+},
+{
+"id": 16391,
+"name": "Górnik Zabrze U19"
+},
+{
+"id": 16838,
+"name": "Czarni Sosnowiec W"
+},
+{
+"id": 17053,
+"name": "Jeziorak Iława"
+},
+{
+"id": 17058,
+"name": "LZS Agroplon Gluszyna"
+},
+{
+"id": 17075,
+"name": "Odra Wodzislaw"
+},
+{
+"id": 17115,
+"name": "Wieczysta Kraków"
+},
+{
+"id": 17118,
+"name": "Śląsk Świętochłowice"
+},
+{
+"id": 17322,
+"name": "Unia Tarnow"
+},
+{
+"id": 17361,
+"name": "Polonia Warszawa U18"
+},
+{
+"id": 17362,
+"name": "Raków Częstochowa U18"
+},
+{
+"id": 17363,
+"name": "Stal Rzeszów U18"
+},
+{
+"id": 17364,
+"name": "Warta Poznań U18"
+},
+{
+"id": 17394,
+"name": "Mamry Giżycko"
+},
+{
+"id": 17395,
+"name": "Pilica Białobrzegi"
+},
+{
+"id": 17396,
+"name": "Wissa Szczuczyn"
+},
+{
+"id": 17397,
+"name": "ŁKS Łódź II"
+},
+{
+"id": 17398,
+"name": "Kluczevia Stargard"
+},
+{
+"id": 17399,
+"name": "Pogoń Nowe Skalmierzyce"
+},
+{
+"id": 17400,
+"name": "Stolem Gniewino"
+},
+{
+"id": 17401,
+"name": "Carina Gubin"
+},
+{
+"id": 17402,
+"name": "Karkonosze Jelenia Góra"
+},
+{
+"id": 17403,
+"name": "Czarni Połaniec"
+},
+{
+"id": 17404,
+"name": "Korona Rzeszow"
+},
+{
+"id": 17405,
+"name": "Tomasovia Tomaszów"
+},
+{
+"id": 17699,
+"name": "Pogoń Szczecin U19"
+},
+{
+"id": 17741,
+"name": "Powiśle Dzierzgoń"
+},
+{
+"id": 17742,
+"name": "Włocłavia Włocławek"
+},
+{
+"id": 18165,
+"name": "Glinik Gorlice"
+},
+{
+"id": 18383,
+"name": "Centra Ostrow Wielkopolski"
+},
+{
+"id": 18385,
+"name": "Gedania Gdansk"
+},
+{
+"id": 18403,
+"name": "Cuiavia Inowroclaw"
+},
+{
+"id": 18404,
+"name": "Czechowice"
+},
+{
+"id": 18407,
+"name": "Radzionkow"
+},
+{
+"id": 18408,
+"name": "Solec K."
+},
+{
+"id": 19053,
+"name": "UKS Łódź W"
+},
+{
+"id": 19233,
+"name": "Grünwald"
+},
+{
+"id": 19246,
+"name": "Kuźnia Ustroń"
+},
+{
+"id": 19618,
+"name": "Mławianka Mława"
+},
+{
+"id": 19619,
+"name": "Warta Sieradz"
+},
+{
+"id": 19620,
+"name": "Vineta Wolin"
+},
+{
+"id": 19621,
+"name": "Chrobry Głogów II"
+},
+{
+"id": 19622,
+"name": "Raków Częstochowa II"
+},
+{
+"id": 19623,
+"name": "Lublinianka"
+},
+{
+"id": 19654,
+"name": "Bochnia"
+},
+{
+"id": 19661,
+"name": "Chojniczanka Chojnice II"
+},
+{
+"id": 19664,
+"name": "Dobre Miasto"
+},
+{
+"id": 19666,
+"name": "Ekoball Sanok"
+},
+{
+"id": 19681,
+"name": "Głogovia Głogów Mał."
+},
+{
+"id": 19687,
+"name": "Kowale"
+},
+{
+"id": 19690,
+"name": "Lech Rypin"
+},
+{
+"id": 19691,
+"name": "Lechia Gdańsk II"
+},
+{
+"id": 19692,
+"name": "Lubań Maniowy"
+},
+{
+"id": 19693,
+"name": "Luzino"
+},
+{
+"id": 19695,
+"name": "Motor Lubawa"
+},
+{
+"id": 19698,
+"name": "Nieciecza II"
+},
+{
+"id": 19713,
+"name": "Sparta KW"
+},
+{
+"id": 19723,
+"name": "Victoria Września"
+},
+{
+"id": 19728,
+"name": "Wiślanie Jaśkowice"
+},
+{
+"id": 19735,
+"name": "Łużyce Lubań"
+},
+{
+"id": 19742,
+"name": "Lechia Dzierżoniów"
+},
+{
+"id": 19743,
+"name": "Start Jełowa"
+},
+{
+"id": 19749,
+"name": "Miedź Legnica U18"
+},
+{
+"id": 20244,
+"name": "Zagłębie Lubin U19"
+},
+{
+"id": 20587,
+"name": "Arka Gdynia U19"
+},
+{
+"id": 20588,
+"name": "Cracovia U19"
+},
+{
+"id": 20589,
+"name": "Escola Varsovia U19"
+},
+{
+"id": 20590,
+"name": "Jagiellonia U19"
+},
+{
+"id": 20591,
+"name": "Lechia Gdańsk U19"
+},
+{
+"id": 20592,
+"name": "Miedź Legnica U19"
+},
+{
+"id": 20593,
+"name": "Polonia Warszawa U19"
+},
+{
+"id": 20594,
+"name": "Raków Częstochowa U19"
+},
+{
+"id": 20595,
+"name": "Wisła Kraków U19"
+},
+{
+"id": 20596,
+"name": "Śląsk Wrocław U19"
+},
+{
+"id": 20625,
+"name": "Cartusia Kartuzy"
+},
+{
+"id": 20824,
+"name": "Mlawa"
+},
+{
+"id": 20827,
+"name": "Ceramika Opoczno"
+},
+{
+"id": 20830,
+"name": "Jarosław"
+},
+{
+"id": 20863,
+"name": "Polonia Przemyśl"
+},
+{
+"id": 20877,
+"name": "Zagłębie Sosnowiec II"
+},
+{
+"id": 21455,
+"name": "Odra Bytom Odrzański"
+},
+{
+"id": 21522,
+"name": "Kuźnia Jawor"
+},
+{
+"id": 21584,
+"name": "GKS Katowice W"
+},
+{
+"id": 21655,
+"name": "Victoria Sulejówek"
+},
+{
+"id": 21656,
+"name": "Łomża"
+},
+{
+"id": 21657,
+"name": "Noteć Czarnków"
+},
+{
+"id": 21658,
+"name": "Starowice Dolne"
+},
+{
+"id": 21659,
+"name": "Unia Turza Śląska"
+},
+{
+"id": 21660,
+"name": "Star Starachowice"
+},
+{
+"id": 21661,
+"name": "Świdniczanka Świdnik"
+},
+{
+"id": 21859,
+"name": "Odra Opole U19"
+},
+{
+"id": 21860,
+"name": "Sandecja Nowy Sącz U19"
+},
+{
+"id": 21861,
+"name": "Warta Poznań U19"
+},
+{
+"id": 21862,
+"name": "Widzew Łódź U19"
+},
+{
+"id": 22197,
+"name": "Start Krasnystaw"
+},
+{
+"id": 22257,
+"name": "Akademia Piłkarska LG W"
+},
+{
+"id": 22258,
+"name": "Medyk Konin W"
+},
+{
+"id": 22259,
+"name": "Pogon Szczecin W"
+},
+{
+"id": 22260,
+"name": "Pogon Tczew W"
+},
+{
+"id": 22261,
+"name": "Rekord Bielsko-Biala W"
+},
+{
+"id": 22262,
+"name": "Slask Wroclaw W"
+},
+{
+"id": 22263,
+"name": "Stomilanki Olsztyn W"
+},
+{
+"id": 22264,
+"name": "UJ Krakow W"
+},
+{
+"id": 22896,
+"name": "Calisia Kalisz"
+},
+{
+"id": 22907,
+"name": "Piast Nowa Ruda"
+},
+{
+"id": 22910,
+"name": "Sparta Katowice"
+},
+{
+"id": 23046,
+"name": "Wisła Płock II"
+},
+{
+"id": 24324,
+"name": "Wisła Kraków II"
+},
+{
+"id": 24325,
+"name": "Podlesianka"
+},
+{
+"id": 24326,
+"name": "Polonia Słubice"
+},
+{
+"id": 24327,
+"name": "Kotwica Kórnik"
+},
+{
+"id": 24328,
+"name": "Wda Świecie"
+},
+{
+"id": 24329,
+"name": "Wybrzeże Rewalskie Rewal"
+},
+{
+"id": 24330,
+"name": "Polonia Lidzbark Warm."
+},
+{
+"id": 24392,
+"name": "Resovia Rzeszów W"
+},
+{
+"id": 24393,
+"name": "Skra Częstochowa W"
+},
+{
+"id": 24519,
+"name": "Stal Rzeszów U19"
+},
+{
+"id": 24785,
+"name": "Barycz Sułów"
+},
+{
+"id": 24786,
+"name": "Grom Nowy Staw"
+},
+{
+"id": 24787,
+"name": "Podbeskidzie II"
+},
+{
+"id": 26149,
+"name": "Lech Poznan W"
+},
+{
+"id": 26177,
+"name": "Troszyn"
+},
+{
+"id": 26178,
+"name": "Widzew II"
+},
+{
+"id": 26179,
+"name": "Ząbkovia Ząbki"
+},
+{
+"id": 26180,
+"name": "Lipno Stęszew"
+},
+{
+"id": 26181,
+"name": "Tłuchowia"
+},
+{
+"id": 26182,
+"name": "Stal Jasień"
+},
+{
+"id": 26183,
+"name": "Słowianin"
+},
+{
+"id": 26184,
+"name": "Naprzód"
+},
+{
+"id": 26185,
+"name": "Sokół Kolb."
+},
+{
+"id": 26309,
+"name": "Arkonia Szczecin U19"
+},
+{
+"id": 26310,
+"name": "Znicz Pruszkow Youth"
+},
+{
+"id": 26374,
+"name": "Arkonia U19"
+},
+{
+"id": 26375,
+"name": "Resovia U19"
+},
+{
+"id": 26376,
+"name": "Znicz Pruszków U19"
+},
+{
+"id": 26386,
+"name": "Beskid"
+},
+{
+"id": 26405,
+"name": "Małapanew"
+},
+{
+"id": 26668,
+"name": "Goczałkowice Zdrój B"
+},
+{
+"id": 27165,
+"name": "Poland U16 W"
+},
+{
+"id": 27306,
+"name": "Rakow II"
+},
+{
+"id": 27334,
+"name": "KS Wieczysta Krakow II"
+},
+{
+"id": 27359,
+"name": "Team Poland"
+},
+{
+"id": 27384,
+"name": "Arka Pawlow"
+},
+{
+"id": 27387,
+"name": "Ilowa"
+},
+{
+"id": 27388,
+"name": "Konskie"
+},
+{
+"id": 27390,
+"name": "Moravia Morawica"
+},
+{
+"id": 27900,
+"name": "Busko-Zdroj"
+},
+{
+"id": 27901,
+"name": "Mazovia Minsk Mazowiecki"
+},
+{
+"id": 27902,
+"name": "Weszlo"
+},
+{
+"id": 27936,
+"name": "Legia W"
+},
+{
+"id": 27937,
+"name": "Sleza Wroclaw W"
+},
+{
+"id": 28017,
+"name": "Talent Warszawa U19"
+},
+{
+"id": 28367,
+"name": "Poland U20 W"
+}
+]

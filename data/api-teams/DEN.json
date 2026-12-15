@@ -1,0 +1,1574 @@
+[
+{
+"id": 395,
+"name": "Vejle"
+},
+{
+"id": 396,
+"name": "Sonderjyske"
+},
+{
+"id": 397,
+"name": "FC Midtjylland"
+},
+{
+"id": 398,
+"name": "FC Nordsjaelland"
+},
+{
+"id": 399,
+"name": "Vendsyssel FF"
+},
+{
+"id": 400,
+"name": "FC Copenhagen"
+},
+{
+"id": 401,
+"name": "Randers FC"
+},
+{
+"id": 402,
+"name": "Aalborg"
+},
+{
+"id": 403,
+"name": "Esbjerg"
+},
+{
+"id": 404,
+"name": "AC Horsens"
+},
+{
+"id": 405,
+"name": "Odense"
+},
+{
+"id": 406,
+"name": "Aarhus"
+},
+{
+"id": 407,
+"name": "Brondby"
+},
+{
+"id": 408,
+"name": "Hobro"
+},
+{
+"id": 625,
+"name": "Lyngby"
+},
+{
+"id": 2060,
+"name": "AB Copenhagen"
+},
+{
+"id": 2061,
+"name": "FC Fredericia"
+},
+{
+"id": 2062,
+"name": "FC Helsingor"
+},
+{
+"id": 2063,
+"name": "HB Koge"
+},
+{
+"id": 2064,
+"name": "Nykobing FC"
+},
+{
+"id": 2065,
+"name": "Fremad Amager"
+},
+{
+"id": 2066,
+"name": "Naestved"
+},
+{
+"id": 2067,
+"name": "Roskilde"
+},
+{
+"id": 2068,
+"name": "Skive"
+},
+{
+"id": 2069,
+"name": "Thisted FC"
+},
+{
+"id": 2070,
+"name": "Viborg"
+},
+{
+"id": 2071,
+"name": "Brabrand"
+},
+{
+"id": 2072,
+"name": "Hvidovre"
+},
+{
+"id": 2073,
+"name": "Silkeborg"
+},
+{
+"id": 4676,
+"name": "Kolding IF"
+},
+{
+"id": 6004,
+"name": "Aarhus Fremad"
+},
+{
+"id": 6005,
+"name": "Allesø"
+},
+{
+"id": 6006,
+"name": "Avarta"
+},
+{
+"id": 6007,
+"name": "Avedøre"
+},
+{
+"id": 6008,
+"name": "B 1908"
+},
+{
+"id": 6009,
+"name": "B 93"
+},
+{
+"id": 6010,
+"name": "BK Chang"
+},
+{
+"id": 6011,
+"name": "BK Union"
+},
+{
+"id": 6012,
+"name": "Brønshøj"
+},
+{
+"id": 6013,
+"name": "Dalum"
+},
+{
+"id": 6014,
+"name": "Djursland"
+},
+{
+"id": 6015,
+"name": "Dronninglund"
+},
+{
+"id": 6016,
+"name": "Eskilstrup"
+},
+{
+"id": 6017,
+"name": "FB"
+},
+{
+"id": 6018,
+"name": "Frem"
+},
+{
+"id": 6019,
+"name": "Fuglebakken KFUM"
+},
+{
+"id": 6020,
+"name": "Fårvang"
+},
+{
+"id": 6021,
+"name": "HIK"
+},
+{
+"id": 6022,
+"name": "Hatting / Torsted"
+},
+{
+"id": 6023,
+"name": "Hedensted"
+},
+{
+"id": 6024,
+"name": "Herlev"
+},
+{
+"id": 6025,
+"name": "Herstedøster"
+},
+{
+"id": 6026,
+"name": "Hillerød"
+},
+{
+"id": 6027,
+"name": "Holbæk B&I"
+},
+{
+"id": 6028,
+"name": "Holstebro"
+},
+{
+"id": 6029,
+"name": "Hundested"
+},
+{
+"id": 6030,
+"name": "Hårby / Flemløse"
+},
+{
+"id": 6031,
+"name": "Jammerbugt"
+},
+{
+"id": 6032,
+"name": "Jægersborg"
+},
+{
+"id": 6033,
+"name": "Karlslunde"
+},
+{
+"id": 6034,
+"name": "Kjellerup"
+},
+{
+"id": 6035,
+"name": "Kolding B"
+},
+{
+"id": 6036,
+"name": "Krarup / Espe"
+},
+{
+"id": 6037,
+"name": "LSF"
+},
+{
+"id": 6038,
+"name": "Lyseng"
+},
+{
+"id": 6039,
+"name": "Lystrup"
+},
+{
+"id": 6040,
+"name": "Marienlyst"
+},
+{
+"id": 6041,
+"name": "Marstal / Rise"
+},
+{
+"id": 6042,
+"name": "Middelfart"
+},
+{
+"id": 6043,
+"name": "NFB"
+},
+{
+"id": 6044,
+"name": "Nørresundby"
+},
+{
+"id": 6045,
+"name": "OKS"
+},
+{
+"id": 6046,
+"name": "Odder"
+},
+{
+"id": 6047,
+"name": "Otterup"
+},
+{
+"id": 6048,
+"name": "Ringkøbing"
+},
+{
+"id": 6049,
+"name": "Rudersdal"
+},
+{
+"id": 6050,
+"name": "Rønne fB"
+},
+{
+"id": 6051,
+"name": "SGI"
+},
+{
+"id": 6052,
+"name": "SfB-Oure"
+},
+{
+"id": 6053,
+"name": "Skagen"
+},
+{
+"id": 6054,
+"name": "Skjold Birkerød"
+},
+{
+"id": 6055,
+"name": "Skjold Sæby"
+},
+{
+"id": 6056,
+"name": "Skovshoved"
+},
+{
+"id": 6057,
+"name": "Slagelse B&I"
+},
+{
+"id": 6058,
+"name": "Sunshine"
+},
+{
+"id": 6059,
+"name": "Sydvest"
+},
+{
+"id": 6060,
+"name": "Sønderborg"
+},
+{
+"id": 6061,
+"name": "TGB"
+},
+{
+"id": 6062,
+"name": "Taastrup"
+},
+{
+"id": 6063,
+"name": "Tarup-Paarup"
+},
+{
+"id": 6064,
+"name": "VSK Århus"
+},
+{
+"id": 6065,
+"name": "Vanløse"
+},
+{
+"id": 6066,
+"name": "Varde IF Elite"
+},
+{
+"id": 6067,
+"name": "Vatanspor"
+},
+{
+"id": 6068,
+"name": "Vejgaard B"
+},
+{
+"id": 6069,
+"name": "Viby"
+},
+{
+"id": 6070,
+"name": "Viktoria"
+},
+{
+"id": 6071,
+"name": "Vildbjerg"
+},
+{
+"id": 6072,
+"name": "Vordingborg"
+},
+{
+"id": 6384,
+"name": "KFUM Roskilde"
+},
+{
+"id": 8634,
+"name": "FA 2000"
+},
+{
+"id": 8635,
+"name": "Næsby"
+},
+{
+"id": 8636,
+"name": "Allerød"
+},
+{
+"id": 8637,
+"name": "BSF"
+},
+{
+"id": 8638,
+"name": "Fremad Valby"
+},
+{
+"id": 8639,
+"name": "Køge Nord"
+},
+{
+"id": 8640,
+"name": "Tårnby FF"
+},
+{
+"id": 8641,
+"name": "AB Tårnby"
+},
+{
+"id": 8642,
+"name": "Frederikssund"
+},
+{
+"id": 8643,
+"name": "GVI"
+},
+{
+"id": 8644,
+"name": "Greve"
+},
+{
+"id": 8645,
+"name": "Ishøj"
+},
+{
+"id": 8646,
+"name": "Herning Fremad"
+},
+{
+"id": 8647,
+"name": "Aarhus Fremad II"
+},
+{
+"id": 8648,
+"name": "Silkeborg KFUM"
+},
+{
+"id": 8649,
+"name": "VRI"
+},
+{
+"id": 10883,
+"name": "Brøndby W"
+},
+{
+"id": 10890,
+"name": "Fortuna Hjørring W"
+},
+{
+"id": 11490,
+"name": "Vestsjælland"
+},
+{
+"id": 11491,
+"name": "Fyn"
+},
+{
+"id": 11492,
+"name": "Agerbæk / Starup"
+},
+{
+"id": 11493,
+"name": "B 1913"
+},
+{
+"id": 11494,
+"name": "BiH Odense"
+},
+{
+"id": 11495,
+"name": "Birkelse"
+},
+{
+"id": 11496,
+"name": "Bjæverskov IF"
+},
+{
+"id": 11497,
+"name": "Bramdrupdam"
+},
+{
+"id": 11498,
+"name": "CBS Sport"
+},
+{
+"id": 11499,
+"name": "DMI"
+},
+{
+"id": 11500,
+"name": "Egen"
+},
+{
+"id": 11501,
+"name": "FC Nakskov"
+},
+{
+"id": 11502,
+"name": "Fjordager"
+},
+{
+"id": 11503,
+"name": "Føroyar"
+},
+{
+"id": 11504,
+"name": "Herning KFUM"
+},
+{
+"id": 11505,
+"name": "Hirtshals"
+},
+{
+"id": 11506,
+"name": "Humlebæk"
+},
+{
+"id": 11507,
+"name": "Hørsholm-Usserød"
+},
+{
+"id": 11508,
+"name": "LUIF"
+},
+{
+"id": 11509,
+"name": "NB Bornholm"
+},
+{
+"id": 11510,
+"name": "Nr. Aaby"
+},
+{
+"id": 11511,
+"name": "Ringe"
+},
+{
+"id": 11512,
+"name": "SGI / SSK"
+},
+{
+"id": 11513,
+"name": "Skanderborg"
+},
+{
+"id": 11514,
+"name": "Stenløse"
+},
+{
+"id": 11515,
+"name": "Tjørring"
+},
+{
+"id": 11516,
+"name": "Aabyhøj"
+},
+{
+"id": 11517,
+"name": "B 1973 Herlev"
+},
+{
+"id": 11518,
+"name": "Bramming"
+},
+{
+"id": 11519,
+"name": "CSC"
+},
+{
+"id": 11520,
+"name": "Christiansbjerg"
+},
+{
+"id": 11521,
+"name": "DGL 2000"
+},
+{
+"id": 11522,
+"name": "Fredensborg BI"
+},
+{
+"id": 11523,
+"name": "Frem Sakskøbing"
+},
+{
+"id": 11524,
+"name": "Græsrødderne"
+},
+{
+"id": 11525,
+"name": "Helsinge"
+},
+{
+"id": 11526,
+"name": "Herlufsholm"
+},
+{
+"id": 11527,
+"name": "Husum"
+},
+{
+"id": 11528,
+"name": "KRFK"
+},
+{
+"id": 11529,
+"name": "Kastrup"
+},
+{
+"id": 11530,
+"name": "Linde"
+},
+{
+"id": 11531,
+"name": "RKG"
+},
+{
+"id": 11532,
+"name": "Ringsted"
+},
+{
+"id": 11533,
+"name": "Rishøj"
+},
+{
+"id": 11534,
+"name": "Sunred Beach"
+},
+{
+"id": 11535,
+"name": "Tåsinge"
+},
+{
+"id": 11536,
+"name": "VB 1968"
+},
+{
+"id": 11537,
+"name": "Virum-Sorgenfri"
+},
+{
+"id": 11538,
+"name": "Ølstykke"
+},
+{
+"id": 11539,
+"name": "Aalborg Freja"
+},
+{
+"id": 11540,
+"name": "B 1909"
+},
+{
+"id": 11541,
+"name": "BPI"
+},
+{
+"id": 11542,
+"name": "Frederiksværk"
+},
+{
+"id": 11543,
+"name": "Horslunde"
+},
+{
+"id": 11544,
+"name": "Jyderup"
+},
+{
+"id": 11545,
+"name": "Løgstør"
+},
+{
+"id": 11546,
+"name": "Maribo"
+},
+{
+"id": 11547,
+"name": "Morud"
+},
+{
+"id": 11548,
+"name": "Måløv"
+},
+{
+"id": 11549,
+"name": "NUBI"
+},
+{
+"id": 11550,
+"name": "Rosenhøj"
+},
+{
+"id": 11551,
+"name": "Skovbakken"
+},
+{
+"id": 11552,
+"name": "Svendborg"
+},
+{
+"id": 11553,
+"name": "Sædding / Guldager"
+},
+{
+"id": 11554,
+"name": "Tarm"
+},
+{
+"id": 11555,
+"name": "Tjæreborg"
+},
+{
+"id": 11556,
+"name": "Årslev"
+},
+{
+"id": 11557,
+"name": "Aars"
+},
+{
+"id": 11558,
+"name": "Aulum"
+},
+{
+"id": 11559,
+"name": "Døllefjelde-Musse"
+},
+{
+"id": 11560,
+"name": "Esbjerg IF 92"
+},
+{
+"id": 11561,
+"name": "Kalundborg"
+},
+{
+"id": 11562,
+"name": "Langeskov"
+},
+{
+"id": 11563,
+"name": "Lundtoft"
+},
+{
+"id": 11564,
+"name": "Marslev"
+},
+{
+"id": 11565,
+"name": "Nyborg"
+},
+{
+"id": 11566,
+"name": "Sundby"
+},
+{
+"id": 11567,
+"name": "Søhus Stige"
+},
+{
+"id": 11568,
+"name": "Søllerød-Vedbæk"
+},
+{
+"id": 11569,
+"name": "Varde"
+},
+{
+"id": 11570,
+"name": "B 77"
+},
+{
+"id": 11571,
+"name": "Blovstrød"
+},
+{
+"id": 11572,
+"name": "Gilleleje"
+},
+{
+"id": 11573,
+"name": "Glamsbjerg"
+},
+{
+"id": 11574,
+"name": "Harte"
+},
+{
+"id": 11575,
+"name": "Hellas"
+},
+{
+"id": 11576,
+"name": "Lejre"
+},
+{
+"id": 11577,
+"name": "Lindholm"
+},
+{
+"id": 11578,
+"name": "Nakskov"
+},
+{
+"id": 11579,
+"name": "Randoms"
+},
+{
+"id": 11580,
+"name": "Rødovre"
+},
+{
+"id": 11581,
+"name": "SC Egedal"
+},
+{
+"id": 11582,
+"name": "Skalbjerg/Vissenbjerg"
+},
+{
+"id": 11583,
+"name": "Svebølle"
+},
+{
+"id": 11584,
+"name": "Søndersø"
+},
+{
+"id": 11585,
+"name": "Vejlby"
+},
+{
+"id": 11586,
+"name": "Vojens"
+},
+{
+"id": 11587,
+"name": "Aalborg Chang"
+},
+{
+"id": 11588,
+"name": "Aarhus 1900"
+},
+{
+"id": 11589,
+"name": "BGA"
+},
+{
+"id": 11590,
+"name": "Dragør"
+},
+{
+"id": 11591,
+"name": "Grindsted"
+},
+{
+"id": 11592,
+"name": "Haslev"
+},
+{
+"id": 11593,
+"name": "Holluf-Pile"
+},
+{
+"id": 11594,
+"name": "Højslev IF"
+},
+{
+"id": 11595,
+"name": "Mejrup"
+},
+{
+"id": 11596,
+"name": "Nordvest"
+},
+{
+"id": 11597,
+"name": "Nørrebro United"
+},
+{
+"id": 11598,
+"name": "Olympia 1921"
+},
+{
+"id": 11599,
+"name": "Stjernen"
+},
+{
+"id": 11600,
+"name": "Sydalliancen"
+},
+{
+"id": 11601,
+"name": "Tuse"
+},
+{
+"id": 11602,
+"name": "Udfordringen"
+},
+{
+"id": 11603,
+"name": "Vallensbæk"
+},
+{
+"id": 11604,
+"name": "Aarup"
+},
+{
+"id": 11605,
+"name": "Amager"
+},
+{
+"id": 11606,
+"name": "Borbjerg"
+},
+{
+"id": 11607,
+"name": "Egebjerg"
+},
+{
+"id": 11608,
+"name": "Femhøj"
+},
+{
+"id": 11609,
+"name": "Fløng/Hedehusene"
+},
+{
+"id": 11610,
+"name": "Frederikshavn"
+},
+{
+"id": 11611,
+"name": "Gug"
+},
+{
+"id": 11612,
+"name": "Hadsund"
+},
+{
+"id": 11613,
+"name": "Heimdal"
+},
+{
+"id": 11614,
+"name": "Hjørring Frem"
+},
+{
+"id": 11615,
+"name": "LFA"
+},
+{
+"id": 11616,
+"name": "Ledøje-Smørum"
+},
+{
+"id": 11617,
+"name": "Lundtofte"
+},
+{
+"id": 11618,
+"name": "Nordvestmors"
+},
+{
+"id": 11619,
+"name": "Sædding/Guld."
+},
+{
+"id": 11620,
+"name": "Tved"
+},
+{
+"id": 11621,
+"name": "Ubberud"
+},
+{
+"id": 11622,
+"name": "Østerbro"
+},
+{
+"id": 11623,
+"name": "B 1903"
+},
+{
+"id": 11624,
+"name": "Øresund OKF"
+},
+{
+"id": 11625,
+"name": "Odsherred"
+},
+{
+"id": 11626,
+"name": "Næsby II"
+},
+{
+"id": 11627,
+"name": "Næstved II"
+},
+{
+"id": 11628,
+"name": "Haderslev"
+},
+{
+"id": 11629,
+"name": "Korup"
+},
+{
+"id": 11630,
+"name": "Viborg II"
+},
+{
+"id": 11631,
+"name": "Esbjerg II"
+},
+{
+"id": 11632,
+"name": "VSK Aarhus II"
+},
+{
+"id": 11633,
+"name": "Fredericia FF"
+},
+{
+"id": 11634,
+"name": "Højfyn"
+},
+{
+"id": 11635,
+"name": "AaB II"
+},
+{
+"id": 11636,
+"name": "Randers Freja"
+},
+{
+"id": 11637,
+"name": "Brabrand II"
+},
+{
+"id": 11638,
+"name": "Hjørring IF"
+},
+{
+"id": 11639,
+"name": "Hobro II"
+},
+{
+"id": 11640,
+"name": "Vorup"
+},
+{
+"id": 11641,
+"name": "Kolding FC"
+},
+{
+"id": 11642,
+"name": "Silkeborg II"
+},
+{
+"id": 13169,
+"name": "KFUM"
+},
+{
+"id": 13980,
+"name": "AaB W"
+},
+{
+"id": 13981,
+"name": "KoldingQ W"
+},
+{
+"id": 13982,
+"name": "Køge W"
+},
+{
+"id": 13983,
+"name": "Nordsjælland W"
+},
+{
+"id": 13984,
+"name": "Odense Q W"
+},
+{
+"id": 13985,
+"name": "Thy ThistedQ W"
+},
+{
+"id": 13986,
+"name": "VSK Aarhus W"
+},
+{
+"id": 13987,
+"name": "B 93 W"
+},
+{
+"id": 13988,
+"name": "BSF W"
+},
+{
+"id": 13989,
+"name": "Vildbjerg W"
+},
+{
+"id": 14243,
+"name": "AGF W"
+},
+{
+"id": 14443,
+"name": "ASA Aarhus"
+},
+{
+"id": 14444,
+"name": "Brønderslev"
+},
+{
+"id": 14445,
+"name": "Glostrup"
+},
+{
+"id": 14446,
+"name": "Helsted Fremad"
+},
+{
+"id": 14447,
+"name": "Løjt"
+},
+{
+"id": 14448,
+"name": "Morsø"
+},
+{
+"id": 14449,
+"name": "Restrup"
+},
+{
+"id": 14571,
+"name": "Bispebjerg"
+},
+{
+"id": 14572,
+"name": "Bogense"
+},
+{
+"id": 14573,
+"name": "ESPM"
+},
+{
+"id": 14574,
+"name": "Egebjerg Fodbold"
+},
+{
+"id": 14575,
+"name": "Solrød"
+},
+{
+"id": 14576,
+"name": "Utopia"
+},
+{
+"id": 15107,
+"name": "FIUK"
+},
+{
+"id": 15123,
+"name": "RB 1906"
+},
+{
+"id": 15124,
+"name": "Horsens II"
+},
+{
+"id": 17244,
+"name": "Bolbro"
+},
+{
+"id": 17245,
+"name": "Bredballe"
+},
+{
+"id": 17246,
+"name": "Dianalund"
+},
+{
+"id": 17247,
+"name": "Give Fremad"
+},
+{
+"id": 17248,
+"name": "Hviding IF / KVIK 70"
+},
+{
+"id": 17249,
+"name": "Kvik/Aalestrup"
+},
+{
+"id": 17250,
+"name": "Nyhavn"
+},
+{
+"id": 17251,
+"name": "Nørrebro"
+},
+{
+"id": 17252,
+"name": "SEIF"
+},
+{
+"id": 17253,
+"name": "Skalborg"
+},
+{
+"id": 17254,
+"name": "Skibet"
+},
+{
+"id": 17255,
+"name": "Søften"
+},
+{
+"id": 17410,
+"name": "FC Kalundborg"
+},
+{
+"id": 17948,
+"name": "Denmark U17"
+},
+{
+"id": 19135,
+"name": "Sundby W"
+},
+{
+"id": 19305,
+"name": "Gørslev"
+},
+{
+"id": 19563,
+"name": "AIA-Tranbjerg"
+},
+{
+"id": 19564,
+"name": "Aabenraa"
+},
+{
+"id": 19565,
+"name": "Broager"
+},
+{
+"id": 19566,
+"name": "Culpa"
+},
+{
+"id": 19567,
+"name": "Farsø/Ullits"
+},
+{
+"id": 19568,
+"name": "Haarby"
+},
+{
+"id": 19569,
+"name": "Jyllinge"
+},
+{
+"id": 19570,
+"name": "Kerteminde"
+},
+{
+"id": 19571,
+"name": "Klitmøller"
+},
+{
+"id": 19572,
+"name": "Mosede"
+},
+{
+"id": 19573,
+"name": "Munkebo"
+},
+{
+"id": 19574,
+"name": "Såby"
+},
+{
+"id": 19575,
+"name": "Tune"
+},
+{
+"id": 19576,
+"name": "Vejgaard"
+},
+{
+"id": 19577,
+"name": "Øster Hornum"
+},
+{
+"id": 20233,
+"name": "København U19"
+},
+{
+"id": 21624,
+"name": "Amager FF"
+},
+{
+"id": 21625,
+"name": "B 1960"
+},
+{
+"id": 21626,
+"name": "Bagsværd"
+},
+{
+"id": 21627,
+"name": "Frederiksholm Sydhavnen"
+},
+{
+"id": 21628,
+"name": "Jetsmark"
+},
+{
+"id": 21629,
+"name": "KFUM Odense"
+},
+{
+"id": 21630,
+"name": "Køge Union"
+},
+{
+"id": 21631,
+"name": "Morud/Veflinge"
+},
+{
+"id": 21632,
+"name": "tst Fodbold"
+},
+{
+"id": 21654,
+"name": "Avrasya"
+},
+{
+"id": 22253,
+"name": "Nibe"
+},
+{
+"id": 22497,
+"name": "Denmark U16"
+},
+{
+"id": 24211,
+"name": "ACFC"
+},
+{
+"id": 24212,
+"name": "BBB"
+},
+{
+"id": 24213,
+"name": "Gladsaxe"
+},
+{
+"id": 24214,
+"name": "LKB-Gistrup"
+},
+{
+"id": 24215,
+"name": "Lemming"
+},
+{
+"id": 24216,
+"name": "Nerashté Ballerup"
+},
+{
+"id": 24217,
+"name": "Skjern"
+},
+{
+"id": 24218,
+"name": "Sønderborg Fremad"
+},
+{
+"id": 24219,
+"name": "Vigerslev"
+},
+{
+"id": 24220,
+"name": "Grenaa"
+},
+{
+"id": 24221,
+"name": "Middelfart II"
+},
+{
+"id": 24222,
+"name": "Nykøbing II"
+},
+{
+"id": 24223,
+"name": "Hvidovre II"
+},
+{
+"id": 24750,
+"name": "Nordsjælland U21"
+},
+{
+"id": 25132,
+"name": "ØB"
+},
+{
+"id": 26101,
+"name": "Midtjylland W"
+},
+{
+"id": 26258,
+"name": "Billund"
+},
+{
+"id": 26259,
+"name": "Norager"
+},
+{
+"id": 26260,
+"name": "Oksbøl"
+},
+{
+"id": 26261,
+"name": "Raklev"
+},
+{
+"id": 26262,
+"name": "Skibsby-Hojene"
+},
+{
+"id": 26263,
+"name": "Skovsgård"
+},
+{
+"id": 26264,
+"name": "Skødstrup"
+},
+{
+"id": 26265,
+"name": "Snejbjerg"
+},
+{
+"id": 26266,
+"name": "TRIF"
+},
+{
+"id": 26267,
+"name": "Ålholm"
+},
+{
+"id": 26273,
+"name": "BSI"
+},
+{
+"id": 26274,
+"name": "FC Horsens"
+},
+{
+"id": 26313,
+"name": "Espergærde"
+},
+{
+"id": 26314,
+"name": "Sydkysten"
+},
+{
+"id": 27095,
+"name": "Denmark U16 W"
+},
+{
+"id": 27096,
+"name": "Denmark U17 W"
+},
+{
+"id": 27097,
+"name": "Denmark U19 W"
+},
+{
+"id": 27098,
+"name": "Denmark U23 W"
+},
+{
+"id": 27630,
+"name": "ASA Aarhus W"
+},
+{
+"id": 27631,
+"name": "Osterbro W"
+},
+{
+"id": 27632,
+"name": "FC Copenhagen W"
+},
+{
+"id": 27979,
+"name": "Vaerlose"
+},
+{
+"id": 27980,
+"name": "Aabybro"
+},
+{
+"id": 27981,
+"name": "Aalborg KFUM"
+},
+{
+"id": 27982,
+"name": "Aarhus Black Vipers"
+},
+{
+"id": 27983,
+"name": "Boldklubben FIX"
+},
+{
+"id": 27984,
+"name": "Vaeggerlose"
+},
+{
+"id": 27985,
+"name": "Handelsstandens"
+},
+{
+"id": 28186,
+"name": "Brondby U21"
+},
+{
+"id": 28371,
+"name": "Esbjerg W"
+},
+{
+"id": 28372,
+"name": "Naestved W"
+},
+{
+"id": 28373,
+"name": "Viborg W"
+},
+{
+"id": 28688,
+"name": "B73 Slagelse"
+},
+{
+"id": 28695,
+"name": "Næstved FC 77"
+}
+]

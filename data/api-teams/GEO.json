@@ -1,0 +1,462 @@
+[
+{
+"id": 581,
+"name": "Samtredia"
+},
+{
+"id": 685,
+"name": "Torpedo Kutaisi"
+},
+{
+"id": 704,
+"name": "Chikhura Sachkhere"
+},
+{
+"id": 705,
+"name": "Dinamo Batumi"
+},
+{
+"id": 2262,
+"name": "Dinamo Tbilisi"
+},
+{
+"id": 3499,
+"name": "Dila"
+},
+{
+"id": 3500,
+"name": "Lokomotivi Tbilisi"
+},
+{
+"id": 3501,
+"name": "Rustavi"
+},
+{
+"id": 3502,
+"name": "FC Iberia 1999"
+},
+{
+"id": 3503,
+"name": "Sioni"
+},
+{
+"id": 3504,
+"name": "WIT Georgia"
+},
+{
+"id": 3505,
+"name": "Gagra"
+},
+{
+"id": 3506,
+"name": "Guria"
+},
+{
+"id": 3507,
+"name": "Kolkheti Poti"
+},
+{
+"id": 3508,
+"name": "Merani Tbilisi"
+},
+{
+"id": 3509,
+"name": "Shevardeni 1906"
+},
+{
+"id": 3510,
+"name": "Shukura"
+},
+{
+"id": 3511,
+"name": "Telavi"
+},
+{
+"id": 3512,
+"name": "Tskhinvali"
+},
+{
+"id": 3513,
+"name": "Zugdidi"
+},
+{
+"id": 10015,
+"name": "Aragvi Dusheti"
+},
+{
+"id": 10016,
+"name": "Merani Martvili"
+},
+{
+"id": 10017,
+"name": "Samgurali"
+},
+{
+"id": 10700,
+"name": "Zestafoni"
+},
+{
+"id": 13845,
+"name": "Sapovnela"
+},
+{
+"id": 13846,
+"name": "Metalurgi Rustavi"
+},
+{
+"id": 13847,
+"name": "Meshakhte"
+},
+{
+"id": 13848,
+"name": "Borjomi"
+},
+{
+"id": 13849,
+"name": "Chiatura"
+},
+{
+"id": 13850,
+"name": "Chkherimela"
+},
+{
+"id": 13851,
+"name": "Gardabani"
+},
+{
+"id": 13852,
+"name": "Imereti"
+},
+{
+"id": 13853,
+"name": "Kolkheti Khobi"
+},
+{
+"id": 13854,
+"name": "Liakhvi Tskhinvali"
+},
+{
+"id": 13855,
+"name": "Mark Stars"
+},
+{
+"id": 13856,
+"name": "Odishi 1919"
+},
+{
+"id": 13857,
+"name": "Skuri"
+},
+{
+"id": 13858,
+"name": "Sulori"
+},
+{
+"id": 13859,
+"name": "Algeti"
+},
+{
+"id": 13860,
+"name": "Betlemi"
+},
+{
+"id": 13861,
+"name": "Matchakhela"
+},
+{
+"id": 13862,
+"name": "Mertskhali"
+},
+{
+"id": 13863,
+"name": "Samegrelo"
+},
+{
+"id": 13864,
+"name": "Adeli"
+},
+{
+"id": 13865,
+"name": "Dinamo Tbilisi II"
+},
+{
+"id": 13866,
+"name": "STU"
+},
+{
+"id": 13867,
+"name": "Sasco"
+},
+{
+"id": 13868,
+"name": "Bakhmaro"
+},
+{
+"id": 13869,
+"name": "Dila II"
+},
+{
+"id": 13870,
+"name": "Kakheti Telavi"
+},
+{
+"id": 13871,
+"name": "Aeti"
+},
+{
+"id": 13872,
+"name": "Liakhvi Achabeti"
+},
+{
+"id": 13873,
+"name": "Racha"
+},
+{
+"id": 13874,
+"name": "Meskheti"
+},
+{
+"id": 13875,
+"name": "Zooveti"
+},
+{
+"id": 14857,
+"name": "Didube 2014"
+},
+{
+"id": 14858,
+"name": "Dinamo Zugdidi"
+},
+{
+"id": 14859,
+"name": "Egrisi"
+},
+{
+"id": 14860,
+"name": "Gareji"
+},
+{
+"id": 14861,
+"name": "Gori"
+},
+{
+"id": 14862,
+"name": "Merani Tbilisi II"
+},
+{
+"id": 14863,
+"name": "FC Iberia 1999 II"
+},
+{
+"id": 14864,
+"name": "Spaeri"
+},
+{
+"id": 14865,
+"name": "Tbilisi City"
+},
+{
+"id": 14866,
+"name": "Varketili"
+},
+{
+"id": 15493,
+"name": "Lanchkhuti"
+},
+{
+"id": 16502,
+"name": "Chibati"
+},
+{
+"id": 16503,
+"name": "FC Tbilisi"
+},
+{
+"id": 16504,
+"name": "Gldani"
+},
+{
+"id": 16505,
+"name": "Iberia 2010"
+},
+{
+"id": 16506,
+"name": "Iberia Tbilisi"
+},
+{
+"id": 16507,
+"name": "Irao"
+},
+{
+"id": 16508,
+"name": "Khikhani"
+},
+{
+"id": 16509,
+"name": "Kolkhi"
+},
+{
+"id": 16510,
+"name": "Legioni"
+},
+{
+"id": 16511,
+"name": "Margveti 2006"
+},
+{
+"id": 16512,
+"name": "Martve Kutaisi"
+},
+{
+"id": 16513,
+"name": "Merani Martvili II"
+},
+{
+"id": 16514,
+"name": "Samgurali II"
+},
+{
+"id": 16515,
+"name": "Samtskhe Akhaltsikhe"
+},
+{
+"id": 16516,
+"name": "Shturmi"
+},
+{
+"id": 16517,
+"name": "Shukura II"
+},
+{
+"id": 16518,
+"name": "Tbilisi 2016"
+},
+{
+"id": 16519,
+"name": "Torpedo Kutaisi II"
+},
+{
+"id": 16520,
+"name": "Tskhumi"
+},
+{
+"id": 16521,
+"name": "Zana Abasha"
+},
+{
+"id": 17953,
+"name": "Georgia U17"
+},
+{
+"id": 18971,
+"name": "BSU"
+},
+{
+"id": 18972,
+"name": "Gareji II"
+},
+{
+"id": 18973,
+"name": "Gonio"
+},
+{
+"id": 18974,
+"name": "Gorda"
+},
+{
+"id": 18975,
+"name": "Lokomotivi Tbilisi II"
+},
+{
+"id": 18976,
+"name": "Merani Tbilisi III"
+},
+{
+"id": 18977,
+"name": "Telavi II"
+},
+{
+"id": 18978,
+"name": "Varketili II"
+},
+{
+"id": 21313,
+"name": "35-e Skola"
+},
+{
+"id": 21314,
+"name": "Basa"
+},
+{
+"id": 21315,
+"name": "Iveria"
+},
+{
+"id": 21316,
+"name": "Kolkheti Poti II"
+},
+{
+"id": 23257,
+"name": "Georgia U18"
+},
+{
+"id": 23600,
+"name": "Bridge"
+},
+{
+"id": 23601,
+"name": "Gagra II"
+},
+{
+"id": 24976,
+"name": "Dinamo Tbilisi U19"
+},
+{
+"id": 26081,
+"name": "Aragvelebi"
+},
+{
+"id": 26082,
+"name": "Ianeti"
+},
+{
+"id": 26083,
+"name": "Rustavi II"
+},
+{
+"id": 26084,
+"name": "Shturmi II"
+},
+{
+"id": 27111,
+"name": "Georgia U16 W"
+},
+{
+"id": 27112,
+"name": "Georgia U17 W"
+},
+{
+"id": 27113,
+"name": "Georgia U19 W"
+},
+{
+"id": 27370,
+"name": "Iveria Khashuri"
+},
+{
+"id": 27793,
+"name": "Dmanisi"
+},
+{
+"id": 27794,
+"name": "Dinamo Sokhumi"
+},
+{
+"id": 27795,
+"name": "West Georgia"
+},
+{
+"id": 27877,
+"name": "Lusso W"
+}
+]

@@ -1,0 +1,3850 @@
+[
+{
+"id": 529,
+"name": "Barcelona"
+},
+{
+"id": 530,
+"name": "Atletico Madrid"
+},
+{
+"id": 531,
+"name": "Athletic Club"
+},
+{
+"id": 532,
+"name": "Valencia"
+},
+{
+"id": 533,
+"name": "Villarreal"
+},
+{
+"id": 534,
+"name": "Las Palmas"
+},
+{
+"id": 535,
+"name": "Malaga"
+},
+{
+"id": 536,
+"name": "Sevilla"
+},
+{
+"id": 537,
+"name": "Leganes"
+},
+{
+"id": 538,
+"name": "Celta Vigo"
+},
+{
+"id": 539,
+"name": "Levante"
+},
+{
+"id": 540,
+"name": "Espanyol"
+},
+{
+"id": 541,
+"name": "Real Madrid"
+},
+{
+"id": 542,
+"name": "Alaves"
+},
+{
+"id": 543,
+"name": "Real Betis"
+},
+{
+"id": 544,
+"name": "Deportivo La Coruna"
+},
+{
+"id": 545,
+"name": "Eibar"
+},
+{
+"id": 546,
+"name": "Getafe"
+},
+{
+"id": 547,
+"name": "Girona"
+},
+{
+"id": 548,
+"name": "Real Sociedad"
+},
+{
+"id": 593,
+"name": "Europa Fc"
+},
+{
+"id": 711,
+"name": "Alcorcon"
+},
+{
+"id": 712,
+"name": "Barcelona B"
+},
+{
+"id": 713,
+"name": "Cordoba"
+},
+{
+"id": 714,
+"name": "Gimnastic"
+},
+{
+"id": 715,
+"name": "Granada CF"
+},
+{
+"id": 716,
+"name": "Lugo"
+},
+{
+"id": 717,
+"name": "Numancia"
+},
+{
+"id": 718,
+"name": "Oviedo"
+},
+{
+"id": 719,
+"name": "Tenerife"
+},
+{
+"id": 720,
+"name": "Valladolid"
+},
+{
+"id": 721,
+"name": "Lorca FC"
+},
+{
+"id": 722,
+"name": "Albacete"
+},
+{
+"id": 723,
+"name": "Almeria"
+},
+{
+"id": 724,
+"name": "Cadiz"
+},
+{
+"id": 725,
+"name": "Cultural Leonesa"
+},
+{
+"id": 726,
+"name": "Huesca"
+},
+{
+"id": 727,
+"name": "Osasuna"
+},
+{
+"id": 728,
+"name": "Rayo Vallecano"
+},
+{
+"id": 729,
+"name": "Reus"
+},
+{
+"id": 730,
+"name": "Sevilla Atletico"
+},
+{
+"id": 731,
+"name": "Sporting Gijon"
+},
+{
+"id": 732,
+"name": "Zaragoza"
+},
+{
+"id": 797,
+"name": "Elche"
+},
+{
+"id": 798,
+"name": "Mallorca"
+},
+{
+"id": 799,
+"name": "Mirandes"
+},
+{
+"id": 800,
+"name": "Ucam Murcia"
+},
+{
+"id": 860,
+"name": "Extremadura"
+},
+{
+"id": 861,
+"name": "Rayo Majadahonda"
+},
+{
+"id": 1904,
+"name": "Ud Tacuense W"
+},
+{
+"id": 1905,
+"name": "Athletic Club W"
+},
+{
+"id": 1906,
+"name": "Oiartzun Ke W"
+},
+{
+"id": 1907,
+"name": "Real Betis W"
+},
+{
+"id": 1908,
+"name": "Santa Teresa W"
+},
+{
+"id": 1909,
+"name": "Valencia W"
+},
+{
+"id": 1910,
+"name": "Atletico Madrid W"
+},
+{
+"id": 1911,
+"name": "Levante W"
+},
+{
+"id": 1912,
+"name": "Real Sociedad W"
+},
+{
+"id": 1913,
+"name": "Granad. Tenerife W"
+},
+{
+"id": 1914,
+"name": "Rayo Vallecano W"
+},
+{
+"id": 1915,
+"name": "Fundacion Albacete W"
+},
+{
+"id": 1916,
+"name": "Sporting Huelva W"
+},
+{
+"id": 1917,
+"name": "Zaragoza W"
+},
+{
+"id": 1918,
+"name": "Barcelona W"
+},
+{
+"id": 1919,
+"name": "Espanyol W"
+},
+{
+"id": 1920,
+"name": "Sevilla W"
+},
+{
+"id": 1921,
+"name": "Madrid CFF W"
+},
+{
+"id": 1922,
+"name": "Malaga W"
+},
+{
+"id": 1923,
+"name": "Edf Logrono W"
+},
+{
+"id": 4665,
+"name": "Racing Santander"
+},
+{
+"id": 4666,
+"name": "Hércules"
+},
+{
+"id": 4890,
+"name": "Santa Eulália"
+},
+{
+"id": 4906,
+"name": "Fuenlabrada"
+},
+{
+"id": 4907,
+"name": "Ponferradina"
+},
+{
+"id": 5250,
+"name": "Badalona"
+},
+{
+"id": 5251,
+"name": "Barakaldo"
+},
+{
+"id": 5252,
+"name": "CD Calahorra"
+},
+{
+"id": 5253,
+"name": "CF Talavera"
+},
+{
+"id": 5254,
+"name": "Castellón"
+},
+{
+"id": 5255,
+"name": "Ceuta"
+},
+{
+"id": 5256,
+"name": "Compostela"
+},
+{
+"id": 5257,
+"name": "Conquense"
+},
+{
+"id": 5258,
+"name": "Cornellà"
+},
+{
+"id": 5259,
+"name": "Don Benito"
+},
+{
+"id": 5260,
+"name": "Durango"
+},
+{
+"id": 5261,
+"name": "Ebro"
+},
+{
+"id": 5262,
+"name": "FC Cartagena"
+},
+{
+"id": 5263,
+"name": "Gernika"
+},
+{
+"id": 5264,
+"name": "Gimnástica Torrelavega"
+},
+{
+"id": 5265,
+"name": "Langreo"
+},
+{
+"id": 5266,
+"name": "Lleida Esportiu"
+},
+{
+"id": 5267,
+"name": "Marbella"
+},
+{
+"id": 5268,
+"name": "Melilla"
+},
+{
+"id": 5269,
+"name": "Mensajero"
+},
+{
+"id": 5270,
+"name": "Mutilvera"
+},
+{
+"id": 5271,
+"name": "Navalcarnero"
+},
+{
+"id": 5272,
+"name": "Ontinyent"
+},
+{
+"id": 5273,
+"name": "Poblense"
+},
+{
+"id": 5274,
+"name": "Real Jaén"
+},
+{
+"id": 5275,
+"name": "Real Murcia"
+},
+{
+"id": 5276,
+"name": "Rápido Bouzas"
+},
+{
+"id": 5277,
+"name": "Sant Andreu"
+},
+{
+"id": 5278,
+"name": "Teruel"
+},
+{
+"id": 5279,
+"name": "Tudelano"
+},
+{
+"id": 5280,
+"name": "UD Logroñés"
+},
+{
+"id": 5281,
+"name": "Unionistas de Salamanca"
+},
+{
+"id": 5282,
+"name": "Villanovense"
+},
+{
+"id": 5283,
+"name": "Yeclano"
+},
+{
+"id": 6376,
+"name": "Deportivo de La Coruña W"
+},
+{
+"id": 6377,
+"name": "Tacón W"
+},
+{
+"id": 6688,
+"name": "Mora"
+},
+{
+"id": 7522,
+"name": "Antoniano"
+},
+{
+"id": 7523,
+"name": "Atlético Porcuna"
+},
+{
+"id": 7524,
+"name": "Melilla CD"
+},
+{
+"id": 7525,
+"name": "Ramón y Cajal"
+},
+{
+"id": 7884,
+"name": "Atlético Madrid U19"
+},
+{
+"id": 7885,
+"name": "Barcelona U19"
+},
+{
+"id": 7897,
+"name": "Domžale U19"
+},
+{
+"id": 7899,
+"name": "Elfsborg U19"
+},
+{
+"id": 7915,
+"name": "Midtjylland U19"
+},
+{
+"id": 7916,
+"name": "Minsk U19"
+},
+{
+"id": 7926,
+"name": "Real Madrid U19"
+},
+{
+"id": 7927,
+"name": "Real Zaragoza U19"
+},
+{
+"id": 7928,
+"name": "Salzburg U19"
+},
+{
+"id": 7939,
+"name": "Viitorul U19"
+},
+{
+"id": 7952,
+"name": "HJK U19"
+},
+{
+"id": 7992,
+"name": "Saburtalo U19"
+},
+{
+"id": 7993,
+"name": "Sevilla U19"
+},
+{
+"id": 8000,
+"name": "Zimbru U19"
+},
+{
+"id": 8001,
+"name": "Željezničar U19"
+},
+{
+"id": 8151,
+"name": "Andratx"
+},
+{
+"id": 8152,
+"name": "Barquereño"
+},
+{
+"id": 8153,
+"name": "Becerril Campos"
+},
+{
+"id": 8154,
+"name": "Comillas"
+},
+{
+"id": 8155,
+"name": "El Palmar"
+},
+{
+"id": 8156,
+"name": "El Álamo"
+},
+{
+"id": 8157,
+"name": "FC Andorra"
+},
+{
+"id": 8158,
+"name": "Fraga"
+},
+{
+"id": 8159,
+"name": "Gran Tarajal"
+},
+{
+"id": 8160,
+"name": "Intercity"
+},
+{
+"id": 8161,
+"name": "Lobón"
+},
+{
+"id": 8162,
+"name": "Pedroñeras"
+},
+{
+"id": 8163,
+"name": "Peña Azagresa"
+},
+{
+"id": 8164,
+"name": "Pontellas"
+},
+{
+"id": 8165,
+"name": "Tolosa"
+},
+{
+"id": 8166,
+"name": "Urraca"
+},
+{
+"id": 9380,
+"name": "Amorebieta"
+},
+{
+"id": 9381,
+"name": "Atlético Baleares"
+},
+{
+"id": 9382,
+"name": "Badajoz"
+},
+{
+"id": 9383,
+"name": "Bergantiños"
+},
+{
+"id": 9384,
+"name": "Cacereño"
+},
+{
+"id": 9385,
+"name": "Coruxo"
+},
+{
+"id": 9386,
+"name": "Escobedo"
+},
+{
+"id": 9387,
+"name": "Gimnástica Segoviana"
+},
+{
+"id": 9388,
+"name": "Guijuelo"
+},
+{
+"id": 9389,
+"name": "Haro Deportivo"
+},
+{
+"id": 9390,
+"name": "Ibiza"
+},
+{
+"id": 9391,
+"name": "Illueca"
+},
+{
+"id": 9392,
+"name": "L'Hospitalet"
+},
+{
+"id": 9393,
+"name": "La Nucía"
+},
+{
+"id": 9394,
+"name": "Laredo"
+},
+{
+"id": 9395,
+"name": "Las Rozas"
+},
+{
+"id": 9396,
+"name": "Lealtad"
+},
+{
+"id": 9397,
+"name": "Leioa"
+},
+{
+"id": 9398,
+"name": "Linares Deportivo"
+},
+{
+"id": 9399,
+"name": "Llagostera"
+},
+{
+"id": 9400,
+"name": "Lorca Deportiva"
+},
+{
+"id": 9401,
+"name": "Marino de Luanco"
+},
+{
+"id": 9402,
+"name": "Mérida"
+},
+{
+"id": 9403,
+"name": "Olot"
+},
+{
+"id": 9404,
+"name": "Orihuela"
+},
+{
+"id": 9405,
+"name": "Peña Deportiva"
+},
+{
+"id": 9406,
+"name": "Peña Sport"
+},
+{
+"id": 9407,
+"name": "Pontevedra"
+},
+{
+"id": 9408,
+"name": "Portugalete"
+},
+{
+"id": 9409,
+"name": "Racing Ferrol"
+},
+{
+"id": 9410,
+"name": "Recreativo Huelva"
+},
+{
+"id": 9411,
+"name": "SD Logroñés"
+},
+{
+"id": 9412,
+"name": "SS Reyes"
+},
+{
+"id": 9413,
+"name": "Sestao River"
+},
+{
+"id": 9414,
+"name": "Socuéllamos"
+},
+{
+"id": 9415,
+"name": "Tamaraceite"
+},
+{
+"id": 9416,
+"name": "Tarazona"
+},
+{
+"id": 9417,
+"name": "Villarrubia"
+},
+{
+"id": 9418,
+"name": "Zamora"
+},
+{
+"id": 9479,
+"name": "Villafranca"
+},
+{
+"id": 9570,
+"name": "Atlético Madrid II"
+},
+{
+"id": 9571,
+"name": "Celta de Vigo II"
+},
+{
+"id": 9572,
+"name": "Getafe II"
+},
+{
+"id": 9573,
+"name": "Internacional de Madrid"
+},
+{
+"id": 9574,
+"name": "Las Palmas II"
+},
+{
+"id": 9575,
+"name": "Real Madrid II"
+},
+{
+"id": 9576,
+"name": "Real Oviedo II"
+},
+{
+"id": 9577,
+"name": "Sporting Gijón II"
+},
+{
+"id": 9578,
+"name": "Arenas Getxo"
+},
+{
+"id": 9579,
+"name": "Athletic Club II"
+},
+{
+"id": 9580,
+"name": "Burgos"
+},
+{
+"id": 9581,
+"name": "Calahorra"
+},
+{
+"id": 9582,
+"name": "Deportivo Alavés II"
+},
+{
+"id": 9583,
+"name": "Izarra"
+},
+{
+"id": 9584,
+"name": "Osasuna II"
+},
+{
+"id": 9585,
+"name": "Real Sociedad II"
+},
+{
+"id": 9586,
+"name": "Real Unión"
+},
+{
+"id": 9587,
+"name": "Real Valladolid II"
+},
+{
+"id": 9588,
+"name": "Salamanca UDS"
+},
+{
+"id": 9589,
+"name": "Ejea"
+},
+{
+"id": 9590,
+"name": "Espanyol II"
+},
+{
+"id": 9591,
+"name": "Levante II"
+},
+{
+"id": 9592,
+"name": "Prat"
+},
+{
+"id": 9593,
+"name": "Sabadell"
+},
+{
+"id": 9594,
+"name": "Valencia II"
+},
+{
+"id": 9595,
+"name": "Villarreal II"
+},
+{
+"id": 9596,
+"name": "Linense"
+},
+{
+"id": 9597,
+"name": "Algeciras"
+},
+{
+"id": 9598,
+"name": "Cádiz II"
+},
+{
+"id": 9599,
+"name": "Granada II"
+},
+{
+"id": 9600,
+"name": "San Fernando CD"
+},
+{
+"id": 9601,
+"name": "Sanluqueño"
+},
+{
+"id": 9602,
+"name": "Villarrobledo"
+},
+{
+"id": 9603,
+"name": "Alondras"
+},
+{
+"id": 9604,
+"name": "Arenteiro"
+},
+{
+"id": 9605,
+"name": "Arosa"
+},
+{
+"id": 9606,
+"name": "Arzúa"
+},
+{
+"id": 9607,
+"name": "As Pontes"
+},
+{
+"id": 9608,
+"name": "Barco"
+},
+{
+"id": 9609,
+"name": "Choco"
+},
+{
+"id": 9610,
+"name": "Deportivo La Coruña II"
+},
+{
+"id": 9611,
+"name": "Estradense"
+},
+{
+"id": 9612,
+"name": "Ourense CF"
+},
+{
+"id": 9613,
+"name": "Paiosaco"
+},
+{
+"id": 9614,
+"name": "CD Lugo B"
+},
+{
+"id": 9615,
+"name": "Silva"
+},
+{
+"id": 9616,
+"name": "Somozas"
+},
+{
+"id": 9617,
+"name": "UD Ourense"
+},
+{
+"id": 9618,
+"name": "Villalbés"
+},
+{
+"id": 9619,
+"name": "Caudal"
+},
+{
+"id": 9620,
+"name": "Ceares"
+},
+{
+"id": 9621,
+"name": "Colunga"
+},
+{
+"id": 9622,
+"name": "Condal"
+},
+{
+"id": 9623,
+"name": "Covadonga"
+},
+{
+"id": 9624,
+"name": "Gijón Industrial"
+},
+{
+"id": 9625,
+"name": "L'Entregu"
+},
+{
+"id": 9626,
+"name": "Lenense"
+},
+{
+"id": 9627,
+"name": "Llanera"
+},
+{
+"id": 9628,
+"name": "Llanes"
+},
+{
+"id": 9629,
+"name": "Mosconia"
+},
+{
+"id": 9630,
+"name": "Navarro"
+},
+{
+"id": 9631,
+"name": "Praviano"
+},
+{
+"id": 9632,
+"name": "Real Avilés"
+},
+{
+"id": 9633,
+"name": "San Martín"
+},
+{
+"id": 9634,
+"name": "Siero"
+},
+{
+"id": 9635,
+"name": "Tuilla"
+},
+{
+"id": 9636,
+"name": "Vallobín"
+},
+{
+"id": 9637,
+"name": "Atlético Albericia"
+},
+{
+"id": 9638,
+"name": "Barreda"
+},
+{
+"id": 9639,
+"name": "Bezana"
+},
+{
+"id": 9640,
+"name": "Cartes"
+},
+{
+"id": 9641,
+"name": "Cayón"
+},
+{
+"id": 9642,
+"name": "Guarnizo"
+},
+{
+"id": 9643,
+"name": "Racing Santander II"
+},
+{
+"id": 9644,
+"name": "Ribamontán al Mar"
+},
+{
+"id": 9645,
+"name": "Selaya"
+},
+{
+"id": 9646,
+"name": "Siete Villas"
+},
+{
+"id": 9647,
+"name": "Solares"
+},
+{
+"id": 9648,
+"name": "Sámano"
+},
+{
+"id": 9649,
+"name": "Textil Escudo"
+},
+{
+"id": 9650,
+"name": "Torina"
+},
+{
+"id": 9651,
+"name": "Tropezón"
+},
+{
+"id": 9652,
+"name": "Vimenor"
+},
+{
+"id": 9653,
+"name": "Vitoria"
+},
+{
+"id": 9654,
+"name": "Ariznabarra"
+},
+{
+"id": 9655,
+"name": "Balmaseda"
+},
+{
+"id": 9656,
+"name": "Basconia"
+},
+{
+"id": 9657,
+"name": "Beasain"
+},
+{
+"id": 9658,
+"name": "Deusto"
+},
+{
+"id": 9659,
+"name": "JD Somorrostro"
+},
+{
+"id": 9660,
+"name": "Lagun Onak"
+},
+{
+"id": 9661,
+"name": "Pasaia KE"
+},
+{
+"id": 9662,
+"name": "Real Sociedad III"
+},
+{
+"id": 9663,
+"name": "San Ignacio"
+},
+{
+"id": 9664,
+"name": "Santurtzi"
+},
+{
+"id": 9665,
+"name": "Santutxu"
+},
+{
+"id": 9666,
+"name": "Sodupe"
+},
+{
+"id": 9667,
+"name": "Urduliz"
+},
+{
+"id": 9668,
+"name": "Banyoles"
+},
+{
+"id": 9669,
+"name": "Castelldefels"
+},
+{
+"id": 9670,
+"name": "Cerdanyola del Vallès"
+},
+{
+"id": 9671,
+"name": "Figueres"
+},
+{
+"id": 9672,
+"name": "Granollers"
+},
+{
+"id": 9673,
+"name": "Horta"
+},
+{
+"id": 9674,
+"name": "Igualada"
+},
+{
+"id": 9675,
+"name": "Manresa"
+},
+{
+"id": 9676,
+"name": "Peralada"
+},
+{
+"id": 9677,
+"name": "Pobla Mafumet"
+},
+{
+"id": 9678,
+"name": "San Cristóbal"
+},
+{
+"id": 9679,
+"name": "Santfeliuenc"
+},
+{
+"id": 9680,
+"name": "Sants"
+},
+{
+"id": 9681,
+"name": "Terrassa"
+},
+{
+"id": 9682,
+"name": "Vilafranca"
+},
+{
+"id": 9683,
+"name": "Vilassar Mar"
+},
+{
+"id": 9684,
+"name": "Roda"
+},
+{
+"id": 9685,
+"name": "Acero"
+},
+{
+"id": 9686,
+"name": "Alcoyano"
+},
+{
+"id": 9687,
+"name": "Alzira"
+},
+{
+"id": 9688,
+"name": "Atzeneta"
+},
+{
+"id": 9689,
+"name": "Benigànim"
+},
+{
+"id": 9690,
+"name": "Crevillente"
+},
+{
+"id": 9691,
+"name": "Elche II"
+},
+{
+"id": 9692,
+"name": "Eldense"
+},
+{
+"id": 9693,
+"name": "Hércules II"
+},
+{
+"id": 9694,
+"name": "Jove Español"
+},
+{
+"id": 9695,
+"name": "Novelda"
+},
+{
+"id": 9696,
+"name": "Olímpic Xàtiva"
+},
+{
+"id": 9697,
+"name": "Paterna"
+},
+{
+"id": 9698,
+"name": "RC Catarroja"
+},
+{
+"id": 9699,
+"name": "Saguntino"
+},
+{
+"id": 9700,
+"name": "Silla"
+},
+{
+"id": 9701,
+"name": "Vilamarxant"
+},
+{
+"id": 9702,
+"name": "Villarreal III"
+},
+{
+"id": 9703,
+"name": "Santa Ana"
+},
+{
+"id": 9704,
+"name": "AD Parla"
+},
+{
+"id": 9705,
+"name": "Alcobendas Sport"
+},
+{
+"id": 9706,
+"name": "Alcorcón II"
+},
+{
+"id": 9707,
+"name": "Atlético Pinto"
+},
+{
+"id": 9708,
+"name": "Carabanchel"
+},
+{
+"id": 9709,
+"name": "Flat Earth"
+},
+{
+"id": 9710,
+"name": "Leganés II"
+},
+{
+"id": 9711,
+"name": "Moratalaz"
+},
+{
+"id": 9712,
+"name": "Móstoles"
+},
+{
+"id": 9713,
+"name": "Pozuelo Alarcón"
+},
+{
+"id": 9714,
+"name": "RSD Alcalá"
+},
+{
+"id": 9715,
+"name": "Rayo Vallecano II"
+},
+{
+"id": 9716,
+"name": "San Fernando Henares"
+},
+{
+"id": 9717,
+"name": "Torrejón"
+},
+{
+"id": 9718,
+"name": "Trival Valderas"
+},
+{
+"id": 9719,
+"name": "Unión Adarve"
+},
+{
+"id": 9720,
+"name": "Villaverde-Boetticher"
+},
+{
+"id": 9721,
+"name": "Almazán"
+},
+{
+"id": 9722,
+"name": "Arandina"
+},
+{
+"id": 9723,
+"name": "Atlético Astorga"
+},
+{
+"id": 9724,
+"name": "Atlético Tordesillas"
+},
+{
+"id": 9725,
+"name": "Bembibre"
+},
+{
+"id": 9726,
+"name": "Bupolsa"
+},
+{
+"id": 9727,
+"name": "Burgos Promesas"
+},
+{
+"id": 9728,
+"name": "Cristo Atlético"
+},
+{
+"id": 9729,
+"name": "Cultural Leonesa II"
+},
+{
+"id": 9730,
+"name": "La Bañeza"
+},
+{
+"id": 9731,
+"name": "La Granja"
+},
+{
+"id": 9732,
+"name": "La Virgen del Camino"
+},
+{
+"id": 9733,
+"name": "Mirandés II"
+},
+{
+"id": 9734,
+"name": "Numancia II"
+},
+{
+"id": 9735,
+"name": "Real Burgos"
+},
+{
+"id": 9736,
+"name": "Real Ávila"
+},
+{
+"id": 9737,
+"name": "Salamanca II"
+},
+{
+"id": 9738,
+"name": "UD Santa Marta"
+},
+{
+"id": 9739,
+"name": "Vélez"
+},
+{
+"id": 9740,
+"name": "Alhaurín"
+},
+{
+"id": 9741,
+"name": "Almería II"
+},
+{
+"id": 9742,
+"name": "Antequera"
+},
+{
+"id": 9743,
+"name": "Ciudad de Torredonjimeno"
+},
+{
+"id": 9744,
+"name": "El Ejido"
+},
+{
+"id": 9745,
+"name": "El Palo"
+},
+{
+"id": 9746,
+"name": "Huétor Tájar"
+},
+{
+"id": 9747,
+"name": "Huétor Vega"
+},
+{
+"id": 9748,
+"name": "Loja"
+},
+{
+"id": 9749,
+"name": "Mancha Real"
+},
+{
+"id": 9750,
+"name": "Maracena"
+},
+{
+"id": 9751,
+"name": "Motril"
+},
+{
+"id": 9752,
+"name": "Málaga II"
+},
+{
+"id": 9753,
+"name": "Polideportivo Almería"
+},
+{
+"id": 9754,
+"name": "Torreperogil"
+},
+{
+"id": 9755,
+"name": "Arcos"
+},
+{
+"id": 9756,
+"name": "Ciudad de Lucena"
+},
+{
+"id": 9757,
+"name": "Conil"
+},
+{
+"id": 9758,
+"name": "Coria CF"
+},
+{
+"id": 9759,
+"name": "Córdoba II"
+},
+{
+"id": 9760,
+"name": "Gerena"
+},
+{
+"id": 9761,
+"name": "Lebrijana"
+},
+{
+"id": 9762,
+"name": "Los Barrios"
+},
+{
+"id": 9763,
+"name": "Pozoblanco"
+},
+{
+"id": 9764,
+"name": "Puente Genil"
+},
+{
+"id": 9765,
+"name": "Real Betis II"
+},
+{
+"id": 9766,
+"name": "Rota"
+},
+{
+"id": 9767,
+"name": "San Roque Lepe"
+},
+{
+"id": 9768,
+"name": "Sevilla III"
+},
+{
+"id": 9769,
+"name": "Utrera"
+},
+{
+"id": 9770,
+"name": "Xerez"
+},
+{
+"id": 9771,
+"name": "Xerez Deportivo"
+},
+{
+"id": 9772,
+"name": "Écija"
+},
+{
+"id": 9773,
+"name": "Alcúdia"
+},
+{
+"id": 9774,
+"name": "Binissalem"
+},
+{
+"id": 9775,
+"name": "Collerense"
+},
+{
+"id": 9776,
+"name": "Constància"
+},
+{
+"id": 9777,
+"name": "Esporles"
+},
+{
+"id": 9778,
+"name": "Felanitx"
+},
+{
+"id": 9779,
+"name": "Ferriolense"
+},
+{
+"id": 9780,
+"name": "Formentera"
+},
+{
+"id": 9781,
+"name": "Ibiza Islas Pitiusas"
+},
+{
+"id": 9782,
+"name": "Llosetense"
+},
+{
+"id": 9783,
+"name": "Mallorca II"
+},
+{
+"id": 9784,
+"name": "Manacor"
+},
+{
+"id": 9785,
+"name": "Platges Calvià"
+},
+{
+"id": 9786,
+"name": "Portmany"
+},
+{
+"id": 9787,
+"name": "San Rafael"
+},
+{
+"id": 9788,
+"name": "Santa Catalina Atlético"
+},
+{
+"id": 9789,
+"name": "Santanyí"
+},
+{
+"id": 9790,
+"name": "Sóller"
+},
+{
+"id": 9791,
+"name": "Atlético Paso"
+},
+{
+"id": 9792,
+"name": "Atlético Tacoronte"
+},
+{
+"id": 9793,
+"name": "Buzanada"
+},
+{
+"id": 9794,
+"name": "Güímar"
+},
+{
+"id": 9795,
+"name": "Ibarra"
+},
+{
+"id": 9796,
+"name": "La Cuadra"
+},
+{
+"id": 9797,
+"name": "Lanzarote"
+},
+{
+"id": 9798,
+"name": "Las Palmas III"
+},
+{
+"id": 9799,
+"name": "Marino"
+},
+{
+"id": 9800,
+"name": "Panadería Pulido"
+},
+{
+"id": 9801,
+"name": "Santa Úrsula"
+},
+{
+"id": 9802,
+"name": "Tenerife II"
+},
+{
+"id": 9803,
+"name": "Tenisca"
+},
+{
+"id": 9804,
+"name": "UD San Fernando"
+},
+{
+"id": 9805,
+"name": "Unión Viera"
+},
+{
+"id": 9806,
+"name": "Vera"
+},
+{
+"id": 9807,
+"name": "Villa Santa Brígida"
+},
+{
+"id": 9808,
+"name": "Atlético Pulpileño"
+},
+{
+"id": 9809,
+"name": "CAP Ciudad de Murcia"
+},
+{
+"id": 9810,
+"name": "Cartagena FC"
+},
+{
+"id": 9811,
+"name": "Deportiva Minera"
+},
+{
+"id": 9812,
+"name": "EDMF Churra"
+},
+{
+"id": 9813,
+"name": "Huércal Overa"
+},
+{
+"id": 9814,
+"name": "Los Garres"
+},
+{
+"id": 9815,
+"name": "Mar Menor"
+},
+{
+"id": 9816,
+"name": "Mazarrón FC"
+},
+{
+"id": 9817,
+"name": "Muleño"
+},
+{
+"id": 9818,
+"name": "Olímpico Totana"
+},
+{
+"id": 9819,
+"name": "Plus Ultra"
+},
+{
+"id": 9820,
+"name": "Real Murcia II"
+},
+{
+"id": 9821,
+"name": "SFC Minerva"
+},
+{
+"id": 9822,
+"name": "UCAM Murcia II"
+},
+{
+"id": 9823,
+"name": "Águilas"
+},
+{
+"id": 9824,
+"name": "Aceuchal"
+},
+{
+"id": 9825,
+"name": "Arroyo"
+},
+{
+"id": 9826,
+"name": "Azuaga"
+},
+{
+"id": 9827,
+"name": "CD Coria"
+},
+{
+"id": 9828,
+"name": "Calamonte"
+},
+{
+"id": 9829,
+"name": "Diocesano"
+},
+{
+"id": 9830,
+"name": "Extremadura UD II"
+},
+{
+"id": 9831,
+"name": "Fuente Cantos"
+},
+{
+"id": 9832,
+"name": "Jerez"
+},
+{
+"id": 9833,
+"name": "Llerenense"
+},
+{
+"id": 9834,
+"name": "Miajadas"
+},
+{
+"id": 9835,
+"name": "Montijo"
+},
+{
+"id": 9836,
+"name": "Moralo"
+},
+{
+"id": 9837,
+"name": "Olivenza"
+},
+{
+"id": 9838,
+"name": "Plasencia"
+},
+{
+"id": 9839,
+"name": "RCP Valverdeño"
+},
+{
+"id": 9840,
+"name": "Trujillo"
+},
+{
+"id": 9841,
+"name": "Valdivia"
+},
+{
+"id": 9842,
+"name": "Ardoi"
+},
+{
+"id": 9843,
+"name": "Baztán"
+},
+{
+"id": 9844,
+"name": "Beti Kozkor"
+},
+{
+"id": 9845,
+"name": "Beti Onak"
+},
+{
+"id": 9846,
+"name": "Burladés"
+},
+{
+"id": 9847,
+"name": "Cirbonero"
+},
+{
+"id": 9848,
+"name": "Corellano"
+},
+{
+"id": 9849,
+"name": "Cortes"
+},
+{
+"id": 9850,
+"name": "Fontellas"
+},
+{
+"id": 9851,
+"name": "Huarte"
+},
+{
+"id": 9852,
+"name": "Lourdes"
+},
+{
+"id": 9853,
+"name": "Murchante"
+},
+{
+"id": 9854,
+"name": "Pamplona"
+},
+{
+"id": 9855,
+"name": "San Juan"
+},
+{
+"id": 9856,
+"name": "Subiza"
+},
+{
+"id": 9857,
+"name": "Txantrea"
+},
+{
+"id": 9858,
+"name": "Valle Egüés"
+},
+{
+"id": 9859,
+"name": "Alberite"
+},
+{
+"id": 9860,
+"name": "Alfaro"
+},
+{
+"id": 9861,
+"name": "Anguiano"
+},
+{
+"id": 9862,
+"name": "Arnedo"
+},
+{
+"id": 9863,
+"name": "Berceo"
+},
+{
+"id": 9864,
+"name": "Calahorra II"
+},
+{
+"id": 9865,
+"name": "Calasancio"
+},
+{
+"id": 9866,
+"name": "Casalarreina"
+},
+{
+"id": 9867,
+"name": "La Calzada"
+},
+{
+"id": 9868,
+"name": "Náxara"
+},
+{
+"id": 9869,
+"name": "Oyonesa"
+},
+{
+"id": 9870,
+"name": "Pradejón"
+},
+{
+"id": 9871,
+"name": "River Ebro"
+},
+{
+"id": 9872,
+"name": "UD Logroñés II"
+},
+{
+"id": 9873,
+"name": "Varea"
+},
+{
+"id": 9874,
+"name": "Vianés"
+},
+{
+"id": 9875,
+"name": "Villegas"
+},
+{
+"id": 9876,
+"name": "Yagüe"
+},
+{
+"id": 9877,
+"name": "Almudévar"
+},
+{
+"id": 9878,
+"name": "Atlético Monzón"
+},
+{
+"id": 9879,
+"name": "Barbastro"
+},
+{
+"id": 9880,
+"name": "Belchite 97"
+},
+{
+"id": 9881,
+"name": "Binéfar"
+},
+{
+"id": 9882,
+"name": "Borja"
+},
+{
+"id": 9883,
+"name": "Brea"
+},
+{
+"id": 9884,
+"name": "CDJ Tamarite"
+},
+{
+"id": 9885,
+"name": "Calamocha"
+},
+{
+"id": 9886,
+"name": "Cuarte"
+},
+{
+"id": 9887,
+"name": "Real Zaragoza II"
+},
+{
+"id": 9888,
+"name": "Robres"
+},
+{
+"id": 9889,
+"name": "San Juan Mozarrifar"
+},
+{
+"id": 9890,
+"name": "Sariñena"
+},
+{
+"id": 9891,
+"name": "Utebo"
+},
+{
+"id": 9892,
+"name": "Valdefierro"
+},
+{
+"id": 9893,
+"name": "Villanueva CF"
+},
+{
+"id": 9894,
+"name": "Almagro"
+},
+{
+"id": 9895,
+"name": "Albacete II"
+},
+{
+"id": 9896,
+"name": "Almansa"
+},
+{
+"id": 9897,
+"name": "Atlético Ibañés"
+},
+{
+"id": 9898,
+"name": "Azuqueca"
+},
+{
+"id": 9899,
+"name": "Calvo Sotelo"
+},
+{
+"id": 9900,
+"name": "Guadalajara"
+},
+{
+"id": 9901,
+"name": "Illescas"
+},
+{
+"id": 9902,
+"name": "La Roda"
+},
+{
+"id": 9903,
+"name": "La Solana"
+},
+{
+"id": 9904,
+"name": "Madridejos"
+},
+{
+"id": 9905,
+"name": "Manchego"
+},
+{
+"id": 9906,
+"name": "Quintanar del Rey"
+},
+{
+"id": 9907,
+"name": "Tarancón"
+},
+{
+"id": 9908,
+"name": "Toledo"
+},
+{
+"id": 9909,
+"name": "Torrijos"
+},
+{
+"id": 9910,
+"name": "Villacañas"
+},
+{
+"id": 9990,
+"name": "Cartagena II"
+},
+{
+"id": 10139,
+"name": "AD Ceuta FC"
+},
+{
+"id": 10140,
+"name": "Mérida AD"
+},
+{
+"id": 10143,
+"name": "Internacional"
+},
+{
+"id": 15223,
+"name": "Santa Teresa"
+},
+{
+"id": 15224,
+"name": "Real Madrid W"
+},
+{
+"id": 15225,
+"name": "Eibar W"
+},
+{
+"id": 15303,
+"name": "Agrupación Estudiantil"
+},
+{
+"id": 15304,
+"name": "Atios"
+},
+{
+"id": 15305,
+"name": "Fisterra"
+},
+{
+"id": 15306,
+"name": "Ribadumia"
+},
+{
+"id": 15307,
+"name": "Viveiro"
+},
+{
+"id": 15308,
+"name": "Cabecense"
+},
+{
+"id": 15309,
+"name": "Castilleja"
+},
+{
+"id": 15310,
+"name": "La Palma"
+},
+{
+"id": 15311,
+"name": "Cardassar"
+},
+{
+"id": 15312,
+"name": "Génova"
+},
+{
+"id": 15313,
+"name": "PE Sant Jordi"
+},
+{
+"id": 15314,
+"name": "Bullense"
+},
+{
+"id": 15315,
+"name": "La Unión Atlético"
+},
+{
+"id": 15316,
+"name": "Lorca"
+},
+{
+"id": 15317,
+"name": "Racing Murcia"
+},
+{
+"id": 15318,
+"name": "Campanario"
+},
+{
+"id": 15319,
+"name": "Chinato"
+},
+{
+"id": 15320,
+"name": "Bidezarra"
+},
+{
+"id": 15321,
+"name": "Cantolagua"
+},
+{
+"id": 15322,
+"name": "River Ega"
+},
+{
+"id": 15323,
+"name": "Agoncillo"
+},
+{
+"id": 15324,
+"name": "Racing Rioja"
+},
+{
+"id": 15325,
+"name": "Tedeón"
+},
+{
+"id": 15326,
+"name": "Cariñena"
+},
+{
+"id": 15327,
+"name": "Huesca II"
+},
+{
+"id": 15328,
+"name": "Sabiñánigo"
+},
+{
+"id": 15329,
+"name": "Épila"
+},
+{
+"id": 15330,
+"name": "Huracán Balazote"
+},
+{
+"id": 15331,
+"name": "Manzanares"
+},
+{
+"id": 15332,
+"name": "Marchamalo"
+},
+{
+"id": 15333,
+"name": "Avilés Stadium"
+},
+{
+"id": 15334,
+"name": "Real Titánico"
+},
+{
+"id": 15335,
+"name": "Valdesoto"
+},
+{
+"id": 15336,
+"name": "Castro"
+},
+{
+"id": 15337,
+"name": "Revilla"
+},
+{
+"id": 15338,
+"name": "Rinconeda Polanco"
+},
+{
+"id": 15339,
+"name": "Cayón"
+},
+{
+"id": 15340,
+"name": "Anaitasuna"
+},
+{
+"id": 15341,
+"name": "Aurrerá Ondarroa"
+},
+{
+"id": 15342,
+"name": "Urgatzi"
+},
+{
+"id": 15343,
+"name": "Girona II"
+},
+{
+"id": 15344,
+"name": "Grama"
+},
+{
+"id": 15345,
+"name": "Montañesa"
+},
+{
+"id": 15346,
+"name": "Valls"
+},
+{
+"id": 15347,
+"name": "Benicarló"
+},
+{
+"id": 15348,
+"name": "Torrent"
+},
+{
+"id": 15349,
+"name": "Villajoyosa"
+},
+{
+"id": 15350,
+"name": "Complutense"
+},
+{
+"id": 15351,
+"name": "Móstoles CF"
+},
+{
+"id": 15352,
+"name": "Real Aranjuez"
+},
+{
+"id": 15353,
+"name": "Villanueva Pardillo"
+},
+{
+"id": 15354,
+"name": "Colegios Diocesanos"
+},
+{
+"id": 15355,
+"name": "Cultural Cebrereña"
+},
+{
+"id": 15356,
+"name": "Peñaranda"
+},
+{
+"id": 15357,
+"name": "Alhaurino"
+},
+{
+"id": 15358,
+"name": "Estepona"
+},
+{
+"id": 15359,
+"name": "Juventud Torremolinos"
+},
+{
+"id": 15472,
+"name": "Arucas"
+},
+{
+"id": 15473,
+"name": "Atlético Victoria"
+},
+{
+"id": 15474,
+"name": "Guía"
+},
+{
+"id": 15523,
+"name": "AUGC Deportiva"
+},
+{
+"id": 15524,
+"name": "Buñol"
+},
+{
+"id": 15525,
+"name": "CF Rusadir"
+},
+{
+"id": 15526,
+"name": "Miengo"
+},
+{
+"id": 15527,
+"name": "Rincón"
+},
+{
+"id": 15528,
+"name": "Tomares"
+},
+{
+"id": 16387,
+"name": "Celta de Vigo U19"
+},
+{
+"id": 17007,
+"name": "Barbate"
+},
+{
+"id": 17168,
+"name": "Deportivo Alavés W"
+},
+{
+"id": 17169,
+"name": "Villarreal W"
+},
+{
+"id": 17315,
+"name": "Amurrio Club"
+},
+{
+"id": 17316,
+"name": "Berron"
+},
+{
+"id": 17498,
+"name": "Andorra CF"
+},
+{
+"id": 17499,
+"name": "Atarfe Industrial"
+},
+{
+"id": 17500,
+"name": "Atl. Benamiel"
+},
+{
+"id": 17501,
+"name": "Atlético Arnoia"
+},
+{
+"id": 17502,
+"name": "Atlético Mansillés"
+},
+{
+"id": 17510,
+"name": "Don Álvaro"
+},
+{
+"id": 17516,
+"name": "Galapagar"
+},
+{
+"id": 17522,
+"name": "Guineueta"
+},
+{
+"id": 17528,
+"name": "L'Escala"
+},
+{
+"id": 17529,
+"name": "La Union"
+},
+{
+"id": 17531,
+"name": "Miguelturreño"
+},
+{
+"id": 17532,
+"name": "Murense"
+},
+{
+"id": 17534,
+"name": "Noia"
+},
+{
+"id": 17535,
+"name": "Noja"
+},
+{
+"id": 17538,
+"name": "Palencia CF"
+},
+{
+"id": 17558,
+"name": "Torre del Mar"
+},
+{
+"id": 17559,
+"name": "Torrellano"
+},
+{
+"id": 17560,
+"name": "Tres Cantos"
+},
+{
+"id": 17562,
+"name": "UD San Pedro"
+},
+{
+"id": 17567,
+"name": "Villaviciosa Odón"
+},
+{
+"id": 17577,
+"name": "Juvenil Ponteareas"
+},
+{
+"id": 17578,
+"name": "Sofán"
+},
+{
+"id": 17579,
+"name": "Langreo II"
+},
+{
+"id": 17580,
+"name": "Luarca"
+},
+{
+"id": 17581,
+"name": "Roces"
+},
+{
+"id": 17582,
+"name": "Colindres"
+},
+{
+"id": 17584,
+"name": "Beti Gazte"
+},
+{
+"id": 17585,
+"name": "Uritarra"
+},
+{
+"id": 17586,
+"name": "Ascó"
+},
+{
+"id": 17587,
+"name": "Callosa Deportiva"
+},
+{
+"id": 17588,
+"name": "Castellón II"
+},
+{
+"id": 17589,
+"name": "Colonia Moscardó"
+},
+{
+"id": 17590,
+"name": "Madrid 2021 FP"
+},
+{
+"id": 17591,
+"name": "Ursaria"
+},
+{
+"id": 17592,
+"name": "Ciudad Rodrigo"
+},
+{
+"id": 17593,
+"name": "Ribert"
+},
+{
+"id": 17594,
+"name": "Intergym"
+},
+{
+"id": 17595,
+"name": "Cartaya"
+},
+{
+"id": 17596,
+"name": "Ceuta II"
+},
+{
+"id": 17597,
+"name": "Campos"
+},
+{
+"id": 17598,
+"name": "Inter Ibiza"
+},
+{
+"id": 17599,
+"name": "Mercadal"
+},
+{
+"id": 17600,
+"name": "Rotlet Molinar"
+},
+{
+"id": 17601,
+"name": "Serverense"
+},
+{
+"id": 17602,
+"name": "Son Veri"
+},
+{
+"id": 17603,
+"name": "Herbania"
+},
+{
+"id": 17604,
+"name": "Las Zocas"
+},
+{
+"id": 17605,
+"name": "Unión Sur Yaiza"
+},
+{
+"id": 17606,
+"name": "Archena Sport"
+},
+{
+"id": 17607,
+"name": "Bala Azul"
+},
+{
+"id": 17608,
+"name": "UD Caravaca"
+},
+{
+"id": 17609,
+"name": "Avance Ezcabarte"
+},
+{
+"id": 17610,
+"name": "Azkoyen"
+},
+{
+"id": 17611,
+"name": "Gares"
+},
+{
+"id": 17612,
+"name": "Cenicero"
+},
+{
+"id": 17613,
+"name": "Rapid de Murillo"
+},
+{
+"id": 17614,
+"name": "Biescas"
+},
+{
+"id": 17615,
+"name": "Caspe"
+},
+{
+"id": 17616,
+"name": "Giner Torrero"
+},
+{
+"id": 17617,
+"name": "Santa Anastasia"
+},
+{
+"id": 17618,
+"name": "Hogar Alcarreño"
+},
+{
+"id": 17619,
+"name": "San Clemente"
+},
+{
+"id": 17621,
+"name": "Badajoz II"
+},
+{
+"id": 17696,
+"name": "Deportivo Coruña U19"
+},
+{
+"id": 17702,
+"name": "Villarreal U19"
+},
+{
+"id": 17715,
+"name": "Cartagena LU II"
+},
+{
+"id": 18003,
+"name": "Betis de Hadú"
+},
+{
+"id": 18087,
+"name": "Aldeano"
+},
+{
+"id": 18088,
+"name": "Atlético Espeleño"
+},
+{
+"id": 18090,
+"name": "Ceuta 6 de Junio"
+},
+{
+"id": 18091,
+"name": "Hernani"
+},
+{
+"id": 18092,
+"name": "Huracán Melilla"
+},
+{
+"id": 18093,
+"name": "Injerto"
+},
+{
+"id": 18094,
+"name": "Jaraíz"
+},
+{
+"id": 18095,
+"name": "Laguna"
+},
+{
+"id": 18096,
+"name": "Mollerussa"
+},
+{
+"id": 18097,
+"name": "Nalón"
+},
+{
+"id": 18098,
+"name": "Penya Independent"
+},
+{
+"id": 18099,
+"name": "San Agustín"
+},
+{
+"id": 18100,
+"name": "Unami"
+},
+{
+"id": 18101,
+"name": "Utrillas"
+},
+{
+"id": 18102,
+"name": "Victoria CF"
+},
+{
+"id": 18103,
+"name": "Villa de Fortuna"
+},
+{
+"id": 18167,
+"name": "Jerez Industrial"
+},
+{
+"id": 18169,
+"name": "Racing Guía Norte Astur"
+},
+{
+"id": 18171,
+"name": "Santboià"
+},
+{
+"id": 18822,
+"name": "Jóvenes Promesas U18"
+},
+{
+"id": 19649,
+"name": "Atletico Arteixo"
+},
+{
+"id": 19650,
+"name": "Atlético Arteixo"
+},
+{
+"id": 19697,
+"name": "Muro"
+},
+{
+"id": 19710,
+"name": "San Serván"
+},
+{
+"id": 19895,
+"name": "Alhama W"
+},
+{
+"id": 19896,
+"name": "FC Levante Badalona W"
+},
+{
+"id": 19922,
+"name": "Alboraya U20"
+},
+{
+"id": 19923,
+"name": "Alzira U20"
+},
+{
+"id": 19924,
+"name": "Levante U20"
+},
+{
+"id": 19926,
+"name": "Valencia U20"
+},
+{
+"id": 19927,
+"name": "Villarreal U20"
+},
+{
+"id": 20255,
+"name": "Celta de Vigo III"
+},
+{
+"id": 20256,
+"name": "Ayamonte"
+},
+{
+"id": 20257,
+"name": "Bollullos"
+},
+{
+"id": 20258,
+"name": "Gama"
+},
+{
+"id": 20259,
+"name": "Aurrerá Vitoria"
+},
+{
+"id": 20260,
+"name": "Padura"
+},
+{
+"id": 20261,
+"name": "Touring"
+},
+{
+"id": 20262,
+"name": "Badalona II"
+},
+{
+"id": 20263,
+"name": "Rapitenca"
+},
+{
+"id": 20264,
+"name": "Tona"
+},
+{
+"id": 20265,
+"name": "CF Gandía"
+},
+{
+"id": 20266,
+"name": "Patacona"
+},
+{
+"id": 20267,
+"name": "Rayo Ibense"
+},
+{
+"id": 20268,
+"name": "Canillas"
+},
+{
+"id": 20269,
+"name": "Collado Villalba"
+},
+{
+"id": 20270,
+"name": "RSC Internacional"
+},
+{
+"id": 20271,
+"name": "Ponferradina II"
+},
+{
+"id": 20272,
+"name": "Arenas Armilla"
+},
+{
+"id": 20273,
+"name": "CE Sant Jordi"
+},
+{
+"id": 20274,
+"name": "Inter Manacor"
+},
+{
+"id": 20275,
+"name": "Estrella"
+},
+{
+"id": 20276,
+"name": "Alcantarilla"
+},
+{
+"id": 20277,
+"name": "Cieza"
+},
+{
+"id": 20278,
+"name": "Unión Molinense"
+},
+{
+"id": 20279,
+"name": "Atlético Pueblonuevo"
+},
+{
+"id": 20280,
+"name": "La Estrella"
+},
+{
+"id": 20281,
+"name": "Montehermoso"
+},
+{
+"id": 20282,
+"name": "Alesves"
+},
+{
+"id": 20283,
+"name": "Lagunak"
+},
+{
+"id": 20284,
+"name": "Oberena"
+},
+{
+"id": 20285,
+"name": "Peña Balsamaiso"
+},
+{
+"id": 20286,
+"name": "Racing Rioja II"
+},
+{
+"id": 20287,
+"name": "La Almunia"
+},
+{
+"id": 20288,
+"name": "Atlético Tomelloso"
+},
+{
+"id": 20289,
+"name": "Talavera II"
+},
+{
+"id": 20375,
+"name": "Real Unión de Tenerife"
+},
+{
+"id": 20400,
+"name": "L'Olleria"
+},
+{
+"id": 20437,
+"name": "Alcora"
+},
+{
+"id": 20438,
+"name": "Algar"
+},
+{
+"id": 20439,
+"name": "Amigó"
+},
+{
+"id": 20440,
+"name": "Atlético Lugones"
+},
+{
+"id": 20441,
+"name": "Autol"
+},
+{
+"id": 20442,
+"name": "Barbadás"
+},
+{
+"id": 20443,
+"name": "Cazalegas"
+},
+{
+"id": 20444,
+"name": "Dinamo San Juan"
+},
+{
+"id": 20445,
+"name": "Fuentes"
+},
+{
+"id": 20446,
+"name": "Los Yébenes SB"
+},
+{
+"id": 20447,
+"name": "Montilla"
+},
+{
+"id": 20448,
+"name": "Santa Amalia"
+},
+{
+"id": 20449,
+"name": "Turégano"
+},
+{
+"id": 20450,
+"name": "Universitario FC"
+},
+{
+"id": 20451,
+"name": "Velarde"
+},
+{
+"id": 21146,
+"name": "Jóvenes Promesas U19"
+},
+{
+"id": 21510,
+"name": "CP Ejido"
+},
+{
+"id": 21905,
+"name": "Chiclana"
+},
+{
+"id": 22012,
+"name": "Elche U20"
+},
+{
+"id": 22018,
+"name": "Granada"
+},
+{
+"id": 22110,
+"name": "Montecasillas"
+},
+{
+"id": 22116,
+"name": "Racing Cartagena MM"
+},
+{
+"id": 22122,
+"name": "Teror"
+},
+{
+"id": 22128,
+"name": "Betanzos"
+},
+{
+"id": 22129,
+"name": "Pontevedra II"
+},
+{
+"id": 22130,
+"name": "Sarriana"
+},
+{
+"id": 22131,
+"name": "Barcia"
+},
+{
+"id": 22132,
+"name": "Atlético Mineros"
+},
+{
+"id": 22133,
+"name": "Añorga"
+},
+{
+"id": 22134,
+"name": "Deportivo Alavés III"
+},
+{
+"id": 22135,
+"name": "Derio"
+},
+{
+"id": 22136,
+"name": "Reddis"
+},
+{
+"id": 22137,
+"name": "Burriana"
+},
+{
+"id": 22138,
+"name": "Castellonense"
+},
+{
+"id": 22139,
+"name": "Ontinyent 1931"
+},
+{
+"id": 22140,
+"name": "Soneja"
+},
+{
+"id": 22141,
+"name": "Utiel"
+},
+{
+"id": 22142,
+"name": "Real Madrid III"
+},
+{
+"id": 22143,
+"name": "Laguna de Duero"
+},
+{
+"id": 22144,
+"name": "Villaralbo"
+},
+{
+"id": 22145,
+"name": "Atlético Melilla"
+},
+{
+"id": 22146,
+"name": "Alaior"
+},
+{
+"id": 22147,
+"name": "Arenal"
+},
+{
+"id": 22148,
+"name": "San Bartolomé"
+},
+{
+"id": 22149,
+"name": "Castuera"
+},
+{
+"id": 22150,
+"name": "Lerinés"
+},
+{
+"id": 22180,
+"name": "Balsicas Atlético"
+},
+{
+"id": 22414,
+"name": "Athletic Club U21"
+},
+{
+"id": 22422,
+"name": "Valencia U21"
+},
+{
+"id": 22494,
+"name": "Polillas Atlético"
+},
+{
+"id": 22500,
+"name": "Spain U16"
+},
+{
+"id": 22566,
+"name": "Boiro"
+},
+{
+"id": 22567,
+"name": "Deportivo Murcia"
+},
+{
+"id": 22568,
+"name": "Hernán Cortés"
+},
+{
+"id": 22569,
+"name": "Mijas Las Lagunas"
+},
+{
+"id": 22570,
+"name": "Monte"
+},
+{
+"id": 22571,
+"name": "Quintanar"
+},
+{
+"id": 22572,
+"name": "Rubí"
+},
+{
+"id": 22573,
+"name": "Sauzal"
+},
+{
+"id": 22574,
+"name": "Tardienta"
+},
+{
+"id": 22575,
+"name": "Unión Zona Norte"
+},
+{
+"id": 22576,
+"name": "Zirauki"
+},
+{
+"id": 22905,
+"name": "Palamós"
+},
+{
+"id": 24076,
+"name": "Sevilla U20"
+},
+{
+"id": 24571,
+"name": "Aretxabaleta"
+},
+{
+"id": 24572,
+"name": "Eibar II"
+},
+{
+"id": 24573,
+"name": "San Viator"
+},
+{
+"id": 24574,
+"name": "Atlètic Lleida"
+},
+{
+"id": 24575,
+"name": "Europa II"
+},
+{
+"id": 24576,
+"name": "Sabadell II"
+},
+{
+"id": 24577,
+"name": "Briviesca"
+},
+{
+"id": 24578,
+"name": "Mojados"
+},
+{
+"id": 24579,
+"name": "Migjorn"
+},
+{
+"id": 24580,
+"name": "Porreres"
+},
+{
+"id": 24581,
+"name": "Zuera"
+},
+{
+"id": 24609,
+"name": "Valladares"
+},
+{
+"id": 24610,
+"name": "Villalonga"
+},
+{
+"id": 24611,
+"name": "Los Llanos"
+},
+{
+"id": 24612,
+"name": "Extremadura 1924"
+},
+{
+"id": 24613,
+"name": "Puebla Calzada"
+},
+{
+"id": 24614,
+"name": "Atlético Artajonés"
+},
+{
+"id": 24615,
+"name": "Rotxapea"
+},
+{
+"id": 24653,
+"name": "Noblejas"
+},
+{
+"id": 24654,
+"name": "Valdepeñas"
+},
+{
+"id": 24655,
+"name": "Santomera"
+},
+{
+"id": 24656,
+"name": "Águilas II"
+},
+{
+"id": 24708,
+"name": "Aravaca"
+},
+{
+"id": 24709,
+"name": "Cala Pozuelo"
+},
+{
+"id": 24723,
+"name": "Atlético Central"
+},
+{
+"id": 24724,
+"name": "Atlético Onubense"
+},
+{
+"id": 24778,
+"name": "Racing CF Benidorm"
+},
+{
+"id": 24779,
+"name": "Vall de Uxó"
+},
+{
+"id": 24960,
+"name": "Marbelli"
+},
+{
+"id": 24961,
+"name": "Martos"
+},
+{
+"id": 24962,
+"name": "Malaga City"
+},
+{
+"id": 24979,
+"name": "Girona U19"
+},
+{
+"id": 24987,
+"name": "Stjarnan U19"
+},
+{
+"id": 25023,
+"name": "Eibar III"
+},
+{
+"id": 25024,
+"name": "Príncipe Alfonso"
+},
+{
+"id": 25030,
+"name": "Astur"
+},
+{
+"id": 25031,
+"name": "Dolorense"
+},
+{
+"id": 25032,
+"name": "Gévora"
+},
+{
+"id": 25033,
+"name": "Manises"
+},
+{
+"id": 25034,
+"name": "Ontiñena"
+},
+{
+"id": 25035,
+"name": "Parla Escuela"
+},
+{
+"id": 25036,
+"name": "Playas Sotavento"
+},
+{
+"id": 25037,
+"name": "Promesas EDF"
+},
+{
+"id": 25038,
+"name": "San Tirso"
+},
+{
+"id": 25039,
+"name": "Sonseca"
+},
+{
+"id": 25040,
+"name": "Sporting Mahón"
+},
+{
+"id": 25041,
+"name": "Vic"
+},
+{
+"id": 25042,
+"name": "Villamuriel"
+},
+{
+"id": 25179,
+"name": "Inter Sevilla"
+},
+{
+"id": 25195,
+"name": "Real Betis U19"
+},
+{
+"id": 26532,
+"name": "Can Vidalet"
+},
+{
+"id": 26533,
+"name": "Celtiga"
+},
+{
+"id": 26534,
+"name": "Coruña"
+},
+{
+"id": 26535,
+"name": "Dos Hermanas"
+},
+{
+"id": 26536,
+"name": "Son Cladera"
+},
+{
+"id": 26537,
+"name": "UD Casetas"
+},
+{
+"id": 26538,
+"name": "Zamudio"
+},
+{
+"id": 26539,
+"name": "Montañas Pas"
+},
+{
+"id": 26540,
+"name": "Zarautz"
+},
+{
+"id": 26542,
+"name": "Vilanova"
+},
+{
+"id": 26543,
+"name": "A Madrid III"
+},
+{
+"id": 26544,
+"name": "Racing Madrid"
+},
+{
+"id": 26545,
+"name": "SS Reyes II"
+},
+{
+"id": 26546,
+"name": "Unionistas II"
+},
+{
+"id": 26547,
+"name": "Churriana Vega"
+},
+{
+"id": 26548,
+"name": "UD Melilla II"
+},
+{
+"id": 26549,
+"name": "Telde"
+},
+{
+"id": 26551,
+"name": "Yeclano II"
+},
+{
+"id": 26552,
+"name": "Cabeza Buey"
+},
+{
+"id": 26553,
+"name": "Aoiz"
+},
+{
+"id": 26554,
+"name": "San Marcial"
+},
+{
+"id": 26555,
+"name": "Guadalajara II"
+},
+{
+"id": 26614,
+"name": "Athletic U19"
+},
+{
+"id": 26727,
+"name": "Atletico Calatayud"
+},
+{
+"id": 26728,
+"name": "Betis Valladolid"
+},
+{
+"id": 26729,
+"name": "CD Sant Jordi"
+},
+{
+"id": 26730,
+"name": "CD Yuncos"
+},
+{
+"id": 26731,
+"name": "Deportivo Getxo"
+},
+{
+"id": 26732,
+"name": "Inter de Valdemoro"
+},
+{
+"id": 26733,
+"name": "Palma del Rio"
+},
+{
+"id": 26734,
+"name": "Puerto de Vega"
+},
+{
+"id": 26735,
+"name": "SD Negreira"
+},
+{
+"id": 26736,
+"name": "Sant Just"
+},
+{
+"id": 26737,
+"name": "Sporting Ceuta"
+},
+{
+"id": 26850,
+"name": "Santa Cruz"
+},
+{
+"id": 26851,
+"name": "Tenerife C"
+},
+{
+"id": 26852,
+"name": "Cambados"
+},
+{
+"id": 26915,
+"name": "Catalonia Selection W"
+},
+{
+"id": 26996,
+"name": "Real Madrid U21"
+},
+{
+"id": 27189,
+"name": "Spain U16 W"
+},
+{
+"id": 27190,
+"name": "Spain U23 W"
+},
+{
+"id": 27362,
+"name": "Team Spain"
+},
+{
+"id": 27623,
+"name": "San Miguel"
+},
+{
+"id": 28020,
+"name": "CD Castellon U19"
+},
+{
+"id": 28094,
+"name": "Antela"
+},
+{
+"id": 28095,
+"name": "Lalin"
+},
+{
+"id": 28096,
+"name": "Portonovo SD"
+},
+{
+"id": 28097,
+"name": "Andes"
+},
+{
+"id": 28098,
+"name": "Naval Reinosa"
+},
+{
+"id": 28099,
+"name": "Erandio"
+},
+{
+"id": 28100,
+"name": "R. Union B"
+},
+{
+"id": 28101,
+"name": "Martinenc"
+},
+{
+"id": 28102,
+"name": "San Juan Atletico de Montcada"
+},
+{
+"id": 28103,
+"name": "Eldense B"
+},
+{
+"id": 28104,
+"name": "SC Torrevieja"
+},
+{
+"id": 28105,
+"name": "RC Alcobendas"
+},
+{
+"id": 28106,
+"name": "Calasanz de Soria"
+},
+{
+"id": 28107,
+"name": "Atletico de Marbella"
+},
+{
+"id": 28108,
+"name": "Cantoria"
+},
+{
+"id": 28109,
+"name": "Betis C"
+},
+{
+"id": 28110,
+"name": "Egabrense"
+},
+{
+"id": 28111,
+"name": "Portuense"
+},
+{
+"id": 28112,
+"name": "Sineu"
+},
+{
+"id": 28113,
+"name": "Anaza"
+},
+{
+"id": 28114,
+"name": "Villaverde Norte"
+},
+{
+"id": 28115,
+"name": "Bullas Deportivo"
+},
+{
+"id": 28116,
+"name": "San Javier"
+},
+{
+"id": 28117,
+"name": "Guadiana"
+},
+{
+"id": 28118,
+"name": "CD Zafra"
+},
+{
+"id": 28119,
+"name": "Quintana"
+},
+{
+"id": 28120,
+"name": "Doneztebe FT"
+},
+{
+"id": 28121,
+"name": "Gazte Berriak"
+},
+{
+"id": 28122,
+"name": "CD Sietamo"
+},
+{
+"id": 28123,
+"name": "CD Villa"
+},
+{
+"id": 28409,
+"name": "Alcazar"
+},
+{
+"id": 28410,
+"name": "Auriense"
+},
+{
+"id": 28411,
+"name": "Hortaleza"
+},
+{
+"id": 28412,
+"name": "Pinatar"
+},
+{
+"id": 28413,
+"name": "Ribadesella CF"
+},
+{
+"id": 28414,
+"name": "Talayuela"
+},
+{
+"id": 28415,
+"name": "Tavernes"
+},
+{
+"id": 28418,
+"name": "Cotillas CD"
+},
+{
+"id": 28423,
+"name": "CD San Jose"
+},
+{
+"id": 28488,
+"name": "AS Celtas W"
+},
+{
+"id": 28489,
+"name": "Balears FC W"
+},
+{
+"id": 28490,
+"name": "Bizkerre W"
+},
+{
+"id": 28491,
+"name": "Burgos W"
+},
+{
+"id": 28492,
+"name": "CD Argual W"
+},
+{
+"id": 28493,
+"name": "CD Femarguin W"
+},
+{
+"id": 28494,
+"name": "CD Guiniguada Apolinario W"
+},
+{
+"id": 28495,
+"name": "CD Samper W"
+},
+{
+"id": 28496,
+"name": "CE Europa W"
+},
+{
+"id": 28497,
+"name": "CFF Olympia Las Rozas W"
+},
+{
+"id": 28498,
+"name": "Cacereno W"
+},
+{
+"id": 28499,
+"name": "Cordoba W"
+},
+{
+"id": 28500,
+"name": "Elche W"
+},
+{
+"id": 28501,
+"name": "Getafe W"
+},
+{
+"id": 28502,
+"name": "Huesca W"
+},
+{
+"id": 28503,
+"name": "Osasuna W"
+},
+{
+"id": 28504,
+"name": "Pozuelo Alarcon W"
+},
+{
+"id": 28505,
+"name": "Real Aviles CF W"
+},
+{
+"id": 28506,
+"name": "Real Oviedo W"
+},
+{
+"id": 28507,
+"name": "Real Union de Tenerife W"
+},
+{
+"id": 28508,
+"name": "SD Reocin W"
+},
+{
+"id": 28509,
+"name": "Seccio Esportiva AEM W"
+},
+{
+"id": 28510,
+"name": "Sport Extremadura W"
+},
+{
+"id": 28511,
+"name": "Sporting Gijon Women"
+}
+]

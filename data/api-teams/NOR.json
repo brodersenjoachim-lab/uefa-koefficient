@@ -1,0 +1,1346 @@
+[
+{
+"id": 319,
+"name": "Brann"
+},
+{
+"id": 320,
+"name": "Kristiansund BK"
+},
+{
+"id": 321,
+"name": "Lillestrom"
+},
+{
+"id": 322,
+"name": "Ranheim"
+},
+{
+"id": 323,
+"name": "Stabaek"
+},
+{
+"id": 324,
+"name": "Stromsgodset"
+},
+{
+"id": 325,
+"name": "Tromso"
+},
+{
+"id": 326,
+"name": "Valerenga"
+},
+{
+"id": 327,
+"name": "Bodo/Glimt"
+},
+{
+"id": 328,
+"name": "Haugesund"
+},
+{
+"id": 329,
+"name": "Molde"
+},
+{
+"id": 330,
+"name": "ODD Ballklubb"
+},
+{
+"id": 331,
+"name": "Rosenborg"
+},
+{
+"id": 332,
+"name": "Sandefjord"
+},
+{
+"id": 333,
+"name": "Sarpsborg 08 FF"
+},
+{
+"id": 334,
+"name": "Start"
+},
+{
+"id": 757,
+"name": "Aalesund"
+},
+{
+"id": 758,
+"name": "Sogndal"
+},
+{
+"id": 759,
+"name": "Viking"
+},
+{
+"id": 2142,
+"name": "Bryne"
+},
+{
+"id": 2143,
+"name": "KFUM Oslo"
+},
+{
+"id": 2144,
+"name": "Kongsvinger"
+},
+{
+"id": 2145,
+"name": "Levanger"
+},
+{
+"id": 2146,
+"name": "Sandnes ULF"
+},
+{
+"id": 2147,
+"name": "Strommen"
+},
+{
+"id": 2148,
+"name": "Asane"
+},
+{
+"id": 2149,
+"name": "Fredrikstad"
+},
+{
+"id": 2150,
+"name": "hodd"
+},
+{
+"id": 2151,
+"name": "jerv"
+},
+{
+"id": 2152,
+"name": "Mjondalen"
+},
+{
+"id": 2153,
+"name": "Raufoss"
+},
+{
+"id": 2154,
+"name": "Ull/Kisa"
+},
+{
+"id": 2155,
+"name": "Arendal"
+},
+{
+"id": 2156,
+"name": "Elverum"
+},
+{
+"id": 2157,
+"name": "Floro"
+},
+{
+"id": 2158,
+"name": "Tromsdalen Uil"
+},
+{
+"id": 2159,
+"name": "Ham-Kam"
+},
+{
+"id": 2160,
+"name": "Nest-Sotra"
+},
+{
+"id": 2161,
+"name": "Notodden"
+},
+{
+"id": 2239,
+"name": "Skeid"
+},
+{
+"id": 6965,
+"name": "Alta"
+},
+{
+"id": 6966,
+"name": "Arna-Bjørnar"
+},
+{
+"id": 6967,
+"name": "Asker"
+},
+{
+"id": 6968,
+"name": "Bergen Nord"
+},
+{
+"id": 6969,
+"name": "Bergsøy"
+},
+{
+"id": 6970,
+"name": "Brattvåg"
+},
+{
+"id": 6971,
+"name": "Brodd"
+},
+{
+"id": 6972,
+"name": "Brumunddal"
+},
+{
+"id": 6973,
+"name": "Byåsen"
+},
+{
+"id": 6974,
+"name": "Bærum"
+},
+{
+"id": 6975,
+"name": "Donn"
+},
+{
+"id": 6976,
+"name": "Egersund"
+},
+{
+"id": 6977,
+"name": "Eide"
+},
+{
+"id": 6978,
+"name": "Eidsvold"
+},
+{
+"id": 6979,
+"name": "Faaberg"
+},
+{
+"id": 6980,
+"name": "Fana"
+},
+{
+"id": 6981,
+"name": "Fjøra"
+},
+{
+"id": 6982,
+"name": "Flekkerøy"
+},
+{
+"id": 6983,
+"name": "Flint"
+},
+{
+"id": 6984,
+"name": "Fløya"
+},
+{
+"id": 6985,
+"name": "Follo"
+},
+{
+"id": 6986,
+"name": "Fram"
+},
+{
+"id": 6987,
+"name": "Frigg"
+},
+{
+"id": 6988,
+"name": "Frøya"
+},
+{
+"id": 6989,
+"name": "Frøyland"
+},
+{
+"id": 6990,
+"name": "Fyllingsdalen"
+},
+{
+"id": 6991,
+"name": "Gjelleråsen"
+},
+{
+"id": 6992,
+"name": "Gjøvik-Lyn"
+},
+{
+"id": 6993,
+"name": "Grorud"
+},
+{
+"id": 6994,
+"name": "Harstad"
+},
+{
+"id": 6995,
+"name": "Heming"
+},
+{
+"id": 6996,
+"name": "Herd"
+},
+{
+"id": 6997,
+"name": "Hinna"
+},
+{
+"id": 6998,
+"name": "Hønefoss"
+},
+{
+"id": 6999,
+"name": "IF Ready"
+},
+{
+"id": 7000,
+"name": "Junkeren"
+},
+{
+"id": 7001,
+"name": "Kjelsås"
+},
+{
+"id": 7002,
+"name": "Kolstad"
+},
+{
+"id": 7003,
+"name": "Kråkerøy"
+},
+{
+"id": 7004,
+"name": "Kvik Halden"
+},
+{
+"id": 7005,
+"name": "Lokomotiv Oslo"
+},
+{
+"id": 7006,
+"name": "Lyn"
+},
+{
+"id": 7007,
+"name": "Lysekloster"
+},
+{
+"id": 7008,
+"name": "Lørenskog"
+},
+{
+"id": 7009,
+"name": "Madla"
+},
+{
+"id": 7010,
+"name": "Melbo IL"
+},
+{
+"id": 7011,
+"name": "Mjølner"
+},
+{
+"id": 7012,
+"name": "Moss"
+},
+{
+"id": 7013,
+"name": "NTNUI"
+},
+{
+"id": 7014,
+"name": "Nardo"
+},
+{
+"id": 7015,
+"name": "Nordstrand"
+},
+{
+"id": 7016,
+"name": "Norild"
+},
+{
+"id": 7017,
+"name": "Nybergsund"
+},
+{
+"id": 7018,
+"name": "Oppsal"
+},
+{
+"id": 7019,
+"name": "Ottestad"
+},
+{
+"id": 7020,
+"name": "Pors Grenland"
+},
+{
+"id": 7021,
+"name": "Porsanger"
+},
+{
+"id": 7022,
+"name": "Rørvik"
+},
+{
+"id": 7023,
+"name": "Senja"
+},
+{
+"id": 7024,
+"name": "Skjervøy"
+},
+{
+"id": 7025,
+"name": "Skjetten"
+},
+{
+"id": 7026,
+"name": "Skånland"
+},
+{
+"id": 7027,
+"name": "Sola"
+},
+{
+"id": 7028,
+"name": "Sotra"
+},
+{
+"id": 7029,
+"name": "Sparta Sarpsborg"
+},
+{
+"id": 7030,
+"name": "Spjelkavik"
+},
+{
+"id": 7031,
+"name": "Sprint-Jeløy"
+},
+{
+"id": 7032,
+"name": "Steinkjer"
+},
+{
+"id": 7033,
+"name": "Stjørdals-Blink"
+},
+{
+"id": 7034,
+"name": "Storm"
+},
+{
+"id": 7035,
+"name": "Stryn"
+},
+{
+"id": 7036,
+"name": "Sunndal"
+},
+{
+"id": 7037,
+"name": "Tiller"
+},
+{
+"id": 7038,
+"name": "Toten"
+},
+{
+"id": 7039,
+"name": "Trygg/Lade"
+},
+{
+"id": 7040,
+"name": "Træff"
+},
+{
+"id": 7041,
+"name": "Tønsberg"
+},
+{
+"id": 7042,
+"name": "Ullern"
+},
+{
+"id": 7043,
+"name": "Vard"
+},
+{
+"id": 7044,
+"name": "Verdal"
+},
+{
+"id": 7045,
+"name": "Vestfossen"
+},
+{
+"id": 7046,
+"name": "Vidar"
+},
+{
+"id": 7047,
+"name": "Vindbjart"
+},
+{
+"id": 7048,
+"name": "Åga"
+},
+{
+"id": 7049,
+"name": "Åkra"
+},
+{
+"id": 7050,
+"name": "Ålgård"
+},
+{
+"id": 7051,
+"name": "Åssiden IF"
+},
+{
+"id": 7052,
+"name": "Ørn Horten"
+},
+{
+"id": 7935,
+"name": "Sogndal U19"
+},
+{
+"id": 7962,
+"name": "Molde U19"
+},
+{
+"id": 9975,
+"name": "Odd II"
+},
+{
+"id": 9976,
+"name": "Øygarden"
+},
+{
+"id": 10113,
+"name": "Rosenborg II"
+},
+{
+"id": 10114,
+"name": "Vålerenga II"
+},
+{
+"id": 10894,
+"name": "LSK Kvinner W"
+},
+{
+"id": 12812,
+"name": "Mandalskameratene"
+},
+{
+"id": 12817,
+"name": "Molde II"
+},
+{
+"id": 12824,
+"name": "Orkla"
+},
+{
+"id": 12825,
+"name": "Os"
+},
+{
+"id": 12860,
+"name": "Staal Jørpeland"
+},
+{
+"id": 12861,
+"name": "Start II"
+},
+{
+"id": 12864,
+"name": "Strindheim"
+},
+{
+"id": 12865,
+"name": "Strømsgodset II"
+},
+{
+"id": 12870,
+"name": "Sørlandslaget"
+},
+{
+"id": 12891,
+"name": "Viking II"
+},
+{
+"id": 14545,
+"name": "Sandviken"
+},
+{
+"id": 15535,
+"name": "Vålerenga W"
+},
+{
+"id": 15950,
+"name": "Avaldsnes W"
+},
+{
+"id": 15951,
+"name": "Klepp W"
+},
+{
+"id": 15952,
+"name": "Kolbotn W"
+},
+{
+"id": 15953,
+"name": "Stabæk W"
+},
+{
+"id": 15954,
+"name": "Arna-Bjørnar W"
+},
+{
+"id": 15955,
+"name": "Lyn W"
+},
+{
+"id": 15956,
+"name": "Rosenborg W"
+},
+{
+"id": 16204,
+"name": "Funnefoss / Vormsund"
+},
+{
+"id": 16205,
+"name": "Grorud II"
+},
+{
+"id": 16206,
+"name": "Kongsvinger II"
+},
+{
+"id": 16207,
+"name": "Lillestrøm II"
+},
+{
+"id": 16208,
+"name": "Raufoss II"
+},
+{
+"id": 16209,
+"name": "Rommen"
+},
+{
+"id": 16210,
+"name": "Ullensaker / Kisa II"
+},
+{
+"id": 16211,
+"name": "Eik-Tønsberg"
+},
+{
+"id": 16212,
+"name": "Fredrikstad II"
+},
+{
+"id": 16213,
+"name": "Halsen"
+},
+{
+"id": 16214,
+"name": "Mjøndalen II"
+},
+{
+"id": 16215,
+"name": "Sarpsborg 08 II"
+},
+{
+"id": 16216,
+"name": "Djerv"
+},
+{
+"id": 16217,
+"name": "Bjarg"
+},
+{
+"id": 16218,
+"name": "Brann II"
+},
+{
+"id": 16219,
+"name": "Sogndal II"
+},
+{
+"id": 16220,
+"name": "Stord"
+},
+{
+"id": 16221,
+"name": "Årdal"
+},
+{
+"id": 16222,
+"name": "Aalesund II"
+},
+{
+"id": 16223,
+"name": "Melhus"
+},
+{
+"id": 16224,
+"name": "Ranheim II"
+},
+{
+"id": 16225,
+"name": "Tynset"
+},
+{
+"id": 16226,
+"name": "Volda"
+},
+{
+"id": 16227,
+"name": "Bodø / Glimt II"
+},
+{
+"id": 16228,
+"name": "Finnsnes"
+},
+{
+"id": 16229,
+"name": "Rana"
+},
+{
+"id": 16230,
+"name": "Skeid II"
+},
+{
+"id": 16231,
+"name": "Stabæk II"
+},
+{
+"id": 16232,
+"name": "Tromsø II"
+},
+{
+"id": 16395,
+"name": "Rosenborg U19"
+},
+{
+"id": 16552,
+"name": "Aalesunds U19"
+},
+{
+"id": 16553,
+"name": "Bodø / Glimt U19"
+},
+{
+"id": 16554,
+"name": "Brann U19"
+},
+{
+"id": 16555,
+"name": "Bryne U19"
+},
+{
+"id": 16556,
+"name": "Haugesund U19"
+},
+{
+"id": 16557,
+"name": "KFUM U19"
+},
+{
+"id": 16558,
+"name": "Kristiansund U19"
+},
+{
+"id": 16559,
+"name": "Lillestrøm U19"
+},
+{
+"id": 16560,
+"name": "Mjøndalen U19"
+},
+{
+"id": 16561,
+"name": "Sandefjord U19"
+},
+{
+"id": 16562,
+"name": "Sandnes Ulf U19"
+},
+{
+"id": 16563,
+"name": "Stabæk U19"
+},
+{
+"id": 16564,
+"name": "Start U19"
+},
+{
+"id": 16565,
+"name": "Strømsgodset U19"
+},
+{
+"id": 16566,
+"name": "Tromsø U19"
+},
+{
+"id": 16567,
+"name": "Viking U19"
+},
+{
+"id": 16568,
+"name": "Vålerenga U19"
+},
+{
+"id": 16569,
+"name": "Åsane U19"
+},
+{
+"id": 16867,
+"name": "Fløy"
+},
+{
+"id": 16868,
+"name": "SF Grei"
+},
+{
+"id": 16869,
+"name": "Stovner"
+},
+{
+"id": 16870,
+"name": "Vardeneset"
+},
+{
+"id": 17969,
+"name": "Norway U17"
+},
+{
+"id": 18379,
+"name": "Røa W"
+},
+{
+"id": 18380,
+"name": "Brann W"
+},
+{
+"id": 18434,
+"name": "Kjelsås II"
+},
+{
+"id": 18435,
+"name": "Førde"
+},
+{
+"id": 18436,
+"name": "Hødd II"
+},
+{
+"id": 18437,
+"name": "Lillehammer"
+},
+{
+"id": 18438,
+"name": "Bremnes"
+},
+{
+"id": 18439,
+"name": "Haugesund II"
+},
+{
+"id": 18440,
+"name": "Sandnes Ulf II"
+},
+{
+"id": 18441,
+"name": "Randesund"
+},
+{
+"id": 18442,
+"name": "Urædd"
+},
+{
+"id": 18443,
+"name": "Innstranden"
+},
+{
+"id": 18444,
+"name": "Bossekop"
+},
+{
+"id": 18921,
+"name": "Dahle"
+},
+{
+"id": 18922,
+"name": "Eidsvold IF"
+},
+{
+"id": 18923,
+"name": "Furnes"
+},
+{
+"id": 18924,
+"name": "Gamle Oslo"
+},
+{
+"id": 18925,
+"name": "Gneist"
+},
+{
+"id": 18926,
+"name": "Hei"
+},
+{
+"id": 18927,
+"name": "Ishavsbyen"
+},
+{
+"id": 18928,
+"name": "Kolbu / KK"
+},
+{
+"id": 18929,
+"name": "Rosseland"
+},
+{
+"id": 18930,
+"name": "Råde"
+},
+{
+"id": 18931,
+"name": "Surnadal"
+},
+{
+"id": 18932,
+"name": "Voss"
+},
+{
+"id": 18933,
+"name": "Åskollen"
+},
+{
+"id": 18934,
+"name": "Østsiden"
+},
+{
+"id": 18984,
+"name": "Amazon Grimstad W"
+},
+{
+"id": 18985,
+"name": "Fortuna Ålesund W"
+},
+{
+"id": 18986,
+"name": "Grand Bodø W"
+},
+{
+"id": 18987,
+"name": "KIL / Hemne W"
+},
+{
+"id": 18988,
+"name": "Medkila W"
+},
+{
+"id": 18989,
+"name": "TIL 2020 W"
+},
+{
+"id": 18990,
+"name": "Øvrevoll Hosle W"
+},
+{
+"id": 18991,
+"name": "Hønefoss W"
+},
+{
+"id": 18992,
+"name": "Åsane W"
+},
+{
+"id": 19682,
+"name": "Hisøy IL"
+},
+{
+"id": 19711,
+"name": "Skedsmo"
+},
+{
+"id": 19719,
+"name": "Varegg"
+},
+{
+"id": 20812,
+"name": "HamKam U19"
+},
+{
+"id": 20813,
+"name": "Odd U19"
+},
+{
+"id": 20854,
+"name": "Eiger"
+},
+{
+"id": 20872,
+"name": "Trønder-Lyn"
+},
+{
+"id": 20884,
+"name": "Grei W"
+},
+{
+"id": 20885,
+"name": "Fyllingsdalen W"
+},
+{
+"id": 21348,
+"name": "Drammens BK"
+},
+{
+"id": 21349,
+"name": "Drøbak / Frogn"
+},
+{
+"id": 21350,
+"name": "Eid"
+},
+{
+"id": 21351,
+"name": "Forus og Gausel"
+},
+{
+"id": 21352,
+"name": "Hammerfest IF Stein"
+},
+{
+"id": 21353,
+"name": "Holmlia"
+},
+{
+"id": 21354,
+"name": "Loddefjord"
+},
+{
+"id": 21355,
+"name": "Mosjøen"
+},
+{
+"id": 21356,
+"name": "Tomrefjord"
+},
+{
+"id": 21416,
+"name": "Ullern II"
+},
+{
+"id": 21417,
+"name": "HamKam II"
+},
+{
+"id": 21418,
+"name": "Sandefjord II"
+},
+{
+"id": 21419,
+"name": "Kristiansund II"
+},
+{
+"id": 21420,
+"name": "KFUM II"
+},
+{
+"id": 22586,
+"name": "LSK Kvinner W"
+},
+{
+"id": 22858,
+"name": "Bodø / Glimt W"
+},
+{
+"id": 22859,
+"name": "Odd W"
+},
+{
+"id": 22860,
+"name": "Viking FK W"
+},
+{
+"id": 22867,
+"name": "Ulfstind"
+},
+{
+"id": 22868,
+"name": "Bjørkelangen"
+},
+{
+"id": 22869,
+"name": "Vigør"
+},
+{
+"id": 22870,
+"name": "Askøy"
+},
+{
+"id": 22871,
+"name": "Åsane II"
+},
+{
+"id": 23413,
+"name": "Brønnøysund"
+},
+{
+"id": 23414,
+"name": "Hallingdal"
+},
+{
+"id": 23415,
+"name": "Kirkenes"
+},
+{
+"id": 23416,
+"name": "Lyngbø"
+},
+{
+"id": 23417,
+"name": "Ridabu"
+},
+{
+"id": 23418,
+"name": "Sarpsborg"
+},
+{
+"id": 23419,
+"name": "Skreia"
+},
+{
+"id": 23420,
+"name": "Sortland"
+},
+{
+"id": 23421,
+"name": "Sverresborg"
+},
+{
+"id": 23422,
+"name": "Torvastad"
+},
+{
+"id": 23423,
+"name": "Union Carl Berner"
+},
+{
+"id": 23424,
+"name": "Varhaug"
+},
+{
+"id": 23425,
+"name": "Årvoll"
+},
+{
+"id": 25497,
+"name": "Alta II"
+},
+{
+"id": 25498,
+"name": "Kvik Trondheim"
+},
+{
+"id": 25499,
+"name": "Lyn II"
+},
+{
+"id": 25500,
+"name": "Våg"
+},
+{
+"id": 25501,
+"name": "Pors Grenland II"
+},
+{
+"id": 25759,
+"name": "HamKam W"
+},
+{
+"id": 25760,
+"name": "Haugesund W"
+},
+{
+"id": 25761,
+"name": "Molde W"
+},
+{
+"id": 25762,
+"name": "Start W"
+},
+{
+"id": 25910,
+"name": "Elnesvågen"
+},
+{
+"id": 25911,
+"name": "Hana"
+},
+{
+"id": 25912,
+"name": "Konnerud"
+},
+{
+"id": 25913,
+"name": "Leknes"
+},
+{
+"id": 25914,
+"name": "NHHI"
+},
+{
+"id": 25915,
+"name": "Nord"
+},
+{
+"id": 25916,
+"name": "Rindal"
+},
+{
+"id": 25917,
+"name": "Rollon"
+},
+{
+"id": 25918,
+"name": "Teie"
+},
+{
+"id": 26010,
+"name": "Bjørnevatn"
+},
+{
+"id": 26011,
+"name": "Hamna"
+},
+{
+"id": 27160,
+"name": "Norway U16 W"
+},
+{
+"id": 27161,
+"name": "Norway U18 W"
+},
+{
+"id": 27162,
+"name": "Norway U23 W"
+},
+{
+"id": 27218,
+"name": "Bryne W"
+},
+{
+"id": 27276,
+"name": "Austevoll"
+},
+{
+"id": 27277,
+"name": "Fauske Sprint"
+},
+{
+"id": 27278,
+"name": "Raelingen"
+},
+{
+"id": 27405,
+"name": "Berg 2"
+},
+{
+"id": 27414,
+"name": "Fredrikstad FK U19"
+},
+{
+"id": 27415,
+"name": "KFUM Oslo U19"
+},
+{
+"id": 27416,
+"name": "Kongsvinger IL U19"
+},
+{
+"id": 27417,
+"name": "Lyn U19"
+},
+{
+"id": 27418,
+"name": "Moss U19"
+},
+{
+"id": 27419,
+"name": "Sarpsborg 08 U19"
+},
+{
+"id": 27637,
+"name": "Frigg Oslo FK W"
+},
+{
+"id": 28254,
+"name": "Stalkam"
+},
+{
+"id": 28255,
+"name": "Langevag"
+},
+{
+"id": 28256,
+"name": "Froland"
+},
+{
+"id": 28257,
+"name": "Midsund"
+},
+{
+"id": 28258,
+"name": "National Kameratene"
+},
+{
+"id": 28259,
+"name": "Flekkefjord"
+},
+{
+"id": 28260,
+"name": "Christiania BK"
+},
+{
+"id": 28261,
+"name": "Trysil FK"
+},
+{
+"id": 28262,
+"name": "Modum FK"
+},
+{
+"id": 28263,
+"name": "Eidanger"
+},
+{
+"id": 28264,
+"name": "Fyllingen"
+},
+{
+"id": 28265,
+"name": "Aurskog Finstadbru"
+},
+{
+"id": 28538,
+"name": "IL Express"
+}
+]

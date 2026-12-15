@@ -1,0 +1,962 @@
+[
+{
+"id": 550,
+"name": "Shakhtar Donetsk"
+},
+{
+"id": 572,
+"name": "Dynamo Kyiv"
+},
+{
+"id": 599,
+"name": "Zorya Luhansk"
+},
+{
+"id": 613,
+"name": "FC Oleksandriya"
+},
+{
+"id": 639,
+"name": "Olimpik Donetsk"
+},
+{
+"id": 1121,
+"name": "Vorskla Poltava"
+},
+{
+"id": 2252,
+"name": "FC Mariupol"
+},
+{
+"id": 3614,
+"name": "Arsenal Kyiv"
+},
+{
+"id": 3615,
+"name": "Chornomorets"
+},
+{
+"id": 3616,
+"name": "Desna"
+},
+{
+"id": 3617,
+"name": "Karpaty"
+},
+{
+"id": 3618,
+"name": "Lviv"
+},
+{
+"id": 3619,
+"name": "Oleksandria"
+},
+{
+"id": 3620,
+"name": "Ahrobiznes Volochysk"
+},
+{
+"id": 3621,
+"name": "Kramatorsk"
+},
+{
+"id": 3622,
+"name": "Balkany Zorya"
+},
+{
+"id": 3623,
+"name": "Dnipro-1"
+},
+{
+"id": 3624,
+"name": "Hirnyk-Sport"
+},
+{
+"id": 3625,
+"name": "Inhulets"
+},
+{
+"id": 3626,
+"name": "Kobra"
+},
+{
+"id": 3627,
+"name": "Kolos Kovalivka"
+},
+{
+"id": 3628,
+"name": "FC Kharkiv"
+},
+{
+"id": 3629,
+"name": "Mykolaiv"
+},
+{
+"id": 3630,
+"name": "Obolon'-Brovar"
+},
+{
+"id": 3631,
+"name": "Prykarpattia"
+},
+{
+"id": 3632,
+"name": "Ruh Lviv"
+},
+{
+"id": 3633,
+"name": "Sumy"
+},
+{
+"id": 3634,
+"name": "Volyn"
+},
+{
+"id": 3635,
+"name": "Zirka"
+},
+{
+"id": 4656,
+"name": "Cherkashchyna-Akademiya"
+},
+{
+"id": 4657,
+"name": "Kremin'"
+},
+{
+"id": 4658,
+"name": "Minai"
+},
+{
+"id": 5627,
+"name": "Metalurh Zaporizhya"
+},
+{
+"id": 6483,
+"name": "Chayka"
+},
+{
+"id": 6484,
+"name": "Alians Lypova Dolyna"
+},
+{
+"id": 6485,
+"name": "Avanhard Bziv"
+},
+{
+"id": 6486,
+"name": "Bukovyna"
+},
+{
+"id": 6487,
+"name": "Dinaz Vyshhorod"
+},
+{
+"id": 6488,
+"name": "Enerhiya Nova Kakhovka"
+},
+{
+"id": 6489,
+"name": "Kryvbas KR"
+},
+{
+"id": 6490,
+"name": "Kalush"
+},
+{
+"id": 6491,
+"name": "Krystal"
+},
+{
+"id": 6492,
+"name": "Nikopol"
+},
+{
+"id": 6493,
+"name": "Nyva Ternopil"
+},
+{
+"id": 6494,
+"name": "Nyva Vinnytsya"
+},
+{
+"id": 6495,
+"name": "Podillya Khmelnytskyi"
+},
+{
+"id": 6496,
+"name": "Polessya"
+},
+{
+"id": 6497,
+"name": "Real Pharm"
+},
+{
+"id": 6498,
+"name": "Tavriya"
+},
+{
+"id": 6499,
+"name": "Uzhhorod"
+},
+{
+"id": 6500,
+"name": "VPK-Ahro Shevchenkivka"
+},
+{
+"id": 6501,
+"name": "Veres Rivne"
+},
+{
+"id": 6502,
+"name": "Vovchansk"
+},
+{
+"id": 7898,
+"name": "Dynamo Kyiv U19"
+},
+{
+"id": 7929,
+"name": "Shakhtar Donetsk U19"
+},
+{
+"id": 9146,
+"name": "Obolon'-Brovar II"
+},
+{
+"id": 9147,
+"name": "Avanhard II"
+},
+{
+"id": 9148,
+"name": "Chornomorets II"
+},
+{
+"id": 9149,
+"name": "Mykolaiv II"
+},
+{
+"id": 9150,
+"name": "Myr"
+},
+{
+"id": 9151,
+"name": "Dnipro Dnipropetrovsk"
+},
+{
+"id": 9152,
+"name": "Inhulets II"
+},
+{
+"id": 9153,
+"name": "Sudnobudivnyk"
+},
+{
+"id": 9154,
+"name": "Cherkaskyi Dnipro"
+},
+{
+"id": 9155,
+"name": "Arsenal Bila Tserkva"
+},
+{
+"id": 9156,
+"name": "Cherkaskyi Dnipro II"
+},
+{
+"id": 9157,
+"name": "Skala Stryi"
+},
+{
+"id": 9158,
+"name": "Ternopil'"
+},
+{
+"id": 10697,
+"name": "Metalist"
+},
+{
+"id": 10908,
+"name": "Zhytlobud-1 W"
+},
+{
+"id": 13221,
+"name": "Lebedin"
+},
+{
+"id": 13222,
+"name": "Naftovyk-Ukrnafta"
+},
+{
+"id": 13223,
+"name": "Viktoriya Mykolaivka"
+},
+{
+"id": 13224,
+"name": "Demnya"
+},
+{
+"id": 13225,
+"name": "Poltava"
+},
+{
+"id": 13226,
+"name": "Stal Kamianske"
+},
+{
+"id": 13227,
+"name": "Zhemchuzhyna Odesa"
+},
+{
+"id": 13228,
+"name": "Ahrobiznes TSK Romny"
+},
+{
+"id": 13229,
+"name": "Hirnyk Sosnivka"
+},
+{
+"id": 13230,
+"name": "Barsa Sumy"
+},
+{
+"id": 13231,
+"name": "Hoverla"
+},
+{
+"id": 13232,
+"name": "Metalurh Donetsk"
+},
+{
+"id": 13233,
+"name": "Stal Alchevsk"
+},
+{
+"id": 13234,
+"name": "Yednist'"
+},
+{
+"id": 13235,
+"name": "Dynamo Khmelnytskyi"
+},
+{
+"id": 13236,
+"name": "Enerhiya Mykolajiv"
+},
+{
+"id": 13237,
+"name": "Karlivka"
+},
+{
+"id": 13238,
+"name": "Nove Zhyttia Andriivka"
+},
+{
+"id": 13239,
+"name": "ODEK Orzhiv"
+},
+{
+"id": 13240,
+"name": "Sevastopol"
+},
+{
+"id": 13241,
+"name": "Shakhtar Sverdlovsk"
+},
+{
+"id": 13242,
+"name": "Tytan Armyansk"
+},
+{
+"id": 13243,
+"name": "UkrAhroKom"
+},
+{
+"id": 13244,
+"name": "Bastion"
+},
+{
+"id": 13245,
+"name": "Bucha"
+},
+{
+"id": 13246,
+"name": "Hvardiyets Hvardiyske"
+},
+{
+"id": 13247,
+"name": "Krymteplitsia"
+},
+{
+"id": 13248,
+"name": "Kryvbas"
+},
+{
+"id": 13249,
+"name": "Obolon'"
+},
+{
+"id": 13250,
+"name": "Odesa"
+},
+{
+"id": 13251,
+"name": "SKA Odesa"
+},
+{
+"id": 13252,
+"name": "Zhemchuzhyna Yalta"
+},
+{
+"id": 13253,
+"name": "Berehvideyk"
+},
+{
+"id": 13254,
+"name": "Enerhetyk"
+},
+{
+"id": 13255,
+"name": "Prykarpattya Ivano-Frank"
+},
+{
+"id": 13256,
+"name": "SKAD-Yalpuh"
+},
+{
+"id": 13257,
+"name": "Slovkhlib Slov'ians'k"
+},
+{
+"id": 13258,
+"name": "Zhytychi Zhytomyr"
+},
+{
+"id": 13259,
+"name": "Illichivets' II"
+},
+{
+"id": 13260,
+"name": "Teplovyk"
+},
+{
+"id": 13261,
+"name": "Shakhtar Donetsk III"
+},
+{
+"id": 13262,
+"name": "Obolon II"
+},
+{
+"id": 13263,
+"name": "Dynamo Kyiv II"
+},
+{
+"id": 14433,
+"name": "Chernihiv"
+},
+{
+"id": 14434,
+"name": "Epitsentr Dunayivtsi"
+},
+{
+"id": 14435,
+"name": "Karpaty Halych"
+},
+{
+"id": 14436,
+"name": "MSK Dnipro Cherkasy"
+},
+{
+"id": 14437,
+"name": "Metal Kharkiv"
+},
+{
+"id": 14438,
+"name": "Olimpiya Savyntsi"
+},
+{
+"id": 14439,
+"name": "Peremoga"
+},
+{
+"id": 14440,
+"name": "Rubikon"
+},
+{
+"id": 14441,
+"name": "Yarud Mariupol'"
+},
+{
+"id": 14926,
+"name": "Desna U21"
+},
+{
+"id": 14927,
+"name": "Dnipro-1 U21"
+},
+{
+"id": 14928,
+"name": "Dynamo Kyiv U21"
+},
+{
+"id": 14929,
+"name": "Inhulets' U21"
+},
+{
+"id": 14930,
+"name": "Kolos Kovalivka U21"
+},
+{
+"id": 14931,
+"name": "Lviv U21"
+},
+{
+"id": 14932,
+"name": "Mariupol' U21"
+},
+{
+"id": 14933,
+"name": "Minai U21"
+},
+{
+"id": 14934,
+"name": "Oleksandria U21"
+},
+{
+"id": 14935,
+"name": "Olimpik Donetsk U21"
+},
+{
+"id": 14936,
+"name": "Rukh Vynnyky U21"
+},
+{
+"id": 14937,
+"name": "Shakhtar Donetsk U21"
+},
+{
+"id": 14938,
+"name": "Vorskla U21"
+},
+{
+"id": 14939,
+"name": "Zorya Luhansk U21"
+},
+{
+"id": 15099,
+"name": "Volyn Lutsk II"
+},
+{
+"id": 15497,
+"name": "Zhytlobud-2 W"
+},
+{
+"id": 17160,
+"name": "AFSK Kyiv"
+},
+{
+"id": 17161,
+"name": "LNZ Cherkasy"
+},
+{
+"id": 17162,
+"name": "Livyi Bereh"
+},
+{
+"id": 17163,
+"name": "Lyubomyr Stavyshche"
+},
+{
+"id": 17164,
+"name": "Munkács"
+},
+{
+"id": 17165,
+"name": "SK Poltava"
+},
+{
+"id": 17166,
+"name": "Skoruk Tomakivka"
+},
+{
+"id": 17167,
+"name": "Trostianets"
+},
+{
+"id": 17234,
+"name": "Feniks Pidmonastyr"
+},
+{
+"id": 17680,
+"name": "Kyzyltash"
+},
+{
+"id": 17683,
+"name": "SKCHF Sevastopol"
+},
+{
+"id": 17684,
+"name": "TSK Simferopol"
+},
+{
+"id": 17983,
+"name": "Ukraine U17"
+},
+{
+"id": 19651,
+"name": "BKS Sparta Katowice"
+},
+{
+"id": 20240,
+"name": "Rukh Vynnyky U19"
+},
+{
+"id": 21203,
+"name": "Khust City"
+},
+{
+"id": 21317,
+"name": "Kremin' II"
+},
+{
+"id": 21318,
+"name": "Metalurh Zaporizhya II"
+},
+{
+"id": 21319,
+"name": "Nyva Buzova"
+},
+{
+"id": 21320,
+"name": "VAST"
+},
+{
+"id": 21321,
+"name": "Zvyahel"
+},
+{
+"id": 21585,
+"name": "Kryvbas W"
+},
+{
+"id": 21952,
+"name": "Fazenda Chernivtsi"
+},
+{
+"id": 21953,
+"name": "Kudrivka"
+},
+{
+"id": 21954,
+"name": "Lokomotiv Kyiv"
+},
+{
+"id": 21955,
+"name": "Shturm Ivankiv"
+},
+{
+"id": 21956,
+"name": "Skala 1911 Stryi"
+},
+{
+"id": 21957,
+"name": "UCSA"
+},
+{
+"id": 21975,
+"name": "Karpaty II"
+},
+{
+"id": 21976,
+"name": "Rukh Vynnyky II"
+},
+{
+"id": 22100,
+"name": "Druzhba Myrivka"
+},
+{
+"id": 22339,
+"name": "Vorskla Poltava W"
+},
+{
+"id": 22343,
+"name": "Ukraine U18"
+},
+{
+"id": 23073,
+"name": "Chornomorets U19"
+},
+{
+"id": 23074,
+"name": "Dnipro-1 U19"
+},
+{
+"id": 23075,
+"name": "Kolos Kovalivka U19"
+},
+{
+"id": 23076,
+"name": "Kryvbas 2020 U19"
+},
+{
+"id": 23077,
+"name": "LNZ Cherkasy U19"
+},
+{
+"id": 23078,
+"name": "Metalist 1925 U19"
+},
+{
+"id": 23079,
+"name": "Minaj U19"
+},
+{
+"id": 23080,
+"name": "Obolon' Kyiv U19"
+},
+{
+"id": 23081,
+"name": "Oleksandria U19"
+},
+{
+"id": 23082,
+"name": "Veres Rivne U19"
+},
+{
+"id": 23083,
+"name": "Vorskla U19"
+},
+{
+"id": 23084,
+"name": "Zhytomyr U19"
+},
+{
+"id": 23085,
+"name": "Zorya Luhansk U19"
+},
+{
+"id": 24176,
+"name": "Inhulets' U19"
+},
+{
+"id": 24177,
+"name": "Karpaty Lviv U19"
+},
+{
+"id": 24210,
+"name": "Kolos Kovalivka W"
+},
+{
+"id": 24566,
+"name": "Kulykiv"
+},
+{
+"id": 24567,
+"name": "Mykolaiv Lviv Oblast"
+},
+{
+"id": 24568,
+"name": "Probiy Horodenka"
+},
+{
+"id": 24569,
+"name": "Revera Ivano-Frankivsk"
+},
+{
+"id": 24570,
+"name": "Vilkhivtsi"
+},
+{
+"id": 24585,
+"name": "Kolos Kovalivka II"
+},
+{
+"id": 24586,
+"name": "Metalist 1925 II Kharkiv"
+},
+{
+"id": 24587,
+"name": "Nyva Ternopil II"
+},
+{
+"id": 24588,
+"name": "Oleksandria II"
+},
+{
+"id": 24589,
+"name": "Polissya II"
+},
+{
+"id": 24590,
+"name": "Vorskla Poltava II"
+},
+{
+"id": 25118,
+"name": "Livyi Bereh U19"
+},
+{
+"id": 25177,
+"name": "Inkomport"
+},
+{
+"id": 26187,
+"name": "Atlet"
+},
+{
+"id": 26188,
+"name": "Lisne"
+},
+{
+"id": 26189,
+"name": "Penuel"
+},
+{
+"id": 26190,
+"name": "Rebel"
+},
+{
+"id": 26235,
+"name": "Epitsentr U19"
+},
+{
+"id": 26236,
+"name": "Kudrivka U19"
+},
+{
+"id": 26237,
+"name": "SK Poltava U19"
+},
+{
+"id": 26298,
+"name": "Metalist 1925 W"
+},
+{
+"id": 26388,
+"name": "Mayak Sarny"
+},
+{
+"id": 26448,
+"name": "Denykhivka"
+},
+{
+"id": 26449,
+"name": "Naftovik Dolyna"
+},
+{
+"id": 26450,
+"name": "Iron"
+},
+{
+"id": 26451,
+"name": "Karbon Cherkasy"
+},
+{
+"id": 26452,
+"name": "Kormil Yavoriv"
+},
+{
+"id": 26453,
+"name": "Korosten / AN"
+},
+{
+"id": 26454,
+"name": "Polonne"
+},
+{
+"id": 26455,
+"name": "Stavky"
+},
+{
+"id": 26456,
+"name": "Tyshkivka"
+},
+{
+"id": 26739,
+"name": "Bukovyna 2"
+},
+{
+"id": 26740,
+"name": "Livyi Bereg 2"
+},
+{
+"id": 26758,
+"name": "Lozova"
+},
+{
+"id": 27209,
+"name": "Ukraine U16 W"
+},
+{
+"id": 27210,
+"name": "Ukraine U19 W"
+},
+{
+"id": 27875,
+"name": "SeaSters Odesa W"
+},
+{
+"id": 28006,
+"name": "Bratslav Vinnytsia"
+},
+{
+"id": 28007,
+"name": "Dnister Zalishchyky"
+},
+{
+"id": 28008,
+"name": "SC Poltava 2"
+},
+{
+"id": 28077,
+"name": "To4ka Odessa"
+},
+{
+"id": 28078,
+"name": "Rokyta"
+},
+{
+"id": 28079,
+"name": "Vilkhivtsi Ivano Frankivsk"
+},
+{
+"id": 28082,
+"name": "SK Metalurh U19"
+},
+{
+"id": 28083,
+"name": "Lviv U19"
+},
+{
+"id": 28128,
+"name": "Novyi Rozdil"
+},
+{
+"id": 28181,
+"name": "Bazys"
+},
+{
+"id": 28182,
+"name": "Druzhba-Kozaky"
+},
+{
+"id": 28183,
+"name": "Pokuttia Kolomyia"
+},
+{
+"id": 28184,
+"name": "Reshetylivka"
+},
+{
+"id": 28230,
+"name": "Kalynivka"
+},
+{
+"id": 28231,
+"name": "LSTM Lutsk"
+},
+{
+"id": 28232,
+"name": "Palmira Odesa"
+}
+]

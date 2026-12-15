@@ -1,0 +1,370 @@
+[
+{
+"id": 568,
+"name": "Sheriff Tiraspol"
+},
+{
+"id": 647,
+"name": "Zaria Balti"
+},
+{
+"id": 691,
+"name": "Milsami Orhei"
+},
+{
+"id": 695,
+"name": "Dacia Chisinau"
+},
+{
+"id": 2271,
+"name": "Petrocub"
+},
+{
+"id": 4198,
+"name": "Speranţa Nisporeni"
+},
+{
+"id": 4630,
+"name": "Codru Lozova"
+},
+{
+"id": 4631,
+"name": "Dinamo-Auto"
+},
+{
+"id": 4632,
+"name": "Sfîntul Gheorghe"
+},
+{
+"id": 4633,
+"name": "Zimbru"
+},
+{
+"id": 4634,
+"name": "Dacia"
+},
+{
+"id": 4635,
+"name": "Spicul Chișcăreni"
+},
+{
+"id": 4637,
+"name": "Saxan"
+},
+{
+"id": 4638,
+"name": "Ungheni"
+},
+{
+"id": 5372,
+"name": "Iskra"
+},
+{
+"id": 5373,
+"name": "CS Sparta II"
+},
+{
+"id": 5374,
+"name": "Cahul"
+},
+{
+"id": 5375,
+"name": "Dacia-Buiucani"
+},
+{
+"id": 5376,
+"name": "Floreşti"
+},
+{
+"id": 5377,
+"name": "Grănicerul"
+},
+{
+"id": 5378,
+"name": "Real Succes"
+},
+{
+"id": 5379,
+"name": "Sireți"
+},
+{
+"id": 5380,
+"name": "Spartanii Selemet"
+},
+{
+"id": 5381,
+"name": "Speranța Drochia"
+},
+{
+"id": 5382,
+"name": "Sîngerei"
+},
+{
+"id": 5383,
+"name": "Tighina"
+},
+{
+"id": 5384,
+"name": "Victoria Bardar"
+},
+{
+"id": 7930,
+"name": "Sheriff U19"
+},
+{
+"id": 10151,
+"name": "Sparta"
+},
+{
+"id": 10879,
+"name": "Anenii Noi W"
+},
+{
+"id": 13161,
+"name": "Academia"
+},
+{
+"id": 13841,
+"name": "Tiraspol"
+},
+{
+"id": 13842,
+"name": "Veris"
+},
+{
+"id": 14008,
+"name": "CSF Bălți"
+},
+{
+"id": 14009,
+"name": "Făleşti"
+},
+{
+"id": 14010,
+"name": "Olimp Comrat"
+},
+{
+"id": 14011,
+"name": "Sheriff II"
+},
+{
+"id": 14012,
+"name": "Sucleia"
+},
+{
+"id": 14886,
+"name": "ARF Ialoveni"
+},
+{
+"id": 14887,
+"name": "Academia Viitorul"
+},
+{
+"id": 14888,
+"name": "Bogzești"
+},
+{
+"id": 14889,
+"name": "CSF Cricova"
+},
+{
+"id": 14890,
+"name": "Cimişlia"
+},
+{
+"id": 14891,
+"name": "Codru Călărași II"
+},
+{
+"id": 14892,
+"name": "Cruiz"
+},
+{
+"id": 14893,
+"name": "Edineţ"
+},
+{
+"id": 14894,
+"name": "FCM Ungheni"
+},
+{
+"id": 14895,
+"name": "Maiak Chirsova"
+},
+{
+"id": 14896,
+"name": "Mănoilești"
+},
+{
+"id": 14897,
+"name": "Pepeni"
+},
+{
+"id": 14898,
+"name": "Sinteza Căuşeni"
+},
+{
+"id": 14899,
+"name": "Slobozia Mare"
+},
+{
+"id": 14900,
+"name": "Socol Copceac"
+},
+{
+"id": 14901,
+"name": "Sporting Trestieni"
+},
+{
+"id": 14902,
+"name": "Visoca"
+},
+{
+"id": 14903,
+"name": "Văsieni"
+},
+{
+"id": 17276,
+"name": "Budai"
+},
+{
+"id": 17622,
+"name": "CS Atletic"
+},
+{
+"id": 17623,
+"name": "Congaz"
+},
+{
+"id": 17624,
+"name": "EFA Visoca"
+},
+{
+"id": 17625,
+"name": "FC Stăuceni"
+},
+{
+"id": 17626,
+"name": "Gagauziya-Oguzsport"
+},
+{
+"id": 17627,
+"name": "Ocniţa"
+},
+{
+"id": 17628,
+"name": "Rîşcani"
+},
+{
+"id": 17629,
+"name": "Teleneşti"
+},
+{
+"id": 17965,
+"name": "Moldova U17"
+},
+{
+"id": 20088,
+"name": "La Familia"
+},
+{
+"id": 20089,
+"name": "Vulturii Cutezători"
+},
+{
+"id": 20090,
+"name": "Țarigrad"
+},
+{
+"id": 20301,
+"name": "Victoria"
+},
+{
+"id": 21306,
+"name": "Speranis Nisporeni"
+},
+{
+"id": 22016,
+"name": "Inter Soroca"
+},
+{
+"id": 22183,
+"name": "Barsa Ungheni"
+},
+{
+"id": 22184,
+"name": "CF Ghidighici"
+},
+{
+"id": 22185,
+"name": "Constructorul Leova"
+},
+{
+"id": 22186,
+"name": "FC Chișinău"
+},
+{
+"id": 22434,
+"name": "Moldova U18"
+},
+{
+"id": 22969,
+"name": "Fortuna"
+},
+{
+"id": 24956,
+"name": "Oguzsport"
+},
+{
+"id": 24968,
+"name": "Academia Rebeja U19"
+},
+{
+"id": 25026,
+"name": "Atletico Bălți"
+},
+{
+"id": 25027,
+"name": "Lia Sadaclia"
+},
+{
+"id": 25028,
+"name": "Nisporeni 2023"
+},
+{
+"id": 25029,
+"name": "Steaua Nordului"
+},
+{
+"id": 25278,
+"name": "Moldova U16"
+},
+{
+"id": 26115,
+"name": "Politehnica UTM"
+},
+{
+"id": 26152,
+"name": "Zimbru II"
+},
+{
+"id": 26756,
+"name": "FC Atletico Balti"
+},
+{
+"id": 26757,
+"name": "FC National Ialoveni"
+},
+{
+"id": 27149,
+"name": "Moldova U16 W"
+},
+{
+"id": 27498,
+"name": "Univer Comrat"
+},
+{
+"id": 27872,
+"name": "Zimbru Chisinau W"
+}
+]

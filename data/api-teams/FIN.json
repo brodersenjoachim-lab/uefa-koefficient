@@ -1,0 +1,2690 @@
+[
+{
+"id": 587,
+"name": "Mariehamn"
+},
+{
+"id": 649,
+"name": "HJK Helsinki"
+},
+{
+"id": 650,
+"name": "VPS"
+},
+{
+"id": 689,
+"name": "SJK"
+},
+{
+"id": 1163,
+"name": "Ilves"
+},
+{
+"id": 1164,
+"name": "Inter Turku"
+},
+{
+"id": 1165,
+"name": "KuPS"
+},
+{
+"id": 1166,
+"name": "Lahti"
+},
+{
+"id": 1167,
+"name": "Rops"
+},
+{
+"id": 1168,
+"name": "Turku PS"
+},
+{
+"id": 1169,
+"name": "Honka"
+},
+{
+"id": 1170,
+"name": "PS Kemi Kings"
+},
+{
+"id": 1171,
+"name": "JJK"
+},
+{
+"id": 1172,
+"name": "HIFK Helsinki"
+},
+{
+"id": 1173,
+"name": "PK-35 Vantaa"
+},
+{
+"id": 2074,
+"name": "FC jazz"
+},
+{
+"id": 2075,
+"name": "FF Jaro"
+},
+{
+"id": 2076,
+"name": "Kooteepee"
+},
+{
+"id": 2077,
+"name": "AC Oulu"
+},
+{
+"id": 2078,
+"name": "EIF"
+},
+{
+"id": 2079,
+"name": "GrIFK"
+},
+{
+"id": 2080,
+"name": "Haka"
+},
+{
+"id": 2081,
+"name": "KPV Kokkola"
+},
+{
+"id": 2082,
+"name": "Gnistan"
+},
+{
+"id": 2083,
+"name": "OPS Oulu"
+},
+{
+"id": 2084,
+"name": "AC Kajaani"
+},
+{
+"id": 2085,
+"name": "Klubi-04"
+},
+{
+"id": 2243,
+"name": "MyPa"
+},
+{
+"id": 2244,
+"name": "TPV"
+},
+{
+"id": 2245,
+"name": "Musa"
+},
+{
+"id": 6073,
+"name": "JS Hercules"
+},
+{
+"id": 6074,
+"name": "Kiisto"
+},
+{
+"id": 6075,
+"name": "VJS"
+},
+{
+"id": 7902,
+"name": "Honka U19"
+},
+{
+"id": 9172,
+"name": "JIPPO"
+},
+{
+"id": 9173,
+"name": "JäPS"
+},
+{
+"id": 9174,
+"name": "Kiffen"
+},
+{
+"id": 9175,
+"name": "MP"
+},
+{
+"id": 9176,
+"name": "MiPK"
+},
+{
+"id": 9177,
+"name": "NJS"
+},
+{
+"id": 9178,
+"name": "PEPO"
+},
+{
+"id": 9179,
+"name": "Reipas"
+},
+{
+"id": 9180,
+"name": "Sudet"
+},
+{
+"id": 9181,
+"name": "Viikingit"
+},
+{
+"id": 9182,
+"name": "EPS"
+},
+{
+"id": 9183,
+"name": "FC Espoo"
+},
+{
+"id": 9184,
+"name": "Honka Akatemia"
+},
+{
+"id": 9185,
+"name": "Ilves II"
+},
+{
+"id": 9186,
+"name": "KaaPo"
+},
+{
+"id": 9187,
+"name": "KäPa"
+},
+{
+"id": 9188,
+"name": "P-Iirot"
+},
+{
+"id": 9189,
+"name": "SalPa"
+},
+{
+"id": 9190,
+"name": "Tampere United"
+},
+{
+"id": 9191,
+"name": "GBK"
+},
+{
+"id": 9192,
+"name": "JBK"
+},
+{
+"id": 9193,
+"name": "KajHa"
+},
+{
+"id": 9194,
+"name": "KuFu-98"
+},
+{
+"id": 9195,
+"name": "OLS"
+},
+{
+"id": 9196,
+"name": "PK-37"
+},
+{
+"id": 9197,
+"name": "RoPS II"
+},
+{
+"id": 9198,
+"name": "SJK Akatemia"
+},
+{
+"id": 9199,
+"name": "VIFK"
+},
+{
+"id": 9200,
+"name": "VPS II"
+},
+{
+"id": 9201,
+"name": "Vaajakoski"
+},
+{
+"id": 9202,
+"name": "LPS"
+},
+{
+"id": 9203,
+"name": "PKKU"
+},
+{
+"id": 9204,
+"name": "Kultsu"
+},
+{
+"id": 9205,
+"name": "Lahti Akatemia"
+},
+{
+"id": 9206,
+"name": "Legirus Inter"
+},
+{
+"id": 9207,
+"name": "BK-46"
+},
+{
+"id": 9208,
+"name": "HIFK 2"
+},
+{
+"id": 9209,
+"name": "HJS Akatemia"
+},
+{
+"id": 9210,
+"name": "EsPa"
+},
+{
+"id": 9211,
+"name": "NuPS"
+},
+{
+"id": 9212,
+"name": "Peimari United"
+},
+{
+"id": 9213,
+"name": "Kraft"
+},
+{
+"id": 9214,
+"name": "TP-47"
+},
+{
+"id": 9215,
+"name": "OTP"
+},
+{
+"id": 9216,
+"name": "Villiketut"
+},
+{
+"id": 10199,
+"name": "KPV-j"
+},
+{
+"id": 10323,
+"name": "PeKa"
+},
+{
+"id": 10324,
+"name": "TiPS"
+},
+{
+"id": 10667,
+"name": "Atlantis"
+},
+{
+"id": 10668,
+"name": "PIF"
+},
+{
+"id": 10669,
+"name": "PK-35"
+},
+{
+"id": 10920,
+"name": "PK-35 Vantaa W"
+},
+{
+"id": 12879,
+"name": "ToVe"
+},
+{
+"id": 13471,
+"name": "Hämeenlinna"
+},
+{
+"id": 13472,
+"name": "Finnkurd"
+},
+{
+"id": 13473,
+"name": "HIFK 3"
+},
+{
+"id": 13474,
+"name": "Kuopion Elo"
+},
+{
+"id": 13475,
+"name": "LIK"
+},
+{
+"id": 13476,
+"name": "LePa"
+},
+{
+"id": 13477,
+"name": "Tervakosken Pato"
+},
+{
+"id": 13478,
+"name": "Töölön Taisto"
+},
+{
+"id": 13479,
+"name": "Aztecas"
+},
+{
+"id": 13480,
+"name": "HauPa"
+},
+{
+"id": 13481,
+"name": "HyPS"
+},
+{
+"id": 13482,
+"name": "JanPa"
+},
+{
+"id": 13483,
+"name": "Jokerit"
+},
+{
+"id": 13484,
+"name": "KY-Sport"
+},
+{
+"id": 13485,
+"name": "Kings"
+},
+{
+"id": 13486,
+"name": "KuuLa"
+},
+{
+"id": 13487,
+"name": "PeFF"
+},
+{
+"id": 13488,
+"name": "Ponnistajat"
+},
+{
+"id": 13489,
+"name": "SJK-j Apollo"
+},
+{
+"id": 13490,
+"name": "Santa Claus"
+},
+{
+"id": 13491,
+"name": "SexyPöxyt"
+},
+{
+"id": 13492,
+"name": "Takinkääntäjät"
+},
+{
+"id": 13493,
+"name": "ToTe"
+},
+{
+"id": 13494,
+"name": "ÅIFK"
+},
+{
+"id": 13495,
+"name": "Wolves"
+},
+{
+"id": 13496,
+"name": "Gnistan / Ogeli"
+},
+{
+"id": 13497,
+"name": "HooGee II"
+},
+{
+"id": 13498,
+"name": "Härmä"
+},
+{
+"id": 13499,
+"name": "I-HK"
+},
+{
+"id": 13500,
+"name": "Kasiysi / Rocky"
+},
+{
+"id": 13501,
+"name": "Kontu"
+},
+{
+"id": 13502,
+"name": "Korso United"
+},
+{
+"id": 13503,
+"name": "Kumu"
+},
+{
+"id": 13504,
+"name": "LoPa"
+},
+{
+"id": 13505,
+"name": "MPS/Atletico Malmi"
+},
+{
+"id": 13506,
+"name": "MynPa"
+},
+{
+"id": 13507,
+"name": "PEF"
+},
+{
+"id": 13508,
+"name": "PPJ"
+},
+{
+"id": 13509,
+"name": "Pelikaani"
+},
+{
+"id": 13510,
+"name": "RiPS"
+},
+{
+"id": 13511,
+"name": "Riverball"
+},
+{
+"id": 13512,
+"name": "Tervarit-j JuPa"
+},
+{
+"id": 13513,
+"name": "Töölön Vesa"
+},
+{
+"id": 13514,
+"name": "Åland"
+},
+{
+"id": 13515,
+"name": "Allianssi Vantaa"
+},
+{
+"id": 13516,
+"name": "Futura"
+},
+{
+"id": 13517,
+"name": "HPS"
+},
+{
+"id": 13518,
+"name": "Hieho"
+},
+{
+"id": 13519,
+"name": "JIK"
+},
+{
+"id": 13520,
+"name": "JIlves"
+},
+{
+"id": 13521,
+"name": "KPS"
+},
+{
+"id": 13522,
+"name": "KPV Akatemia"
+},
+{
+"id": 13523,
+"name": "Myllypuro"
+},
+{
+"id": 13524,
+"name": "Nekalan Pallo"
+},
+{
+"id": 13525,
+"name": "Orimattilan Pedot"
+},
+{
+"id": 13526,
+"name": "PaiHa"
+},
+{
+"id": 13527,
+"name": "SUMU/77"
+},
+{
+"id": 13528,
+"name": "SaPa"
+},
+{
+"id": 13529,
+"name": "SiPS"
+},
+{
+"id": 13530,
+"name": "Spartak Kajaani"
+},
+{
+"id": 13531,
+"name": "TamU-K"
+},
+{
+"id": 13532,
+"name": "TuPS"
+},
+{
+"id": 13533,
+"name": "Virky"
+},
+{
+"id": 13534,
+"name": "FC Honka A2"
+},
+{
+"id": 13535,
+"name": "HIFK 4"
+},
+{
+"id": 13536,
+"name": "HJK-Töölö"
+},
+{
+"id": 13537,
+"name": "HPS II"
+},
+{
+"id": 13538,
+"name": "JoPS"
+},
+{
+"id": 13539,
+"name": "LeKi-Futis"
+},
+{
+"id": 13540,
+"name": "MaPS"
+},
+{
+"id": 13541,
+"name": "Pallohonka"
+},
+{
+"id": 13542,
+"name": "Peltirumpu"
+},
+{
+"id": 13543,
+"name": "RoPo"
+},
+{
+"id": 13544,
+"name": "SUMU/SOB"
+},
+{
+"id": 13545,
+"name": "SibboV"
+},
+{
+"id": 13546,
+"name": "Sudet II"
+},
+{
+"id": 13547,
+"name": "VG-62"
+},
+{
+"id": 13548,
+"name": "VaKP"
+},
+{
+"id": 13549,
+"name": "Viikkarit"
+},
+{
+"id": 13550,
+"name": "Pisa"
+},
+{
+"id": 13551,
+"name": "Boda"
+},
+{
+"id": 13552,
+"name": "EBK"
+},
+{
+"id": 13553,
+"name": "HerTo"
+},
+{
+"id": 13554,
+"name": "Huima"
+},
+{
+"id": 13555,
+"name": "I-HK M09"
+},
+{
+"id": 13556,
+"name": "IFK Jakobstad"
+},
+{
+"id": 13557,
+"name": "Muurola"
+},
+{
+"id": 13558,
+"name": "PPV"
+},
+{
+"id": 13559,
+"name": "PaPe"
+},
+{
+"id": 13560,
+"name": "Purha II"
+},
+{
+"id": 13561,
+"name": "Babylon X"
+},
+{
+"id": 13562,
+"name": "IK Myran"
+},
+{
+"id": 13563,
+"name": "JPS"
+},
+{
+"id": 13564,
+"name": "KyIF"
+},
+{
+"id": 13565,
+"name": "MaKu"
+},
+{
+"id": 13566,
+"name": "NoPS"
+},
+{
+"id": 13567,
+"name": "Pallo-Pojat"
+},
+{
+"id": 13568,
+"name": "Ponnistus"
+},
+{
+"id": 13569,
+"name": "STPS"
+},
+{
+"id": 13570,
+"name": "SW"
+},
+{
+"id": 13571,
+"name": "TP-T"
+},
+{
+"id": 13572,
+"name": "ViPa"
+},
+{
+"id": 13573,
+"name": "MPS"
+},
+{
+"id": 13574,
+"name": "POHU"
+},
+{
+"id": 13575,
+"name": "I-Kissat"
+},
+{
+"id": 13576,
+"name": "SoVo"
+},
+{
+"id": 13577,
+"name": "Sporting Kristina"
+},
+{
+"id": 13578,
+"name": "PPT"
+},
+{
+"id": 13579,
+"name": "Virkiä"
+},
+{
+"id": 13580,
+"name": "YPA"
+},
+{
+"id": 13581,
+"name": "Ekenäs SC"
+},
+{
+"id": 13582,
+"name": "Kerho 07 (SJK II)"
+},
+{
+"id": 13990,
+"name": "HJK W"
+},
+{
+"id": 13991,
+"name": "Ilves W"
+},
+{
+"id": 13992,
+"name": "JyPK W"
+},
+{
+"id": 13993,
+"name": "PK-35 Helsinki W"
+},
+{
+"id": 13994,
+"name": "TPS W"
+},
+{
+"id": 13995,
+"name": "Åland United W"
+},
+{
+"id": 13996,
+"name": "Honka W"
+},
+{
+"id": 13997,
+"name": "KuPS W"
+},
+{
+"id": 13998,
+"name": "TiPS W"
+},
+{
+"id": 14484,
+"name": "EuPa"
+},
+{
+"id": 16383,
+"name": "HPS W"
+},
+{
+"id": 16739,
+"name": "Kemi City"
+},
+{
+"id": 17061,
+"name": "LehPa"
+},
+{
+"id": 18480,
+"name": "AFC Campus"
+},
+{
+"id": 18481,
+"name": "AFC Keltik"
+},
+{
+"id": 18482,
+"name": "APV"
+},
+{
+"id": 18483,
+"name": "Ares 86"
+},
+{
+"id": 18484,
+"name": "AskU"
+},
+{
+"id": 18485,
+"name": "Atlantis II"
+},
+{
+"id": 18486,
+"name": "BET Jyväskylä"
+},
+{
+"id": 18487,
+"name": "Barca"
+},
+{
+"id": 18488,
+"name": "Chicken Wings"
+},
+{
+"id": 18489,
+"name": "Colo-Colo"
+},
+{
+"id": 18490,
+"name": "EBK / Reservi"
+},
+{
+"id": 18491,
+"name": "EPS / 1"
+},
+{
+"id": 18492,
+"name": "EPS II"
+},
+{
+"id": 18493,
+"name": "Eurajoki"
+},
+{
+"id": 18494,
+"name": "Eurajoki II"
+},
+{
+"id": 18495,
+"name": "FC Kangasala"
+},
+{
+"id": 18496,
+"name": "FC RP"
+},
+{
+"id": 18497,
+"name": "FCS"
+},
+{
+"id": 18498,
+"name": "Fish United"
+},
+{
+"id": 18499,
+"name": "GNU O35"
+},
+{
+"id": 18500,
+"name": "Gnistan O35"
+},
+{
+"id": 18501,
+"name": "GrIFK U23"
+},
+{
+"id": 18502,
+"name": "HAlku"
+},
+{
+"id": 18503,
+"name": "HaPK Edustus"
+},
+{
+"id": 18504,
+"name": "HaPo"
+},
+{
+"id": 18505,
+"name": "Haka Juniorit"
+},
+{
+"id": 18506,
+"name": "Haka-j / Musta"
+},
+{
+"id": 18507,
+"name": "Harjun Potku"
+},
+{
+"id": 18508,
+"name": "Helmi Jätkä"
+},
+{
+"id": 18509,
+"name": "Honka / Leopardit"
+},
+{
+"id": 18510,
+"name": "Honka III"
+},
+{
+"id": 18511,
+"name": "HooGee"
+},
+{
+"id": 18512,
+"name": "HyMy"
+},
+{
+"id": 18513,
+"name": "IK Ilmajoki"
+},
+{
+"id": 18514,
+"name": "IPS Edustus"
+},
+{
+"id": 18515,
+"name": "Ilves III"
+},
+{
+"id": 18516,
+"name": "Ilves IV"
+},
+{
+"id": 18517,
+"name": "Inter Jyväskylä"
+},
+{
+"id": 18518,
+"name": "Inter Turku II"
+},
+{
+"id": 18519,
+"name": "Inter Turku O35"
+},
+{
+"id": 18520,
+"name": "JaPS O35"
+},
+{
+"id": 18521,
+"name": "JyTy Turku"
+},
+{
+"id": 18522,
+"name": "JäPS II"
+},
+{
+"id": 18523,
+"name": "JäPS III"
+},
+{
+"id": 18524,
+"name": "Jäntevä Kotka"
+},
+{
+"id": 18525,
+"name": "Jäppärä"
+},
+{
+"id": 18526,
+"name": "KJK"
+},
+{
+"id": 18527,
+"name": "KJP II"
+},
+{
+"id": 18528,
+"name": "KJV"
+},
+{
+"id": 18529,
+"name": "KOMU"
+},
+{
+"id": 18530,
+"name": "KaDy II"
+},
+{
+"id": 18531,
+"name": "KaPa Kajaani"
+},
+{
+"id": 18532,
+"name": "KaaPS"
+},
+{
+"id": 18533,
+"name": "Kajo"
+},
+{
+"id": 18534,
+"name": "KarPo"
+},
+{
+"id": 18535,
+"name": "KePS"
+},
+{
+"id": 18536,
+"name": "KelA"
+},
+{
+"id": 18537,
+"name": "KemPa"
+},
+{
+"id": 18538,
+"name": "KeuPa"
+},
+{
+"id": 18539,
+"name": "KeuPa II"
+},
+{
+"id": 18540,
+"name": "Kiffen 08 III"
+},
+{
+"id": 18541,
+"name": "Kilo IF"
+},
+{
+"id": 18542,
+"name": "Kirkkonummi"
+},
+{
+"id": 18543,
+"name": "Kirkkonummi III"
+},
+{
+"id": 18544,
+"name": "KoPa"
+},
+{
+"id": 18545,
+"name": "KoiPS"
+},
+{
+"id": 18546,
+"name": "KoiPS / Dynamo"
+},
+{
+"id": 18547,
+"name": "Kolarin Kontio"
+},
+{
+"id": 18548,
+"name": "KonnU"
+},
+{
+"id": 18549,
+"name": "Kontu / TDJ"
+},
+{
+"id": 18550,
+"name": "Kumu JT"
+},
+{
+"id": 18551,
+"name": "Kurvin Vauhti"
+},
+{
+"id": 18552,
+"name": "Kurvin Vauhti / Partiz"
+},
+{
+"id": 18553,
+"name": "KyPS"
+},
+{
+"id": 18554,
+"name": "KäPa / NoLe"
+},
+{
+"id": 18555,
+"name": "Käpylä Maanantai"
+},
+{
+"id": 18556,
+"name": "LAUTP"
+},
+{
+"id": 18557,
+"name": "LJS"
+},
+{
+"id": 18558,
+"name": "LLuja"
+},
+{
+"id": 18559,
+"name": "LPS / Kuninkaat"
+},
+{
+"id": 18560,
+"name": "LPS II"
+},
+{
+"id": 18561,
+"name": "LaPa II"
+},
+{
+"id": 18562,
+"name": "LaPo 90"
+},
+{
+"id": 18563,
+"name": "LaVe / KPR"
+},
+{
+"id": 18564,
+"name": "LePa II"
+},
+{
+"id": 18565,
+"name": "LePa O35"
+},
+{
+"id": 18566,
+"name": "Lieto"
+},
+{
+"id": 18567,
+"name": "Loiske"
+},
+{
+"id": 18568,
+"name": "Loviisa"
+},
+{
+"id": 18569,
+"name": "Länsiväylän Dynamo"
+},
+{
+"id": 18570,
+"name": "MLHF"
+},
+{
+"id": 18571,
+"name": "Melody"
+},
+{
+"id": 18572,
+"name": "Naseva"
+},
+{
+"id": 18573,
+"name": "Nastolan Nopsa"
+},
+{
+"id": 18574,
+"name": "NiemU"
+},
+{
+"id": 18575,
+"name": "Nikinmäki United"
+},
+{
+"id": 18576,
+"name": "NouLa"
+},
+{
+"id": 18577,
+"name": "Olarin Kiksi"
+},
+{
+"id": 18578,
+"name": "OuJK"
+},
+{
+"id": 18579,
+"name": "PEP"
+},
+{
+"id": 18580,
+"name": "PETO"
+},
+{
+"id": 18581,
+"name": "PK-35 Vantaa II"
+},
+{
+"id": 18582,
+"name": "POHU / JäPa"
+},
+{
+"id": 18583,
+"name": "POHU / Simpsons"
+},
+{
+"id": 18584,
+"name": "PPS"
+},
+{
+"id": 18585,
+"name": "PPS / Diablos Rojos"
+},
+{
+"id": 18586,
+"name": "PPS / Old Stars"
+},
+{
+"id": 18587,
+"name": "Pakila"
+},
+{
+"id": 18588,
+"name": "Peimari United II"
+},
+{
+"id": 18589,
+"name": "PetPet"
+},
+{
+"id": 18590,
+"name": "PiPS"
+},
+{
+"id": 18591,
+"name": "PiPo 79"
+},
+{
+"id": 18592,
+"name": "PoPa"
+},
+{
+"id": 18593,
+"name": "PoPo"
+},
+{
+"id": 18594,
+"name": "Ponnistus II"
+},
+{
+"id": 18595,
+"name": "PuPa O35"
+},
+{
+"id": 18596,
+"name": "PuiU Helsinki"
+},
+{
+"id": 18597,
+"name": "Puleward City"
+},
+{
+"id": 18598,
+"name": "Qppis"
+},
+{
+"id": 18599,
+"name": "RPS Lions"
+},
+{
+"id": 18600,
+"name": "RaPe"
+},
+{
+"id": 18601,
+"name": "Rastaala"
+},
+{
+"id": 18602,
+"name": "RiRa"
+},
+{
+"id": 18603,
+"name": "Roi United"
+},
+{
+"id": 18604,
+"name": "Ruila"
+},
+{
+"id": 18605,
+"name": "RyPK 84"
+},
+{
+"id": 18606,
+"name": "SAPA II"
+},
+{
+"id": 18607,
+"name": "SCJ"
+},
+{
+"id": 18608,
+"name": "SIF"
+},
+{
+"id": 18609,
+"name": "SJK-juniorit"
+},
+{
+"id": 18610,
+"name": "SaPa Pieksämäki"
+},
+{
+"id": 18611,
+"name": "Sexypöxyt O35"
+},
+{
+"id": 18612,
+"name": "Sisu"
+},
+{
+"id": 18613,
+"name": "Soho Jyväskylä"
+},
+{
+"id": 18614,
+"name": "Soho SS"
+},
+{
+"id": 18615,
+"name": "StaSi"
+},
+{
+"id": 18616,
+"name": "Sääripotku"
+},
+{
+"id": 18617,
+"name": "TP 49"
+},
+{
+"id": 18618,
+"name": "TPK"
+},
+{
+"id": 18619,
+"name": "Tampere United II"
+},
+{
+"id": 18620,
+"name": "Tarzan"
+},
+{
+"id": 18621,
+"name": "ToTe / Keparoi"
+},
+{
+"id": 18622,
+"name": "ToTe / Legends"
+},
+{
+"id": 18623,
+"name": "Torre Calcio"
+},
+{
+"id": 18624,
+"name": "TuKV II"
+},
+{
+"id": 18625,
+"name": "TuNL"
+},
+{
+"id": 18626,
+"name": "TuPV"
+},
+{
+"id": 18627,
+"name": "TuRaKe"
+},
+{
+"id": 18628,
+"name": "TuTo"
+},
+{
+"id": 18629,
+"name": "TuWe"
+},
+{
+"id": 18630,
+"name": "Tuisku"
+},
+{
+"id": 18631,
+"name": "TyPS"
+},
+{
+"id": 18632,
+"name": "UrPS"
+},
+{
+"id": 18633,
+"name": "VJS II"
+},
+{
+"id": 18634,
+"name": "Vaajakoski / Reds"
+},
+{
+"id": 18635,
+"name": "Valo"
+},
+{
+"id": 18636,
+"name": "Valtti"
+},
+{
+"id": 18637,
+"name": "Vapsi"
+},
+{
+"id": 18638,
+"name": "VesVi"
+},
+{
+"id": 18639,
+"name": "ViTa"
+},
+{
+"id": 18640,
+"name": "ViiPV"
+},
+{
+"id": 18641,
+"name": "Villan Pojat"
+},
+{
+"id": 18642,
+"name": "Villisiat"
+},
+{
+"id": 18643,
+"name": "Warkaus"
+},
+{
+"id": 18644,
+"name": "Wild"
+},
+{
+"id": 18645,
+"name": "Wild II"
+},
+{
+"id": 18646,
+"name": "Ylivieska II"
+},
+{
+"id": 18647,
+"name": "Yllätys"
+},
+{
+"id": 18648,
+"name": "Ylöjärvi United"
+},
+{
+"id": 18649,
+"name": "ÅCF"
+},
+{
+"id": 18650,
+"name": "EsPa / Renat"
+},
+{
+"id": 18651,
+"name": "Kontu / KoVa"
+},
+{
+"id": 18662,
+"name": "MoPo"
+},
+{
+"id": 18663,
+"name": "HAlku II"
+},
+{
+"id": 18664,
+"name": "MLHF II"
+},
+{
+"id": 18665,
+"name": "Purha"
+},
+{
+"id": 18666,
+"name": "Kasiysi"
+},
+{
+"id": 18667,
+"name": "Union Plaani"
+},
+{
+"id": 18668,
+"name": "ACE"
+},
+{
+"id": 18670,
+"name": "PP-70"
+},
+{
+"id": 18671,
+"name": "Union Plaani II"
+},
+{
+"id": 18718,
+"name": "KJP"
+},
+{
+"id": 18719,
+"name": "MPS / Atletico Akatemia"
+},
+{
+"id": 18720,
+"name": "Ponnistus / Peruskallio"
+},
+{
+"id": 18721,
+"name": "TPS O35"
+},
+{
+"id": 18722,
+"name": "TaPa"
+},
+{
+"id": 18729,
+"name": "P-Iirot II"
+},
+{
+"id": 18756,
+"name": "ONS W"
+},
+{
+"id": 18757,
+"name": "NJS W"
+},
+{
+"id": 18758,
+"name": "KuPS Akatemia"
+},
+{
+"id": 18759,
+"name": "LaPa"
+},
+{
+"id": 18760,
+"name": "FC Komeetat"
+},
+{
+"id": 20896,
+"name": "Afro Foot Club"
+},
+{
+"id": 20897,
+"name": "Ajax Sarkkiranta"
+},
+{
+"id": 20898,
+"name": "Akilles"
+},
+{
+"id": 20899,
+"name": "Arkki"
+},
+{
+"id": 20900,
+"name": "BK-48"
+},
+{
+"id": 20901,
+"name": "CLE"
+},
+{
+"id": 20902,
+"name": "Darra"
+},
+{
+"id": 20903,
+"name": "EIF II"
+},
+{
+"id": 20904,
+"name": "Espoon Tikka"
+},
+{
+"id": 20905,
+"name": "Flamingo United"
+},
+{
+"id": 20906,
+"name": "HJK / Kantsu"
+},
+{
+"id": 20907,
+"name": "HausPA"
+},
+{
+"id": 20908,
+"name": "HeMan"
+},
+{
+"id": 20909,
+"name": "I-HK II"
+},
+{
+"id": 20910,
+"name": "Inter Vuosaari"
+},
+{
+"id": 20911,
+"name": "Jalas"
+},
+{
+"id": 20912,
+"name": "Juniori STPS"
+},
+{
+"id": 20913,
+"name": "JäPS / United"
+},
+{
+"id": 20914,
+"name": "Jäntevä Kotka II"
+},
+{
+"id": 20915,
+"name": "KTU"
+},
+{
+"id": 20916,
+"name": "KaPy"
+},
+{
+"id": 20917,
+"name": "Karhu Futis II"
+},
+{
+"id": 20918,
+"name": "KuuLa II"
+},
+{
+"id": 20919,
+"name": "Kypärämäki Rangers"
+},
+{
+"id": 20920,
+"name": "LTU"
+},
+{
+"id": 20921,
+"name": "Lasten"
+},
+{
+"id": 20922,
+"name": "Liry"
+},
+{
+"id": 20923,
+"name": "LoPS"
+},
+{
+"id": 20924,
+"name": "LoVe"
+},
+{
+"id": 20925,
+"name": "LuoVu"
+},
+{
+"id": 20926,
+"name": "Lähiö"
+},
+{
+"id": 20927,
+"name": "MP II"
+},
+{
+"id": 20928,
+"name": "MaPS II"
+},
+{
+"id": 20929,
+"name": "Marski"
+},
+{
+"id": 20930,
+"name": "Messukylä United"
+},
+{
+"id": 20931,
+"name": "NJS III"
+},
+{
+"id": 20932,
+"name": "NoPS II"
+},
+{
+"id": 20933,
+"name": "NuPS II"
+},
+{
+"id": 20934,
+"name": "PK-35 / Äijät"
+},
+{
+"id": 20935,
+"name": "POHU / Hurjin"
+},
+{
+"id": 20936,
+"name": "Pehmeet ja Märät"
+},
+{
+"id": 20937,
+"name": "PonPa"
+},
+{
+"id": 20938,
+"name": "Pyry"
+},
+{
+"id": 20939,
+"name": "SCR"
+},
+{
+"id": 20940,
+"name": "SJK-j"
+},
+{
+"id": 20941,
+"name": "SalPa II"
+},
+{
+"id": 20942,
+"name": "Samba"
+},
+{
+"id": 20943,
+"name": "Savannan Pallo / Savanna"
+},
+{
+"id": 20944,
+"name": "Sexypöxyt II"
+},
+{
+"id": 20945,
+"name": "Spital"
+},
+{
+"id": 20946,
+"name": "Strikers / Bertil"
+},
+{
+"id": 20947,
+"name": "TPV II"
+},
+{
+"id": 20948,
+"name": "Tampere United III"
+},
+{
+"id": 20949,
+"name": "TiPS III"
+},
+{
+"id": 20950,
+"name": "ToBK"
+},
+{
+"id": 20951,
+"name": "ToTe / Taiskin Tykit"
+},
+{
+"id": 20952,
+"name": "ToTe / Tapio"
+},
+{
+"id": 20953,
+"name": "ToU"
+},
+{
+"id": 20954,
+"name": "Torre Calcio II"
+},
+{
+"id": 20955,
+"name": "TuPS O35"
+},
+{
+"id": 20956,
+"name": "Ulvila"
+},
+{
+"id": 20957,
+"name": "Valtti II"
+},
+{
+"id": 20958,
+"name": "Vietfin"
+},
+{
+"id": 20959,
+"name": "Viinikan Pallo"
+},
+{
+"id": 21049,
+"name": "ACE II"
+},
+{
+"id": 21105,
+"name": "Apassit"
+},
+{
+"id": 21106,
+"name": "Polin Pallo"
+},
+{
+"id": 21108,
+"name": "Dons"
+},
+{
+"id": 21109,
+"name": "LPS / 7"
+},
+{
+"id": 21110,
+"name": "LaVe"
+},
+{
+"id": 21111,
+"name": "TPK II"
+},
+{
+"id": 21182,
+"name": "OuPa"
+},
+{
+"id": 21183,
+"name": "PPJ / Lauttasaari"
+},
+{
+"id": 21184,
+"name": "Parseh"
+},
+{
+"id": 21185,
+"name": "Tavastia"
+},
+{
+"id": 22556,
+"name": "Finland U16"
+},
+{
+"id": 22942,
+"name": "PKKU W"
+},
+{
+"id": 22962,
+"name": "Andalus"
+},
+{
+"id": 22963,
+"name": "Atlantis / PM"
+},
+{
+"id": 22964,
+"name": "BK-48 II"
+},
+{
+"id": 22965,
+"name": "Dons II"
+},
+{
+"id": 22966,
+"name": "EsPa / United"
+},
+{
+"id": 22967,
+"name": "Etu-Töölön Urhot"
+},
+{
+"id": 22968,
+"name": "FCFJ"
+},
+{
+"id": 22970,
+"name": "Gilla"
+},
+{
+"id": 22971,
+"name": "Gnistan / 3"
+},
+{
+"id": 22972,
+"name": "HJK / Töölön Ihme"
+},
+{
+"id": 22973,
+"name": "HJS / sininen"
+},
+{
+"id": 22974,
+"name": "HP-47"
+},
+{
+"id": 22975,
+"name": "HPS / Jägers"
+},
+{
+"id": 22976,
+"name": "HaPK Edustus II"
+},
+{
+"id": 22977,
+"name": "HauPa II"
+},
+{
+"id": 22978,
+"name": "HePu"
+},
+{
+"id": 22979,
+"name": "Heinäpään Hanhet 24"
+},
+{
+"id": 22980,
+"name": "Huima / Urho"
+},
+{
+"id": 22981,
+"name": "Ilves-Kissat juniorit"
+},
+{
+"id": 22982,
+"name": "Inter Turku III"
+},
+{
+"id": 22983,
+"name": "JiiKoo"
+},
+{
+"id": 22984,
+"name": "Juvantus"
+},
+{
+"id": 22985,
+"name": "Jäntevä / Ukot"
+},
+{
+"id": 22986,
+"name": "KaIK"
+},
+{
+"id": 22987,
+"name": "Karhu"
+},
+{
+"id": 22988,
+"name": "Karhu-Futis"
+},
+{
+"id": 22989,
+"name": "KeiKa"
+},
+{
+"id": 22990,
+"name": "KoPo"
+},
+{
+"id": 22991,
+"name": "Komeetat / 3"
+},
+{
+"id": 22992,
+"name": "Komeetat / Piuku"
+},
+{
+"id": 22993,
+"name": "Kullervo / Mosaic"
+},
+{
+"id": 22994,
+"name": "Kuusysi II"
+},
+{
+"id": 22995,
+"name": "KyPa"
+},
+{
+"id": 22996,
+"name": "KäPa / 2"
+},
+{
+"id": 22997,
+"name": "LAUTP / 2"
+},
+{
+"id": 22998,
+"name": "Lahti II"
+},
+{
+"id": 22999,
+"name": "Laihia United"
+},
+{
+"id": 23000,
+"name": "LePa / Bangers"
+},
+{
+"id": 23001,
+"name": "LePa O40"
+},
+{
+"id": 23002,
+"name": "LuVe"
+},
+{
+"id": 23003,
+"name": "MK-United"
+},
+{
+"id": 23004,
+"name": "Mango"
+},
+{
+"id": 23005,
+"name": "MuurY"
+},
+{
+"id": 23006,
+"name": "NJS II"
+},
+{
+"id": 23007,
+"name": "Nousu"
+},
+{
+"id": 23008,
+"name": "OT-77"
+},
+{
+"id": 23009,
+"name": "POHU / Gettopojat"
+},
+{
+"id": 23010,
+"name": "POHU / KY United"
+},
+{
+"id": 23011,
+"name": "PaRi"
+},
+{
+"id": 23012,
+"name": "Pessoas Boas"
+},
+{
+"id": 23013,
+"name": "PiTa"
+},
+{
+"id": 23014,
+"name": "Raiku"
+},
+{
+"id": 23015,
+"name": "SUMU"
+},
+{
+"id": 23016,
+"name": "San Siro"
+},
+{
+"id": 23017,
+"name": "Snåbit"
+},
+{
+"id": 23018,
+"name": "StaPa De Royale"
+},
+{
+"id": 23019,
+"name": "TaPa / 2"
+},
+{
+"id": 23020,
+"name": "TiPS / 2"
+},
+{
+"id": 23021,
+"name": "ToTe / Arabia"
+},
+{
+"id": 23022,
+"name": "Universtas O35"
+},
+{
+"id": 23023,
+"name": "Velenpojat"
+},
+{
+"id": 23024,
+"name": "ViPa / 2"
+},
+{
+"id": 23025,
+"name": "Vuosaari"
+},
+{
+"id": 23026,
+"name": "ÅIFK / 2"
+},
+{
+"id": 23129,
+"name": "Bosna"
+},
+{
+"id": 23130,
+"name": "Norrvalla"
+},
+{
+"id": 23131,
+"name": "SiU"
+},
+{
+"id": 23204,
+"name": "EIF Akademi"
+},
+{
+"id": 25564,
+"name": "VIFK W"
+},
+{
+"id": 25597,
+"name": "AFG united"
+},
+{
+"id": 25598,
+"name": "BK-48 III"
+},
+{
+"id": 25599,
+"name": "DFSV"
+},
+{
+"id": 25600,
+"name": "Esse IK"
+},
+{
+"id": 25601,
+"name": "EuPa II"
+},
+{
+"id": 25602,
+"name": "Fish United II"
+},
+{
+"id": 25603,
+"name": "Flamingo United II"
+},
+{
+"id": 25604,
+"name": "GMestarit"
+},
+{
+"id": 25605,
+"name": "Germania II"
+},
+{
+"id": 25606,
+"name": "HFN"
+},
+{
+"id": 25607,
+"name": "HH Palloveikot"
+},
+{
+"id": 25608,
+"name": "HJK / Kantsu 94"
+},
+{
+"id": 25609,
+"name": "Haxi"
+},
+{
+"id": 25610,
+"name": "Helsinki Stars"
+},
+{
+"id": 25611,
+"name": "Huima / Urho II"
+},
+{
+"id": 25612,
+"name": "JPJ"
+},
+{
+"id": 25613,
+"name": "JäPS / Akatemia"
+},
+{
+"id": 25614,
+"name": "JäPS / City"
+},
+{
+"id": 25615,
+"name": "KKP"
+},
+{
+"id": 25616,
+"name": "KPPK"
+},
+{
+"id": 25617,
+"name": "KY United"
+},
+{
+"id": 25618,
+"name": "Kairan Kärki"
+},
+{
+"id": 25619,
+"name": "Kangasala II"
+},
+{
+"id": 25620,
+"name": "Kasiysi III"
+},
+{
+"id": 25621,
+"name": "KelA / Akatemia"
+},
+{
+"id": 25622,
+"name": "KoPSe"
+},
+{
+"id": 25623,
+"name": "Kontu III"
+},
+{
+"id": 25624,
+"name": "Kontu IV"
+},
+{
+"id": 25625,
+"name": "Koovee"
+},
+{
+"id": 25626,
+"name": "Korian Klubi"
+},
+{
+"id": 25627,
+"name": "KuKi"
+},
+{
+"id": 25628,
+"name": "KuPS Akatemia II"
+},
+{
+"id": 25629,
+"name": "Kuffen"
+},
+{
+"id": 25630,
+"name": "Kylän Poijjaat"
+},
+{
+"id": 25631,
+"name": "LPS / Reservi"
+},
+{
+"id": 25632,
+"name": "LTU II"
+},
+{
+"id": 25633,
+"name": "Laatupallo"
+},
+{
+"id": 25634,
+"name": "Lahti III"
+},
+{
+"id": 25635,
+"name": "LappBK"
+},
+{
+"id": 25636,
+"name": "Lasten II"
+},
+{
+"id": 25637,
+"name": "Lavilan Kisa"
+},
+{
+"id": 25638,
+"name": "LePa / Cityboys"
+},
+{
+"id": 25639,
+"name": "LePa / Via Alberga"
+},
+{
+"id": 25640,
+"name": "Leki"
+},
+{
+"id": 25641,
+"name": "LoPa II"
+},
+{
+"id": 25642,
+"name": "Loiske Visa"
+},
+{
+"id": 25643,
+"name": "LuPo"
+},
+{
+"id": 25644,
+"name": "Luja"
+},
+{
+"id": 25645,
+"name": "Lännen Torpedo"
+},
+{
+"id": 25646,
+"name": "MiPK II"
+},
+{
+"id": 25647,
+"name": "MyPa / FC"
+},
+{
+"id": 25648,
+"name": "Nile"
+},
+{
+"id": 25649,
+"name": "NoPS III"
+},
+{
+"id": 25650,
+"name": "OTP / Akatemia"
+},
+{
+"id": 25651,
+"name": "Oho United"
+},
+{
+"id": 25652,
+"name": "OuTa"
+},
+{
+"id": 25653,
+"name": "PAVE"
+},
+{
+"id": 25654,
+"name": "PJK"
+},
+{
+"id": 25655,
+"name": "PKKU II"
+},
+{
+"id": 25656,
+"name": "POHU / Kova Kamppi"
+},
+{
+"id": 25657,
+"name": "POHU / Sober"
+},
+{
+"id": 25658,
+"name": "POHU / United"
+},
+{
+"id": 25659,
+"name": "PPJ / Faijat Jätkäsaari"
+},
+{
+"id": 25660,
+"name": "PPV / Seos"
+},
+{
+"id": 25661,
+"name": "Peräkylän Pallo"
+},
+{
+"id": 25662,
+"name": "PiTa II"
+},
+{
+"id": 25663,
+"name": "PonPa II"
+},
+{
+"id": 25664,
+"name": "Puimur / Mando Utd"
+},
+{
+"id": 25665,
+"name": "RaiFu III"
+},
+{
+"id": 25666,
+"name": "Rio Grande"
+},
+{
+"id": 25667,
+"name": "Ruusut"
+},
+{
+"id": 25668,
+"name": "SCJ II"
+},
+{
+"id": 25669,
+"name": "ST4Y"
+},
+{
+"id": 25670,
+"name": "Sisu II"
+},
+{
+"id": 25671,
+"name": "SoPa"
+},
+{
+"id": 25672,
+"name": "SuPS"
+},
+{
+"id": 25673,
+"name": "TamFu"
+},
+{
+"id": 25674,
+"name": "Tarmo"
+},
+{
+"id": 25675,
+"name": "ToVe / Diesel"
+},
+{
+"id": 25676,
+"name": "TuPS / Skavaböle"
+},
+{
+"id": 25677,
+"name": "Turun Into"
+},
+{
+"id": 25678,
+"name": "TöTa / Mauskis"
+},
+{
+"id": 25679,
+"name": "VPV"
+},
+{
+"id": 25680,
+"name": "Vaajakoski / Reds II"
+},
+{
+"id": 25681,
+"name": "Valtti / TDJ"
+},
+{
+"id": 25682,
+"name": "Valtti III"
+},
+{
+"id": 25683,
+"name": "Valtti IV"
+},
+{
+"id": 25684,
+"name": "Varapelaajat"
+},
+{
+"id": 25685,
+"name": "Ylöjärvi / Marjastajat"
+},
+{
+"id": 25686,
+"name": "Åbo reUnited"
+},
+{
+"id": 25687,
+"name": "RiPS II"
+},
+{
+"id": 25714,
+"name": "POHU / CJ United"
+},
+{
+"id": 25738,
+"name": "OsPa"
+},
+{
+"id": 25743,
+"name": "Lappee"
+},
+{
+"id": 25768,
+"name": "Ylivieska"
+},
+{
+"id": 25769,
+"name": "Zulimanit"
+},
+{
+"id": 25783,
+"name": "Kungliga Wasa"
+},
+{
+"id": 25784,
+"name": "NIK"
+},
+{
+"id": 26377,
+"name": "Lahti W"
+},
+{
+"id": 26378,
+"name": "RoPS W"
+},
+{
+"id": 27104,
+"name": "Finland U16 W"
+},
+{
+"id": 27105,
+"name": "Finland U17 W"
+},
+{
+"id": 27106,
+"name": "Finland U18 W"
+},
+{
+"id": 27107,
+"name": "Finland U19 W"
+},
+{
+"id": 27108,
+"name": "Finland U23 W"
+},
+{
+"id": 27312,
+"name": "Kurkimaen Kisa"
+},
+{
+"id": 27394,
+"name": "TPS 2"
+},
+{
+"id": 27396,
+"name": "KTP W"
+},
+{
+"id": 27397,
+"name": "EBK W"
+},
+{
+"id": 27659,
+"name": "IF Gnistan"
+},
+{
+"id": 27671,
+"name": "TiPS/U21"
+},
+{
+"id": 27673,
+"name": "Germania Helsinki"
+},
+{
+"id": 27674,
+"name": "JIPPO II"
+},
+{
+"id": 27701,
+"name": "Jaro 2"
+},
+{
+"id": 28085,
+"name": "HJS Akatemia W"
+},
+{
+"id": 28542,
+"name": "Akademisk Boll Club"
+},
+{
+"id": 28543,
+"name": "Hangö IK"
+},
+{
+"id": 28544,
+"name": "FC City"
+},
+{
+"id": 28545,
+"name": "Millbrook"
+},
+{
+"id": 28546,
+"name": "FC Fortuna Helsinki"
+},
+{
+"id": 28655,
+"name": "Edustus STPS"
+},
+{
+"id": 28656,
+"name": "Lahden United"
+}
+]

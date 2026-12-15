@@ -1,0 +1,498 @@
+[
+{
+"id": 586,
+"name": "FK Zalgiris Vilnius"
+},
+{
+"id": 612,
+"name": "Suduva Marijampole"
+},
+{
+"id": 638,
+"name": "FK Trakai"
+},
+{
+"id": 686,
+"name": "Atlantas"
+},
+{
+"id": 2272,
+"name": "Stumbras"
+},
+{
+"id": 3856,
+"name": "Atmosfera"
+},
+{
+"id": 3857,
+"name": "BFA"
+},
+{
+"id": 3858,
+"name": "Banga"
+},
+{
+"id": 3859,
+"name": "Dainava"
+},
+{
+"id": 3860,
+"name": "Džiugas Telšiai"
+},
+{
+"id": 3861,
+"name": "Hegelmann Litauen"
+},
+{
+"id": 3862,
+"name": "Jonava"
+},
+{
+"id": 3863,
+"name": "Kupiškis"
+},
+{
+"id": 3864,
+"name": "Minija"
+},
+{
+"id": 3865,
+"name": "Nevėžis"
+},
+{
+"id": 3866,
+"name": "Pakruojis"
+},
+{
+"id": 3867,
+"name": "Stumbras II"
+},
+{
+"id": 3868,
+"name": "Trakai II"
+},
+{
+"id": 3869,
+"name": "Vilniaus Vytis"
+},
+{
+"id": 3870,
+"name": "Šiauliai"
+},
+{
+"id": 3871,
+"name": "Žalgiris II"
+},
+{
+"id": 3872,
+"name": "Kauno Žalgiris"
+},
+{
+"id": 3873,
+"name": "Palanga"
+},
+{
+"id": 3874,
+"name": "Panevėžys"
+},
+{
+"id": 5568,
+"name": "United CMAC"
+},
+{
+"id": 7882,
+"name": "Astana U19"
+},
+{
+"id": 7896,
+"name": "Dinamo Zagreb U19"
+},
+{
+"id": 7919,
+"name": "Olympique Lyonnais U19"
+},
+{
+"id": 7938,
+"name": "Valencia U19"
+},
+{
+"id": 10696,
+"name": "Ekranas"
+},
+{
+"id": 10891,
+"name": "Gintra-Universitetas W"
+},
+{
+"id": 11882,
+"name": "Koralas"
+},
+{
+"id": 11883,
+"name": "NFA Kaunas"
+},
+{
+"id": 11884,
+"name": "Utenis Utena"
+},
+{
+"id": 11885,
+"name": "Tauras"
+},
+{
+"id": 11886,
+"name": "Utenis II"
+},
+{
+"id": 11887,
+"name": "Šilutė"
+},
+{
+"id": 11888,
+"name": "Kaunas"
+},
+{
+"id": 11889,
+"name": "Kražantė"
+},
+{
+"id": 11890,
+"name": "Lokomotyvas Radviliškis"
+},
+{
+"id": 11891,
+"name": "Šilas"
+},
+{
+"id": 11892,
+"name": "Auska"
+},
+{
+"id": 11893,
+"name": "FK Panevezys"
+},
+{
+"id": 11894,
+"name": "Kruoja II"
+},
+{
+"id": 11895,
+"name": "MRU"
+},
+{
+"id": 11896,
+"name": "Baltija"
+},
+{
+"id": 11897,
+"name": "Žalgirietis"
+},
+{
+"id": 11898,
+"name": "Granitas Klaipėda"
+},
+{
+"id": 11899,
+"name": "Polonija"
+},
+{
+"id": 11900,
+"name": "Granitas"
+},
+{
+"id": 11901,
+"name": "Kedainiai"
+},
+{
+"id": 11902,
+"name": "Venta"
+},
+{
+"id": 11903,
+"name": "Kruoja"
+},
+{
+"id": 11904,
+"name": "Vilnius"
+},
+{
+"id": 13971,
+"name": "Kauno Žalgiris II"
+},
+{
+"id": 13972,
+"name": "Panevėžys II"
+},
+{
+"id": 14380,
+"name": "Ateitis"
+},
+{
+"id": 14381,
+"name": "Aukštaitija"
+},
+{
+"id": 14382,
+"name": "Babrungas"
+},
+{
+"id": 14383,
+"name": "Juventa-99"
+},
+{
+"id": 14384,
+"name": "Neptūną Klaipėda"
+},
+{
+"id": 14385,
+"name": "Radviliškis"
+},
+{
+"id": 14386,
+"name": "Rosą Klaipėda"
+},
+{
+"id": 14387,
+"name": "Saned Joniškis"
+},
+{
+"id": 14388,
+"name": "Sveikata"
+},
+{
+"id": 14389,
+"name": "Tera"
+},
+{
+"id": 14390,
+"name": "Vidzgiris"
+},
+{
+"id": 14391,
+"name": "Viltis Vilnius"
+},
+{
+"id": 16522,
+"name": "Banga II"
+},
+{
+"id": 16523,
+"name": "Sūduva II"
+},
+{
+"id": 16673,
+"name": "Fortūna Kaunas"
+},
+{
+"id": 16674,
+"name": "Garliava"
+},
+{
+"id": 16675,
+"name": "Klaipėdos FM"
+},
+{
+"id": 16676,
+"name": "Panerys Vilnius"
+},
+{
+"id": 16747,
+"name": "Be1 NFA"
+},
+{
+"id": 17704,
+"name": "Žalgiris U19"
+},
+{
+"id": 18751,
+"name": "Šiauliai II"
+},
+{
+"id": 18840,
+"name": "FA Šiauliai II"
+},
+{
+"id": 18863,
+"name": "Alternatyvus FK"
+},
+{
+"id": 18864,
+"name": "Ataka Vilnius"
+},
+{
+"id": 18865,
+"name": "Ave.Ko"
+},
+{
+"id": 18866,
+"name": "Baltai"
+},
+{
+"id": 18867,
+"name": "Dembava"
+},
+{
+"id": 18868,
+"name": "FKS Ukmergė"
+},
+{
+"id": 18869,
+"name": "Geležinis Vilkas"
+},
+{
+"id": 18870,
+"name": "Kazlų Rūda Kaunas"
+},
+{
+"id": 18871,
+"name": "Medžiai Vilnius"
+},
+{
+"id": 18872,
+"name": "Nadruvis"
+},
+{
+"id": 18873,
+"name": "Nemunas"
+},
+{
+"id": 18874,
+"name": "Pozityvūs"
+},
+{
+"id": 18875,
+"name": "Saulininkas"
+},
+{
+"id": 18876,
+"name": "Sendvaris"
+},
+{
+"id": 18877,
+"name": "TOP Kickers"
+},
+{
+"id": 18878,
+"name": "TransINVEST Vilnius"
+},
+{
+"id": 18879,
+"name": "Trivartis Vilnius"
+},
+{
+"id": 18880,
+"name": "VGTU Vilkai"
+},
+{
+"id": 18881,
+"name": "Šturmas"
+},
+{
+"id": 21235,
+"name": "Futboliukas Vilnius"
+},
+{
+"id": 21236,
+"name": "Pabradė"
+},
+{
+"id": 21237,
+"name": "Sirijus Klaipėda"
+},
+{
+"id": 21266,
+"name": "Navigatoriai Vilnius"
+},
+{
+"id": 21267,
+"name": "Vova Vilnius"
+},
+{
+"id": 22396,
+"name": "Klaipėdos FM U19"
+},
+{
+"id": 23156,
+"name": "Hegelmann II"
+},
+{
+"id": 23452,
+"name": "Euforija"
+},
+{
+"id": 23453,
+"name": "Katastrofa Vilnius"
+},
+{
+"id": 23454,
+"name": "Sviedinys Vilnius"
+},
+{
+"id": 23455,
+"name": "Utenos Utena"
+},
+{
+"id": 23456,
+"name": "Širvėna Biržai"
+},
+{
+"id": 23602,
+"name": "Lithuania U19 W"
+},
+{
+"id": 25919,
+"name": "Vilnius FA"
+},
+{
+"id": 25920,
+"name": "Narjanta Kupiškis"
+},
+{
+"id": 25921,
+"name": "Cementininkas Akmenė"
+},
+{
+"id": 26030,
+"name": "Pempininkai Gargždai"
+},
+{
+"id": 26616,
+"name": "Be1 U19"
+},
+{
+"id": 27145,
+"name": "Lithuania U16 W"
+},
+{
+"id": 27557,
+"name": "Transinvest 2"
+},
+{
+"id": 27704,
+"name": "FK Inter Nemencine"
+},
+{
+"id": 27705,
+"name": "FK Jurbarko Imsre"
+},
+{
+"id": 27706,
+"name": "FK Ketera"
+},
+{
+"id": 27707,
+"name": "FK Sumskas"
+},
+{
+"id": 27708,
+"name": "Kaunas City FA"
+},
+{
+"id": 27709,
+"name": "OG Kaišiadorys"
+},
+{
+"id": 27710,
+"name": "Svyturys"
+}
+]

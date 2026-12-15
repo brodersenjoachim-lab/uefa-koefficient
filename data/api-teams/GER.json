@@ -1,0 +1,4786 @@
+[
+{
+"id": 157,
+"name": "Bayern München"
+},
+{
+"id": 158,
+"name": "Fortuna Düsseldorf"
+},
+{
+"id": 159,
+"name": "Hertha BSC"
+},
+{
+"id": 160,
+"name": "SC Freiburg"
+},
+{
+"id": 161,
+"name": "VfL Wolfsburg"
+},
+{
+"id": 162,
+"name": "Werder Bremen"
+},
+{
+"id": 163,
+"name": "Borussia Mönchengladbach"
+},
+{
+"id": 164,
+"name": "FSV Mainz 05"
+},
+{
+"id": 165,
+"name": "Borussia Dortmund"
+},
+{
+"id": 166,
+"name": "Hannover 96"
+},
+{
+"id": 167,
+"name": "1899 Hoffenheim"
+},
+{
+"id": 168,
+"name": "Bayer Leverkusen"
+},
+{
+"id": 169,
+"name": "Eintracht Frankfurt"
+},
+{
+"id": 170,
+"name": "FC Augsburg"
+},
+{
+"id": 171,
+"name": "1. FC Nürnberg"
+},
+{
+"id": 172,
+"name": "VfB Stuttgart"
+},
+{
+"id": 173,
+"name": "RB Leipzig"
+},
+{
+"id": 174,
+"name": "FC Schalke 04"
+},
+{
+"id": 175,
+"name": "Hamburger SV"
+},
+{
+"id": 176,
+"name": "VfL Bochum"
+},
+{
+"id": 177,
+"name": "SSV Jahn Regensburg"
+},
+{
+"id": 178,
+"name": "SpVgg Greuther Fürth"
+},
+{
+"id": 179,
+"name": "1. FC Magdeburg"
+},
+{
+"id": 180,
+"name": "1. FC Heidenheim"
+},
+{
+"id": 181,
+"name": "SV Darmstadt 98"
+},
+{
+"id": 182,
+"name": "Union Berlin"
+},
+{
+"id": 183,
+"name": "Dynamo Dresden"
+},
+{
+"id": 184,
+"name": "FC Ingolstadt 04"
+},
+{
+"id": 185,
+"name": "SC Paderborn 07"
+},
+{
+"id": 186,
+"name": "FC St. Pauli"
+},
+{
+"id": 187,
+"name": "MSV Duisburg"
+},
+{
+"id": 188,
+"name": "Arminia Bielefeld"
+},
+{
+"id": 189,
+"name": "SV Sandhausen"
+},
+{
+"id": 190,
+"name": "Erzgebirge Aue"
+},
+{
+"id": 191,
+"name": "Holstein Kiel"
+},
+{
+"id": 192,
+"name": "1. FC Köln"
+},
+{
+"id": 744,
+"name": "Eintracht Braunschweig"
+},
+{
+"id": 745,
+"name": "1. FC Kaiserslautern"
+},
+{
+"id": 784,
+"name": "Würzburger Kickers"
+},
+{
+"id": 785,
+"name": "Karlsruher SC"
+},
+{
+"id": 786,
+"name": "TSV 1860 München"
+},
+{
+"id": 1313,
+"name": "Preußen Münster"
+},
+{
+"id": 1314,
+"name": "SpVgg Unterhaching"
+},
+{
+"id": 1315,
+"name": "FSV Zwickau"
+},
+{
+"id": 1316,
+"name": "Hallescher FC"
+},
+{
+"id": 1317,
+"name": "SG Sonnenhof Grossaspach"
+},
+{
+"id": 1318,
+"name": "SV Meppen"
+},
+{
+"id": 1319,
+"name": "SV Wehen"
+},
+{
+"id": 1320,
+"name": "Energie Cottbus"
+},
+{
+"id": 1321,
+"name": "Hansa Rostock"
+},
+{
+"id": 1322,
+"name": "KFC Uerdingen 05"
+},
+{
+"id": 1323,
+"name": "Sportfreunde Lotte"
+},
+{
+"id": 1324,
+"name": "VfL Osnabrück"
+},
+{
+"id": 1325,
+"name": "FC Carl Zeiss Jena"
+},
+{
+"id": 1326,
+"name": "Fortuna Köln"
+},
+{
+"id": 1327,
+"name": "VfR Aalen"
+},
+{
+"id": 1328,
+"name": "Chemnitzer FC"
+},
+{
+"id": 1329,
+"name": "FC Rot-Weiß Erfurt"
+},
+{
+"id": 1330,
+"name": "Werder Bremen II"
+},
+{
+"id": 1331,
+"name": "FSV Mainz 05 II"
+},
+{
+"id": 1332,
+"name": "FSV Frankfurt"
+},
+{
+"id": 1618,
+"name": "BFC Preussen"
+},
+{
+"id": 1619,
+"name": "FC 08 Villingen"
+},
+{
+"id": 1620,
+"name": "FC Viktoria Köln"
+},
+{
+"id": 1621,
+"name": "Rot-Weiß Essen"
+},
+{
+"id": 1622,
+"name": "SV Babelsberg 03"
+},
+{
+"id": 1623,
+"name": "SV Drochtersen/Assel"
+},
+{
+"id": 1624,
+"name": "FV Ravensburg"
+},
+{
+"id": 1625,
+"name": "VfB Lübeck"
+},
+{
+"id": 1626,
+"name": "FC Astoria Walldorf"
+},
+{
+"id": 1627,
+"name": "Eintracht Trier"
+},
+{
+"id": 1628,
+"name": "Kickers Offenbach"
+},
+{
+"id": 1629,
+"name": "SG Wattenscheid 09"
+},
+{
+"id": 1630,
+"name": "Bremer SV"
+},
+{
+"id": 1631,
+"name": "Eintracht Norderstedt"
+},
+{
+"id": 1632,
+"name": "Germania Egestorf"
+},
+{
+"id": 1633,
+"name": "SC Hauenstein"
+},
+{
+"id": 1634,
+"name": "FC 08 Homburg"
+},
+{
+"id": 1635,
+"name": "FC Schweinfurt 05"
+},
+{
+"id": 1636,
+"name": "BFC Dynamo"
+},
+{
+"id": 1637,
+"name": "Bonner SC"
+},
+{
+"id": 1638,
+"name": "FC Nöttingen"
+},
+{
+"id": 1639,
+"name": "FC Saarbrücken"
+},
+{
+"id": 1640,
+"name": "Sportfreunde Dorfmerkingen"
+},
+{
+"id": 1641,
+"name": "SV Morlautern"
+},
+{
+"id": 1642,
+"name": "FC Rielasingen-Arlen"
+},
+{
+"id": 1643,
+"name": "Germania Halberstadt"
+},
+{
+"id": 1644,
+"name": "Leher TS"
+},
+{
+"id": 1645,
+"name": "Lüneburger SK Hansa"
+},
+{
+"id": 1646,
+"name": "SV Eichede"
+},
+{
+"id": 1647,
+"name": "TuS Erndtebrück"
+},
+{
+"id": 1648,
+"name": "TuS Koblenz"
+},
+{
+"id": 1649,
+"name": "Weiche Flensburg"
+},
+{
+"id": 1650,
+"name": "SV Rodinghausen"
+},
+{
+"id": 1651,
+"name": "BSG Chemie Leipzig"
+},
+{
+"id": 1652,
+"name": "SSV Ulm 1846"
+},
+{
+"id": 1653,
+"name": "BSC Hastedt"
+},
+{
+"id": 1654,
+"name": "FC Lok Stendal"
+},
+{
+"id": 1655,
+"name": "SSV Jeddeloh"
+},
+{
+"id": 1656,
+"name": "TSV Steinbach"
+},
+{
+"id": 1657,
+"name": "TuS RW Koblenz"
+},
+{
+"id": 1658,
+"name": "Rot-weiss Oberhausen"
+},
+{
+"id": 1659,
+"name": "CFR Pforzheim"
+},
+{
+"id": 1660,
+"name": "SV Elversberg"
+},
+{
+"id": 1661,
+"name": "SV Linx"
+},
+{
+"id": 1662,
+"name": "Tus Dassendorf"
+},
+{
+"id": 1663,
+"name": "Wormatia Worms"
+},
+{
+"id": 1858,
+"name": "1899 Hoffenheim W"
+},
+{
+"id": 1859,
+"name": "Bayer Leverkusen W"
+},
+{
+"id": 1860,
+"name": "Bayern Munich W"
+},
+{
+"id": 1861,
+"name": "MSV Duisburg W"
+},
+{
+"id": 1862,
+"name": "SC Sand W"
+},
+{
+"id": 1863,
+"name": "VfL Wolfsburg W"
+},
+{
+"id": 1864,
+"name": "Borussia Monchengladbach W"
+},
+{
+"id": 1865,
+"name": "FF USV Jena W"
+},
+{
+"id": 1866,
+"name": "Frankfurt W"
+},
+{
+"id": 1867,
+"name": "SC Freiburg W"
+},
+{
+"id": 1868,
+"name": "SGS Essen W"
+},
+{
+"id": 1869,
+"name": "Turbine Potsdam W"
+},
+{
+"id": 1870,
+"name": "Werder Bremen W"
+},
+{
+"id": 1871,
+"name": "FC Koln W"
+},
+{
+"id": 4259,
+"name": "Alemannia Aachen"
+},
+{
+"id": 4260,
+"name": "Atlas Delmenhorst"
+},
+{
+"id": 4261,
+"name": "Baunatal"
+},
+{
+"id": 4262,
+"name": "Eichstätt"
+},
+{
+"id": 4263,
+"name": "Oberneuland"
+},
+{
+"id": 4264,
+"name": "Salmrohr"
+},
+{
+"id": 4265,
+"name": "Verl"
+},
+{
+"id": 4266,
+"name": "Viktoria Berlin"
+},
+{
+"id": 4267,
+"name": "Wacker Nordhausen"
+},
+{
+"id": 4268,
+"name": "Waldhof Mannheim"
+},
+{
+"id": 4674,
+"name": "Bayern München II"
+},
+{
+"id": 7886,
+"name": "Bayer Leverkusen U19"
+},
+{
+"id": 7887,
+"name": "Bayern München U19"
+},
+{
+"id": 7890,
+"name": "Borussia Dortmund U19"
+},
+{
+"id": 7924,
+"name": "RB Leipzig U19"
+},
+{
+"id": 7954,
+"name": "Hertha BSC U19"
+},
+{
+"id": 7955,
+"name": "Hoffenheim U19"
+},
+{
+"id": 7967,
+"name": "Schalke 04 U19"
+},
+{
+"id": 9322,
+"name": "1860 Rosenheim"
+},
+{
+"id": 9323,
+"name": "Aubstadt"
+},
+{
+"id": 9324,
+"name": "Augsburg II"
+},
+{
+"id": 9325,
+"name": "Bayreuth"
+},
+{
+"id": 9326,
+"name": "Buchbach"
+},
+{
+"id": 9327,
+"name": "Garching"
+},
+{
+"id": 9328,
+"name": "Greuther Fürth II"
+},
+{
+"id": 9329,
+"name": "Heimstetten"
+},
+{
+"id": 9330,
+"name": "Illertissen"
+},
+{
+"id": 9331,
+"name": "Memmingen"
+},
+{
+"id": 9332,
+"name": "Nürnberg II"
+},
+{
+"id": 9333,
+"name": "Rain / Lech"
+},
+{
+"id": 9334,
+"name": "Schalding-Heining"
+},
+{
+"id": 9335,
+"name": "Türkgücü-Ataspor"
+},
+{
+"id": 9336,
+"name": "Viktoria Aschaffenburg"
+},
+{
+"id": 9337,
+"name": "Wacker Burghausen"
+},
+{
+"id": 9338,
+"name": "Altona 93"
+},
+{
+"id": 9339,
+"name": "HSC Hannover"
+},
+{
+"id": 9340,
+"name": "Hamburger SV II"
+},
+{
+"id": 9341,
+"name": "Hannover 96 II"
+},
+{
+"id": 9342,
+"name": "Havelse"
+},
+{
+"id": 9343,
+"name": "Heider SV"
+},
+{
+"id": 9344,
+"name": "Holstein Kiel II"
+},
+{
+"id": 9345,
+"name": "Schwarz-Weiß Rehden"
+},
+{
+"id": 9346,
+"name": "St. Pauli II"
+},
+{
+"id": 9347,
+"name": "VfB Oldenburg"
+},
+{
+"id": 9348,
+"name": "Wolfsburg II"
+},
+{
+"id": 9349,
+"name": "Altglienicke"
+},
+{
+"id": 9350,
+"name": "Auerbach"
+},
+{
+"id": 9351,
+"name": "BAK '07"
+},
+{
+"id": 9352,
+"name": "Bischofswerdaer FV"
+},
+{
+"id": 9353,
+"name": "Hertha BSC II"
+},
+{
+"id": 9354,
+"name": "Lichtenberg"
+},
+{
+"id": 9355,
+"name": "Lokomotive Leipzig"
+},
+{
+"id": 9356,
+"name": "Optik Rathenow"
+},
+{
+"id": 9357,
+"name": "Union Fürstenwalde"
+},
+{
+"id": 9358,
+"name": "ZFC Meuselwitz"
+},
+{
+"id": 9359,
+"name": "Bahlinger SC"
+},
+{
+"id": 9360,
+"name": "Balingen"
+},
+{
+"id": 9361,
+"name": "Bayern Alzenau"
+},
+{
+"id": 9362,
+"name": "FC Gießen"
+},
+{
+"id": 9363,
+"name": "Freiburg II"
+},
+{
+"id": 9364,
+"name": "Hoffenheim II"
+},
+{
+"id": 9365,
+"name": "Pirmasens"
+},
+{
+"id": 9366,
+"name": "Bergisch Gladbach"
+},
+{
+"id": 9367,
+"name": "Borussia Dortmund II"
+},
+{
+"id": 9368,
+"name": "Borussia M'gladbach II"
+},
+{
+"id": 9369,
+"name": "Fortuna Düsseldorf II"
+},
+{
+"id": 9370,
+"name": "Homberg"
+},
+{
+"id": 9371,
+"name": "Köln II"
+},
+{
+"id": 9372,
+"name": "Lippstadt 08"
+},
+{
+"id": 9373,
+"name": "Schalke 04 II"
+},
+{
+"id": 9374,
+"name": "TuS Haltern"
+},
+{
+"id": 9375,
+"name": "Wuppertaler SV"
+},
+{
+"id": 10245,
+"name": "Alemannia Aachen U19"
+},
+{
+"id": 10246,
+"name": "Arminia Bielefeld U19"
+},
+{
+"id": 10247,
+"name": "Augsburg U19"
+},
+{
+"id": 10248,
+"name": "Bochum U19"
+},
+{
+"id": 10249,
+"name": "Borussia M'bach U19"
+},
+{
+"id": 10250,
+"name": "Chemnitzer FC U19"
+},
+{
+"id": 10251,
+"name": "Dynamo Dresden U19"
+},
+{
+"id": 10252,
+"name": "Eintracht Frankf U19"
+},
+{
+"id": 10253,
+"name": "Energie Cottbus U19"
+},
+{
+"id": 10254,
+"name": "Fortuna Düsseldorf U19"
+},
+{
+"id": 10255,
+"name": "Freiburg U19"
+},
+{
+"id": 10256,
+"name": "Greuther Fürth U19"
+},
+{
+"id": 10257,
+"name": "Hamburger SV U19"
+},
+{
+"id": 10258,
+"name": "Hannover 96 U19"
+},
+{
+"id": 10259,
+"name": "Heidenheim U19"
+},
+{
+"id": 10260,
+"name": "Holstein Kiel U19"
+},
+{
+"id": 10261,
+"name": "Ingolstadt U19"
+},
+{
+"id": 10262,
+"name": "Kaiserslautern U19"
+},
+{
+"id": 10263,
+"name": "Karlsruher SC U19"
+},
+{
+"id": 10264,
+"name": "Kickers Offenbach U19"
+},
+{
+"id": 10265,
+"name": "Köln U19"
+},
+{
+"id": 10266,
+"name": "MSV Duisburg U19"
+},
+{
+"id": 10267,
+"name": "Magdeburg U19"
+},
+{
+"id": 10268,
+"name": "Mainz 05 U19"
+},
+{
+"id": 10269,
+"name": "Niendorfer TSV U19"
+},
+{
+"id": 10270,
+"name": "Preußen Münster U19"
+},
+{
+"id": 10271,
+"name": "RW Oberhausen U19"
+},
+{
+"id": 10272,
+"name": "St. Pauli U19"
+},
+{
+"id": 10273,
+"name": "Stuttgart U19"
+},
+{
+"id": 10274,
+"name": "Ulm U19"
+},
+{
+"id": 10275,
+"name": "Union Berlin U19"
+},
+{
+"id": 10276,
+"name": "Viktoria Köln U19"
+},
+{
+"id": 10277,
+"name": "Werder Bremen U19"
+},
+{
+"id": 10278,
+"name": "Wolfsburg U19"
+},
+{
+"id": 10279,
+"name": "Wuppertaler SV U19"
+},
+{
+"id": 12723,
+"name": "1. FC Merseburg"
+},
+{
+"id": 12724,
+"name": "1860 München II"
+},
+{
+"id": 12725,
+"name": "1880 Wasserburg"
+},
+{
+"id": 12726,
+"name": "ASC Dortmund"
+},
+{
+"id": 12727,
+"name": "ATSV Erlangen"
+},
+{
+"id": 12728,
+"name": "Abtswind"
+},
+{
+"id": 12729,
+"name": "Arminia Hannover"
+},
+{
+"id": 12730,
+"name": "Arminia Ludwigshafen"
+},
+{
+"id": 12731,
+"name": "BSC Süd 05"
+},
+{
+"id": 12732,
+"name": "Bad Vilbel"
+},
+{
+"id": 12734,
+"name": "Barmbek-Uhlenhorst"
+},
+{
+"id": 12735,
+"name": "Barockstadt Fulda-Lehn."
+},
+{
+"id": 12736,
+"name": "Basara Mainz"
+},
+{
+"id": 12737,
+"name": "Bayern Hof"
+},
+{
+"id": 12738,
+"name": "Berliner SC"
+},
+{
+"id": 12739,
+"name": "Blau-Weiß 90 Berlin"
+},
+{
+"id": 12741,
+"name": "Bordesholm"
+},
+{
+"id": 12742,
+"name": "Borussia Hildesheim"
+},
+{
+"id": 12743,
+"name": "Bramfelder SV"
+},
+{
+"id": 12745,
+"name": "Brinkumer SV"
+},
+{
+"id": 12746,
+"name": "Buchholz"
+},
+{
+"id": 12747,
+"name": "Budissa Bautzen"
+},
+{
+"id": 12748,
+"name": "Carl Zeiss Jena II"
+},
+{
+"id": 12749,
+"name": "Cronenberger SC"
+},
+{
+"id": 12750,
+"name": "Dachau"
+},
+{
+"id": 12751,
+"name": "Deisenhofen"
+},
+{
+"id": 12754,
+"name": "Düren Merzenich"
+},
+{
+"id": 12755,
+"name": "Eddersheim"
+},
+{
+"id": 12756,
+"name": "Eilenburg"
+},
+{
+"id": 12757,
+"name": "Eintracht Bamberg"
+},
+{
+"id": 12758,
+"name": "Eintracht Celle"
+},
+{
+"id": 12759,
+"name": "Eintracht Mahlsdorf"
+},
+{
+"id": 12760,
+"name": "Eintracht Northeim"
+},
+{
+"id": 12761,
+"name": "Eintracht Stadtallendorf"
+},
+{
+"id": 12762,
+"name": "Eltersdorf"
+},
+{
+"id": 12763,
+"name": "Empor Berlin"
+},
+{
+"id": 12764,
+"name": "FC Bocholt"
+},
+{
+"id": 12765,
+"name": "FSV Duisburg"
+},
+{
+"id": 12766,
+"name": "FT Braunschweig"
+},
+{
+"id": 12767,
+"name": "FV Engers 07"
+},
+{
+"id": 12768,
+"name": "Frechen"
+},
+{
+"id": 12769,
+"name": "Geestemünde"
+},
+{
+"id": 12770,
+"name": "Gifhorn"
+},
+{
+"id": 12771,
+"name": "Ginsheim"
+},
+{
+"id": 12773,
+"name": "Gonsenheim"
+},
+{
+"id": 12774,
+"name": "Großbardorf"
+},
+{
+"id": 12777,
+"name": "Göppinger SV"
+},
+{
+"id": 12778,
+"name": "Hagen / ​Uthlede"
+},
+{
+"id": 12779,
+"name": "Hanau 93"
+},
+{
+"id": 12780,
+"name": "Hankofen-Hailing"
+},
+{
+"id": 12781,
+"name": "Hassia Bingen"
+},
+{
+"id": 12782,
+"name": "Heeslinger SC"
+},
+{
+"id": 12783,
+"name": "Hemelingen"
+},
+{
+"id": 12784,
+"name": "Hennef 05"
+},
+{
+"id": 12785,
+"name": "Hertha Wiesbach"
+},
+{
+"id": 12786,
+"name": "Hertha Zehlendorf"
+},
+{
+"id": 12787,
+"name": "Hessen Dreieich"
+},
+{
+"id": 12788,
+"name": "Hessen Kassel"
+},
+{
+"id": 12790,
+"name": "Hilden"
+},
+{
+"id": 12791,
+"name": "Ilshofen"
+},
+{
+"id": 12792,
+"name": "Ingolstadt II"
+},
+{
+"id": 12794,
+"name": "Inter Türkspor Kiel"
+},
+{
+"id": 12795,
+"name": "International Leipzig"
+},
+{
+"id": 12796,
+"name": "Ismaning"
+},
+{
+"id": 12798,
+"name": "Jahn Regensburg II"
+},
+{
+"id": 12799,
+"name": "Kaan-Marienborn"
+},
+{
+"id": 12800,
+"name": "Kaiserslautern II"
+},
+{
+"id": 12804,
+"name": "Kickers Emden"
+},
+{
+"id": 12805,
+"name": "Kirchanschöring"
+},
+{
+"id": 12807,
+"name": "Kottern"
+},
+{
+"id": 12808,
+"name": "Kray"
+},
+{
+"id": 12809,
+"name": "Luckenwalde"
+},
+{
+"id": 12811,
+"name": "Lupo-Martini"
+},
+{
+"id": 12813,
+"name": "Martinroda"
+},
+{
+"id": 12814,
+"name": "Meinerzhagen"
+},
+{
+"id": 12818,
+"name": "Monheim"
+},
+{
+"id": 12819,
+"name": "Neckarsulmer SU"
+},
+{
+"id": 12820,
+"name": "Neustrelitz"
+},
+{
+"id": 12821,
+"name": "Niendorfer TSV"
+},
+{
+"id": 12822,
+"name": "Oberachern"
+},
+{
+"id": 12823,
+"name": "Oranienburger FC"
+},
+{
+"id": 12826,
+"name": "Osdorf"
+},
+{
+"id": 12827,
+"name": "Paderborn II"
+},
+{
+"id": 12828,
+"name": "Paloma"
+},
+{
+"id": 12830,
+"name": "Petershagen-Eggersdorf"
+},
+{
+"id": 12831,
+"name": "Phönix Lübeck"
+},
+{
+"id": 12832,
+"name": "Pipinsried"
+},
+{
+"id": 12833,
+"name": "Plauen"
+},
+{
+"id": 12836,
+"name": "Pullach"
+},
+{
+"id": 12838,
+"name": "Roland Beckum"
+},
+{
+"id": 12839,
+"name": "Rot Weiss Ahlen"
+},
+{
+"id": 12843,
+"name": "Röchling Völklingen"
+},
+{
+"id": 12844,
+"name": "SF Baumberg"
+},
+{
+"id": 12845,
+"name": "SF Hamborn"
+},
+{
+"id": 12846,
+"name": "SGV Freiberg"
+},
+{
+"id": 12847,
+"name": "SSVg Velbert"
+},
+{
+"id": 12848,
+"name": "Schonnebeck"
+},
+{
+"id": 12849,
+"name": "Schwaben Augsburg"
+},
+{
+"id": 12850,
+"name": "Schwabmünchen"
+},
+{
+"id": 12851,
+"name": "Schwachhausen"
+},
+{
+"id": 12852,
+"name": "Seligenporten"
+},
+{
+"id": 12853,
+"name": "Siegburger SV"
+},
+{
+"id": 12858,
+"name": "Sparta Lichtenberg"
+},
+{
+"id": 12862,
+"name": "Straelen"
+},
+{
+"id": 12863,
+"name": "Strausberg"
+},
+{
+"id": 12867,
+"name": "Stuttgart II"
+},
+{
+"id": 12868,
+"name": "Stuttgarter Kickers"
+},
+{
+"id": 12871,
+"name": "TB Uphusen"
+},
+{
+"id": 12872,
+"name": "TSB Flensburg"
+},
+{
+"id": 12873,
+"name": "TVD Velbert"
+},
+{
+"id": 12874,
+"name": "Tasmania Berlin"
+},
+{
+"id": 12876,
+"name": "Tennis Borussia"
+},
+{
+"id": 12878,
+"name": "Teutonia Ottensen"
+},
+{
+"id": 12880,
+"name": "Todesfelde"
+},
+{
+"id": 12881,
+"name": "TuRU 1880 Düsseldorf"
+},
+{
+"id": 12882,
+"name": "Türkspor Augsburg"
+},
+{
+"id": 12885,
+"name": "Union Sandersdorf"
+},
+{
+"id": 12886,
+"name": "Unterföhring"
+},
+{
+"id": 12888,
+"name": "VfL Oldenburg"
+},
+{
+"id": 12889,
+"name": "VfR Mannheim"
+},
+{
+"id": 12890,
+"name": "Victoria Hamburg"
+},
+{
+"id": 12892,
+"name": "Viktoria Griesheim"
+},
+{
+"id": 12893,
+"name": "Vilzing"
+},
+{
+"id": 12894,
+"name": "Waldgirmes"
+},
+{
+"id": 12896,
+"name": "Westfalia Herne"
+},
+{
+"id": 12897,
+"name": "Wiedenbrück"
+},
+{
+"id": 12898,
+"name": "Würzburger FV"
+},
+{
+"id": 13932,
+"name": "Reutlingen"
+},
+{
+"id": 13933,
+"name": "Alemannia Waldalgesheim"
+},
+{
+"id": 13934,
+"name": "Neubrandenburg 04"
+},
+{
+"id": 13935,
+"name": "Sportfreunde Siegen"
+},
+{
+"id": 13936,
+"name": "Waldkirch"
+},
+{
+"id": 13937,
+"name": "Aumund-Vegesack"
+},
+{
+"id": 13938,
+"name": "Pfeddersheim"
+},
+{
+"id": 13939,
+"name": "Schott Jena"
+},
+{
+"id": 13940,
+"name": "VfR Neumünster"
+},
+{
+"id": 13941,
+"name": "Wilhelmshaven"
+},
+{
+"id": 13942,
+"name": "Falkensee-Finkenkrug"
+},
+{
+"id": 13943,
+"name": "Offenburger FV"
+},
+{
+"id": 13944,
+"name": "Roßbach / Verscheid"
+},
+{
+"id": 13945,
+"name": "Schönberg"
+},
+{
+"id": 13946,
+"name": "Anker Wismar"
+},
+{
+"id": 13947,
+"name": "Eimsbütteler TV"
+},
+{
+"id": 13948,
+"name": "Germania Windeck"
+},
+{
+"id": 13949,
+"name": "Teningen"
+},
+{
+"id": 13950,
+"name": "Zweibrücken"
+},
+{
+"id": 13951,
+"name": "Carl Zeiss Jena U19"
+},
+{
+"id": 13952,
+"name": "FSV Frankfurt U19"
+},
+{
+"id": 13953,
+"name": "Havelse U19"
+},
+{
+"id": 13954,
+"name": "Nürnberg U19"
+},
+{
+"id": 13955,
+"name": "Osnabrück U19"
+},
+{
+"id": 13956,
+"name": "Paderborn U19"
+},
+{
+"id": 13957,
+"name": "Rot-Weiss Essen U19"
+},
+{
+"id": 13958,
+"name": "Rödinghausen U19"
+},
+{
+"id": 13959,
+"name": "Stuttgarter K'rs U19"
+},
+{
+"id": 13960,
+"name": "Arminia Klosterhardt U19"
+},
+{
+"id": 13961,
+"name": "Eintracht Braunsch U19"
+},
+{
+"id": 13962,
+"name": "Fortuna Köln U19"
+},
+{
+"id": 13963,
+"name": "Unterhaching U19"
+},
+{
+"id": 13964,
+"name": "Wehen Wiesbaden U19"
+},
+{
+"id": 13965,
+"name": "1860 München U19"
+},
+{
+"id": 13966,
+"name": "Nordwest U19"
+},
+{
+"id": 14013,
+"name": "Meppen W"
+},
+{
+"id": 14014,
+"name": "Eintracht Frankfurt W"
+},
+{
+"id": 14027,
+"name": "Astoria Walldorf U19"
+},
+{
+"id": 14028,
+"name": "Darmstadt 98 U19"
+},
+{
+"id": 14029,
+"name": "Eimsbütteler TV U19"
+},
+{
+"id": 14030,
+"name": "Hallescher FC U19"
+},
+{
+"id": 14031,
+"name": "Saarbrücken U19"
+},
+{
+"id": 14032,
+"name": "Viktoria Berlin U19"
+},
+{
+"id": 14148,
+"name": "Wegberg-Beeck"
+},
+{
+"id": 14464,
+"name": "1.FC Monchengladbach"
+},
+{
+"id": 14465,
+"name": "Alfter"
+},
+{
+"id": 14466,
+"name": "Altenholz"
+},
+{
+"id": 14468,
+"name": "Auersmacher"
+},
+{
+"id": 14469,
+"name": "BW Mintard"
+},
+{
+"id": 14471,
+"name": "Benrath"
+},
+{
+"id": 14474,
+"name": "Braunschweiger SC Acosta"
+},
+{
+"id": 14476,
+"name": "Concordia Wiemelhausen"
+},
+{
+"id": 14478,
+"name": "Dudenhofen"
+},
+{
+"id": 14479,
+"name": "Dusseldorf-West"
+},
+{
+"id": 14481,
+"name": "Erlangen"
+},
+{
+"id": 14483,
+"name": "Espelkamp"
+},
+{
+"id": 14485,
+"name": "FC Gutersloh"
+},
+{
+"id": 14488,
+"name": "Freialdenhoven"
+},
+{
+"id": 14489,
+"name": "Friedberg"
+},
+{
+"id": 14494,
+"name": "Holzwickeder SC"
+},
+{
+"id": 14496,
+"name": "Husumer"
+},
+{
+"id": 14500,
+"name": "Kilia Kiel"
+},
+{
+"id": 14503,
+"name": "Krefeld-Fischeln"
+},
+{
+"id": 14506,
+"name": "Lohne"
+},
+{
+"id": 14512,
+"name": "Nordlingen"
+},
+{
+"id": 14515,
+"name": "Offenbach"
+},
+{
+"id": 14516,
+"name": "Rather"
+},
+{
+"id": 14517,
+"name": "Rellinghausen"
+},
+{
+"id": 14518,
+"name": "Rheinbach"
+},
+{
+"id": 14520,
+"name": "SC Velbert"
+},
+{
+"id": 14521,
+"name": "SC Weiche-08"
+},
+{
+"id": 14522,
+"name": "SVG Gottingen"
+},
+{
+"id": 14523,
+"name": "SW Essen"
+},
+{
+"id": 14524,
+"name": "Schott Mainz"
+},
+{
+"id": 14527,
+"name": "Sprockhovel"
+},
+{
+"id": 14530,
+"name": "TSG 1846 Bretzenheim"
+},
+{
+"id": 14531,
+"name": "TSV 1880 Wasserburg"
+},
+{
+"id": 14532,
+"name": "Usv Hengsberg"
+},
+{
+"id": 14537,
+"name": "Vohwinkel"
+},
+{
+"id": 14539,
+"name": "Wolfenbuttel"
+},
+{
+"id": 14540,
+"name": "Wulfrath"
+},
+{
+"id": 14546,
+"name": "Brunninghausen"
+},
+{
+"id": 14548,
+"name": "Einheit Rudolstadt"
+},
+{
+"id": 14549,
+"name": "Friesdorf"
+},
+{
+"id": 14550,
+"name": "Hadamar"
+},
+{
+"id": 14552,
+"name": "Jahn Hiesfeld"
+},
+{
+"id": 14553,
+"name": "Meerbusch"
+},
+{
+"id": 14554,
+"name": "Mulheimer SV 07"
+},
+{
+"id": 14555,
+"name": "Sonsbeck"
+},
+{
+"id": 14556,
+"name": "Union Nettetal"
+},
+{
+"id": 14615,
+"name": "Ahrweiler BC"
+},
+{
+"id": 14616,
+"name": "Altenoythe"
+},
+{
+"id": 14617,
+"name": "Alzey"
+},
+{
+"id": 14618,
+"name": "Amern"
+},
+{
+"id": 14619,
+"name": "Ammerthal"
+},
+{
+"id": 14620,
+"name": "Andernach"
+},
+{
+"id": 14621,
+"name": "Ansbach"
+},
+{
+"id": 14622,
+"name": "Arminia Klosterhardt"
+},
+{
+"id": 14623,
+"name": "Astoria Walldorf II"
+},
+{
+"id": 14626,
+"name": "Attendorn"
+},
+{
+"id": 14627,
+"name": "BCV Glesch / Paffendorf"
+},
+{
+"id": 14628,
+"name": "BSC Acosta"
+},
+{
+"id": 14629,
+"name": "BW Lohne"
+},
+{
+"id": 14630,
+"name": "BW Schwalbe Tündern"
+},
+{
+"id": 14632,
+"name": "Bendestorf"
+},
+{
+"id": 14633,
+"name": "Berg"
+},
+{
+"id": 14634,
+"name": "Bergisch Born"
+},
+{
+"id": 14635,
+"name": "Bersenbrück"
+},
+{
+"id": 14636,
+"name": "Bevern"
+},
+{
+"id": 14638,
+"name": "Blau-Weiß Mintard"
+},
+{
+"id": 14639,
+"name": "Bonn-Endenich"
+},
+{
+"id": 14640,
+"name": "Borussia Droeschede"
+},
+{
+"id": 14641,
+"name": "Borussia Lindenthal"
+},
+{
+"id": 14642,
+"name": "Borussia Neunkirchen"
+},
+{
+"id": 14643,
+"name": "Bottrop"
+},
+{
+"id": 14644,
+"name": "Bretzenheim"
+},
+{
+"id": 14645,
+"name": "Brilon"
+},
+{
+"id": 14646,
+"name": "Bruchsal"
+},
+{
+"id": 14647,
+"name": "Buch"
+},
+{
+"id": 14648,
+"name": "Burgaltendorf"
+},
+{
+"id": 14650,
+"name": "Bövinghausen"
+},
+{
+"id": 14653,
+"name": "Curslack-Neuengamme"
+},
+{
+"id": 14654,
+"name": "Deutz"
+},
+{
+"id": 14655,
+"name": "Diefflen"
+},
+{
+"id": 14659,
+"name": "Duren"
+},
+{
+"id": 14661,
+"name": "Einheit Bernau"
+},
+{
+"id": 14662,
+"name": "Eintracht Bad Kreuznach"
+},
+{
+"id": 14663,
+"name": "Eintracht Rheine"
+},
+{
+"id": 14664,
+"name": "Eldagsen"
+},
+{
+"id": 14665,
+"name": "Emmelshausen"
+},
+{
+"id": 14666,
+"name": "Ennepetal"
+},
+{
+"id": 14667,
+"name": "Erkenschwick"
+},
+{
+"id": 14668,
+"name": "Essen"
+},
+{
+"id": 14669,
+"name": "Etelsen"
+},
+{
+"id": 14670,
+"name": "Euskirchen"
+},
+{
+"id": 14671,
+"name": "FC 1906 Erlensee"
+},
+{
+"id": 14672,
+"name": "FC Gießen II"
+},
+{
+"id": 14673,
+"name": "FC Remscheid"
+},
+{
+"id": 14674,
+"name": "FSV Bernau"
+},
+{
+"id": 14675,
+"name": "FSV Friedrichsdorf"
+},
+{
+"id": 14676,
+"name": "FSV Kühlungsborn"
+},
+{
+"id": 14677,
+"name": "Fernwald"
+},
+{
+"id": 14678,
+"name": "Findorff"
+},
+{
+"id": 14679,
+"name": "Finnentrop / Bamenohl"
+},
+{
+"id": 14680,
+"name": "Fortuna Heddesheim"
+},
+{
+"id": 14681,
+"name": "Fortuna Köln II"
+},
+{
+"id": 14682,
+"name": "Fortuna Mombach"
+},
+{
+"id": 14683,
+"name": "Freckenhorst"
+},
+{
+"id": 14684,
+"name": "Frohnhausen"
+},
+{
+"id": 14685,
+"name": "Fußgönheim"
+},
+{
+"id": 14686,
+"name": "GKSC Hürth"
+},
+{
+"id": 14687,
+"name": "Gau-Algesheim"
+},
+{
+"id": 14688,
+"name": "Geest 05"
+},
+{
+"id": 14689,
+"name": "Germania Ratingen"
+},
+{
+"id": 14690,
+"name": "Germania Teveren"
+},
+{
+"id": 14692,
+"name": "Giessen"
+},
+{
+"id": 14693,
+"name": "Gievenbeck"
+},
+{
+"id": 14694,
+"name": "Grün-Weiß Ahrensfelde"
+},
+{
+"id": 14696,
+"name": "Habenhauser FV"
+},
+{
+"id": 14697,
+"name": "Hammer SpVg"
+},
+{
+"id": 14698,
+"name": "Hansa Friesoythe"
+},
+{
+"id": 14699,
+"name": "Harsum"
+},
+{
+"id": 14700,
+"name": "Haßloch"
+},
+{
+"id": 14701,
+"name": "Hemmingen-Westerfeld"
+},
+{
+"id": 14702,
+"name": "Herbern"
+},
+{
+"id": 14703,
+"name": "Hilal Maroc Bergheim"
+},
+{
+"id": 14704,
+"name": "Hiltrup"
+},
+{
+"id": 14705,
+"name": "Hohenlimburg"
+},
+{
+"id": 14706,
+"name": "Holzheimer SG"
+},
+{
+"id": 14707,
+"name": "Hönnepel-Niedermörmter"
+},
+{
+"id": 14708,
+"name": "Hürth"
+},
+{
+"id": 14710,
+"name": "Iserlohn"
+},
+{
+"id": 14711,
+"name": "Kerpen"
+},
+{
+"id": 14712,
+"name": "Kirchhörder SC"
+},
+{
+"id": 14713,
+"name": "Krieschow"
+},
+{
+"id": 14715,
+"name": "Köln-Flittard"
+},
+{
+"id": 14717,
+"name": "Landsberg"
+},
+{
+"id": 14718,
+"name": "Langensteinbach"
+},
+{
+"id": 14719,
+"name": "Lennestadt"
+},
+{
+"id": 14720,
+"name": "Ludwigsfelde"
+},
+{
+"id": 14721,
+"name": "MSV Düsseldorf"
+},
+{
+"id": 14722,
+"name": "Makkabi"
+},
+{
+"id": 14724,
+"name": "Mechtersheim"
+},
+{
+"id": 14725,
+"name": "Meckelfeld"
+},
+{
+"id": 14726,
+"name": "Mecklenburg Schwerin"
+},
+{
+"id": 14728,
+"name": "Meiendorfer SV"
+},
+{
+"id": 14729,
+"name": "Mengede"
+},
+{
+"id": 14730,
+"name": "Montabaur"
+},
+{
+"id": 14731,
+"name": "Mühlhausen"
+},
+{
+"id": 14732,
+"name": "Mülheim-Kärlich"
+},
+{
+"id": 14733,
+"name": "Mülheimer"
+},
+{
+"id": 14741,
+"name": "Oberlausitz Neugersdorf"
+},
+{
+"id": 14744,
+"name": "Olympia Kirrlach"
+},
+{
+"id": 14745,
+"name": "Pampow"
+},
+{
+"id": 14746,
+"name": "Papenburg"
+},
+{
+"id": 14748,
+"name": "Pesch"
+},
+{
+"id": 14751,
+"name": "Porz"
+},
+{
+"id": 14753,
+"name": "Preußen Münster II"
+},
+{
+"id": 14754,
+"name": "RSV Eintracht"
+},
+{
+"id": 14755,
+"name": "RW Maaslingen"
+},
+{
+"id": 14757,
+"name": "Rather SV"
+},
+{
+"id": 14758,
+"name": "Reusrath"
+},
+{
+"id": 14760,
+"name": "Rodgau"
+},
+{
+"id": 14762,
+"name": "Rostocker FC"
+},
+{
+"id": 14763,
+"name": "Rot-Weiß Deuten"
+},
+{
+"id": 14764,
+"name": "Rotenburger SV"
+},
+{
+"id": 14766,
+"name": "SC Rheinbach"
+},
+{
+"id": 14767,
+"name": "SFL Bremerhaven"
+},
+{
+"id": 14770,
+"name": "SSV Merten"
+},
+{
+"id": 14772,
+"name": "SVE Wald-Michelbach"
+},
+{
+"id": 14777,
+"name": "Sandhausen II"
+},
+{
+"id": 14779,
+"name": "Schermbeck"
+},
+{
+"id": 14780,
+"name": "Scherpenberg"
+},
+{
+"id": 14781,
+"name": "Schlebusch"
+},
+{
+"id": 14783,
+"name": "Schwarz-Weiß Düsseldorf"
+},
+{
+"id": 14785,
+"name": "SpVgg Neu-Isenburg"
+},
+{
+"id": 14787,
+"name": "Spelle-Venhaus"
+},
+{
+"id": 14788,
+"name": "Speyer"
+},
+{
+"id": 14789,
+"name": "Spich"
+},
+{
+"id": 14791,
+"name": "Sterkrade-Nord"
+},
+{
+"id": 14793,
+"name": "Sturm Hauzenberg"
+},
+{
+"id": 14796,
+"name": "Süderelbe"
+},
+{
+"id": 14797,
+"name": "TS Ober-Roden"
+},
+{
+"id": 14800,
+"name": "TuS BW Königsdorf"
+},
+{
+"id": 14801,
+"name": "TuS Fichte Lintfort"
+},
+{
+"id": 14802,
+"name": "TuS Marienborn"
+},
+{
+"id": 14803,
+"name": "TuS Rüssingen"
+},
+{
+"id": 14805,
+"name": "Töging"
+},
+{
+"id": 14807,
+"name": "Union Schafhausen"
+},
+{
+"id": 14808,
+"name": "Unter-Flockenbach"
+},
+{
+"id": 14810,
+"name": "Unterrath"
+},
+{
+"id": 14811,
+"name": "VfB Solingen"
+},
+{
+"id": 14812,
+"name": "VfL Halle"
+},
+{
+"id": 14813,
+"name": "VfL Vichttal"
+},
+{
+"id": 14814,
+"name": "Victoria Clarholz"
+},
+{
+"id": 14815,
+"name": "Viersen"
+},
+{
+"id": 14816,
+"name": "Viktoria Arnoldsweiler"
+},
+{
+"id": 14819,
+"name": "Wachtberg"
+},
+{
+"id": 14820,
+"name": "Wanne Eickel"
+},
+{
+"id": 14821,
+"name": "Weinheim"
+},
+{
+"id": 14822,
+"name": "Wermelskirchen"
+},
+{
+"id": 14823,
+"name": "Wesel-Lackhausen"
+},
+{
+"id": 14824,
+"name": "Wesseling-Urfeld"
+},
+{
+"id": 14826,
+"name": "Westfalia Rhynern"
+},
+{
+"id": 14829,
+"name": "Zuzenhausen"
+},
+{
+"id": 15740,
+"name": "Elversberg U19"
+},
+{
+"id": 15741,
+"name": "Hansa Rostock U19"
+},
+{
+"id": 15742,
+"name": "Koblenz U19"
+},
+{
+"id": 15743,
+"name": "Oberneuland U19"
+},
+{
+"id": 15744,
+"name": "Schott Mainz U19"
+},
+{
+"id": 16067,
+"name": "Dornbreite Lübeck"
+},
+{
+"id": 16068,
+"name": "Eckernförder SV"
+},
+{
+"id": 16069,
+"name": "Eutiner SV"
+},
+{
+"id": 16070,
+"name": "Frisia 03 Risum-Lindholm"
+},
+{
+"id": 16071,
+"name": "Kronshagen"
+},
+{
+"id": 16072,
+"name": "Lübeck II"
+},
+{
+"id": 16073,
+"name": "Oldenburger SV"
+},
+{
+"id": 16074,
+"name": "Pansdorf"
+},
+{
+"id": 16075,
+"name": "Preußen Reinfeld"
+},
+{
+"id": 16076,
+"name": "Union Neumünster"
+},
+{
+"id": 16077,
+"name": "Weiche Flensburg II"
+},
+{
+"id": 16078,
+"name": "HEBC"
+},
+{
+"id": 16079,
+"name": "Hamburger SV III"
+},
+{
+"id": 16080,
+"name": "Hamm United"
+},
+{
+"id": 16081,
+"name": "Lohbrügge"
+},
+{
+"id": 16082,
+"name": "Rugenbergen"
+},
+{
+"id": 16083,
+"name": "Sasel"
+},
+{
+"id": 16084,
+"name": "Union Tornesch"
+},
+{
+"id": 16085,
+"name": "Concordia"
+},
+{
+"id": 16086,
+"name": "Eilendorf"
+},
+{
+"id": 16087,
+"name": "SV Breinig"
+},
+{
+"id": 16088,
+"name": "Vreden"
+},
+{
+"id": 16089,
+"name": "Ramlingen / Ehlershausen"
+},
+{
+"id": 16090,
+"name": "BTS Neustadt"
+},
+{
+"id": 16091,
+"name": "Blumenthaler SV"
+},
+{
+"id": 16092,
+"name": "Borgfeld"
+},
+{
+"id": 16093,
+"name": "Komet Arsten"
+},
+{
+"id": 16094,
+"name": "OSC Bremerhaven"
+},
+{
+"id": 16095,
+"name": "Union Bremen"
+},
+{
+"id": 16096,
+"name": "Vatan Sport"
+},
+{
+"id": 16097,
+"name": "Werder Bremen III"
+},
+{
+"id": 16098,
+"name": "Buchonia Flieden"
+},
+{
+"id": 16099,
+"name": "Dietkirchen"
+},
+{
+"id": 16100,
+"name": "Hünfelder SV"
+},
+{
+"id": 16101,
+"name": "Neuhof"
+},
+{
+"id": 16102,
+"name": "Rot-Weiß Walldorf"
+},
+{
+"id": 16103,
+"name": "SV Steinbach"
+},
+{
+"id": 16104,
+"name": "SV Zeilsheim"
+},
+{
+"id": 16105,
+"name": "Kleve"
+},
+{
+"id": 16106,
+"name": "SF Niederwenigern"
+},
+{
+"id": 16107,
+"name": "Teutonia St.Tönis"
+},
+{
+"id": 16108,
+"name": "Eisbachtal"
+},
+{
+"id": 16109,
+"name": "Elversberg II"
+},
+{
+"id": 16110,
+"name": "Eppelborn"
+},
+{
+"id": 16111,
+"name": "Jägersburg"
+},
+{
+"id": 16112,
+"name": "Karbach"
+},
+{
+"id": 16113,
+"name": "Backnang"
+},
+{
+"id": 16114,
+"name": "Bissingen"
+},
+{
+"id": 16115,
+"name": "Freiburger FC"
+},
+{
+"id": 16116,
+"name": "Lörrach-Brombach"
+},
+{
+"id": 16117,
+"name": "CFC Hertha"
+},
+{
+"id": 16118,
+"name": "Greifswalder FC"
+},
+{
+"id": 16119,
+"name": "Hansa Rostock II"
+},
+{
+"id": 16120,
+"name": "Staaken"
+},
+{
+"id": 16121,
+"name": "Stern"
+},
+{
+"id": 16122,
+"name": "Torgelower SV Greif"
+},
+{
+"id": 16123,
+"name": "Victoria Seelow"
+},
+{
+"id": 16124,
+"name": "An der Fahner Höhe"
+},
+{
+"id": 16125,
+"name": "Blau-Weiß Zorbau"
+},
+{
+"id": 16126,
+"name": "FC Grimma"
+},
+{
+"id": 16849,
+"name": "Carl Zeiss Jena  W"
+},
+{
+"id": 16871,
+"name": "Hessen Kassel U19"
+},
+{
+"id": 17003,
+"name": "Alemannia Haibach"
+},
+{
+"id": 17004,
+"name": "Bad Homburg - Kirdorf"
+},
+{
+"id": 17005,
+"name": "Bad Kreuznach"
+},
+{
+"id": 17008,
+"name": "Beckum"
+},
+{
+"id": 17010,
+"name": "Berlin Hilalspor"
+},
+{
+"id": 17011,
+"name": "Biebrich"
+},
+{
+"id": 17012,
+"name": "Blankenburger FV"
+},
+{
+"id": 17014,
+"name": "Blau-Gelb Überruhr"
+},
+{
+"id": 17015,
+"name": "Blau-Weiß Köln"
+},
+{
+"id": 17016,
+"name": "Bodenheim"
+},
+{
+"id": 17027,
+"name": "DJK Bamberg"
+},
+{
+"id": 17028,
+"name": "Delbrücker SC"
+},
+{
+"id": 17029,
+"name": "Dersimspor Berlin"
+},
+{
+"id": 17030,
+"name": "Donaustauf"
+},
+{
+"id": 17031,
+"name": "Dorndorf"
+},
+{
+"id": 17032,
+"name": "Dortelweil"
+},
+{
+"id": 17034,
+"name": "Duisburger"
+},
+{
+"id": 17035,
+"name": "Einheit Wernigerode"
+},
+{
+"id": 17036,
+"name": "Einheit Zepernick"
+},
+{
+"id": 17037,
+"name": "Eintracht Mahlsdorf II"
+},
+{
+"id": 17038,
+"name": "FC Frankfurt"
+},
+{
+"id": 17039,
+"name": "FV 1910 Horas"
+},
+{
+"id": 17040,
+"name": "Fortuna Biesdorf"
+},
+{
+"id": 17041,
+"name": "Frankonia Wernsdorf"
+},
+{
+"id": 17042,
+"name": "Germania Großkrotzenburg"
+},
+{
+"id": 17043,
+"name": "Germania Leer"
+},
+{
+"id": 17045,
+"name": "Grossklein"
+},
+{
+"id": 17046,
+"name": "Grün-Weiß Brieselang"
+},
+{
+"id": 17048,
+"name": "Hollenbach"
+},
+{
+"id": 17050,
+"name": "Horst Emscher 08"
+},
+{
+"id": 17052,
+"name": "Jahn Zeiskam"
+},
+{
+"id": 17055,
+"name": "Kapellen-Erft"
+},
+{
+"id": 17056,
+"name": "Karlburg"
+},
+{
+"id": 17060,
+"name": "Ledenitzen"
+},
+{
+"id": 17062,
+"name": "Lüner SV"
+},
+{
+"id": 17063,
+"name": "MSV Neuruppin"
+},
+{
+"id": 17069,
+"name": "Mettlach"
+},
+{
+"id": 17077,
+"name": "Quierschied"
+},
+{
+"id": 17082,
+"name": "Rot-Weiß Darmstadt"
+},
+{
+"id": 17084,
+"name": "SCC Berlin"
+},
+{
+"id": 17097,
+"name": "Sp. Seligenstadt"
+},
+{
+"id": 17101,
+"name": "TuS Kirchberg"
+},
+{
+"id": 17102,
+"name": "Türkspor Berlin"
+},
+{
+"id": 17107,
+"name": "VfB Bottrop 1900"
+},
+{
+"id": 17114,
+"name": "Westfalia Kinderhaus"
+},
+{
+"id": 17117,
+"name": "Wismut Gera"
+},
+{
+"id": 17132,
+"name": "Ederbergland"
+},
+{
+"id": 17134,
+"name": "Lahr"
+},
+{
+"id": 17141,
+"name": "Reinickendorfer Fuchse"
+},
+{
+"id": 17142,
+"name": "Halstenbek-Rellingen"
+},
+{
+"id": 17143,
+"name": "Holthausen-Biene"
+},
+{
+"id": 17146,
+"name": "Spielberg"
+},
+{
+"id": 17233,
+"name": "Arnstadt"
+},
+{
+"id": 17319,
+"name": "RW Frankfurt"
+},
+{
+"id": 17320,
+"name": "Rheingold Poll"
+},
+{
+"id": 17321,
+"name": "Schoneiche"
+},
+{
+"id": 17323,
+"name": "Vfb Marburg"
+},
+{
+"id": 17497,
+"name": "Altenberg"
+},
+{
+"id": 17503,
+"name": "Bad Honnef"
+},
+{
+"id": 17504,
+"name": "Berghausen"
+},
+{
+"id": 17505,
+"name": "Berolina Stralau"
+},
+{
+"id": 17507,
+"name": "Concordia Britz"
+},
+{
+"id": 17511,
+"name": "Düsseldorfer SC"
+},
+{
+"id": 17512,
+"name": "Egelsbach"
+},
+{
+"id": 17513,
+"name": "Eintracht Verlautenheide"
+},
+{
+"id": 17514,
+"name": "FC Brandenburg"
+},
+{
+"id": 17515,
+"name": "Friedenauer"
+},
+{
+"id": 17517,
+"name": "Germania 03 Köthen"
+},
+{
+"id": 17518,
+"name": "Germania Ober-Roden"
+},
+{
+"id": 17519,
+"name": "Germania Schwanheim"
+},
+{
+"id": 17520,
+"name": "Groß-Gerau"
+},
+{
+"id": 17521,
+"name": "Grün-Weiß Neukölln"
+},
+{
+"id": 17523,
+"name": "Homburg-Nümbrecht"
+},
+{
+"id": 17524,
+"name": "Hordel"
+},
+{
+"id": 17525,
+"name": "Johannisthal"
+},
+{
+"id": 17526,
+"name": "Kohlscheider"
+},
+{
+"id": 17527,
+"name": "Konzen 1922"
+},
+{
+"id": 17530,
+"name": "Lichtenrader BC"
+},
+{
+"id": 17533,
+"name": "Niedernhausen"
+},
+{
+"id": 17539,
+"name": "Pars Neu-Isenburg"
+},
+{
+"id": 17545,
+"name": "Rudow"
+},
+{
+"id": 17548,
+"name": "SG Bornheim"
+},
+{
+"id": 17549,
+"name": "SG Johannesberg"
+},
+{
+"id": 17552,
+"name": "Speldorf"
+},
+{
+"id": 17554,
+"name": "Stern Britz"
+},
+{
+"id": 17556,
+"name": "TSV Mariendorf"
+},
+{
+"id": 17561,
+"name": "Tönisberg"
+},
+{
+"id": 17564,
+"name": "Union Frintrop"
+},
+{
+"id": 17568,
+"name": "Wachtendonk-Wankum"
+},
+{
+"id": 17569,
+"name": "Wacker Obercastrop"
+},
+{
+"id": 17571,
+"name": "Wiehl"
+},
+{
+"id": 17572,
+"name": "Willingen"
+},
+{
+"id": 17573,
+"name": "Wilmersdorf"
+},
+{
+"id": 18163,
+"name": "Fortuna Dilkrath"
+},
+{
+"id": 18164,
+"name": "GSG Duisburg"
+},
+{
+"id": 18166,
+"name": "Heiligenhaus"
+},
+{
+"id": 18170,
+"name": "SC Freital"
+},
+{
+"id": 18178,
+"name": "Waldhof Mannheim II"
+},
+{
+"id": 18384,
+"name": "Dynamo Schwerin"
+},
+{
+"id": 18386,
+"name": "Holzkirchen"
+},
+{
+"id": 18389,
+"name": "Wulsdorf"
+},
+{
+"id": 19202,
+"name": "Adler Dellbrück"
+},
+{
+"id": 19203,
+"name": "Adler Messingen"
+},
+{
+"id": 19205,
+"name": "Arminia Eilendorf"
+},
+{
+"id": 19206,
+"name": "Bad Bentheim"
+},
+{
+"id": 19207,
+"name": "Bad Kötzting"
+},
+{
+"id": 19211,
+"name": "Britannia Eichenzell"
+},
+{
+"id": 19212,
+"name": "Böblingen"
+},
+{
+"id": 19213,
+"name": "Bühlertal"
+},
+{
+"id": 19214,
+"name": "Chiemgau Traunstein"
+},
+{
+"id": 19215,
+"name": "Ehingen-Süd"
+},
+{
+"id": 19216,
+"name": "Einheit Ueckermünde"
+},
+{
+"id": 19217,
+"name": "Eintracht Frankfurt II"
+},
+{
+"id": 19218,
+"name": "Elstorf"
+},
+{
+"id": 19220,
+"name": "Erlbach"
+},
+{
+"id": 19221,
+"name": "FC Blau Weiß Leipzig"
+},
+{
+"id": 19222,
+"name": "FSV Offenbach"
+},
+{
+"id": 19224,
+"name": "Fehlheim"
+},
+{
+"id": 19225,
+"name": "Fellbach"
+},
+{
+"id": 19226,
+"name": "Fortuna Regensburg"
+},
+{
+"id": 19227,
+"name": "Fuchsstadt"
+},
+{
+"id": 19228,
+"name": "Gebenbach"
+},
+{
+"id": 19229,
+"name": "Geesdorf"
+},
+{
+"id": 19230,
+"name": "Gersthofen"
+},
+{
+"id": 19232,
+"name": "Godshorn"
+},
+{
+"id": 19234,
+"name": "Gundelfingen"
+},
+{
+"id": 19235,
+"name": "Hagen 1911"
+},
+{
+"id": 19236,
+"name": "Hallbergmoos-Goldach"
+},
+{
+"id": 19238,
+"name": "Herzlake"
+},
+{
+"id": 19239,
+"name": "Hoechst"
+},
+{
+"id": 19240,
+"name": "Hüffelsheim Niederhausen"
+},
+{
+"id": 19241,
+"name": "Ilzer SV"
+},
+{
+"id": 19245,
+"name": "Kurpfalz"
+},
+{
+"id": 19248,
+"name": "Leinfelden-Echterdingen"
+},
+{
+"id": 19250,
+"name": "Malberg"
+},
+{
+"id": 19251,
+"name": "Melle 03"
+},
+{
+"id": 19252,
+"name": "Mingolsheim"
+},
+{
+"id": 19253,
+"name": "Mondorf"
+},
+{
+"id": 19255,
+"name": "Mutschelbach"
+},
+{
+"id": 19256,
+"name": "Nagold"
+},
+{
+"id": 19257,
+"name": "Normannia Gmünd"
+},
+{
+"id": 19263,
+"name": "Rahlstedt"
+},
+{
+"id": 19270,
+"name": "Rülzheim"
+},
+{
+"id": 19272,
+"name": "SC Lahr"
+},
+{
+"id": 19274,
+"name": "SF BG Marburg"
+},
+{
+"id": 19276,
+"name": "SV Frauental"
+},
+{
+"id": 19277,
+"name": "Schwäbisch Hall"
+},
+{
+"id": 19281,
+"name": "TSG Tübingen"
+},
+{
+"id": 19282,
+"name": "Theesen"
+},
+{
+"id": 19283,
+"name": "Treubund Lüneburg"
+},
+{
+"id": 19284,
+"name": "TuBa Pohlheim"
+},
+{
+"id": 19286,
+"name": "Viktoria Bronnzell"
+},
+{
+"id": 19287,
+"name": "Vorsfelde"
+},
+{
+"id": 19288,
+"name": "Weißenburg"
+},
+{
+"id": 19289,
+"name": "Werder Bremen U23"
+},
+{
+"id": 19290,
+"name": "Westerhausen"
+},
+{
+"id": 19357,
+"name": "Babelsberg U19"
+},
+{
+"id": 19358,
+"name": "Bahlinger U19"
+},
+{
+"id": 19359,
+"name": "Eintracht Trier U19"
+},
+{
+"id": 19360,
+"name": "Hertha Zehlendorf U19"
+},
+{
+"id": 19361,
+"name": "Schaumberg Prims U19"
+},
+{
+"id": 19441,
+"name": "BAK 07 U19"
+},
+{
+"id": 19442,
+"name": "Bonner SC U19"
+},
+{
+"id": 19443,
+"name": "Hilden U19"
+},
+{
+"id": 19444,
+"name": "Meppen U19"
+},
+{
+"id": 19445,
+"name": "Reutlingen U19"
+},
+{
+"id": 19446,
+"name": "Verl U19"
+},
+{
+"id": 19465,
+"name": "Eintracht Hohkeppel"
+},
+{
+"id": 19466,
+"name": "SC St. Tönis"
+},
+{
+"id": 19467,
+"name": "FC Holzhausen"
+},
+{
+"id": 19468,
+"name": "TSV Steinbach II"
+},
+{
+"id": 19469,
+"name": "Weidenhausen"
+},
+{
+"id": 19470,
+"name": "Harksheide"
+},
+{
+"id": 19471,
+"name": "Türkiye"
+},
+{
+"id": 19473,
+"name": "Ahlerstedt / Ottendorf"
+},
+{
+"id": 19474,
+"name": "Pattensen"
+},
+{
+"id": 19475,
+"name": "Schöningen"
+},
+{
+"id": 19652,
+"name": "Bad Soden"
+},
+{
+"id": 19653,
+"name": "Bienwald Kandel"
+},
+{
+"id": 19656,
+"name": "Bruchköbel"
+},
+{
+"id": 19657,
+"name": "Büderich"
+},
+{
+"id": 19660,
+"name": "Chemie Premnitz"
+},
+{
+"id": 19662,
+"name": "Dersim Rüsselsheim"
+},
+{
+"id": 19665,
+"name": "Duisburger SpV"
+},
+{
+"id": 19667,
+"name": "Eller"
+},
+{
+"id": 19668,
+"name": "Essingen"
+},
+{
+"id": 19669,
+"name": "FC Waldbrunn"
+},
+{
+"id": 19670,
+"name": "FV Haaren"
+},
+{
+"id": 19671,
+"name": "FV Stierstadt"
+},
+{
+"id": 19674,
+"name": "Fortuna Kirchfeld"
+},
+{
+"id": 19675,
+"name": "Frohnauer"
+},
+{
+"id": 19677,
+"name": "Gronau"
+},
+{
+"id": 19678,
+"name": "Grün-Weiß Brauweiler"
+},
+{
+"id": 19679,
+"name": "Grün-Weiß Golm"
+},
+{
+"id": 19680,
+"name": "Gustrower"
+},
+{
+"id": 19683,
+"name": "Höhr-Grenzhausen"
+},
+{
+"id": 19686,
+"name": "Karben"
+},
+{
+"id": 19706,
+"name": "Preussen Eberswalde"
+},
+{
+"id": 19717,
+"name": "Süchteln"
+},
+{
+"id": 19721,
+"name": "Verden 04"
+},
+{
+"id": 19722,
+"name": "VfB Eppingen"
+},
+{
+"id": 19733,
+"name": "der Bosnier in Frankfurt"
+},
+{
+"id": 19755,
+"name": "TuSpo Surheide"
+},
+{
+"id": 19756,
+"name": "Woltmershausen"
+},
+{
+"id": 19757,
+"name": "1. SC Feucht"
+},
+{
+"id": 19758,
+"name": "ASV Neumarkt"
+},
+{
+"id": 19759,
+"name": "Kornburg"
+},
+{
+"id": 19760,
+"name": "Weiden"
+},
+{
+"id": 19761,
+"name": "Cham"
+},
+{
+"id": 20393,
+"name": "Biberach"
+},
+{
+"id": 20395,
+"name": "Cosmos Koblenz"
+},
+{
+"id": 20396,
+"name": "Germania Lich-Steinstraß"
+},
+{
+"id": 20397,
+"name": "Halle-Ammendorf"
+},
+{
+"id": 20404,
+"name": "Rutesheim"
+},
+{
+"id": 20471,
+"name": "Bad Neuenahr W"
+},
+{
+"id": 20472,
+"name": "Berghofen W"
+},
+{
+"id": 20473,
+"name": "Bochum W"
+},
+{
+"id": 20474,
+"name": "Borussia Bocholt W"
+},
+{
+"id": 20475,
+"name": "Buntentor W"
+},
+{
+"id": 20476,
+"name": "Eimsbütteler W"
+},
+{
+"id": 20477,
+"name": "Elversberg W"
+},
+{
+"id": 20478,
+"name": "FFC 08 Niederkirchen W"
+},
+{
+"id": 20479,
+"name": "Freiburg-Zähringen W"
+},
+{
+"id": 20480,
+"name": "Gütersloh W"
+},
+{
+"id": 20481,
+"name": "Hegnach W"
+},
+{
+"id": 20482,
+"name": "Henstedt-Ulzburg W"
+},
+{
+"id": 20483,
+"name": "Ingolstadt W"
+},
+{
+"id": 20484,
+"name": "Jahn Calden W"
+},
+{
+"id": 20485,
+"name": "Jesteburg W"
+},
+{
+"id": 20486,
+"name": "Magdeburger FFC W"
+},
+{
+"id": 20487,
+"name": "Nürnberg W"
+},
+{
+"id": 20488,
+"name": "Riegelsberg W"
+},
+{
+"id": 20489,
+"name": "Saalfeld Titans"
+},
+{
+"id": 20490,
+"name": "Saarbrücken W"
+},
+{
+"id": 20491,
+"name": "Stahl Brandenburg W"
+},
+{
+"id": 20492,
+"name": "Wacker München W"
+},
+{
+"id": 20493,
+"name": "Warbeyen W"
+},
+{
+"id": 20494,
+"name": "Weinberg W"
+},
+{
+"id": 20495,
+"name": "Andernach W"
+},
+{
+"id": 20496,
+"name": "Chemnitzer FC W"
+},
+{
+"id": 20497,
+"name": "Fortuna Köln W"
+},
+{
+"id": 20498,
+"name": "Hamburger SV W"
+},
+{
+"id": 20499,
+"name": "Holstein Kiel W"
+},
+{
+"id": 20500,
+"name": "Karlsruher SC W"
+},
+{
+"id": 20501,
+"name": "RB Leipzig W"
+},
+{
+"id": 20502,
+"name": "Rostocker FC W"
+},
+{
+"id": 20503,
+"name": "Türkiyemspor W"
+},
+{
+"id": 20504,
+"name": "Viktoria Berlin W"
+},
+{
+"id": 20815,
+"name": "Possneck"
+},
+{
+"id": 20823,
+"name": "Bornreihe"
+},
+{
+"id": 20848,
+"name": "Alemannia Mariadorf"
+},
+{
+"id": 20849,
+"name": "Ampfing"
+},
+{
+"id": 20851,
+"name": "ETSV Hamburg"
+},
+{
+"id": 20852,
+"name": "Ehekirchen"
+},
+{
+"id": 20853,
+"name": "Ehrenberg"
+},
+{
+"id": 20855,
+"name": "Eintracht Karlsfeld"
+},
+{
+"id": 20856,
+"name": "FSV Dörnberg"
+},
+{
+"id": 20857,
+"name": "Forstinning"
+},
+{
+"id": 20860,
+"name": "Lindenthal-Hohenlind"
+},
+{
+"id": 20861,
+"name": "Mesum"
+},
+{
+"id": 20862,
+"name": "Metternich"
+},
+{
+"id": 20864,
+"name": "Poppenbüttel"
+},
+{
+"id": 20865,
+"name": "Rantzau"
+},
+{
+"id": 20866,
+"name": "Rödinghausen II"
+},
+{
+"id": 20867,
+"name": "Röllbach"
+},
+{
+"id": 20868,
+"name": "Schwabach"
+},
+{
+"id": 20869,
+"name": "Spandauer Kickers"
+},
+{
+"id": 20870,
+"name": "Sportfreunde Schwaig"
+},
+{
+"id": 20871,
+"name": "Su Rebenland"
+},
+{
+"id": 20873,
+"name": "Türkspor Dortmund"
+},
+{
+"id": 20874,
+"name": "Türkspor Neckarsulm"
+},
+{
+"id": 20875,
+"name": "Unterhaching II"
+},
+{
+"id": 20876,
+"name": "Victoria Mennrath"
+},
+{
+"id": 20887,
+"name": "1919 Münster"
+},
+{
+"id": 20891,
+"name": "Quelle Fürth"
+},
+{
+"id": 20892,
+"name": "SV Deutsch Goritz"
+},
+{
+"id": 20895,
+"name": "Vorwärts-Wacker 04"
+},
+{
+"id": 21027,
+"name": "HWW Niederroßbach"
+},
+{
+"id": 21028,
+"name": "Helpenstein"
+},
+{
+"id": 21029,
+"name": "I. SC Göttingen"
+},
+{
+"id": 21033,
+"name": "SF Düren"
+},
+{
+"id": 21128,
+"name": "Kästorf"
+},
+{
+"id": 21383,
+"name": "Großschwarzenlohe"
+},
+{
+"id": 21384,
+"name": "SC Ettmannsdorf"
+},
+{
+"id": 21415,
+"name": "Sonthofen"
+},
+{
+"id": 21453,
+"name": "Lowick"
+},
+{
+"id": 21454,
+"name": "Malchow"
+},
+{
+"id": 21482,
+"name": "Deggendorf"
+},
+{
+"id": 21495,
+"name": "Buch Nürnberg"
+},
+{
+"id": 21496,
+"name": "Nörten-Hardenberg"
+},
+{
+"id": 21500,
+"name": "Denzlingen"
+},
+{
+"id": 21511,
+"name": "Coburg"
+},
+{
+"id": 21514,
+"name": "Eggenfelden"
+},
+{
+"id": 21516,
+"name": "Gallneukirchen"
+},
+{
+"id": 21518,
+"name": "Hagen Ahrensburg"
+},
+{
+"id": 21519,
+"name": "Hofherrnweiler-Unterromb"
+},
+{
+"id": 21520,
+"name": "Kasendorf"
+},
+{
+"id": 21521,
+"name": "Ketsch"
+},
+{
+"id": 21523,
+"name": "Langen"
+},
+{
+"id": 21524,
+"name": "Lichtenfels"
+},
+{
+"id": 21525,
+"name": "Magdeburg II"
+},
+{
+"id": 21526,
+"name": "Neudrossenfeld"
+},
+{
+"id": 21561,
+"name": "Barmke W"
+},
+{
+"id": 21562,
+"name": "FFV Erfurt W"
+},
+{
+"id": 21563,
+"name": "Hegauer FV W"
+},
+{
+"id": 21564,
+"name": "Mainz 05 W"
+},
+{
+"id": 21565,
+"name": "St. Pauli W"
+},
+{
+"id": 21566,
+"name": "Arminia Bielefeld W"
+},
+{
+"id": 21567,
+"name": "Grün-Weiß Brieselang W"
+},
+{
+"id": 21568,
+"name": "Kickers Offenbach W"
+},
+{
+"id": 21569,
+"name": "Montabaur W"
+},
+{
+"id": 21570,
+"name": "Stern W"
+},
+{
+"id": 21731,
+"name": "Billstedt U19"
+},
+{
+"id": 21732,
+"name": "Eisbachtal U19"
+},
+{
+"id": 21733,
+"name": "Lübeck U19"
+},
+{
+"id": 21734,
+"name": "Sandhausen U19"
+},
+{
+"id": 21902,
+"name": "Burgsolms"
+},
+{
+"id": 21906,
+"name": "Concordia Buckow / ​Wald"
+},
+{
+"id": 21907,
+"name": "Dresdner SC"
+},
+{
+"id": 21941,
+"name": "Bitburg"
+},
+{
+"id": 21942,
+"name": "Duneberg"
+},
+{
+"id": 21943,
+"name": "Hohenwestedt"
+},
+{
+"id": 21944,
+"name": "Kirchheimer SC"
+},
+{
+"id": 21945,
+"name": "Motor Marienberg"
+},
+{
+"id": 21946,
+"name": "Nordmark Satrup"
+},
+{
+"id": 21947,
+"name": "1960 Hanau"
+},
+{
+"id": 21948,
+"name": "Alsterbrüder"
+},
+{
+"id": 21949,
+"name": "Baumholder"
+},
+{
+"id": 21950,
+"name": "Eilvese"
+},
+{
+"id": 21951,
+"name": "Meppen II"
+},
+{
+"id": 21978,
+"name": "TuRa Bremen"
+},
+{
+"id": 21979,
+"name": "Vahr-Blockdiek"
+},
+{
+"id": 22106,
+"name": "Borussia Emsdetten"
+},
+{
+"id": 22112,
+"name": "Nordkirchen"
+},
+{
+"id": 22121,
+"name": "TSV Berg"
+},
+{
+"id": 22182,
+"name": "Fortuna Babelsberg"
+},
+{
+"id": 22219,
+"name": "B. Monchengladbach W"
+},
+{
+"id": 22293,
+"name": "Eintracht Frankfurt II W"
+},
+{
+"id": 22294,
+"name": "Wolfsburg II W"
+},
+{
+"id": 22295,
+"name": "Bayern München II W"
+},
+{
+"id": 22296,
+"name": "Hoffenheim II W"
+},
+{
+"id": 22407,
+"name": "Bockum-Hövel"
+},
+{
+"id": 22408,
+"name": "Schwalmstadt"
+},
+{
+"id": 22417,
+"name": "Hertha BSC U21"
+},
+{
+"id": 22897,
+"name": "Dampfach"
+},
+{
+"id": 22898,
+"name": "Dessau 05"
+},
+{
+"id": 22899,
+"name": "Empor Glauchau"
+},
+{
+"id": 22900,
+"name": "Germania Erftstadt"
+},
+{
+"id": 22901,
+"name": "Grün Weiß Firrel"
+},
+{
+"id": 22903,
+"name": "Kickers 94 Markkleeberg"
+},
+{
+"id": 22904,
+"name": "Nieheim"
+},
+{
+"id": 22906,
+"name": "Peckeloh"
+},
+{
+"id": 22908,
+"name": "SSC Weißenfels"
+},
+{
+"id": 22909,
+"name": "Siedenbollentin"
+},
+{
+"id": 22912,
+"name": "Union Klosterfelde"
+},
+{
+"id": 22917,
+"name": "Hornau"
+},
+{
+"id": 22918,
+"name": "Mönchröden"
+},
+{
+"id": 22922,
+"name": "Bentwisch"
+},
+{
+"id": 22923,
+"name": "FSV Waldbrunn"
+},
+{
+"id": 23041,
+"name": "Güstrow"
+},
+{
+"id": 23042,
+"name": "Immendorf"
+},
+{
+"id": 23043,
+"name": "Mendig"
+},
+{
+"id": 23044,
+"name": "Oberhaid"
+},
+{
+"id": 23045,
+"name": "Seebach"
+},
+{
+"id": 23670,
+"name": "Kempten"
+},
+{
+"id": 23674,
+"name": "Alsbach"
+},
+{
+"id": 23675,
+"name": "Garrel"
+},
+{
+"id": 23676,
+"name": "Germania Frankfurt"
+},
+{
+"id": 23678,
+"name": "Viktoria Jüchen-Garz."
+},
+{
+"id": 24122,
+"name": "Eintracht Leipzig-Süd W"
+},
+{
+"id": 24123,
+"name": "Forstern W"
+},
+{
+"id": 24124,
+"name": "Hertha BSC W"
+},
+{
+"id": 24125,
+"name": "Issel W"
+},
+{
+"id": 24126,
+"name": "Kieler MTV W"
+},
+{
+"id": 24127,
+"name": "Magdeburg W"
+},
+{
+"id": 24128,
+"name": "Rot-Weiß Göttingen W"
+},
+{
+"id": 24129,
+"name": "Siegelbach W"
+},
+{
+"id": 24130,
+"name": "Stuttgart W"
+},
+{
+"id": 24131,
+"name": "Wacker Mecklenbeck W"
+},
+{
+"id": 24132,
+"name": "Hansa Rostock W"
+},
+{
+"id": 24133,
+"name": "Union Berlin W"
+},
+{
+"id": 24426,
+"name": "Biemenhorst"
+},
+{
+"id": 24427,
+"name": "SC Idar-Oberstein"
+},
+{
+"id": 24428,
+"name": "Viktoria Herxheim"
+},
+{
+"id": 24429,
+"name": "Villingen II"
+},
+{
+"id": 24430,
+"name": "Bochum II"
+},
+{
+"id": 24431,
+"name": "Verl II"
+},
+{
+"id": 24432,
+"name": "Eintracht Münchberg"
+},
+{
+"id": 24433,
+"name": "Eidertal Molfsee"
+},
+{
+"id": 24434,
+"name": "Rotenhof"
+},
+{
+"id": 24456,
+"name": "Waldhof Mannheim U19"
+},
+{
+"id": 24457,
+"name": "Wirges U19"
+},
+{
+"id": 24467,
+"name": "Eintracht Braunschw. II"
+},
+{
+"id": 24517,
+"name": "Darmstadt 98 II"
+},
+{
+"id": 24518,
+"name": "Wolfhagen"
+},
+{
+"id": 24523,
+"name": "Eiche Horn"
+},
+{
+"id": 24531,
+"name": "Teutonia Weiden"
+},
+{
+"id": 24534,
+"name": "Freiburg II W"
+},
+{
+"id": 24539,
+"name": "Erzgebirge Aue U19"
+},
+{
+"id": 24540,
+"name": "Hennef 05 U19"
+},
+{
+"id": 24541,
+"name": "Jahn Regensburg U19"
+},
+{
+"id": 24542,
+"name": "Meerbusch U19"
+},
+{
+"id": 24543,
+"name": "Rot-Weiß Erfurt U19"
+},
+{
+"id": 24749,
+"name": "Borussia M'bach U21"
+},
+{
+"id": 24751,
+"name": "RB Leipzig U21"
+},
+{
+"id": 25490,
+"name": "Blau-Weiß Königsdorf U19"
+},
+{
+"id": 25491,
+"name": "Blumenthaler SV U19"
+},
+{
+"id": 25492,
+"name": "Eintr. Norderstedt U19"
+},
+{
+"id": 25493,
+"name": "Gonsenheim U19"
+},
+{
+"id": 25494,
+"name": "Rot-Weiß Walldorf U19"
+},
+{
+"id": 25495,
+"name": "Schweinfurt U19"
+},
+{
+"id": 25496,
+"name": "Sportfreunde Siegen U19"
+},
+{
+"id": 26065,
+"name": "Frammersbach"
+},
+{
+"id": 26066,
+"name": "Luhe-Wildenau"
+},
+{
+"id": 26067,
+"name": "Stadeln"
+},
+{
+"id": 26068,
+"name": "TuS Geretsried"
+},
+{
+"id": 26069,
+"name": "Grünwald"
+},
+{
+"id": 26095,
+"name": "Bad Soden-Salmünster"
+},
+{
+"id": 26102,
+"name": "Mostistea Ulmu"
+},
+{
+"id": 26103,
+"name": "Engers"
+},
+{
+"id": 26165,
+"name": "BW Dingden"
+},
+{
+"id": 26166,
+"name": "Karlsruhe II"
+},
+{
+"id": 26167,
+"name": "TSV Singen"
+},
+{
+"id": 26168,
+"name": "Gau-Odernheim"
+},
+{
+"id": 26169,
+"name": "Croatia Berlin"
+},
+{
+"id": 26170,
+"name": "Heiligenstadt"
+},
+{
+"id": 26171,
+"name": "Hummetroth"
+},
+{
+"id": 26172,
+"name": "Kassel"
+},
+{
+"id": 26173,
+"name": "HT16"
+},
+{
+"id": 26174,
+"name": "Nikola Tesla"
+},
+{
+"id": 26175,
+"name": "Kaltenkirchen"
+},
+{
+"id": 26176,
+"name": "Phönix L. II"
+},
+{
+"id": 26186,
+"name": "Arminia II"
+},
+{
+"id": 26191,
+"name": "Wetschen"
+},
+{
+"id": 26192,
+"name": "Sebaldsbrück"
+},
+{
+"id": 26275,
+"name": "Bornheim"
+},
+{
+"id": 26359,
+"name": "AOBHH U19"
+},
+{
+"id": 26360,
+"name": "Biebrich 02 U19"
+},
+{
+"id": 26361,
+"name": "Eichsfeld U19"
+},
+{
+"id": 26362,
+"name": "Halberstadt U19"
+},
+{
+"id": 26363,
+"name": "Hombrucher SV U19"
+},
+{
+"id": 26364,
+"name": "Lok Leipzig"
+},
+{
+"id": 26365,
+"name": "RW Koblenz"
+},
+{
+"id": 26366,
+"name": "Wormatia Worms U19"
+},
+{
+"id": 26592,
+"name": "FC Emmelshausen-Karbach"
+},
+{
+"id": 26708,
+"name": "Borussia Pankow W"
+},
+{
+"id": 26709,
+"name": "Chemie Leipzig W"
+},
+{
+"id": 26710,
+"name": "Dortmund W"
+},
+{
+"id": 26711,
+"name": "FSV Babelsberg W"
+},
+{
+"id": 26712,
+"name": "Freiburg-St. Georgen W"
+},
+{
+"id": 26713,
+"name": "Greuther Furth W"
+},
+{
+"id": 26714,
+"name": "Hannover W"
+},
+{
+"id": 26715,
+"name": "Herrenberg W"
+},
+{
+"id": 26716,
+"name": "Mainz W"
+},
+{
+"id": 26717,
+"name": "Neubrandenburg W"
+},
+{
+"id": 26718,
+"name": "Offenbach W"
+},
+{
+"id": 26719,
+"name": "SC Victoria Hamburg W"
+},
+{
+"id": 26720,
+"name": "TSV Solingen W"
+},
+{
+"id": 27010,
+"name": "Borgfeld U19"
+},
+{
+"id": 27011,
+"name": "Grossbardorf U19"
+},
+{
+"id": 27012,
+"name": "Villingen U19"
+},
+{
+"id": 27114,
+"name": "Germany U16 W"
+},
+{
+"id": 27115,
+"name": "Germany U17 W"
+},
+{
+"id": 27116,
+"name": "Germany U23 W"
+},
+{
+"id": 27304,
+"name": "Eintracht Nordhorn"
+},
+{
+"id": 27315,
+"name": "Neuenkirchen"
+},
+{
+"id": 27324,
+"name": "TuS Hordel"
+},
+{
+"id": 27326,
+"name": "Kaunitz"
+},
+{
+"id": 27331,
+"name": "Charlottenburg"
+},
+{
+"id": 27333,
+"name": "Heilbronn"
+},
+{
+"id": 27336,
+"name": "Dormagen"
+},
+{
+"id": 27337,
+"name": "Mariendorf"
+},
+{
+"id": 27338,
+"name": "Schalke U23"
+},
+{
+"id": 27339,
+"name": "Merseburg"
+},
+{
+"id": 27341,
+"name": "Polar Pinguin"
+},
+{
+"id": 27350,
+"name": "Team Germany"
+},
+{
+"id": 27365,
+"name": "Pinneberg"
+},
+{
+"id": 27366,
+"name": "Concordia Hamburg"
+},
+{
+"id": 27368,
+"name": "Greuther Furth U23"
+},
+{
+"id": 27389,
+"name": "Lochgau"
+},
+{
+"id": 27392,
+"name": "SC Obersprockhovel"
+},
+{
+"id": 27393,
+"name": "Schorndorf"
+},
+{
+"id": 27403,
+"name": "1. FC Passau"
+},
+{
+"id": 27444,
+"name": "Hertha Berlin W"
+},
+{
+"id": 27467,
+"name": "FK Pirmasens U19"
+},
+{
+"id": 27468,
+"name": "SGV Freiberg Fussball U19"
+},
+{
+"id": 27469,
+"name": "SG Unterrath U19"
+},
+{
+"id": 27470,
+"name": "Wacker Burghausen U19"
+},
+{
+"id": 27471,
+"name": "SC Borea Dresden U19"
+},
+{
+"id": 27768,
+"name": "FSV Pfaffenhofen/Ilm"
+},
+{
+"id": 27771,
+"name": "Saalfeld Titans W"
+},
+{
+"id": 27893,
+"name": "Blau Weiss Berolina Mitte W"
+},
+{
+"id": 27894,
+"name": "Blau-Gelb Marburg W"
+},
+{
+"id": 27895,
+"name": "Eutingen W"
+},
+{
+"id": 27896,
+"name": "Schalke W"
+},
+{
+"id": 27897,
+"name": "Worms W"
+},
+{
+"id": 27898,
+"name": "Landshut"
+},
+{
+"id": 27899,
+"name": "Pfaffenhofen"
+},
+{
+"id": 27909,
+"name": "Dresden II"
+},
+{
+"id": 27910,
+"name": "Weissenfels"
+},
+{
+"id": 27934,
+"name": "Kassel 2"
+},
+{
+"id": 27938,
+"name": "Altona U19"
+},
+{
+"id": 27939,
+"name": "Arminia Magdeburg U19"
+},
+{
+"id": 27940,
+"name": "Berliner U19"
+},
+{
+"id": 27941,
+"name": "DJK Bamberg U19"
+},
+{
+"id": 27942,
+"name": "Freiburger U19"
+},
+{
+"id": 27943,
+"name": "Hildesheim U19"
+},
+{
+"id": 27944,
+"name": "JFV Bremen U19"
+},
+{
+"id": 27945,
+"name": "Wieseck U19"
+},
+{
+"id": 27946,
+"name": "Meuselwitz U19"
+},
+{
+"id": 27947,
+"name": "Warnemunde U19"
+},
+{
+"id": 27948,
+"name": "RSV Eintracht U19"
+},
+{
+"id": 27949,
+"name": "Viktoria Herxheim U19"
+},
+{
+"id": 27950,
+"name": "Schaumberg-Prims U19"
+},
+{
+"id": 27968,
+"name": "1. FC Muhlhausen"
+},
+{
+"id": 27969,
+"name": "Young Boys Reutlingen"
+},
+{
+"id": 27988,
+"name": "Drochtersen/Assel II"
+},
+{
+"id": 27989,
+"name": "Hemmingen"
+},
+{
+"id": 27990,
+"name": "Nordhorn"
+},
+{
+"id": 28001,
+"name": "SpVgg Herne Horsthausen"
+},
+{
+"id": 28002,
+"name": "Maaslingen"
+},
+{
+"id": 28003,
+"name": "Solingen-Wald"
+},
+{
+"id": 28012,
+"name": "Norderstedt II"
+},
+{
+"id": 28016,
+"name": "RW Wittlich"
+},
+{
+"id": 28043,
+"name": "Grohn"
+},
+{
+"id": 28045,
+"name": "FC Koln II W"
+},
+{
+"id": 28056,
+"name": "Chlodwig Zulpich"
+},
+{
+"id": 28084,
+"name": "Rapid Lubeck"
+},
+{
+"id": 28348,
+"name": "Neunkirchen-Seelscheid"
+}
+]

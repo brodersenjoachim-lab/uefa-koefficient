@@ -1,0 +1,914 @@
+[
+{
+"id": 247,
+"name": "Celtic"
+},
+{
+"id": 248,
+"name": "Hamilton Academical"
+},
+{
+"id": 249,
+"name": "Hibernian"
+},
+{
+"id": 250,
+"name": "Kilmarnock"
+},
+{
+"id": 251,
+"name": "ST Mirren"
+},
+{
+"id": 252,
+"name": "Aberdeen"
+},
+{
+"id": 253,
+"name": "Dundee"
+},
+{
+"id": 254,
+"name": "Heart Of Midlothian"
+},
+{
+"id": 255,
+"name": "Livingston"
+},
+{
+"id": 256,
+"name": "Motherwell"
+},
+{
+"id": 257,
+"name": "Rangers"
+},
+{
+"id": 258,
+"name": "ST Johnstone"
+},
+{
+"id": 901,
+"name": "Partick"
+},
+{
+"id": 902,
+"name": "Ross County"
+},
+{
+"id": 903,
+"name": "Inverness CT"
+},
+{
+"id": 1382,
+"name": "Dumbarton"
+},
+{
+"id": 1383,
+"name": "Morton"
+},
+{
+"id": 1384,
+"name": "Queen of the South"
+},
+{
+"id": 1385,
+"name": "Raith Rovers"
+},
+{
+"id": 1386,
+"name": "Dundee Utd"
+},
+{
+"id": 1387,
+"name": "Ayr Utd"
+},
+{
+"id": 1388,
+"name": "Dunfermline"
+},
+{
+"id": 1389,
+"name": "Falkirk"
+},
+{
+"id": 1390,
+"name": "Brechin"
+},
+{
+"id": 1391,
+"name": "Alloa Athletic"
+},
+{
+"id": 4249,
+"name": "Arbroath"
+},
+{
+"id": 4250,
+"name": "Forfar Athletic"
+},
+{
+"id": 4251,
+"name": "Montrose"
+},
+{
+"id": 4667,
+"name": "Cowdenbeath"
+},
+{
+"id": 4668,
+"name": "Airdrie United"
+},
+{
+"id": 4669,
+"name": "Stirling Albion"
+},
+{
+"id": 6728,
+"name": "Auchinleck Talbot"
+},
+{
+"id": 6729,
+"name": "Banks O' Dee"
+},
+{
+"id": 6730,
+"name": "Blackburn United"
+},
+{
+"id": 6731,
+"name": "Broxburn Athletic"
+},
+{
+"id": 6732,
+"name": "Burntisland Shipyard"
+},
+{
+"id": 6733,
+"name": "Camelon Juniors"
+},
+{
+"id": 6734,
+"name": "Coldstream"
+},
+{
+"id": 6735,
+"name": "Colville Park"
+},
+{
+"id": 6736,
+"name": "Dundonald Bluebell"
+},
+{
+"id": 6737,
+"name": "Easthouses Lily"
+},
+{
+"id": 6738,
+"name": "Girvan"
+},
+{
+"id": 6739,
+"name": "Glasgow University"
+},
+{
+"id": 6740,
+"name": "Golspie Sutherland"
+},
+{
+"id": 6741,
+"name": "Hawick Royal Albert"
+},
+{
+"id": 6742,
+"name": "Hill Of Beath Hawthorn"
+},
+{
+"id": 6743,
+"name": "Jeanfield Swifts"
+},
+{
+"id": 6744,
+"name": "Linlithgow Rose"
+},
+{
+"id": 6745,
+"name": "Lochee United"
+},
+{
+"id": 6746,
+"name": "Lothian Hutchison"
+},
+{
+"id": 6747,
+"name": "Newton Stewart"
+},
+{
+"id": 6748,
+"name": "Penicuik Athletic"
+},
+{
+"id": 6749,
+"name": "Preston Athletic"
+},
+{
+"id": 6750,
+"name": "St. Cuthbert Wanderers"
+},
+{
+"id": 6751,
+"name": "Threave Rovers"
+},
+{
+"id": 6752,
+"name": "Tynecastle"
+},
+{
+"id": 6753,
+"name": "Whitehill Welfare"
+},
+{
+"id": 6754,
+"name": "Wigtown & Bladnoch"
+},
+{
+"id": 6755,
+"name": "Aberdeen U21"
+},
+{
+"id": 6756,
+"name": "Albion Rovers"
+},
+{
+"id": 6757,
+"name": "Annan Athletic"
+},
+{
+"id": 6758,
+"name": "BSC Glasgow"
+},
+{
+"id": 6760,
+"name": "Brora Rangers"
+},
+{
+"id": 6761,
+"name": "Celtic U21"
+},
+{
+"id": 6762,
+"name": "Clyde"
+},
+{
+"id": 6763,
+"name": "Cove Rangers"
+},
+{
+"id": 6764,
+"name": "East Fife"
+},
+{
+"id": 6765,
+"name": "East Kilbride"
+},
+{
+"id": 6766,
+"name": "Edinburgh City"
+},
+{
+"id": 6767,
+"name": "Elgin City"
+},
+{
+"id": 6768,
+"name": "Formartine United"
+},
+{
+"id": 6769,
+"name": "Fraserburgh"
+},
+{
+"id": 6770,
+"name": "Hamilton Academical U21"
+},
+{
+"id": 6771,
+"name": "Hearts U21"
+},
+{
+"id": 6772,
+"name": "Hibernian U21"
+},
+{
+"id": 6773,
+"name": "Kelty Hearts"
+},
+{
+"id": 6774,
+"name": "Kilmarnock U21"
+},
+{
+"id": 6775,
+"name": "Livingston U21"
+},
+{
+"id": 6776,
+"name": "Motherwell U21"
+},
+{
+"id": 6777,
+"name": "Peterhead"
+},
+{
+"id": 6778,
+"name": "Queen's Park"
+},
+{
+"id": 6779,
+"name": "Rangers U21"
+},
+{
+"id": 6780,
+"name": "Ross County U21"
+},
+{
+"id": 6781,
+"name": "Spartans"
+},
+{
+"id": 6782,
+"name": "St. Johnstone U21"
+},
+{
+"id": 6783,
+"name": "St. Mirren U21"
+},
+{
+"id": 6784,
+"name": "Stenhousemuir"
+},
+{
+"id": 6785,
+"name": "Stranraer"
+},
+{
+"id": 7431,
+"name": "Bonnyrigg Rose Athletic"
+},
+{
+"id": 7432,
+"name": "Buckie Thistle"
+},
+{
+"id": 7433,
+"name": "Caledonian Braves"
+},
+{
+"id": 7434,
+"name": "Civil Service Strollers"
+},
+{
+"id": 7435,
+"name": "Clachnacuddin"
+},
+{
+"id": 7436,
+"name": "Cumbernauld Colts"
+},
+{
+"id": 7437,
+"name": "Dalbeattie Star"
+},
+{
+"id": 7438,
+"name": "Deveronvale"
+},
+{
+"id": 7439,
+"name": "East Stirlingshire"
+},
+{
+"id": 7440,
+"name": "Edinburgh University"
+},
+{
+"id": 7441,
+"name": "Forres Mechanics"
+},
+{
+"id": 7442,
+"name": "Fort William"
+},
+{
+"id": 7443,
+"name": "Gala Fairydean Rovers"
+},
+{
+"id": 7444,
+"name": "Gretna 2008"
+},
+{
+"id": 7445,
+"name": "Inverurie Loco Works"
+},
+{
+"id": 7446,
+"name": "Keith"
+},
+{
+"id": 7447,
+"name": "Lossiemouth"
+},
+{
+"id": 7448,
+"name": "Nairn County"
+},
+{
+"id": 7449,
+"name": "Rothes"
+},
+{
+"id": 7450,
+"name": "Stirling University"
+},
+{
+"id": 7451,
+"name": "Strathspey Thistle"
+},
+{
+"id": 7452,
+"name": "Turriff United"
+},
+{
+"id": 7453,
+"name": "Vale of Leithen"
+},
+{
+"id": 7454,
+"name": "Wick Academy"
+},
+{
+"id": 7521,
+"name": "Huntly"
+},
+{
+"id": 7925,
+"name": "Rangers U19"
+},
+{
+"id": 7953,
+"name": "Hamilton Academical U19"
+},
+{
+"id": 7977,
+"name": "Celtic U19"
+},
+{
+"id": 10146,
+"name": "Connah's Quay"
+},
+{
+"id": 10892,
+"name": "Glasgow City W"
+},
+{
+"id": 10917,
+"name": "Hibernian W"
+},
+{
+"id": 15597,
+"name": "Bo'ness United"
+},
+{
+"id": 15598,
+"name": "Dunipace"
+},
+{
+"id": 15599,
+"name": "Haddington Athletic"
+},
+{
+"id": 15600,
+"name": "Musselburgh Athletic"
+},
+{
+"id": 15601,
+"name": "Newtongrange Star"
+},
+{
+"id": 15602,
+"name": "Tranent Juniors"
+},
+{
+"id": 16843,
+"name": "Celtic W"
+},
+{
+"id": 16845,
+"name": "Celtic II"
+},
+{
+"id": 16846,
+"name": "Rangers II"
+},
+{
+"id": 16851,
+"name": "Dundee II"
+},
+{
+"id": 16852,
+"name": "Dundee United II"
+},
+{
+"id": 17013,
+"name": "Blantyre Victoria"
+},
+{
+"id": 17024,
+"name": "Clydebank"
+},
+{
+"id": 17025,
+"name": "Clydebank"
+},
+{
+"id": 17768,
+"name": "Cumnock Juniors"
+},
+{
+"id": 17769,
+"name": "Dalkeith Thistle"
+},
+{
+"id": 17770,
+"name": "Darvel"
+},
+{
+"id": 17771,
+"name": "Dunbar United"
+},
+{
+"id": 17772,
+"name": "Irvine Meadow"
+},
+{
+"id": 17773,
+"name": "Sauchie Juniors"
+},
+{
+"id": 17976,
+"name": "Scotland U17"
+},
+{
+"id": 19158,
+"name": "Kilmarnock II"
+},
+{
+"id": 19223,
+"name": "Fauldhouse United"
+},
+{
+"id": 19231,
+"name": "Glenrothes"
+},
+{
+"id": 19237,
+"name": "Hermes"
+},
+{
+"id": 19788,
+"name": "Benburb"
+},
+{
+"id": 19789,
+"name": "Bonnyton Thistle"
+},
+{
+"id": 19790,
+"name": "Carnoustie Panmure"
+},
+{
+"id": 19791,
+"name": "Drumchapel United"
+},
+{
+"id": 19792,
+"name": "Invergordon"
+},
+{
+"id": 19793,
+"name": "Kilwinning Rangers"
+},
+{
+"id": 19794,
+"name": "Pollok"
+},
+{
+"id": 19795,
+"name": "Rutherglen Glencairn"
+},
+{
+"id": 19796,
+"name": "St Andrews United"
+},
+{
+"id": 19797,
+"name": "Syngenta"
+},
+{
+"id": 19798,
+"name": "Tayport"
+},
+{
+"id": 19799,
+"name": "Tower Hearts"
+},
+{
+"id": 20232,
+"name": "Hibernian U19"
+},
+{
+"id": 20374,
+"name": "Rangers W"
+},
+{
+"id": 21388,
+"name": "Nithsdale Wanderers"
+},
+{
+"id": 21451,
+"name": "Dyce Juniors"
+},
+{
+"id": 21452,
+"name": "Inverkeithing Hillfield"
+},
+{
+"id": 21501,
+"name": "Hurlford United"
+},
+{
+"id": 21531,
+"name": "Bo'ness Athletic"
+},
+{
+"id": 21900,
+"name": "Beith"
+},
+{
+"id": 22019,
+"name": "Abbey Vale"
+},
+{
+"id": 22020,
+"name": "Carluke Rovers"
+},
+{
+"id": 22021,
+"name": "Creetown"
+},
+{
+"id": 22022,
+"name": "Culter"
+},
+{
+"id": 22023,
+"name": "Cupar Hearts"
+},
+{
+"id": 22024,
+"name": "Glenafton Athletic"
+},
+{
+"id": 22025,
+"name": "Loch Ness"
+},
+{
+"id": 22026,
+"name": "Luncarty"
+},
+{
+"id": 22559,
+"name": "Scotland U16"
+},
+{
+"id": 23291,
+"name": "Boroughmuir Thistle W"
+},
+{
+"id": 23292,
+"name": "Dundee United W"
+},
+{
+"id": 23293,
+"name": "Gartcairn W"
+},
+{
+"id": 23294,
+"name": "Glasgow Women"
+},
+{
+"id": 23295,
+"name": "Hearts W"
+},
+{
+"id": 23296,
+"name": "Partick Thistle W"
+},
+{
+"id": 23297,
+"name": "St. Johnstone W"
+},
+{
+"id": 23298,
+"name": "Aberdeen W"
+},
+{
+"id": 23299,
+"name": "Kilmarnock W"
+},
+{
+"id": 23300,
+"name": "Livingston W"
+},
+{
+"id": 23301,
+"name": "Montrose W"
+},
+{
+"id": 23302,
+"name": "Motherwell W"
+},
+{
+"id": 23303,
+"name": "Queen's Park W"
+},
+{
+"id": 23304,
+"name": "Spartans W"
+},
+{
+"id": 23305,
+"name": "Stirling University W"
+},
+{
+"id": 23327,
+"name": "Airdrie Ladies"
+},
+{
+"id": 23328,
+"name": "Armadale Thistle W"
+},
+{
+"id": 23329,
+"name": "Ayr United W"
+},
+{
+"id": 23330,
+"name": "Bonnyrigg Rose W"
+},
+{
+"id": 23331,
+"name": "Dryburgh Athletic W"
+},
+{
+"id": 23332,
+"name": "Dyce W"
+},
+{
+"id": 23333,
+"name": "Edinburgh Caledonia W"
+},
+{
+"id": 23334,
+"name": "Falkirk Ladies"
+},
+{
+"id": 23335,
+"name": "Giffnock W"
+},
+{
+"id": 23336,
+"name": "Glenrothes Strollers W"
+},
+{
+"id": 23337,
+"name": "Grampian W"
+},
+{
+"id": 23338,
+"name": "Greenock Morton W"
+},
+{
+"id": 23339,
+"name": "Hutchison Vale W"
+},
+{
+"id": 23340,
+"name": "Renfrew W"
+},
+{
+"id": 23341,
+"name": "Rossvale W"
+},
+{
+"id": 23342,
+"name": "St. Mirren W"
+},
+{
+"id": 23343,
+"name": "Westdyke W"
+},
+{
+"id": 23344,
+"name": "Drumchapel United W"
+},
+{
+"id": 23345,
+"name": "East Fife W"
+},
+{
+"id": 23346,
+"name": "Edinburgh City W"
+},
+{
+"id": 23347,
+"name": "Hamilton Academical W"
+},
+{
+"id": 23348,
+"name": "Inverness CT W"
+},
+{
+"id": 23349,
+"name": "Inverurie Loco Works W"
+},
+{
+"id": 23350,
+"name": "Queen of the South W"
+},
+{
+"id": 23351,
+"name": "Stenhousemuir W"
+},
+{
+"id": 24533,
+"name": "Dundee North End"
+},
+{
+"id": 24967,
+"name": "Aberdeen U19"
+},
+{
+"id": 26224,
+"name": "St Cadoc's"
+},
+{
+"id": 26225,
+"name": "Tweedmouth"
+},
+{
+"id": 26605,
+"name": " Johnstone Burgh"
+},
+{
+"id": 27176,
+"name": "Scotland U16 W"
+},
+{
+"id": 27177,
+"name": "Scotland U17 W"
+},
+{
+"id": 27178,
+"name": "Scotland U19 W"
+},
+{
+"id": 27179,
+"name": "Scotland U23 W"
+},
+{
+"id": 27409,
+"name": "Rangers U17"
+},
+{
+"id": 27924,
+"name": "Largs Thistle"
+},
+{
+"id": 27925,
+"name": "Renfrew"
+},
+{
+"id": 27926,
+"name": "Troon FC"
+},
+{
+"id": 28421,
+"name": "Kirkintilloch Rob Roy"
+},
+{
+"id": 28422,
+"name": "Stonehaven"
+}
+]

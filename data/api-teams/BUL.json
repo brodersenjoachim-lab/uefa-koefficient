@@ -1,0 +1,874 @@
+[
+{
+"id": 566,
+"name": "Ludogorets"
+},
+{
+"id": 634,
+"name": "Botev Plovdiv"
+},
+{
+"id": 646,
+"name": "Levski Sofia"
+},
+{
+"id": 683,
+"name": "Dunav Ruse"
+},
+{
+"id": 850,
+"name": "Vitosha Bistritsa"
+},
+{
+"id": 851,
+"name": "Cherno More Varna"
+},
+{
+"id": 852,
+"name": "Vereya Stara Zagora"
+},
+{
+"id": 853,
+"name": "CSKA Sofia"
+},
+{
+"id": 854,
+"name": "Slavia Sofia"
+},
+{
+"id": 855,
+"name": "Etar Veliko Tarnovo"
+},
+{
+"id": 856,
+"name": "Septemvri Sofia"
+},
+{
+"id": 857,
+"name": "Beroe"
+},
+{
+"id": 858,
+"name": "Lokomotiv Plovdiv"
+},
+{
+"id": 859,
+"name": "Botev Vratsa"
+},
+{
+"id": 1407,
+"name": "Bansko"
+},
+{
+"id": 1408,
+"name": "Levski Karlovo"
+},
+{
+"id": 1409,
+"name": "Ludogorets II"
+},
+{
+"id": 1410,
+"name": "Nesebar"
+},
+{
+"id": 1411,
+"name": "Oborishte"
+},
+{
+"id": 1412,
+"name": "Sozopol"
+},
+{
+"id": 1413,
+"name": "Tsarsko Selo"
+},
+{
+"id": 1414,
+"name": "Botev Galabovo"
+},
+{
+"id": 1415,
+"name": "CSKA Sofia II"
+},
+{
+"id": 1416,
+"name": "Lokomotiv Sofia"
+},
+{
+"id": 1417,
+"name": "Pomorie"
+},
+{
+"id": 1418,
+"name": "Spartak Pleven"
+},
+{
+"id": 1419,
+"name": "Litex"
+},
+{
+"id": 1420,
+"name": "Lokomotiv G. Oryahovitsa"
+},
+{
+"id": 1421,
+"name": "Strumska Slava"
+},
+{
+"id": 1422,
+"name": "Chernomorets Balchik"
+},
+{
+"id": 1423,
+"name": "Maritsa Plovdiv"
+},
+{
+"id": 1424,
+"name": "Montana"
+},
+{
+"id": 1425,
+"name": "Neftochimic Burgas"
+},
+{
+"id": 1426,
+"name": "CSKA 1948"
+},
+{
+"id": 1427,
+"name": "Dobrudzha"
+},
+{
+"id": 1428,
+"name": "Pirin Blagoevgrad"
+},
+{
+"id": 1429,
+"name": "Kariana Erden"
+},
+{
+"id": 1430,
+"name": "Arda Kardzhali"
+},
+{
+"id": 4659,
+"name": "Hebar 1918"
+},
+{
+"id": 4660,
+"name": "Spartak Varna"
+},
+{
+"id": 5023,
+"name": "Atletik Kuklen"
+},
+{
+"id": 5024,
+"name": "Sevlievo"
+},
+{
+"id": 5025,
+"name": "Vihren"
+},
+{
+"id": 5026,
+"name": "Sokol Markovo"
+},
+{
+"id": 6389,
+"name": "Balkan Botevgrad"
+},
+{
+"id": 6390,
+"name": "Botev Ihtiman"
+},
+{
+"id": 6391,
+"name": "Drenovets"
+},
+{
+"id": 6392,
+"name": "FK Minyor Pernik"
+},
+{
+"id": 6393,
+"name": "Hitrino"
+},
+{
+"id": 6394,
+"name": "Lato Alekovo"
+},
+{
+"id": 6395,
+"name": "Partizan"
+},
+{
+"id": 6396,
+"name": "Suvorovo"
+},
+{
+"id": 6397,
+"name": "Svetkavitsa Targovishte"
+},
+{
+"id": 6398,
+"name": "Varbitsa Benkovski"
+},
+{
+"id": 6399,
+"name": "Zagorets"
+},
+{
+"id": 7911,
+"name": "Ludogorets U19"
+},
+{
+"id": 7968,
+"name": "Septemvri Sofia U19"
+},
+{
+"id": 8508,
+"name": "Benkovski Byala"
+},
+{
+"id": 8509,
+"name": "Botev Novi Pazar"
+},
+{
+"id": 8510,
+"name": "Chernolomets 1919"
+},
+{
+"id": 8511,
+"name": "Kaliakra 1923"
+},
+{
+"id": 8512,
+"name": "Kubrat"
+},
+{
+"id": 8513,
+"name": "Lokomotiv Ruse"
+},
+{
+"id": 8514,
+"name": "Septemvri Tervel"
+},
+{
+"id": 8515,
+"name": "Shumen 2007"
+},
+{
+"id": 8516,
+"name": "Topoli"
+},
+{
+"id": 8517,
+"name": "Ustrem Donchevo"
+},
+{
+"id": 8518,
+"name": "Akademik Svishtov"
+},
+{
+"id": 8519,
+"name": "Bdin"
+},
+{
+"id": 8520,
+"name": "Juventus Malchika"
+},
+{
+"id": 8521,
+"name": "Kom Berkovitsa"
+},
+{
+"id": 8522,
+"name": "Lokomotiv Dryanovo"
+},
+{
+"id": 8523,
+"name": "Lokomotiv Mezdra"
+},
+{
+"id": 8524,
+"name": "Parva atomna"
+},
+{
+"id": 8525,
+"name": "Pavlikeni"
+},
+{
+"id": 8526,
+"name": "Tryavna"
+},
+{
+"id": 8527,
+"name": "Vihar Slavyanovo"
+},
+{
+"id": 8528,
+"name": "Yantra 2019"
+},
+{
+"id": 8529,
+"name": "Borislav 2009"
+},
+{
+"id": 8530,
+"name": "Chernomorets 1919 Burgas"
+},
+{
+"id": 8531,
+"name": "Dimitrovgrad"
+},
+{
+"id": 8532,
+"name": "Gigant Saedinenie"
+},
+{
+"id": 8533,
+"name": "Haskovo 1957"
+},
+{
+"id": 8534,
+"name": "Karnobat"
+},
+{
+"id": 8535,
+"name": "Minyor Radnevo"
+},
+{
+"id": 8536,
+"name": "Rodopa Smolyan"
+},
+{
+"id": 8537,
+"name": "Rozova dolina"
+},
+{
+"id": 8538,
+"name": "Svilengrad"
+},
+{
+"id": 8539,
+"name": "Yambol 1915"
+},
+{
+"id": 8540,
+"name": "Belasitsa"
+},
+{
+"id": 8541,
+"name": "Chavdar Etropole"
+},
+{
+"id": 8542,
+"name": "Kyustendil"
+},
+{
+"id": 8543,
+"name": "Marek"
+},
+{
+"id": 8544,
+"name": "Nadezhda Dobroslavtsi"
+},
+{
+"id": 8545,
+"name": "Perun Kresna"
+},
+{
+"id": 8546,
+"name": "Pirin Razlog"
+},
+{
+"id": 8547,
+"name": "Rilski Sportist"
+},
+{
+"id": 8548,
+"name": "Septemvri Simitli"
+},
+{
+"id": 8549,
+"name": "Slivnishki geroy"
+},
+{
+"id": 8550,
+"name": "Sportist Svoge"
+},
+{
+"id": 8551,
+"name": "Volov Shumen"
+},
+{
+"id": 8552,
+"name": "Botev Lukovit"
+},
+{
+"id": 8553,
+"name": "OFK Levski"
+},
+{
+"id": 8554,
+"name": "Yantra Gabrovo"
+},
+{
+"id": 8555,
+"name": "Yantra Polski Trambesh"
+},
+{
+"id": 8556,
+"name": "Asenovets"
+},
+{
+"id": 8557,
+"name": "Sadovo"
+},
+{
+"id": 8558,
+"name": "Germaneya"
+},
+{
+"id": 8559,
+"name": "Velbazhd"
+},
+{
+"id": 14220,
+"name": "Dorostol"
+},
+{
+"id": 14221,
+"name": "Inter Dobrich"
+},
+{
+"id": 14222,
+"name": "Ludogorets III"
+},
+{
+"id": 14223,
+"name": "Sportist G.Toshevo"
+},
+{
+"id": 14563,
+"name": "Atletik Kableshkovo"
+},
+{
+"id": 14564,
+"name": "Byala reka Zaychar"
+},
+{
+"id": 14565,
+"name": "Chavdar Troyan"
+},
+{
+"id": 14566,
+"name": "Maritsa Milevo"
+},
+{
+"id": 14567,
+"name": "Spartak Kalugerovo"
+},
+{
+"id": 14568,
+"name": "Spartak Plovdiv"
+},
+{
+"id": 14569,
+"name": "Sveti Nikola Burgas"
+},
+{
+"id": 14570,
+"name": "Zvezdenburg Burgas"
+},
+{
+"id": 14610,
+"name": "Izvor Gorski izvor"
+},
+{
+"id": 14613,
+"name": "Botev Kermen"
+},
+{
+"id": 14749,
+"name": "Pirin Gotse Delchev"
+},
+{
+"id": 15122,
+"name": "Chernogorets Noevtsi"
+},
+{
+"id": 15140,
+"name": "Botev Vratsa II"
+},
+{
+"id": 15141,
+"name": "Etar VT II"
+},
+{
+"id": 15142,
+"name": "Levski Lom"
+},
+{
+"id": 15143,
+"name": "Peshtera Galata"
+},
+{
+"id": 15144,
+"name": "Haskovo"
+},
+{
+"id": 15145,
+"name": "Granit Vladaya"
+},
+{
+"id": 15146,
+"name": "Levski Chepintsi"
+},
+{
+"id": 16963,
+"name": "Botev Plovdiv II"
+},
+{
+"id": 16964,
+"name": "CSKA 1948 Sofia II"
+},
+{
+"id": 17009,
+"name": "Beloslav"
+},
+{
+"id": 17023,
+"name": "Chernomorets Burgas"
+},
+{
+"id": 17152,
+"name": "Atletik Provadia"
+},
+{
+"id": 17305,
+"name": "Beroe II"
+},
+{
+"id": 17306,
+"name": "Levski Krumovgrad"
+},
+{
+"id": 17307,
+"name": "Lokomotiv Plovdiv II"
+},
+{
+"id": 17308,
+"name": "Sayana Haskovo"
+},
+{
+"id": 17309,
+"name": "Riltzi"
+},
+{
+"id": 17310,
+"name": "Spartak Varna II"
+},
+{
+"id": 17311,
+"name": "Hebar II"
+},
+{
+"id": 17312,
+"name": "Kostinbrod"
+},
+{
+"id": 17313,
+"name": "Pirin Blagoevgrad II"
+},
+{
+"id": 17314,
+"name": "Septemvri Sofia II"
+},
+{
+"id": 17646,
+"name": "Apriltsi"
+},
+{
+"id": 17647,
+"name": "Iskar Roman"
+},
+{
+"id": 17648,
+"name": "Lyubimets 2000"
+},
+{
+"id": 17649,
+"name": "Ogosta Hayredin"
+},
+{
+"id": 17650,
+"name": "Ozren Golyam izvor"
+},
+{
+"id": 17651,
+"name": "Ruzhintsi"
+},
+{
+"id": 17652,
+"name": "Septemvri Glozhene"
+},
+{
+"id": 17653,
+"name": "Starsko Haskovo"
+},
+{
+"id": 17654,
+"name": "Trakia Novi izvor"
+},
+{
+"id": 17655,
+"name": "Vitosha Dolna Dikanya"
+},
+{
+"id": 19050,
+"name": "Lokomotiv Stara Zagora W"
+},
+{
+"id": 19827,
+"name": "Boruna Tsareva livada"
+},
+{
+"id": 19828,
+"name": "FK Sliven"
+},
+{
+"id": 19829,
+"name": "CSKA 1948 Sofia III"
+},
+{
+"id": 19830,
+"name": "Levski Rakovski"
+},
+{
+"id": 19831,
+"name": "Levski Sofia II"
+},
+{
+"id": 19832,
+"name": "Slavia Sofia II"
+},
+{
+"id": 19858,
+"name": "Hebros"
+},
+{
+"id": 19874,
+"name": "Rakovski 2011"
+},
+{
+"id": 19891,
+"name": "Cherno more II"
+},
+{
+"id": 19892,
+"name": "Dunav ot Ruse II"
+},
+{
+"id": 19893,
+"name": "Levski Patalenitsa"
+},
+{
+"id": 19894,
+"name": "Spartak Peshtera"
+},
+{
+"id": 19960,
+"name": "Balkan Oreshak"
+},
+{
+"id": 19961,
+"name": "Sportist Golyam chardak"
+},
+{
+"id": 20001,
+"name": "Obelya city"
+},
+{
+"id": 20032,
+"name": "Metalurg Pernik"
+},
+{
+"id": 21463,
+"name": "Bulgaria U18"
+},
+{
+"id": 21835,
+"name": "Benkovski Isperih"
+},
+{
+"id": 21836,
+"name": "Fratria"
+},
+{
+"id": 21863,
+"name": "Sekirovo Rakovski"
+},
+{
+"id": 21977,
+"name": "Dunav Lom"
+},
+{
+"id": 22177,
+"name": "Metalik Sopot"
+},
+{
+"id": 22178,
+"name": "Rakovski 2018"
+},
+{
+"id": 22193,
+"name": "Druzhba Meshtitsa"
+},
+{
+"id": 22194,
+"name": "FK Harmanli"
+},
+{
+"id": 22195,
+"name": "FK Svilengrad"
+},
+{
+"id": 22196,
+"name": "Sportist Dragichevo"
+},
+{
+"id": 22250,
+"name": "Natsional Sofia"
+},
+{
+"id": 22251,
+"name": "Chirpan"
+},
+{
+"id": 22252,
+"name": "Samuil Samuilovo"
+},
+{
+"id": 22278,
+"name": "Levski Brest"
+},
+{
+"id": 22297,
+"name": "Lozen Suhindol"
+},
+{
+"id": 22298,
+"name": "Vihar Nikolovo"
+},
+{
+"id": 22344,
+"name": "Aprilets Boyadzhik"
+},
+{
+"id": 24203,
+"name": "Tichá"
+},
+{
+"id": 24521,
+"name": "CSKA Sofia III"
+},
+{
+"id": 24522,
+"name": "Botev Plovdiv III"
+},
+{
+"id": 24544,
+"name": "Aksakovo"
+},
+{
+"id": 24545,
+"name": "Fratria II"
+},
+{
+"id": 24646,
+"name": "Ares Sofia"
+},
+{
+"id": 24647,
+"name": "Bankya 2009"
+},
+{
+"id": 24648,
+"name": "Levski Spartak 1962"
+},
+{
+"id": 24705,
+"name": "Ovoshtnik"
+},
+{
+"id": 24745,
+"name": "Bratsigovo"
+},
+{
+"id": 24746,
+"name": "Sveti Vlas"
+},
+{
+"id": 24747,
+"name": "Svoboda Peshtera"
+},
+{
+"id": 24901,
+"name": "Zemedelets Kozlovets"
+},
+{
+"id": 24907,
+"name": "Butan"
+},
+{
+"id": 24963,
+"name": "Orfey Devin"
+},
+{
+"id": 24964,
+"name": "Vihar Zlatograd"
+},
+{
+"id": 24974,
+"name": "CSKA Sofia U19"
+},
+{
+"id": 26249,
+"name": "Svetkavitsa 14"
+},
+{
+"id": 26387,
+"name": "Troyan 2025"
+},
+{
+"id": 26846,
+"name": "Olympic Varna"
+},
+{
+"id": 27084,
+"name": "Bulgaria U16 W"
+},
+{
+"id": 27332,
+"name": "Chernomorets Burgas Sofia"
+},
+{
+"id": 27871,
+"name": "Ludogorets W"
+},
+{
+"id": 28218,
+"name": "Spartak Pleven II"
+},
+{
+"id": 28219,
+"name": "Devnya 2005"
+},
+{
+"id": 28220,
+"name": "Septemvri Dragoevo"
+}
+]
