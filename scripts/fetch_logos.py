@@ -14,6 +14,7 @@ Output:
 Manuelle rettelser: data/logo-overrides.json  {clubId: apiTeamId | "API-navn" | null}
 """
 import difflib
+import hashlib
 import json
 import os
 import re
@@ -31,6 +32,7 @@ CACHE = DATA / "api-teams"
 API = "https://v3.football.api-sports.io"
 MEDIA = "https://media.api-sports.io/football/teams/{id}.png"
 MIN_SCORE = 0.72
+PLACEHOLDER_MD5 = "68ac0d5773da5ee81444ade70d89533d"
 NEAR = 0.08  # blandt kandidater tæt på bedste score vælges laveste id (hovedholdet)
 
 COUNTRY_ALIASES = {
@@ -175,6 +177,11 @@ def main() -> int:
             urllib.request.urlretrieve(MEDIA.format(id=best["id"]), target)
         result[cid] = {"apiId": best["id"], "apiName": best["name"], "score": round(s, 2), "file": file}
 
+    # API'ets "image not available"-pladsholder: vis hellere initialer
+    for cid in list(result):
+        f = LOGOS / result[cid]["file"]
+        if f.exists() and hashlib.md5(f.read_bytes()).hexdigest() == PLACEHOLDER_MD5:
+            unmatched.append({"id": cid, "best": result.pop(cid)["apiName"], "score": "placeholder"})
     # Fjern billeder for klubber, der ikke længere har et match
     keep = {v["file"] for v in result.values()}
     for f in LOGOS.glob("*.png"):

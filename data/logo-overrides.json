@@ -7,7 +7,7 @@
  "ARM:Ararat-Armenia": 3683,
  "ARM:Ararat Yerevan": 3682,
  "BLR:Isloch Minsk Raion": 391,
- "EST:FCI Levadia": 706,
+ "EST:FCI Levadia": 2273,
  "GEO:Saburtalo Tbilisi": 3502,
  "DEN:AGF": 406,
  "HUN:ETO Győr": 2402,
@@ -15,5 +15,6 @@
  "SCO:Dundee United": 1386,
  "LVA:RFS": null,
  "WAL:Connah's Quay Nomads": 357,
- "KAZ:Aktobe": 4563
+ "KAZ:Aktobe": 4563,
+ "AZE:Neftçi": 2270
 }
