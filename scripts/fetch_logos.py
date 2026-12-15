@@ -100,7 +100,7 @@ def load_clubs() -> dict:
 
 
 def main() -> int:
-    key = os.environ.get("API_FOOTBALL_KEY")
+    key = (os.environ.get("API_FOOTBALL_KEY") or "").strip()
     if not key:
         print("API_FOOTBALL_KEY mangler", file=sys.stderr)
         return 1
