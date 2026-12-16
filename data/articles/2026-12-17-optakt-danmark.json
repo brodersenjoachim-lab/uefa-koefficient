@@ -22,12 +22,6 @@
     "Nordsjælland"
   ],
   "author": "Coefficient Index",
-  "model": "claude-opus-5-5 (manuel første kladde)",
-  "check": {
-    "ok": true,
-    "problems": [],
-    "unknown": []
-  },
   "facts": {
     "type": "round-preview",
     "focus": "DEN",
@@ -1111,53 +1105,8 @@
       ]
     }
   },
-  "pitchId": "2026-12-17-den-optakt",
   "seoTitle": "Danmark kan rykke op som nr. 12 på UEFA's rangliste",
   "metaDescription": "Alle fire danske hold spiller torsdag i Conference League. Se hvad sejre giver i koefficientpoint, hvem du skal holde med, og hvor højt Danmark kan nå.",
-  "research": {
-    "similarArticles": [
-      {
-        "outlet": "Bold.dk",
-        "title": "Fremragende dansk høst: Nærmer sig afgørende 12. plads",
-        "url": "https://bold.dk/fodbold/stillinger/conference-league/nyheder/fremragende-dansk-host-naermer-sig-afgorende-12-plads",
-        "date": "2026-12-11",
-        "angle": "Danmark nærmer sig Polen på 12.-pladsen; hvad top 12 giver danske klubber i kvalifikationen"
-      }
-    ],
-    "journalists": [
-      {
-        "name": "Malthe Bech",
-        "outlet": "Bold.dk",
-        "articleUrl": "https://bold.dk/fodbold/stillinger/conference-league/nyheder/fremragende-dansk-host-naermer-sig-afgorende-12-plads"
-      }
-    ],
-    "keywords": [],
-    "externalLinks": [
-      {
-        "url": "https://www.uefa.com/nationalassociations/uefarankings/",
-        "title": "UEFA's officielle rangliste",
-        "why": "Officiel kilde"
-      }
-    ],
-    "outreach": [
-      {
-        "outlet": "Bold.dk",
-        "contact": "Malthe Bech (X: @MGraungaard)",
-        "why": "Skrev 11. december om Danmarks jagt på 12.-pladsen med samme tal som os; vores optakt er den naturlige opfølgning før torsdag"
-      },
-      {
-        "outlet": "Tipsbladet",
-        "contact": "redaktionen",
-        "why": "Dækker de danske klubber i Europa"
-      },
-      {
-        "outlet": "TV 2 Sport",
-        "contact": "fodboldredaktionen",
-        "why": "Dækker torsdagens kampe"
-      }
-    ],
-    "summary": "Første artikel er skrevet før research-fasen fandtes; fremtidige artikler får research fra web-søgning (bold.dk m.fl.)."
-  },
   "updatedAt": "2026-12-16T12:26:49.617Z",
   "translations": {
     "da": "2026-12-17-optakt-danmark",

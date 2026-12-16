@@ -6,10 +6,6 @@
   "description": "Beregning af UEFA's landekoefficient, scenarier og maks. potentiale",
   "scripts": {
     "test": "node --test test/*.test.ts",
-    "verify": "node scripts/check-season.ts",
-    "article": "node scripts/write-article.ts"
-  },
-  "dependencies": {
-    "@anthropic-ai/sdk": "^1.21.0"
+    "verify": "node scripts/check-season.ts"
   }
 }

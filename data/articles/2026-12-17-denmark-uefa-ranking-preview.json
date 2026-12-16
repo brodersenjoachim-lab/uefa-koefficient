@@ -21,12 +21,6 @@
     "Midtjylland"
   ],
   "author": "Coefficient Index",
-  "model": "claude-opus-5-5 (manuel første version)",
-  "check": {
-    "ok": true,
-    "problems": [],
-    "unknown": []
-  },
   "facts": {
     "type": "round-preview",
     "focus": "DEN",
@@ -1109,53 +1103,8 @@
       ]
     }
   },
-  "pitchId": "2026-12-17-den-optakt",
   "seoTitle": "Denmark can climb to No. 12 in UEFA's country ranking",
   "metaDescription": "All four Danish clubs play Thursday in the Conference League. What wins are worth in coefficient points, who to support and how high Denmark can climb.",
-  "research": {
-    "similarArticles": [
-      {
-        "outlet": "Bold.dk",
-        "title": "Fremragende dansk høst: Nærmer sig afgørende 12. plads",
-        "url": "https://bold.dk/fodbold/stillinger/conference-league/nyheder/fremragende-dansk-host-naermer-sig-afgorende-12-plads",
-        "date": "2026-12-11",
-        "angle": "Danmark nærmer sig Polen på 12.-pladsen; hvad top 12 giver danske klubber i kvalifikationen"
-      }
-    ],
-    "journalists": [
-      {
-        "name": "Malthe Bech",
-        "outlet": "Bold.dk",
-        "articleUrl": "https://bold.dk/fodbold/stillinger/conference-league/nyheder/fremragende-dansk-host-naermer-sig-afgorende-12-plads"
-      }
-    ],
-    "keywords": [],
-    "externalLinks": [
-      {
-        "url": "https://www.uefa.com/nationalassociations/uefarankings/",
-        "title": "UEFA's officielle rangliste",
-        "why": "Officiel kilde"
-      }
-    ],
-    "outreach": [
-      {
-        "outlet": "Bold.dk",
-        "contact": "Malthe Bech (X: @MGraungaard)",
-        "why": "Wrote on 11 December about Denmark closing in on 12th place using the same figures; our preview is the natural follow-up before Thursday"
-      },
-      {
-        "outlet": "Tipsbladet",
-        "contact": "redaktionen",
-        "why": "Dækker de danske klubber i Europa"
-      },
-      {
-        "outlet": "TV 2 Sport",
-        "contact": "fodboldredaktionen",
-        "why": "Dækker torsdagens kampe"
-      }
-    ],
-    "summary": "Første artikel er skrevet før research-fasen fandtes; fremtidige artikler får research fra web-søgning (bold.dk m.fl.)."
-  },
   "updatedAt": "2026-12-16T12:26:49.621Z",
   "translationKey": "2026-12-17-den-optakt",
   "translations": {
