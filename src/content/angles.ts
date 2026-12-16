@@ -11,9 +11,13 @@ const ZONES = [5, 6, 12, 15, 33, 50]; // sidste placering før antallet af plads
 // ---------- Visuelle blokke (renderes af sitet) ----------
 export type Asset =
   | { kind: "factbox"; title: string; items: { label: string; value: string }[] }
-  | { kind: "chart"; chart: "bar" | "line"; title: string; unit: string; highlight?: string; invertY?: boolean;
-      series: { name: string; data: { x: string; y: number }[] }[] }
-  | { kind: "table"; title: string; columns: string[]; rows: (string | number)[][] };
+  | { kind: "chart"; chart: "bar" | "line"; title: string; subtitle?: string; unit: string; highlight?: string; invertY?: boolean;
+      asOf?: string; series: { name: string; data: DataPoint[] }[] }
+  | { kind: "table"; title: string; columns: string[]; rows: (string | number)[][]; icons?: (RowIcon | null)[] };
+/** Datapunkt: x er etiketten; flag = flag-icons-kode (fx "dk"), logo = klublogo-URL, highlight = fokus. */
+export interface DataPoint { x: string; y: number; flag?: string; logo?: string; highlight?: boolean }
+/** Ikoner for en tabelrække: flag og/eller logo for første kolonne, evt. hjemme-/udehold. */
+export interface RowIcon { flag?: string; logo?: string; homeLogo?: string; awayLogo?: string }
 
 const fmt = (x: number, lang: "da" | "en" = "da") => lang === "da" ? x.toFixed(3).replace(".", ",") : x.toFixed(3);
 const placesText = (p: number[], lang: "da" | "en") => lang === "da"
@@ -83,6 +87,11 @@ export function assetsFor(facts: PreviewFacts | CountryFacts, data: ContentData,
   const EN = new Map<string, string>();
   for (const x of data.associations) if (x.nameEn) EN.set(x.name, x.nameEn);
   for (const c of data.clubs) if (c.shortDa && c.shortDa !== c.name) EN.set(c.shortDa, c.name);
+  const flagOf = new Map<string, string>(data.associations.map((x) => [x.code, (x as { flag?: string }).flag ?? x.code.toLowerCase()]));
+  const logos = (data as { logos?: Record<string, string> }).logos ?? {};
+  const logoOf = (id: string) => data.clubs.find((c) => c.id === id)?.logo ?? logos[id] ?? undefined;
+  const idByName = (n: string) => data.clubs.find((c) => c.name === n || c.shortDa === n)?.id;
+  const asOf = data.asOf;
   const tr = (t: string) => { if (da) return t; let r = t; for (const [k, v] of EN) r = r.split(k).join(v); return r; };
   const above = cf.neighbours.filter((n) => n.rank < cf.country.rank).at(-1);
   const below = cf.neighbours.find((n) => n.rank > cf.country.rank);
@@ -95,22 +104,30 @@ export function assetsFor(facts: PreviewFacts | CountryFacts, data: ContentData,
     { label: da ? "Pladser i 2028/29" : "Places in 2028/29", value: placesText(cf.country.places2028, lang) },
   ] };
   out.neighbours = { kind: "chart", chart: "bar", title: da ? "Ranglisten omkring " + name : "The ranking around " + name, unit: da ? "point" : "points",
+    subtitle: da ? "UEFA's 5-årskoefficient" : "UEFA 5-year coefficient", asOf,
     highlight: tr(cf.focusName), series: [{ name: da ? "Point (5 år)" : "Points (5 years)",
       data: [...cf.neighbours, { code, name: cf.focusName, rank: cf.country.rank, total: cf.country.total, gap: 0 }]
-        .sort((x, y) => x.rank - y.rank).map((n) => ({ x: `${n.rank}. ${tr(n.name)}`, y: n.total })) }] };
+        .sort((x, y) => x.rank - y.rank).map((n) => ({ x: `${n.rank}. ${tr(n.name)}`, y: n.total, flag: flagOf.get(n.code), highlight: n.code === code })) }] };
   if (cf.history.length) out.history = { kind: "chart", chart: "line", invertY: true, title: da ? `${name}s placering sæson for sæson` : `${name}'s rank season by season`,
-    unit: da ? "placering" : "rank", series: [{ name, data: [...cf.history.map((h) => ({ x: h.season, y: h.rank })), { x: `${cf.season}*`, y: cf.country.rank }] }] };
+    subtitle: da ? "Slutplacering pr. sæson (* = lige nu)" : "Final rank per season (* = now)", asOf,
+    unit: da ? "placering" : "rank", series: [{ name, data: [...cf.history.map((h) => ({ x: h.season, y: h.rank, flag: flagOf.get(code) })), { x: `${cf.season}*`, y: cf.country.rank, flag: flagOf.get(code), highlight: true }] }] };
   out.potential = { kind: "factbox", title: da ? "Så langt kan det gå i resten af sæsonen" : "How far it can go this season", items: [
     { label: da ? "Teoretisk bedste placering" : "Best possible rank", value: `${da ? "nr." : "No."} ${cf.potential.bestRank}` },
     { label: da ? "Teoretisk værste placering" : "Worst possible rank", value: `${da ? "nr." : "No."} ${cf.potential.worstRank}` },
     { label: da ? "Maks. point" : "Max points", value: fmt(cf.potential.maxTotal, lang) },
     { label: da ? "Min. point (sikret)" : "Min points (secured)", value: fmt(cf.potential.minTotal, lang) },
   ] };
-  out.clubs = { kind: "table", title: da ? `${name}s klubber i Europa` : `${name}'s clubs in Europe`,
+  const clubRows = data.clubs.filter((c) => c.association === code).sort((x, y) => y.points - x.points);
+  if (clubRows.length) out.clubPoints = { kind: "chart", chart: "bar", title: da ? `Point pr. klub: ${name}` : `Points per club: ${name}`,
+    subtitle: da ? "Klubbernes point i denne sæson" : "Club points this season", unit: da ? "point" : "points", asOf, highlight: tr(cf.focusName),
+    series: [{ name: da ? "Point" : "Points", data: clubRows.map((c) => ({ x: tr(c.association === "DEN" ? (c.shortDa ?? c.name) : c.name), y: c.points, logo: c.logo ?? undefined, highlight: c.active })) }] };
+  out.clubs = { kind: "table", icons: clubRows.map((c) => ({ logo: c.logo ?? undefined, flag: flagOf.get(c.association) })), title: da ? `${name}s klubber i Europa` : `${name}'s clubs in Europe`,
     columns: da ? ["Klub", "Turnering", "Point", "Status"] : ["Club", "Competition", "Points", "Status"],
     rows: cf.clubs.map((c) => [tr(c.name), c.competition, c.points, c.active ? (da ? "Med" : "In") : (da ? "Ude" : "Out")]) };
   if (facts.type === "round-preview") {
     out.matches = { kind: "table", title: da ? "Rundens kampe" : "This round's matches",
+      icons: facts.clubMatches.map((c) => { const opp = idByName(c.opponent); const own = logoOf(c.id), o = opp ? logoOf(opp) : undefined;
+        return { homeLogo: c.home ? own : o, awayLogo: c.home ? o : own }; }),
       columns: da ? ["Kamp", "Tid", "Sejr giver", "Placering ved sejr", "Placering ved nederlag"] : ["Match", "Kick-off", "Win gives", "Position if win", "Position if loss"],
       rows: facts.clubMatches.map((c) => {
         const [w, , l] = c.outcomes;
@@ -118,6 +135,11 @@ export function assetsFor(facts: PreviewFacts | CountryFacts, data: ContentData,
         return [tr(match), `${c.date.slice(8)}/${c.date.slice(5, 7)} ${c.time ?? ""}`.trim(), `${fmt(w.countryPoints, lang)} + ${da ? "bonus" : "bonus"}`,
           `${w.positionBest}-${w.positionWorst}`, `${l.positionBest}-${l.positionWorst}`];
       }) };
+    out.scenarioChart = { kind: "chart", chart: "bar", title: da ? `Sådan kan ${name} ende efter runden` : `Where ${name} could stand after the round`,
+      subtitle: da ? "Point (5 år) i tre scenarier" : "Points (5 years) in three scenarios", unit: da ? "point" : "points", asOf, highlight: tr(cf.focusName),
+      series: [{ name: da ? "Point" : "Points", data: facts.scenarios.map((s) => ({
+        x: `${{ best: da ? "Bedste udfald" : "Best case", allWin: da ? "Alle vinder" : "All win", worst: da ? "Værste udfald" : "Worst case" }[s.name]} (${da ? "nr." : "No."} ${s.rank})`,
+        y: s.total, flag: flagOf.get(code), highlight: s.name !== "worst" })) }] };
     out.scenarios = { kind: "table", title: da ? "Scenarier for runden" : "Scenarios for the round",
       columns: da ? ["Scenarie", "Placering", "Point", "Pladser 2028/29"] : ["Scenario", "Rank", "Points", "Places 2028/29"],
       rows: facts.scenarios.map((s) => [

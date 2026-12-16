@@ -25,7 +25,7 @@ const COMMON = `Regler for tal og fakta (vigtigst):
 - Placeringsintervaller er yderpunkter ("kan ende mellem nr. 6 og 21"). Scenarier er eksempler, ikke prognoser.
 
 Visuelle blokke:
-- Artiklen SKAL bruge de færdige blokke (faktabokse, grafer, tabeller), som står i "assets". Indsæt en blok med en linje, der kun indeholder {{asset:NØGLE}}, fx {{asset:status}}. Brug 3-5 blokke, placeret hvor de understøtter teksten (fx status-faktaboks tidligt, graf ved historik, tabel ved kampene). Gentag ikke alle tallene fra en tabel i teksten.
+- Artiklen SKAL bruge de færdige blokke (faktabokse, grafer, tabeller), som står i "assets". Indsæt en blok med en linje, der kun indeholder {{asset:NØGLE}}, fx {{asset:status}}. Brug 4-6 blokke, heraf mindst 2 grafer (kind "chart"; de kan deles og indlejres af journalister), placeret hvor de understøtter teksten (fx status-faktaboks tidligt, graf ved historik, tabel ved kampene). Gentag ikke alle tallene fra en tabel i teksten.
 
 Links:
 - Interne links: brug kun stier fra "internalLinks" (fx [Danmarks landeside](/da/land/den)). 3-6 naturlige interne links.
