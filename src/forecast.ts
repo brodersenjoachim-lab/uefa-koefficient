@@ -1,7 +1,10 @@
 // Monte Carlo-prognose: spiller de resterende ligafasekampe mange gange med 1X2-sandsynligheder
-// (bookmakerkonsensus hvor vi har den, ellers reservemodellen) og tæller, hvor ofte hvert land
-// ender på hver placering. Knockoutrunder er endnu ikke med, så tallene er "efter ligafasen".
-import { simulate, COMPS, type SiteData, type Pick, type LeagueMatch, type Comp } from "./scenario.ts";
+// (bookmakerkonsensus hvor vi har den, ellers reservemodellen), derefter knockoutrunderne
+// (playoff, 1/8-, kvart-, semifinale og finale) med klubstyrker kalibreret til odds, og tæller,
+// hvor ofte hvert land ender på hver placering ved sæsonens afslutning.
+// Forenklinger: lodtrækning inden for UEFA's seedningspar er tilfældig, fra kvartfinalen parres
+// vinderne tilfældigt, og en uafgjort dobbeltkamp afgøres efter styrke (forlænget spilletid/straffe).
+import { simulate, rankFromClubPoints, COMPS, KO_BONUS, type SiteData, type Pick, type LeagueMatch, type Comp } from "./scenario.ts";
 
 export interface MatchProbs { probs: [number, number, number]; source: string }
 export type ForecastMatch = LeagueMatch & { odds?: MatchProbs };
@@ -15,8 +18,9 @@ export interface AssociationForecast {
   pUp: number; pDown: number;          // sandsynlighed for at stige/falde mindst én plads
 }
 export interface ClubForecast {
-  id: string; comp: Comp; expectedPoints: number;
+  id: string; comp: Comp; expectedPoints: number;   // koefficientpoint resten af sæsonen inkl. bonus
   pTop8: number; pTop24: number; expectedPosition: number;
+  pR16: number; pQF: number; pSF: number; pFinal: number; pWin: number;
 }
 export interface Forecast {
   runs: number; seed: number; matches: number; bookmakerMatches: number;
@@ -38,7 +42,69 @@ function rng(seed: number) {
 const quantile = (sorted: number[], q: number) => sorted[Math.min(sorted.length - 1, Math.max(0, Math.floor(q * sorted.length)))];
 const r3 = (x: number) => Math.round(x * 1000) / 1000;
 
-export function forecast(data: SiteData & { leaguePhase: ForecastMatch[] }, runs = 10000, seed = 20261216): Forecast {
+type Strengths = Map<string, number>;
+const HOME = 0.3;
+/** Samme formel som reservemodellen i build-site-data.py: d = styrkeforskel (+ hjemmebane). */
+export function probsFromStrength(d: number): [number, number, number] {
+  const pd = Math.max(0.18, 0.28 - 0.06 * Math.min(Math.abs(d), 1.7));
+  const ph = (1 - pd) / (1 + Math.exp(-1.6 * d));
+  return [ph, pd, 1 - pd - ph];
+}
+
+/** Spiller knockoutrunderne for én turnering ud fra ligafasens slutstilling. Lægger point til `pts`. */
+function playKnockout(order: string[], comp: Comp, str: Strengths, rand: () => number, pts: Map<string, number>,
+  reached: Map<string, number>) {
+  const s = (id: string) => str.get(id) ?? 3.5;
+  const add = (id: string, x: number) => pts.set(id, (pts.get(id) ?? 0) + x);
+  const leg = (home: string, away: string, neutral = false) => {
+    const [p1, px] = probsFromStrength(s(home) - s(away) + (neutral ? 0 : HOME));
+    const u = rand();
+    const r = u < p1 ? 1 : u < p1 + px ? 0 : -1;
+    add(home, r === 1 ? 2 : r === 0 ? 1 : 0); add(away, r === -1 ? 2 : r === 0 ? 1 : 0);
+    return r; // +1 = hjemmesejr set fra home
+  };
+  const tie = (a: string, b: string) => { // a er seedet (hjemme i 2. kamp)
+    const score = -leg(b, a) + leg(a, b);
+    if (score !== 0) return score > 0 ? a : b;
+    return rand() < 1 / (1 + Math.exp(-1.6 * (s(a) - s(b)))) ? a : b;
+  };
+  const bonus = (id: string, round: number) => { add(id, KO_BONUS[comp]); reached.set(id, Math.max(reached.get(id) ?? 0, round)); };
+  const pos = (p: number) => order[p - 1];
+  const shuffle2 = <T,>(x: [T, T]): [T, T] => (rand() < 0.5 ? x : [x[1], x[0]]);
+  // Playoff: 9/10 mod 23/24, 11/12 mod 21/22, 13/14 mod 19/20, 15/16 mod 17/18
+  const poWinners: string[][] = [];
+  for (const [s1, s2] of [[9, 23], [11, 21], [13, 19], [15, 17]]) {
+    const seeded = [pos(s1), pos(s1 + 1)], unseeded = shuffle2([pos(s2), pos(s2 + 1)]);
+    poWinners.push([tie(seeded[0], unseeded[0]), tie(seeded[1], unseeded[1])]);
+  }
+  // 1/8-finale: 1/2 mod vindere fra 15/16-17/18, 3/4 mod 13/14-19/20, 5/6 mod 11/12-21/22, 7/8 mod 9/10-23/24
+  const r16: [string, string][] = [];
+  [[1, 3], [3, 2], [5, 1], [7, 0]].forEach(([top, idx]) => {
+    const w = shuffle2(poWinners[idx] as [string, string]);
+    r16.push([pos(top), w[0]], [pos(top + 1), w[1]]);
+  });
+  let alive = r16.flat();
+  alive.forEach((id) => bonus(id, 1));
+  let round = 1;
+  let ties = r16;
+  while (ties.length > 1) {
+    const winners = ties.map(([a, b]) => tie(a, b));
+    round++;
+    winners.forEach((id) => bonus(id, round));
+    for (let i = winners.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [winners[i], winners[j]] = [winners[j], winners[i]]; }
+    ties = [];
+    for (let i = 0; i < winners.length; i += 2) ties.push([winners[i], winners[i + 1]]);
+  }
+  // Finale: én kamp på neutral bane
+  const [a, b] = ties[0];
+  const r = leg(a, b, true);
+  const champ = r === 1 ? a : r === -1 ? b : (rand() < 1 / (1 + Math.exp(-1.6 * (s(a) - s(b)))) ? a : b);
+  reached.set(champ, 5);
+}
+
+export function forecast(data: SiteData & { leaguePhase: ForecastMatch[]; clubs: { id: string; strength?: number }[] },
+  runs = 10000, seed = 20261216, knockout = true): Forecast {
+  const str: Strengths = new Map(data.clubs.filter((c) => c.strength != null).map((c) => [c.id, c.strength!]));
   const open = data.leaguePhase.filter((m) => m.homeGoals == null);
   const probs = open.map((m) => m.odds?.probs ?? [0.4, 0.27, 0.33]);
   const rand = rng(seed);
@@ -46,7 +112,7 @@ export function forecast(data: SiteData & { leaguePhase: ForecastMatch[] }, runs
   const rankCount = new Map(data.associations.map((a) => [a.code, new Array<number>(n + 1).fill(0)]));
   const totals = new Map(data.associations.map((a) => [a.code, [] as number[]]));
   const clubIds = new Set(data.leaguePhase.flatMap((m) => [m.home, m.away]));
-  const clubAgg = new Map([...clubIds].map((id) => [id, { pts: 0, top8: 0, top24: 0, pos: 0, comp: "UCL" as Comp }]));
+  const clubAgg = new Map([...clubIds].map((id) => [id, { pts: 0, top8: 0, top24: 0, pos: 0, comp: "UCL" as Comp, ko: [0, 0, 0, 0, 0] }]));
   const base = simulate(data, {});
   const basePts = base.clubPoints;
 
@@ -57,7 +123,14 @@ export function forecast(data: SiteData & { leaguePhase: ForecastMatch[] }, runs
       picks[m.id] = u < p1 ? "1" : u < p1 + px ? "X" : "2";
     });
     const s = simulate(data, picks);
-    for (const a of s.associations) {
+    const pts = new Map(s.clubPoints);
+    const reached = new Map<string, number>();
+    if (knockout) for (const comp of COMPS) {
+      const t = s.tables[comp];
+      if (t.length >= 24) playKnockout([...t].sort((x, y) => x.position - y.position).map((r) => r.id), comp, str, rand, pts, reached);
+    }
+    const ranked = knockout ? rankFromClubPoints(data, pts) : s.associations;
+    for (const a of ranked) {
       rankCount.get(a.code)![a.rank]++;
       totals.get(a.code)!.push(a.total);
     }
@@ -67,7 +140,9 @@ export function forecast(data: SiteData & { leaguePhase: ForecastMatch[] }, runs
       c.comp = comp; c.pos += row.position;
       if (row.position <= 8) c.top8++;
       if (row.position <= 24) c.top24++;
-      c.pts += (s.clubPoints.get(row.id) ?? 0) - (basePts.get(row.id) ?? 0);
+      c.pts += (pts.get(row.id) ?? 0) - (basePts.get(row.id) ?? 0);
+      const rr = reached.get(row.id) ?? 0;
+      for (let k = 1; k <= rr; k++) c.ko[k - 1]++;
     }
   }
 
@@ -95,6 +170,7 @@ export function forecast(data: SiteData & { leaguePhase: ForecastMatch[] }, runs
   const clubs: ClubForecast[] = [...clubAgg.entries()].map(([id, c]) => ({
     id, comp: c.comp, expectedPoints: r3(c.pts / runs), pTop8: r3(c.top8 / runs), pTop24: r3(c.top24 / runs),
     expectedPosition: r3(c.pos / runs),
+    pR16: r3(c.ko[0] / runs), pQF: r3(c.ko[1] / runs), pSF: r3(c.ko[2] / runs), pFinal: r3(c.ko[3] / runs), pWin: r3(c.ko[4] / runs),
   }));
   return { runs, seed, matches: open.length, bookmakerMatches: open.filter((m) => m.odds?.source === "bookmakers").length,
     associations, clubs };

@@ -22,7 +22,7 @@ export interface SiteData {
 }
 
 export const COMPS: Comp[] = ["UCL", "UEL", "UECL"];
-const KO_BONUS: Record<Comp, number> = { UCL: 1.5, UEL: 1, UECL: 0.5 };
+export const KO_BONUS: Record<Comp, number> = { UCL: 1.5, UEL: 1, UECL: 0.5 };
 const WIN = 2, DRAW = 1; // kamppoint i hovedturneringen
 
 export function positionBonus(comp: Comp, pos: number): number {
@@ -119,6 +119,11 @@ export function simulate(data: SiteData, picks: Record<string, Pick>) {
       for (const r of t) clubPts.set(r.id, (clubPts.get(r.id) ?? 0) + positionBonus(comp, r.position));
     }
   }
+  return { associations: rankFromClubPoints(data, clubPts), tables, bonusApplied, clubPoints: clubPts };
+}
+
+/** Landenes sæson, total og placering ud fra klubpoint (bruges af simulate og Monte Carlo-prognosen). */
+export function rankFromClubPoints(data: SiteData, clubPts: Map<string, number>): RankedAssociation[] {
   const sum = new Map<string, number>();
   for (const c of data.clubs) sum.set(c.association, (sum.get(c.association) ?? 0) + (clubPts.get(c.id) ?? 0));
   const rows = data.associations.map((a) => {
@@ -128,12 +133,11 @@ export function simulate(data: SiteData, picks: Record<string, Pick>) {
     return { a, season, total, seasonsDesc: [season, ...prev.map((k) => a.seasons[k]).reverse()], cur };
   });
   const ranks = rankAssociations(rows.map((r) => ({ code: r.a.code, total: r.total, seasonsDesc: r.seasonsDesc })));
-  const associations: RankedAssociation[] = rows.map((r) => {
+  return rows.map((r) => {
     const rank = ranks.get(r.a.code)!;
     return { code: r.a.code, name: r.a.name, season: r.season, total: r.total, rank, baseRank: r.a.rank,
       seasonGain: round3(r.season - r.a.seasons[r.cur]), places2028: placesFor(rank, r.a.code) };
   }).sort((x, y) => x.rank - y.rank);
-  return { associations, tables, bonusApplied, clubPoints: clubPts };
 }
 
 export interface Potential {

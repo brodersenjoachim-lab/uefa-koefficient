@@ -23,10 +23,28 @@ test("sikre udfald (100 % hjemmesejr) giver præcis simulatorens rangliste", () 
   const picks: Record<string, Pick> = {};
   for (const m of d.leaguePhase) if (m.homeGoals == null) { m.odds = { probs: [1, 0, 0], source: "test" }; picks[m.id] = "1"; }
   const s = simulate(d, picks);
-  const f = forecast(d, 20);
+  const f = forecast(d, 20, 1, false);
   for (const a of s.associations) {
     const fa = f.associations.find((x) => x.code === a.code)!;
     assert.equal(fa.mostLikelyRank, a.rank, a.code);
     assert.equal(fa.rankProbs[a.rank], 1, a.code);
   }
+});
+
+test("knockout: top 8 når altid 1/8-finalen, og sandsynlighederne falder runde for runde", () => {
+  const f = forecast(data, 300);
+  for (const c of f.clubs) {
+    assert.ok(c.pR16 >= c.pQF && c.pQF >= c.pSF && c.pSF >= c.pFinal && c.pFinal >= c.pWin, c.id);
+    assert.ok(c.pR16 + 1e-9 >= c.pTop8, c.id);
+  }
+  for (const comp of ["UCL", "UEL", "UECL"]) {
+    const w = f.clubs.filter((c) => c.comp === comp).reduce((t, c) => t + c.pWin, 0);
+    assert.ok(Math.abs(w - 1) < 0.02, `${comp}: ${w}`);
+  }
+});
+
+test("knockout giver flere point end ligafasen alene", () => {
+  const a = forecast(data, 200, 3, false), b = forecast(data, 200, 3, true);
+  const sum = (f: typeof a) => f.clubs.reduce((t, c) => t + c.expectedPoints, 0);
+  assert.ok(sum(b) > sum(a) + 100);
 });
