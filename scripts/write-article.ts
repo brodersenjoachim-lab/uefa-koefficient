@@ -23,30 +23,37 @@ const media = JSON.parse(readFileSync("data/media.json", "utf8"));
 const pitches: { pitches: Pitch[] } = JSON.parse(readFileSync("data/pitches/latest.json", "utf8"));
 const pitch = pitches.pitches.find((p) => p.id === pitchId);
 if (!pitch) throw new Error(`Ukendt forslag: ${pitchId}`);
-const lang = pitch.lang;
+type Lang = "da" | "en";
+const LANGS: Lang[] = pitch.lang === "en" ? ["en", "da"] : ["da", "en"]; // altid begge sprog; forslagets sprog først
 
-// 1) Faktaark og blokke
+// 1) Faktaark (sprogneutralt) og blokke/links pr. sprog
 const facts = pitch.kind === "round-preview" ? previewFacts(data, pitch.country) : countryFacts(data, history, pitch.country);
 if (!facts) throw new Error("Ingen data til forslaget");
-const assets = assetsFor(facts, data, history, lang);
-const L = lang === "da" ? { land: "/da/land/", klub: "/da/klub/", sim: "/da/simulator", live: "/da/live", metode: "/da/metode", rank: "/da" }
-  : { land: "/country/", klub: "/club/", sim: "/simulator", live: "/live", metode: "/method", rank: "/" };
-const internalLinks: { path: string; title: string }[] = [
-  { path: L.rank, title: lang === "da" ? "Ranglisten" : "The ranking" },
-  { path: L.sim, title: "Simulator" }, { path: L.live, title: "Live" }, { path: L.metode, title: lang === "da" ? "Metode" : "Methodology" },
-  ...data.associations.filter((a) => a.code === pitch.country || facts.neighbours.some((n) => n.code === a.code))
-    .map((a) => ({ path: L.land + a.code.toLowerCase(), title: lang === "da" ? a.name : (a.nameEn ?? a.name) })),
-  ...data.clubs.filter((c) => c.association === pitch.country || facts.neighbours.some((n) => n.code === c.association))
-    .map((c) => ({ path: L.klub + slugifyClubId(c.id), title: c.shortDa ?? c.name })),
-];
-if (facts.type === "round-preview") {
-  // modstandere og "hold med"-klubber får også links
-  for (const c of data.clubs) if (facts.clubMatches.some((m) => m.opponent === c.name) || facts.rivalMatches.some((m) => m.home === c.name || m.away === c.name))
-    internalLinks.push({ path: L.klub + slugifyClubId(c.id), title: c.name });
+function linksFor(lang: Lang) {
+  const L = lang === "da" ? { land: "/da/land/", klub: "/da/klub/", sim: "/da/simulator", live: "/da/live", metode: "/da/metode", rank: "/da" }
+    : { land: "/country/", klub: "/club/", sim: "/simulator", live: "/live", metode: "/method", rank: "/" };
+  const links: { path: string; title: string }[] = [
+    { path: L.rank, title: lang === "da" ? "Ranglisten" : "The ranking" },
+    { path: L.sim, title: "Simulator" }, { path: L.live, title: "Live" }, { path: L.metode, title: lang === "da" ? "Metode" : "Methodology" },
+    ...data.associations.filter((a) => a.code === pitch!.country || facts!.neighbours.some((n) => n.code === a.code))
+      .map((a) => ({ path: L.land + a.code.toLowerCase(), title: lang === "da" ? a.name : (a.nameEn ?? a.name) })),
+    ...data.clubs.filter((c) => c.association === pitch!.country || facts!.neighbours.some((n) => n.code === c.association))
+      .map((c) => ({ path: L.klub + slugifyClubId(c.id), title: lang === "da" ? (c.shortDa ?? c.name) : c.name })),
+  ];
+  if (facts!.type === "round-preview") {
+    const f = facts!;
+    for (const c of data.clubs) if (f.clubMatches.some((m) => m.opponent === c.name) || f.rivalMatches.some((m) => m.home === c.name || m.away === c.name))
+      links.push({ path: L.klub + slugifyClubId(c.id), title: c.name });
+  }
+  return links;
 }
-const assetIndex = Object.fromEntries(Object.entries(assets).map(([k, a]) => [k, { kind: a.kind, title: a.title }]));
+const perLang = Object.fromEntries(LANGS.map((lang) => {
+  const assets = assetsFor(facts, data, history, lang);
+  return [lang, { assets, internalLinks: linksFor(lang),
+    assetIndex: Object.fromEntries(Object.entries(assets).map(([k, a]) => [k, { kind: a.kind, title: a.title }])) }];
+})) as Record<Lang, { assets: ReturnType<typeof assetsFor>; internalLinks: { path: string; title: string }[]; assetIndex: Record<string, unknown> }>;
 
-if (dry) { console.log(JSON.stringify({ pitch, facts, assets, internalLinks }, null, 2)); process.exit(0); }
+if (dry) { console.log(JSON.stringify({ pitch, facts, assets: perLang[LANGS[0]].assets, internalLinks: perLang[LANGS[0]].internalLinks, perLang }, null, 2)); process.exit(0); }
 
 const client = new Anthropic();
 
@@ -76,38 +83,45 @@ if (!args.includes("--no-research")) {
   const text = await call({
     system: RESEARCH_SYSTEM, output_config: { effort: "medium" },
     tools: [{ type: "web_search_20260318", name: "web_search", max_uses: 10 }],
-  }, [{ role: "user", content: `Artikelforslag: ${pitch.angle}\nBegrundelse: ${pitch.why}\nLand: ${pitch.countryName} (${pitch.country}). Sprog for artiklen: ${lang}.\nSøg især på disse medier: ${outlets.map((o) => o.domain).join(", ")}, og på uefa.com for officielle kilder.` }]);
+  }, [{ role: "user", content: `Artikelforslag: ${pitch.angle}\nBegrundelse: ${pitch.why}\nLand: ${pitch.countryName} (${pitch.country}). Artiklen udgives på dansk og engelsk; find også engelske søgeord til et internationalt publikum.\nSøg især på disse medier: ${outlets.map((o) => o.domain).join(", ")}, og på uefa.com for officielle kilder.` }]);
   try { research = { ...research, ...lastJson(text) }; } catch { research.summary = "Research gav ikke gyldig JSON: " + text.slice(0, 300); }
 }
 
-// 3) Skriv  4) Tjek (ét nyt forsøg ved fejl)
+// 3) Skriv  4) Tjek (ét nyt forsøg ved fejl) – pr. sprog
 type Draft = { title: string; dek: string; body: string; social: string; keywords: string[]; seoTitle: string; metaDescription: string; slug: string };
 const allowedExternal = [...research.externalLinks.map((l) => l.url), ...research.similarArticles.map((a) => a.url), "https://www.uefa.com/nationalassociations/uefarankings/"];
-const brief = `Artikelforslag: ${pitch.angle}\nBegrundelse: ${pitch.why}\n\nFaktaark (JSON):\n${JSON.stringify(facts)}\n\nassets (brug {{asset:NØGLE}}):\n${JSON.stringify(assetIndex)}\n\ninternalLinks:\n${JSON.stringify(internalLinks)}\n\nResearch:\n${JSON.stringify(research)}`;
-async function write(feedback?: string): Promise<Draft> {
-  const messages: Anthropic.Beta.BetaMessageParam[] = [{ role: "user", content: brief }];
-  if (feedback) messages.push({ role: "user", content: feedback });
-  const text = await call({
-    system: [{ type: "text", text: WRITER_SYSTEM[lang], cache_control: { type: "ephemeral" } }],
-    output_config: { effort: "high", format: { type: "json_schema", schema: ARTICLE_SCHEMA } },
-  }, messages);
-  return JSON.parse(text);
-}
-const verify = (d: Draft) => checkArticle(d, { facts, assets, lang, internal: internalLinks.map((l) => l.path), external: allowedExternal });
-let draft = await write();
-let check = verify(draft);
-if (!check.ok) { draft = await write(`Rettelser nødvendige. Skriv hele artiklen igen:\n${check.problems.map((p) => "- " + p).join("\n")}`); check = verify(draft); }
-
-// 5) Gem kladde
-const date = facts.type === "round-preview" ? facts.round.from : new Date().toISOString().slice(0, 10);
-const slug = `${date}-${draft.slug.toLowerCase().replace(/[^a-z0-9-]/g, "").slice(0, 60)}`;
-if (existsSync(`data/articles/${slug}.json`)) console.log(`Overskriver ${slug}`);
-const article: Article = {
-  slug, lang, type: pitch.kind, focus: pitch.country, status: "draft", pitchId: pitch.id,
-  createdAt: new Date().toISOString(), roundFrom: facts.type === "round-preview" ? facts.round.from : date, roundTo: facts.type === "round-preview" ? facts.round.to : date,
-  title: draft.title, dek: draft.dek, body: draft.body, social: draft.social, keywords: draft.keywords,
-  seoTitle: draft.seoTitle, metaDescription: draft.metaDescription,
-  author: "Coefficient Index", model: MODEL, assets, research, check, facts,
+const AUDIENCE: Record<Lang, string> = {
+  da: "Skriv den danske version til danske læsere og journalister.",
+  en: "Write the English version for an international audience (fans and journalists outside Denmark too). Explain briefly what the coefficient decides; use English search terms; adapt the angle, do not translate word for word.",
 };
-saveArticle(article);
-console.log(`Gemt kladde: data/articles/${slug}.json  (tjek: ${check.ok ? "OK" : check.problems.length + " problemer"})`);
+const date = facts.type === "round-preview" ? facts.round.from : new Date().toISOString().slice(0, 10);
+const written: Article[] = [];
+for (const lang of LANGS) {
+  const { assets, internalLinks, assetIndex } = perLang[lang];
+  const brief = `${AUDIENCE[lang]}\n\nArtikelforslag: ${pitch.angle}\nBegrundelse: ${pitch.why}\n\nFaktaark (JSON):\n${JSON.stringify(facts)}\n\nassets (brug {{asset:NØGLE}}):\n${JSON.stringify(assetIndex)}\n\ninternalLinks:\n${JSON.stringify(internalLinks)}\n\nResearch:\n${JSON.stringify(research)}`;
+  const write = async (feedback?: string): Promise<Draft> => {
+    const messages: Anthropic.Beta.BetaMessageParam[] = [{ role: "user", content: brief }];
+    if (feedback) messages.push({ role: "user", content: feedback });
+    const text = await call({
+      system: [{ type: "text", text: WRITER_SYSTEM[lang], cache_control: { type: "ephemeral" } }],
+      output_config: { effort: "high", format: { type: "json_schema", schema: ARTICLE_SCHEMA } },
+    }, messages);
+    return JSON.parse(text);
+  };
+  const verify = (d: Draft) => checkArticle(d, { facts, assets, lang, internal: internalLinks.map((l) => l.path), external: allowedExternal });
+  let draft = await write();
+  let check = verify(draft);
+  if (!check.ok) { draft = await write(`Rettelser nødvendige. Skriv hele artiklen igen:\n${check.problems.map((p) => "- " + p).join("\n")}`); check = verify(draft); }
+  const slug = `${date}-${draft.slug.toLowerCase().replace(/[^a-z0-9-]/g, "").slice(0, 60)}`;
+  written.push({
+    slug, lang, type: pitch.kind, focus: pitch.country, status: "draft", pitchId: pitch.id, translationKey: pitch.id,
+    createdAt: new Date().toISOString(), roundFrom: facts.type === "round-preview" ? facts.round.from : date, roundTo: facts.type === "round-preview" ? facts.round.to : date,
+    title: draft.title, dek: draft.dek, body: draft.body, social: draft.social, keywords: draft.keywords,
+    seoTitle: draft.seoTitle, metaDescription: draft.metaDescription,
+    author: "Coefficient Index", model: MODEL, assets, research, check, facts,
+  });
+}
+// 5) Gem kladder med krydshenvisning mellem sprogversionerne
+const translations = Object.fromEntries(written.map((a) => [a.lang, a.slug]));
+for (const a of written) { a.translations = translations; saveArticle(a); }
+for (const a of written) console.log(`Gemt kladde: data/articles/${a.slug}.json  (${a.lang}, tjek: ${a.check.ok ? "OK" : a.check.problems!.length + " problemer"})`);

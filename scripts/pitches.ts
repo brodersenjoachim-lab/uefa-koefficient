@@ -14,7 +14,7 @@ const out = { tag, generatedAt: new Date().toISOString(), issuedFor: prev?.issue
 writeFileSync("data/pitches/latest.json", JSON.stringify(out, null, 2) + "\n");
 
 if (process.argv.includes("--issue-body")) {
-  const lines = pitches.map((p) => `- [ ] **${p.angle}** <!-- pitch:${p.id} -->\n  ${p.why} _(${p.lang === "da" ? "dansk" : "engelsk"} · ${p.countryName})_`);
+  const lines = pitches.map((p) => `- [ ] **${p.angle}** <!-- pitch:${p.id} -->\n  ${p.why} _(dansk + engelsk · ${p.countryName})_`);
   console.log(`Sæt kryds ved de forslag, der skal skrives. Motoren researcher, skriver artiklen og åbner en PR til godkendelse. Intet udgives uden din merge.\n\n${lines.join("\n")}\n\n_Forslag genereret ${out.generatedAt.slice(0, 16).replace("T", " ")} UTC ud fra data pr. ${data.asOf}._`);
 }
 if (process.argv.includes("--needs-issue")) console.log(prev?.issuedFor === tag ? "no" : "yes");

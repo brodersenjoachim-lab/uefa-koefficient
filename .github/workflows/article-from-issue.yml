@@ -35,6 +35,7 @@ jobs:
           echo "ids=$new" >> "$GITHUB_OUTPUT"
       - name: Skriv og åbn PR
         if: steps.pick.outputs.ids != ''
+        shell: bash
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -47,12 +48,17 @@ jobs:
               gh issue comment ${{ github.event.issue.number }} --body "Kunne ikke skrive \`$id\` – se [kørslen](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})."
               continue
             fi
-            slug=$(grep -oP 'data/articles/\K[^ ]+(?=\.json)' out.txt | head -1)
-            node scripts/publish-article.ts "$slug" --pr-body > body.md
-            node scripts/publish-article.ts "$slug"
-            git add data/articles && git commit -q -m "Artikel: $slug"
+            slugs=$(grep -oP 'data/articles/\K[^ ]+(?=\.json)' out.txt)
+            : > body.md
+            for slug in $slugs; do
+              node scripts/publish-article.ts "$slug" --pr-body >> body.md
+              printf '\n\n---\n\n' >> body.md
+              node scripts/publish-article.ts "$slug"
+            done
+            git add data/articles && git commit -q -m "Artikel: $id (da+en)"
             git push -q -f origin "artikel/$id"
-            title=$(node -e "console.log(require('./data/articles/$slug.json').title)")
-            url=$(gh pr create --base main --head "artikel/$id" --title "Artikel: $title" --body-file body.md --assignee brodersenjoachim-lab)
-            gh issue comment ${{ github.event.issue.number }} --body "Artiklen er skrevet og klar til godkendelse: $url"
+            first=$(echo "$slugs" | head -1)
+            title=$(node -e "console.log(require('./data/articles/$first.json').title)")
+            url=$(gh pr create --base main --head "artikel/$id" --title "Artikel (da+en): $title" --body-file body.md --assignee brodersenjoachim-lab)
+            gh issue comment ${{ github.event.issue.number }} --body "Artiklen er skrevet på dansk og engelsk og klar til godkendelse: $url"
           done

@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-16T08:34:52.883Z",
+  "updatedAt": "2026-12-16T10:52:03.361Z",
   "articles": [
+    {
+      "slug": "2026-12-17-denmark-uefa-ranking-preview",
+      "lang": "en",
+      "type": "round-preview",
+      "focus": "DEN",
+      "status": "published",
+      "createdAt": "2026-12-16T10:51:54.926Z",
+      "roundFrom": "2026-12-17",
+      "roundTo": "2026-12-17",
+      "title": "Conference League final round: how Denmark can climb to No. 12 in UEFA's ranking",
+      "dek": "All four Danish clubs play on Thursday at 21:00 CET. Four wins could lift Denmark past Poland into 12th place, but Poland still has matches left in January.",
+      "keywords": [
+        "UEFA coefficient",
+        "UEFA country ranking",
+        "Denmark UEFA ranking",
+        "Conference League",
+        "European places",
+        "Copenhagen",
+        "Midtjylland"
+      ],
+      "author": "Coefficient Index",
+      "model": "claude-opus-5-5 (manuel første version)",
+      "pitchId": "2026-12-17-den-optakt",
+      "seoTitle": "Denmark can climb to No. 12 in UEFA's country ranking",
+      "metaDescription": "All four Danish clubs play Thursday in the Conference League. What wins are worth in coefficient points, who to support and how high Denmark can climb.",
+      "updatedAt": "2026-12-16T10:52:03.355Z",
+      "translationKey": "2026-12-17-den-optakt",
+      "translations": {
+        "da": "2026-12-17-optakt-danmark",
+        "en": "2026-12-17-denmark-uefa-ranking-preview"
+      },
+      "publishedAt": "2026-12-16T10:52:03.355Z"
+    },
     {
       "slug": "2026-12-17-optakt-danmark",
       "lang": "da",
@@ -28,7 +61,12 @@
       "pitchId": "2026-12-17-den-optakt",
       "seoTitle": "Danmark kan rykke op som nr. 12 på UEFA's rangliste",
       "metaDescription": "Alle fire danske hold spiller torsdag i Conference League. Se hvad sejre giver i koefficientpoint, hvem du skal holde med, og hvor højt Danmark kan nå.",
-      "updatedAt": "2026-12-16T08:34:52.880Z"
+      "updatedAt": "2026-12-16T10:51:54.934Z",
+      "translations": {
+        "da": "2026-12-17-optakt-danmark",
+        "en": "2026-12-17-denmark-uefa-ranking-preview"
+      },
+      "translationKey": "2026-12-17-den-optakt"
     }
   ]
 }
