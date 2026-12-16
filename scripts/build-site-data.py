@@ -127,9 +127,14 @@ for m in M:
         k = m[side + "Assoc"] + ":" + m[side]
         pts, n = ppg.get(k, (0, 0))
         ppg[k] = (pts + (3 if g > og else 1 if g == og else 0), n + 1)
+_CR = json.load(open(P("data", "club-ranking.json"), encoding="utf-8"))["clubs"] if os.path.exists(P("data", "club-ranking.json")) else []
+CLUBCOEF = {c["id"]: c["coefficient"] for c in _CR}
 def rating(assoc_code, club):
+    # Halvt landets 5-års-koefficient, halvt klubbens egen 5-års-koefficient, plus form i ligafasen
     pts, n = ppg.get(assoc_code + ":" + club, (0, 0))
-    return math.log(max(TOTAL.get(assoc_code, 1), 1)) + 0.45 * (pts / n if n else 1.2)
+    lt = math.log(max(TOTAL.get(assoc_code, 1), 1))
+    lc = math.log(max(CLUBCOEF.get(assoc_code + ":" + club, TOTAL.get(assoc_code, 1) * 0.2), 1))
+    return 0.5 * lt + 0.5 * lc + 0.45 * (pts / n if n else 1.2)
 def placeholder_odds(m):
     d = rating(m["homeAssoc"], m["home"]) - rating(m["awayAssoc"], m["away"]) + 0.3
     p_draw = max(0.18, 0.28 - 0.06 * min(abs(d), 1.7))
@@ -149,6 +154,40 @@ _open = [{"id": i, "date": m["date"], "home": m["home"], "away": m["away"]} for 
 BOOK = match_events(_open, [{**e, "home_team": e["home"], "away_team": e["away"], "commence_time": e["commence"]} for e in _OC["events"]], _ALIAS)
 _unmatched = len(_OC["events"]) - len(BOOK)
 if _OC["events"]: print(f"odds: {len(BOOK)} kampe matchet med bookmakerodds, {_unmatched} uden match (tilføj evt. i data/odds-aliases.json)")
+# Klubstyrke: reservemodellens rating, kalibreret mod bookmakerkonsensus hvor den findes
+# (mindste kvadrater med træk mod modellen, så klubber med få odds-kampe ikke flyver af sted).
+# Bruges til kampe uden odds og til knockoutrunderne i Monte Carlo-prognosen.
+def _logit(x): return math.log(x / (1 - x))
+STRENGTH0 = {}
+for m in M:
+    if m["phase"] != "main": continue
+    for side in ("home", "away"):
+        STRENGTH0[m[side + "Assoc"] + ":" + m[side]] = rating(m[side + "Assoc"], m[side])
+STRENGTH = dict(STRENGTH0)
+_obs = []
+for i, ev in BOOK.items():
+    mm = M[i]
+    ph, pa = ev["probs"][0], ev["probs"][2]
+    h, a = mm["homeAssoc"] + ":" + mm["home"], mm["awayAssoc"] + ":" + mm["away"]
+    if h in STRENGTH and a in STRENGTH and ph > 0 and pa > 0:
+        _obs.append((h, a, _logit(ph / (ph + pa)) / 1.6 - 0.3))
+LAMBDA = 0.3
+for _ in range(300):
+    grad = {k: LAMBDA * (STRENGTH[k] - STRENGTH0[k]) for k in STRENGTH}
+    for h, a, dt in _obs:
+        e = STRENGTH[h] - STRENGTH[a] - dt
+        grad[h] += e; grad[a] -= e
+    for k in STRENGTH: STRENGTH[k] -= 0.1 * grad[k]
+def placeholder_odds(m):
+    h, a = m["homeAssoc"] + ":" + m["home"], m["awayAssoc"] + ":" + m["away"]
+    d = STRENGTH.get(h, rating(m["homeAssoc"], m["home"])) - STRENGTH.get(a, rating(m["awayAssoc"], m["away"])) + 0.3
+    p_draw = max(0.18, 0.28 - 0.06 * min(abs(d), 1.7))
+    p_home = (1 - p_draw) / (1 + math.exp(-1.6 * d))
+    probs = [p_home, p_draw, 1 - p_draw - p_home]
+    return {"source": "placeholder", "probs": [round(x, 3) for x in probs],
+            "odds": [round(1 / (x * 1.06), 2) for x in probs]}
+for c in clubs:
+    if c["id"] in STRENGTH: c["strength"] = round(STRENGTH[c["id"]], 3)
 def match_odds(i, m):
     ev = BOOK.get(i)
     if ev:

@@ -8,7 +8,7 @@ const data = JSON.parse(readFileSync(file, "utf8"));
 const runs = Number(process.argv[2] ?? 10000);
 const t0 = Date.now();
 const f = { generatedAt: data.generatedAt, oddsFetchedAt: data.oddsSource?.fetchedAt ?? null,
-  note: "Monte Carlo over resterende ligafasekampe. Knockoutrunder er ikke med endnu.", ...forecast(data, runs) };
+  note: "Monte Carlo over resterende ligafasekampe og knockoutrunderne (playoff til finale). Placering = ranglisten efter sæsonen 2026/27.", ...forecast(data, runs) };
 writeFileSync(new URL("../data/forecast.json", import.meta.url), JSON.stringify(f));
 data.forecast = f;
 writeFileSync(file, JSON.stringify(data));

@@ -38,6 +38,10 @@ workflowet "Udgiv på sitet" i det private repo, når en artikel-PR er merget d�
   (`data/odds-consensus.json`); rå odds ligger i `.cache/` og må ikke videredistribueres.
 - `build-site-data.py` matcher kampene på dato og holdnavn (`data/odds-aliases.json` til navne, der ikke matcher).
   Kampe uden odds får reservemodellen (`source: "placeholder"`); med odds er `source: "bookmakers"`.
-- `src/forecast.ts` + `scripts/forecast.ts`: Monte Carlo (10.000 kørsler) over de resterende ligafasekampe →
-  `data/forecast.json` og nøglen `forecast` i `site-data.json` (placeringssandsynligheder pr. land, klubbernes top 8/top 24).
-  Knockoutrunder er ikke med endnu.
+- Klubstyrke (`clubs[].strength`): halvt landets og halvt klubbens 5-års-koefficient plus form, kalibreret mod
+  bookmakerkonsensus (mindste kvadrater med træk mod modellen). Bruges til kampe uden odds og til knockoutrunderne.
+- `src/forecast.ts` + `scripts/forecast.ts`: Monte Carlo (10.000 kørsler) over resterende ligafasekampe og knockoutrunderne
+  (playoff efter UEFA's seedningspar, 1/8 til finale, bonus pr. runde) → `data/forecast.json` og nøglen `forecast` i
+  `site-data.json`: placeringssandsynligheder pr. land efter sæsonen, klubbernes forventede koefficientpoint og chance for
+  top 8, 1/8-finale, kvartfinale, semifinale, finale og sejr. Forenklet: tilfældig parring fra kvartfinalen.
+  Pipelinen læser endnu ikke knockoutresultater, så det skal tilføjes, inden knockoutrunderne spilles i februar.
