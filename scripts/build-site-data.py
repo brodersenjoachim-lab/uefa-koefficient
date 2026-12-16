@@ -20,11 +20,44 @@ def places(r, code):
     if r <= 33: return [1, 1, 2]
     if r <= 50: return [1, 0, 3]
     return [1, 0, 2]
+
+# Adgangsliste (UEFA's standardliste i cyklussen 2024-27, også brugt i 2027/28; før årlige justeringer
+# for titelholdere og Ruslands udelukkelse). Kilde: Wikipedia-sæsonartiklerne om UCL/UEL/UECL.
+# Returnerer hvor mester, nr. 2-6 og pokalvinder starter: [turnering, runde].
+def entry(r, code=None):
+    def pick(rules):
+        for lo, hi, comp, rnd in rules:
+            if lo <= r <= hi: return [comp, rnd]
+        return None
+    e = {
+      "champion": pick([(1,10,"UCL","LP"),(11,14,"UCL","PO"),(15,23,"UCL","Q2"),(24,55,"UCL","Q1")]),
+      "second":   pick([(1,6,"UCL","LP"),(7,9,"UCL","Q3"),(10,15,"UCL","Q2"),(16,33,"UECL","Q2"),(34,55,"UECL","Q1")]),
+      "third":    pick([(1,5,"UCL","LP"),(6,6,"UCL","Q3"),(7,12,"UEL","Q2"),(13,29,"UECL","Q2"),(30,50,"UECL","Q1")]),
+      "fourth":   pick([(1,4,"UCL","LP"),(5,5,"UCL","Q3"),(6,6,"UEL","Q2"),(7,15,"UECL","Q2")]),
+      "fifth":    pick([(1,5,"UEL","LP"),(6,6,"UECL","Q2")]),
+      "sixth":    pick([(1,5,"UECL","PO")]),
+      "cup":      pick([(1,7,"UEL","LP"),(8,12,"UEL","PO"),(13,15,"UEL","Q3"),(16,20,"UEL","Q2"),(21,33,"UEL","Q1"),(34,44,"UECL","Q2"),(45,55,"UECL","Q1")]),
+    }
+    if code == "LIE": e = {"cup": e["cup"]}
+    return {k: v for k, v in e.items() if v}
+_H = json.load(open(P("data", "history.json"), encoding="utf-8"))["seasons"]
+RANK_2526 = {a["code"]: a["rank"] for a in _H["2025/26"]["associations"]}
+SEASON_HIST, RANK_HIST = {}, {}
+for sname, sv in _H.items():
+    if sv.get("type") != "final": continue
+    for a in sv["associations"]:
+        SEASON_HIST.setdefault(a["code"], {}).update(a["seasons"])
+        RANK_HIST.setdefault(a["code"], {})[sname] = a["rank"]
 assoc = []
 for a in R["associations"]:
     assoc.append({"code": a["code"], "name": DA[a["code"]], "nameEn": a["name"], "flag": FLAG[a["code"]], "rank": a["rank"], "previousRank": a["previousRank"],
         "seasons": {k.replace("–", "/"): v for k, v in a["seasons"].items()}, "total": a["total"],
-        "teamsActive": a["teamsActive"], "teamsTotal": a["teamsTotal"], "places2028": places(a["rank"], a["code"])})
+        "teamsActive": a["teamsActive"], "teamsTotal": a["teamsTotal"], "places2028": places(a["rank"], a["code"]),
+        "seasonHistory": dict(sorted({**SEASON_HIST.get(a["code"], {}), **{k.replace("–", "/"): v for k, v in a["seasons"].items()}}.items())),
+        "rankHistory": {**RANK_HIST.get(a["code"], {}), "2026/27": a["rank"]},
+        "dropOut": {"season": min(k.replace("–", "/") for k in a["seasons"]), "points": a["seasons"][min(a["seasons"])]},
+        "entry2027": entry(RANK_2526[a["code"]], a["code"]) if a["code"] in RANK_2526 else None, "rank2526": RANK_2526.get(a["code"]),
+        "entry2028": entry(a["rank"], a["code"])})
 # Klublogoer (API-Football, kun til identifikation; se scripts/fetch_logos.py)
 _LM = P("data", "logo-map.json")
 LOGO_BASE = "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/"
