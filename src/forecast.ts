@@ -104,8 +104,13 @@ function playKnockout(order: string[], comp: Comp, str: Strengths, rand: () => n
   reached.set(champ, 5);
 }
 
+/**
+ * @param fixed Udfald, brugeren har valgt i simulatoren (kamp-id -> 1/X/2). De bruges i alle kørsler i stedet
+ *   for at blive trukket, så prognosen viser chancerne givet brugerens scenarie. Brug samme seed med og uden
+ *   valg, så forskellen kun skyldes valgene.
+ */
 export function forecast(data: SiteData & { leaguePhase: ForecastMatch[]; clubs: { id: string; strength?: number }[] },
-  runs = 10000, seed = 20261216, knockout = true): Forecast {
+  runs = 10000, seed = 20261216, knockout = true, fixed: Record<string, Pick> = {}): Forecast {
   const str: Strengths = new Map(data.clubs.filter((c) => c.strength != null).map((c) => [c.id, c.strength!]));
   const open = data.leaguePhase.filter((m) => m.homeGoals == null);
   const probs = open.map((m) => m.odds?.probs ?? [0.4, 0.27, 0.33]);
@@ -121,8 +126,8 @@ export function forecast(data: SiteData & { leaguePhase: ForecastMatch[]; clubs:
   for (let r = 0; r < runs; r++) {
     const picks: Record<string, Pick> = {};
     open.forEach((m, i) => {
-      const u = rand(), [p1, px] = probs[i];
-      picks[m.id] = u < p1 ? "1" : u < p1 + px ? "X" : "2";
+      const u = rand(), [p1, px] = probs[i]; // trækkes altid, så tilfældighederne er ens med og uden valg
+      picks[m.id] = fixed[m.id] ?? (u < p1 ? "1" : u < p1 + px ? "X" : "2");
     });
     const s = simulate(data, picks);
     const pts = new Map(s.clubPoints);
@@ -176,4 +181,35 @@ export function forecast(data: SiteData & { leaguePhase: ForecastMatch[]; clubs:
   }));
   return { runs, seed, matches: open.length, bookmakerMatches: open.filter((m) => m.odds?.source === "bookmakers").length,
     associations, clubs };
+}
+
+/** Gennemsnitlig sandsynlighed pr. valgt udfald (geometrisk gennemsnit); null uden valg med sandsynlighed. */
+export function picksLikelihood(matches: ForecastMatch[], picks: Record<string, Pick>) {
+  let logSum = 0, n = 0;
+  for (const m of matches) {
+    const pick = picks[m.id];
+    if (!pick || m.homeGoals != null || !m.odds) continue;
+    logSum += Math.log(Math.max(m.odds.probs[pick === "1" ? 0 : pick === "X" ? 1 : 2], 1e-6)); n++;
+  }
+  return n ? { picks: n, perMatch: r3(Math.exp(logSum / n)) } : null;
+}
+
+export type Realism = "likely" | "possible" | "unlikely" | "miracle";
+/** Samme grænser som artikelforslagene: sandsynligt >= 40 %, muligt 10-40 %, usandsynligt 2-10 %, mirakel < 2 %. */
+export function realismLabel(p: number): Realism {
+  return p >= 0.4 ? "likely" : p >= 0.1 ? "possible" : p >= 0.02 ? "unlikely" : "miracle";
+}
+
+/**
+ * Hvor realistisk er scenariets udfald for et land? `fc` er prognosen UDEN valg og uden knockout
+ * (forecast(data, runs, seed, false)), så den måler det samme som simulatoren: placeringen efter ligafasen.
+ * Bedre end det mest sandsynlige: chancen for at ende på `rank` eller bedre. Dårligere: `rank` eller dårligere.
+ */
+export function outcomeRealism(fc: Forecast, code: string, rank: number) {
+  const a = fc.associations.find((x) => x.code === code);
+  if (!a) return null;
+  const p = (pred: (r: number) => boolean) =>
+    Object.entries(a.rankProbs).reduce((t, [r, v]) => t + (pred(Number(r)) ? v : 0), 0);
+  const chance = rank < a.mostLikelyRank ? p((r) => r <= rank) : rank > a.mostLikelyRank ? p((r) => r >= rank) : a.rankProbs[rank] ?? 0;
+  return { chance: r3(chance), label: realismLabel(chance) };
 }

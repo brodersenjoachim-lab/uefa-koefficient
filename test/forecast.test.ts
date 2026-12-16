@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { forecast } from "../src/forecast.ts";
+import { forecast, outcomeRealism, picksLikelihood } from "../src/forecast.ts";
 import { simulate, type Pick } from "../src/scenario.ts";
 
 const data = JSON.parse(readFileSync(new URL("../data/site-data.json", import.meta.url), "utf8"));
@@ -47,4 +47,23 @@ test("knockout giver flere point end ligafasen alene", () => {
   const a = forecast(data, 200, 3, false), b = forecast(data, 200, 3, true);
   const sum = (f: typeof a) => f.clubs.reduce((t, c) => t + c.expectedPoints, 0);
   assert.ok(sum(b) > sum(a) + 100);
+});
+
+test("låste udfald bruges i alle kørsler, og uden valg er prognosen uændret", () => {
+  const open = data.leaguePhase.filter((m: any) => m.homeGoals == null);
+  const base = forecast(data, 300, 5);
+  assert.deepEqual(forecast(data, 300, 5, true, {}).associations, base.associations);
+  const fixed = Object.fromEntries(open.map((m: any) => [m.id, "1"]));
+  const f = forecast(data, 50, 5, false, fixed);
+  for (const a of f.associations) assert.equal(Object.keys(a.rankProbs).length, 1, a.code);
+});
+
+test("realisme: mest sandsynlige placering er sandsynlig, og valg giver gennemsnitlig sandsynlighed", () => {
+  const fc = forecast(data, 500, 1, false);
+  const den = fc.associations.find((a) => a.code === "DEN")!;
+  assert.equal(outcomeRealism(fc, "DEN", den.mostLikelyRank)!.label, "likely");
+  const m = data.leaguePhase.find((x: any) => x.homeGoals == null);
+  const l = picksLikelihood(data.leaguePhase, { [m.id]: "1" })!;
+  assert.equal(l.picks, 1);
+  assert.ok(Math.abs(l.perMatch - m.odds.probs[0]) < 0.001);
 });

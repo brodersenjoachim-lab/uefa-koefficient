@@ -206,12 +206,46 @@ def lm(i, m):
     if m["homeGoals"] is None: o["odds"] = match_odds(i, m)
     return o
 league = [lm(i, m) for i, m in enumerate(M) if m["phase"] == "main"]
+
+# Form og indbyrdes opgør (kun europæiske kampe; vi har ikke ligadata). Bruges i simulatoren ved klik på en kamp.
+import club_history as _ch
+_ROUND = {"LP": "LP", "GS": "GS", "KPO": "KPO", "R16": "R16", "QF": "QF", "SF": "SF", "F": "F", "PR": "Q", "Q1": "Q", "Q2": "Q", "Q3": "Q", "PO": "Q"}
+_past = []
+for _s in ("2022–23", "2023–24", "2024–25", "2025–26"):
+    try:
+        _ms, _ = _ch.parse_season(_s)
+    except Exception as e:  # historik er pynt: sitet virker uden
+        print("h2h: kunne ikke læse", _s, e); continue
+    for x in _ms:
+        if x.get("date"):
+            _past.append({"date": x["date"], "competition": x["comp"], "round": _ROUND.get(x["round"], x["round"]),
+                          "home": x["home"], "away": x["away"], "homeGoals": x["hg"], "awayGoals": x["ag"]})
+_cur = [{"date": m["date"], "competition": m["competition"], "round": "LP" if m["phase"] == "main" else "Q",
+         "home": m["homeAssoc"] + ":" + m["home"], "away": m["awayAssoc"] + ":" + m["away"],
+         "homeGoals": m["homeGoals"], "awayGoals": m["awayGoals"]} for m in M if m["homeGoals"] is not None and m.get("date")]
+_all = sorted(_past + _cur, key=lambda x: x["date"], reverse=True)
+H2H = {}
+for o in league:
+    if o["homeGoals"] is not None: continue
+    pair = {o["home"], o["away"]}
+    meet = [x for x in _all if {x["home"], x["away"]} == pair][:6]
+    if meet: H2H[o["id"]] = meet
+FORM = {}
+for x in sorted(_cur, key=lambda x: x["date"], reverse=True):
+    for side, other, gf, ga in (("home", "away", x["homeGoals"], x["awayGoals"]), ("away", "home", x["awayGoals"], x["homeGoals"])):
+        lst = FORM.setdefault(x[side], [])
+        if len(lst) < 5:
+            lst.append({"date": x["date"], "competition": x["competition"], "opponent": x[other], "home": side == "home",
+                        "goalsFor": gf, "goalsAgainst": ga, "result": "W" if gf > ga else "D" if gf == ga else "L"})
+for c in clubs:
+    if c["id"] in FORM and c["id"] in STRENGTH: c["form"] = FORM[c["id"]]
+print(f"h2h: {len(H2H)} kommende kampe med tidligere europæiske opgør, form for {sum(1 for c in clubs if 'form' in c)} klubber")
 qualifying = [lm(i, m) for i, m in enumerate(M) if m["phase"] == "qualifying"]
 import datetime
 out = {"season": "2026/27", "pastSeasonClubs": PAST_CLUBS, "asOf": R["asOf"], "generatedAt": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
        "verification": json.load(open(P("data", "verification.json"))) if os.path.exists(P("data", "verification.json")) else None, "source": "UEFA via Wikipedia (CC BY-SA 4.0)",
        "oddsSource": {"fetchedAt": _OC.get("fetchedAt"), "matched": len(BOOK)}, "lastRound": last_round, "matchesPlayed": len(M) - len(upcoming), "matchesTotal": len(M),
-       "associations": assoc, "clubs": clubs, "logos": LOGOS, "leaguePhase": league, "leagueTables": json.load(open(P("data", "league-tables-2026-27.json"), encoding="utf-8")) if os.path.exists(P("data", "league-tables-2026-27.json")) else {}, "qualifying": qualifying,
+       "associations": assoc, "clubs": clubs, "logos": LOGOS, "leaguePhase": league, "h2h": H2H, "leagueTables": json.load(open(P("data", "league-tables-2026-27.json"), encoding="utf-8")) if os.path.exists(P("data", "league-tables-2026-27.json")) else {}, "qualifying": qualifying,
        "upcoming": [{"id": f'{m["competition"]}-{M.index(m)}', "date": m["date"], "time": m.get("time"), "competition": m["competition"], "home": SHORT.get(m["home"], m["home"]), "homeAssoc": m["homeAssoc"],
                      "away": SHORT.get(m["away"], m["away"]), "awayAssoc": m["awayAssoc"]} for m in upcoming]}
 json.dump(out, open(P("data", "site-data.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
