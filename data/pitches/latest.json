@@ -1,0 +1,107 @@
+{
+  "tag": "2026-12-17",
+  "generatedAt": "2026-12-16T08:00:31.891Z",
+  "issuedFor": null,
+  "pitches": [
+    {
+      "id": "2026-12-17-den-optakt",
+      "country": "DEN",
+      "countryName": "Danmark",
+      "kind": "round-preview",
+      "lang": "da",
+      "score": 100,
+      "angle": "Optakt: Det skal Danmark håbe på i runden 2026-12-17",
+      "why": "4 danske kampe. Bedste udfald: nr. 11 (forbi Tjekkiet, Polen)."
+    },
+    {
+      "id": "2026-12-17-den-midtjylland",
+      "country": "DEN",
+      "countryName": "Danmark",
+      "kind": "round-preview",
+      "lang": "da",
+      "score": 70,
+      "angle": "Midtjylland mod Hajduk Split: alt står på spil i sidste ligafaserunde",
+      "why": "Med sejr mellem nr. 6 og 21, med nederlag mellem nr. 19 og 29."
+    },
+    {
+      "id": "2026-12-17-den-potentiale",
+      "country": "DEN",
+      "countryName": "Danmark",
+      "kind": "country-status",
+      "lang": "da",
+      "score": 60,
+      "angle": "Så højt kan Danmark nå i denne sæson, og hvad det betyder for de danske Europa-pladser",
+      "why": "Teoretisk spænd nr. 7-16. Nu nr. 13 (CL 2 · EL 1 · ECL 2)."
+    },
+    {
+      "id": "2026-12-17-bel-status",
+      "country": "BEL",
+      "countryName": "Belgien",
+      "kind": "country-status",
+      "lang": "en",
+      "score": 50,
+      "angle": "Belgien: bedre end nogen slutplacering de seneste 4 sæsoner (bedste var nr. 8)",
+      "why": "Nr. 7 med 66,250 point; bedre end nogen slutplacering de seneste 4 sæsoner (bedste var nr. 8); kan stadig nå top 5; 1 placering(er) fra flere/bedre Europa-pladser."
+    },
+    {
+      "id": "2026-12-17-hun-status",
+      "country": "HUN",
+      "countryName": "Ungarn",
+      "kind": "country-status",
+      "lang": "en",
+      "score": 40,
+      "angle": "Ungarn: bedre end nogen slutplacering de seneste 4 sæsoner (bedste var nr. 22)",
+      "why": "Nr. 18 med 29,562 point; bedre end nogen slutplacering de seneste 4 sæsoner (bedste var nr. 22); kan stadig nå top 15."
+    },
+    {
+      "id": "2026-12-17-lva-status",
+      "country": "LVA",
+      "countryName": "Letland",
+      "kind": "country-status",
+      "lang": "en",
+      "score": 35,
+      "angle": "Letland: bedre end nogen slutplacering de seneste 4 sæsoner (bedste var nr. 35)",
+      "why": "Nr. 34 med 14,625 point; bedre end nogen slutplacering de seneste 4 sæsoner (bedste var nr. 35); 1 placering(er) fra flere/bedre Europa-pladser."
+    },
+    {
+      "id": "2026-12-17-por-status",
+      "country": "POR",
+      "countryName": "Portugal",
+      "kind": "country-status",
+      "lang": "en",
+      "score": 25,
+      "angle": "Portugal: kan stadig nå top 5",
+      "why": "Nr. 6 med 71,150 point; kan stadig nå top 5; 1 placering(er) fra flere/bedre Europa-pladser."
+    },
+    {
+      "id": "2026-12-17-ned-status",
+      "country": "NED",
+      "countryName": "Holland",
+      "kind": "country-status",
+      "lang": "en",
+      "score": 25,
+      "angle": "Holland: kan stadig nå top 5",
+      "why": "Nr. 8 med 58,229 point; kan stadig nå top 5; 2 placering(er) fra flere/bedre Europa-pladser."
+    },
+    {
+      "id": "2026-12-17-gre-status",
+      "country": "GRE",
+      "countryName": "Grækenland",
+      "kind": "country-status",
+      "lang": "en",
+      "score": 25,
+      "angle": "Grækenland: bedre end nogen slutplacering de seneste 4 sæsoner (bedste var nr. 11)",
+      "why": "Nr. 10 med 48,012 point; bedre end nogen slutplacering de seneste 4 sæsoner (bedste var nr. 11)."
+    },
+    {
+      "id": "2026-12-17-sui-status",
+      "country": "SUI",
+      "countryName": "Schweiz",
+      "kind": "country-status",
+      "lang": "en",
+      "score": 25,
+      "angle": "Schweiz: kan stadig nå top 15",
+      "why": "Nr. 16 med 32,450 point; kan stadig nå top 15; 1 placering(er) fra flere/bedre Europa-pladser."
+    }
+  ]
+}

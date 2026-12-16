@@ -2,7 +2,8 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { previewFacts } from "../src/content/facts.ts";
-import { checkNumbers } from "../src/content/validate.ts";
+import { checkNumbers, checkArticle } from "../src/content/validate.ts";
+import { buildPitches, assetsFor } from "../src/content/angles.ts";
 
 const data = JSON.parse(readFileSync("data/site-data.json", "utf8"));
 
@@ -32,7 +33,27 @@ test("udgivne/kladde-artikler består taltjekket", async () => {
   if (!existsSync("data/articles")) return;
   for (const f of readdirSync("data/articles").filter((x) => x !== "index.json")) {
     const a = JSON.parse(readFileSync(`data/articles/${f}`, "utf8"));
-    const r = checkNumbers([a.title, a.dek, a.body, a.social].join("\n"), a.facts, a.lang);
+    const r = checkNumbers([a.title, a.dek, a.body, a.social].join("\n").replace(/\{\{asset:[^}]*\}\}/g, ""), { f: a.facts, a: a.assets ?? {} }, a.lang);
     assert.ok(r.ok, `${f}: ${JSON.stringify(r.unknown)}`);
+    for (const m of a.body.matchAll(/\{\{asset:([^}]+)\}\}/g)) assert.ok(a.assets?.[m[1]], `${f}: mangler blok ${m[1]}`);
   }
+});
+
+const history = JSON.parse(readFileSync("data/history.json", "utf8"));
+
+test("forslag: unikke id'er, Danmark først, højst 10", () => {
+  const p = buildPitches(data, history);
+  assert.ok(p.length > 0 && p.length <= 10);
+  assert.equal(new Set(p.map((x) => x.id)).size, p.length);
+  assert.equal(p[0].country, "DEN");
+});
+
+test("artikeltjek fanger ukendte blokke og links", () => {
+  const f = previewFacts(data, "DEN");
+  if (!f) return;
+  const assets = assetsFor(f, data, history, "da");
+  const r = checkArticle({ title: "T", dek: "D", social: "S", body: "{{asset:status}}\n{{asset:findesikke}}\n[x](/da/hemmelig) [y](https://example.com)" },
+    { facts: f, assets, lang: "da", internal: ["/da"], external: [] });
+  assert.equal(r.ok, false);
+  assert.equal(r.problems.length, 3);
 });

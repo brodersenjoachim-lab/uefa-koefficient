@@ -28,8 +28,9 @@ Rå tekst fra Wikipedia er under CC BY-SA 4.0.
 
 ## Content-motor (artikler)
 
-- `src/content/facts.ts` regner vinkler ud for et fokusland før en runde (status, danske kampe, "hold med", scenarier). Alle tal i artikler kommer herfra.
-- `scripts/write-article.ts` lader Claude (`claude-opus-5-5`) skrive artiklen ud fra faktaarket; `src/content/validate.ts` afviser tal, der ikke står i arket (ét nyt forsøg, ellers markeres kladden).
-- Artikler ligger i `data/articles/<slug>.json` + `index.json`. Sitet viser kun `status: "published"`.
-- Workflow "Skriv artikler" kører dagligt, skriver en optakt tidligst 3 dage før næste runde og åbner en PR. **Merge = udgiv.** Kræver secret `ANTHROPIC_API_KEY`.
-- Lokalt: `node scripts/write-article.ts preview --dry` viser faktaarket uden API-kald.
+1. **Forslag** (`scripts/pitches.ts`, `src/content/angles.ts`): workflow "Artikelforslag" laver dagligt forslag (Danmark først, andre lande med spring/milepæle/bedste placering) og opretter én issue pr. runde med afkrydsningsbokse.
+2. **Valg**: når Joachim krydser et forslag af, kører "Skriv valgt artikel": research med web-søgning i landets medier (`data/media.json`), faktaark og færdige blokke (faktabokse, grafer, tabeller), Claude (`claude-opus-5-5`) skriver.
+3. **Tjek** (`src/content/validate.ts`): alle tal skal stå i faktaarket, blokke skal findes, interne links skal være kendte sider, eksterne links skal stamme fra researchen. Ét nyt forsøg, ellers vises problemerne i PR'en.
+4. **Godkendelse**: PR med artiklen, research, søgeord og outreach-forslag. **Merge = udgiv.** Sitet viser kun `status: "published"`.
+- Kræver secret `ANTHROPIC_API_KEY` og at Actions må oprette PR'er.
+- Lokalt: `node scripts/pitches.ts --issue-body` og `node scripts/write-article.ts --pitch <id> --dry`.

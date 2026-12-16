@@ -1,0 +1,262 @@
+{
+  "_note": "Medier pr. land: domæner bruges som allowed_domains i research-søgningen. Research-fasen bekræfter, hvem der faktisk skriver om emnet. Ret frit.",
+  "DEN": [
+    {
+      "name": "Bold.dk",
+      "domain": "bold.dk",
+      "why": "Bold.dk refererer jævnligt til koefficientregnskabet (kilde: Joachim)"
+    },
+    {
+      "name": "Tipsbladet",
+      "domain": "tipsbladet.dk",
+      "why": "Dansk fodboldmedie med fokus på Superliga og Europa"
+    },
+    {
+      "name": "DR Sporten",
+      "domain": "dr.dk",
+      "why": "Bred dækning, forklarende artikler"
+    },
+    {
+      "name": "TV 2 Sport",
+      "domain": "sport.tv2.dk",
+      "why": "Sender europæisk fodbold, live-dækning af danske hold"
+    },
+    {
+      "name": "Ekstra Bladet Sport",
+      "domain": "ekstrabladet.dk",
+      "why": "Stor fodboldredaktion"
+    },
+    {
+      "name": "B.T. Sport",
+      "domain": "bt.dk",
+      "why": "Stor fodboldredaktion"
+    },
+    {
+      "name": "Jyllands-Posten Sport",
+      "domain": "jyllands-posten.dk",
+      "why": "Midtjylland/AGF-dækning"
+    },
+    {
+      "name": "Berlingske Sport",
+      "domain": "berlingske.dk",
+      "why": "Analytiske sportsartikler"
+    },
+    {
+      "name": "Divisionsforeningen",
+      "domain": "divisionsforeningen.dk",
+      "why": "Kandidat, bekræftes i research-fasen"
+    }
+  ],
+  "NOR": [
+    {
+      "name": "VG Sporten",
+      "domain": "vg.no",
+      "why": "Kandidat, bekræftes i research-fasen"
+    },
+    {
+      "name": "Nettavisen",
+      "domain": "nettavisen.no",
+      "why": "Kandidat, bekræftes i research-fasen"
+    },
+    {
+      "name": "NRK Sport",
+      "domain": "nrk.no",
+      "why": "Kandidat, bekræftes i research-fasen"
+    },
+    {
+      "name": "TV 2 Sport (NO)",
+      "domain": "tv2.no",
+      "why": "Kandidat, bekræftes i research-fasen"
+    }
+  ],
+  "SWE": [
+    {
+      "name": "Fotbollskanalen",
+      "domain": "fotbollskanalen.se",
+      "why": "Kandidat, bekræftes i research-fasen"
+    },
+    {
+      "name": "Aftonbladet Sportbladet",
+      "domain": "aftonbladet.se",
+      "why": "Kandidat, bekræftes i research-fasen"
+    },
+    {
+      "name": "Expressen Sport",
+      "domain": "expressen.se",
+      "why": "Kandidat, bekræftes i research-fasen"
+    }
+  ],
+  "POL": [
+    {
+      "name": "Przegląd Sportowy",
+      "domain": "przegladsportowy.onet.pl",
+      "why": "Kandidat, bekræftes i research-fasen"
+    },
+    {
+      "name": "Meczyki",
+      "domain": "meczyki.pl",
+      "why": "Kandidat, bekræftes i research-fasen"
+    },
+    {
+      "name": "Sport.pl",
+      "domain": "sport.pl",
+      "why": "Kandidat, bekræftes i research-fasen"
+    }
+  ],
+  "CZE": [
+    {
+      "name": "iSport",
+      "domain": "isport.blesk.cz",
+      "why": "Kandidat, bekræftes i research-fasen"
+    },
+    {
+      "name": "Sport.cz",
+      "domain": "sport.cz",
+      "why": "Kandidat, bekræftes i research-fasen"
+    }
+  ],
+  "GRE": [
+    {
+      "name": "Gazzetta",
+      "domain": "gazzetta.gr",
+      "why": "Kandidat, bekræftes i research-fasen"
+    },
+    {
+      "name": "SDNA",
+      "domain": "sdna.gr",
+      "why": "Kandidat, bekræftes i research-fasen"
+    }
+  ],
+  "NED": [
+    {
+      "name": "Voetbal International",
+      "domain": "vi.nl",
+      "why": "Kandidat, bekræftes i research-fasen"
+    },
+    {
+      "name": "NOS Sport",
+      "domain": "nos.nl",
+      "why": "Kandidat, bekræftes i research-fasen"
+    }
+  ],
+  "BEL": [
+    {
+      "name": "Sporza",
+      "domain": "sporza.be",
+      "why": "Kandidat, bekræftes i research-fasen"
+    },
+    {
+      "name": "Het Nieuwsblad Sport",
+      "domain": "nieuwsblad.be",
+      "why": "Kandidat, bekræftes i research-fasen"
+    },
+    {
+      "name": "DH Les Sports",
+      "domain": "dhnet.be",
+      "why": "Kandidat, bekræftes i research-fasen"
+    }
+  ],
+  "POR": [
+    {
+      "name": "Record",
+      "domain": "record.pt",
+      "why": "Kandidat, bekræftes i research-fasen"
+    },
+    {
+      "name": "A Bola",
+      "domain": "abola.pt",
+      "why": "Kandidat, bekræftes i research-fasen"
+    },
+    {
+      "name": "Maisfutebol",
+      "domain": "maisfutebol.iol.pt",
+      "why": "Kandidat, bekræftes i research-fasen"
+    }
+  ],
+  "TUR": [
+    {
+      "name": "Fanatik",
+      "domain": "fanatik.com.tr",
+      "why": "Kandidat, bekræftes i research-fasen"
+    },
+    {
+      "name": "NTV Spor",
+      "domain": "ntvspor.net",
+      "why": "Kandidat, bekræftes i research-fasen"
+    }
+  ],
+  "SUI": [
+    {
+      "name": "Blick Sport",
+      "domain": "blick.ch",
+      "why": "Kandidat, bekræftes i research-fasen"
+    },
+    {
+      "name": "SRF Sport",
+      "domain": "srf.ch",
+      "why": "Kandidat, bekræftes i research-fasen"
+    }
+  ],
+  "AUT": [
+    {
+      "name": "Laola1",
+      "domain": "laola1.at",
+      "why": "Kandidat, bekræftes i research-fasen"
+    },
+    {
+      "name": "Kronen Zeitung Sport",
+      "domain": "krone.at",
+      "why": "Kandidat, bekræftes i research-fasen"
+    }
+  ],
+  "HUN": [
+    {
+      "name": "Nemzeti Sport",
+      "domain": "nemzetisport.hu",
+      "why": "Kandidat, bekræftes i research-fasen"
+    }
+  ],
+  "SCO": [
+    {
+      "name": "BBC Sport Scotland",
+      "domain": "bbc.co.uk",
+      "why": "Kandidat, bekræftes i research-fasen"
+    },
+    {
+      "name": "Daily Record Sport",
+      "domain": "dailyrecord.co.uk",
+      "why": "Kandidat, bekræftes i research-fasen"
+    }
+  ],
+  "CYP": [
+    {
+      "name": "Philenews Sport",
+      "domain": "philenews.com",
+      "why": "Kandidat, bekræftes i research-fasen"
+    }
+  ],
+  "CRO": [
+    {
+      "name": "Sportske novosti",
+      "domain": "sportske.jutarnji.hr",
+      "why": "Kandidat, bekræftes i research-fasen"
+    }
+  ],
+  "_international": [
+    {
+      "name": "Football365",
+      "domain": "football365.com",
+      "why": "Kandidat, bekræftes i research-fasen"
+    },
+    {
+      "name": "The Athletic",
+      "domain": "nytimes.com",
+      "why": "Kandidat, bekræftes i research-fasen"
+    },
+    {
+      "name": "Get French Football News",
+      "domain": "getfootballnewsfrance.com",
+      "why": "Kandidat, bekræftes i research-fasen"
+    }
+  ]
+}
