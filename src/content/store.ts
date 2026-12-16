@@ -17,7 +17,7 @@ export interface Article {
   title: string; dek: string; body: string; social: string; keywords: string[];
   seoTitle?: string; metaDescription?: string;
   author: string; model: string; assets?: Record<string, unknown>; research?: Research;
-  check: { ok: boolean; problems?: string[]; unknown: { value: number; context: string }[] }; facts: unknown;
+  check: { ok: boolean; problems?: string[]; unknown: { value: number; context: string }[]; review?: import("./logic.ts").ReviewIssue[] }; facts: unknown;
 }
 
 const DIR = "data/articles";

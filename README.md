@@ -34,3 +34,6 @@ Rå tekst fra Wikipedia er under CC BY-SA 4.0.
 4. **Godkendelse**: PR med artiklen, research, søgeord og outreach-forslag. **Merge = udgiv.** Sitet viser kun `status: "published"`.
 - Kræver secret `ANTHROPIC_API_KEY` og at Actions må oprette PR'er.
 - Lokalt: `node scripts/pitches.ts --issue-body` og `node scripts/write-article.ts --pitch <id> --dry`.
+
+### Logiktjek (verificeringslag 2)
+`src/content/logic.ts`: faste regler (fx "X kan ikke nå forbi torsdag", når X slet ikke spiller = selvfølgelighed; "X spiller ikke", når X har hold i runden = selvmodsigelse) og en gennemlæsning, hvor Claude læser som skeptisk redaktør mod faktaarket (selvmodsigelser, selvfølgeligheder, forkerte konklusioner, udokumenterede påstande, for skråsikre formuleringer). Fejl sendes tilbage til skribenten (op til 2 omskrivninger); resten vises i PR'en. Kør på en eksisterende artikel: `node scripts/review-article.ts <slug> [--rules-only]`.

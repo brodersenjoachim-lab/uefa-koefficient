@@ -1,12 +1,13 @@
 // Content-motor, trin 2: skriver én artikel ud fra et valgt forslag (pitch).
 // 1) faktaark + færdige grafer/faktabokse  2) research (web-søgning i landets medier)
-// 3) Claude skriver  4) tal-, link- og bloktjek  5) gemmes som kladde i data/articles/
+// 3) Claude skriver  4) tal-, link- og bloktjek + logiktjek (faste regler + redaktør-gennemlæsning)  5) gemmes som kladde i data/articles/
 // Brug: node scripts/write-article.ts --pitch <id> [--dry] [--no-research]   (kræver ANTHROPIC_API_KEY)
 import { readFileSync, existsSync } from "node:fs";
 import Anthropic from "@anthropic-ai/sdk";
 import { previewFacts, type ContentData } from "../src/content/facts.ts";
 import { countryFacts, assetsFor, slugifyClubId, type History, type Pitch } from "../src/content/angles.ts";
 import { checkArticle } from "../src/content/validate.ts";
+import { ruleChecks, reviewFeedback, REVIEW_SYSTEM, REVIEW_SCHEMA, type ReviewIssue } from "../src/content/logic.ts";
 import { RESEARCH_SYSTEM, WRITER_SYSTEM, ARTICLE_SCHEMA } from "../src/content/prompt.ts";
 import { saveArticle, type Article, type Research } from "../src/content/store.ts";
 
@@ -109,9 +110,28 @@ for (const lang of LANGS) {
     return JSON.parse(text);
   };
   const verify = (d: Draft) => checkArticle(d, { facts, assets, lang, internal: internalLinks.map((l) => l.path), external: allowedExternal });
+  const clubsByCountry = Object.fromEntries((facts.neighbours ?? []).map((n) => [n.code,
+    data.clubs.filter((c) => c.association === n.code).flatMap((c) => [c.name, c.shortDa ?? c.name])]));
+  /** Logiktjek: faste regler + Claude som skeptisk redaktør (fanger selvfølgeligheder og selvmodsigelser). */
+  const logic = async (d: Draft): Promise<ReviewIssue[]> => {
+    const text = [d.title, d.dek, d.body, d.social].join("\n\n");
+    const rules = ruleChecks(text, facts as never, lang, clubsByCountry);
+    const out = await call({ system: REVIEW_SYSTEM, output_config: { effort: "high", format: { type: "json_schema", schema: REVIEW_SCHEMA } } },
+      [{ role: "user", content: `Sprog: ${lang}\n\nFaktaark (JSON):\n${JSON.stringify(facts)}\n\nArtikel:\n# ${d.title}\n${d.dek}\n\n${d.body}\n\nOpslag: ${d.social}` }]);
+    const reviewed = (JSON.parse(out).issues as Omit<ReviewIssue, "source">[]).map((i) => ({ ...i, source: "review" as const }));
+    return [...rules, ...reviewed];
+  };
   let draft = await write();
-  let check = verify(draft);
-  if (!check.ok) { draft = await write(`Rettelser nødvendige. Skriv hele artiklen igen:\n${check.problems.map((p) => "- " + p).join("\n")}`); check = verify(draft); }
+  let check: ReturnType<typeof verify> & { review?: ReviewIssue[] } = verify(draft);
+  let issues = await logic(draft);
+  for (let attempt = 0; attempt < 2 && (!check.ok || issues.some((i) => i.severity === "error")); attempt++) {
+    const fb = [...check.problems.map((p) => "- " + p), reviewFeedback(issues.filter((i) => i.severity === "error"))].filter(Boolean).join("\n");
+    draft = await write(`Rettelser nødvendige. Skriv hele artiklen igen, og ret disse fejl:\n${fb}`);
+    check = verify(draft);
+    issues = await logic(draft);
+  }
+  const logicErrors = issues.filter((i) => i.severity === "error");
+  check = { ...check, ok: check.ok && logicErrors.length === 0, problems: [...check.problems, ...logicErrors.map((i) => `Logik (${i.type}): "${i.quote}" – ${i.explanation}`)], review: issues };
   const slug = `${date}-${draft.slug.toLowerCase().replace(/[^a-z0-9-]/g, "").slice(0, 60)}`;
   written.push({
     slug, lang, type: pitch.kind, focus: pitch.country, status: "draft", pitchId: pitch.id, translationKey: pitch.id,
