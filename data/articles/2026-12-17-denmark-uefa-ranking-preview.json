@@ -721,31 +721,47 @@
   "assets": {
     "status": {
       "kind": "factbox",
+      "layout": "cards",
       "title": "Denmark right now",
       "items": [
         {
-          "label": "Rank",
-          "value": "No. 13"
+          "hero": true,
+          "label": "Denmark in UEFA's ranking",
+          "value": "No. 13",
+          "sub": "44.056 coefficient points (5 years)"
         },
         {
-          "label": "Coefficient points (5 years)",
-          "value": "44.056"
+          "label": "Gap to No. 12 (Poland)",
+          "value": "2.669",
+          "sub": "coefficient points"
         },
         {
-          "label": "Coefficient points this season",
-          "value": "9.750"
+          "label": "Lead over No. 14 (Norway)",
+          "value": "1.444",
+          "sub": "coefficient points"
         },
         {
-          "label": "To No. 12 (Poland)",
-          "value": "2.669"
+          "label": "This season",
+          "value": "9.750",
+          "sub": "coefficient points in 2026/27"
         },
         {
-          "label": "Ahead of No. 14 (Norway)",
-          "value": "1.444"
-        },
-        {
-          "label": "Places in 2028/29",
-          "value": "CL 2 · EL 1 · ECL 2"
+          "label": "European places in 2028/29 at No. 13",
+          "value": "CL 2 · EL 1 · ECL 2",
+          "pills": [
+            {
+              "comp": "UCL",
+              "text": "CL ×2"
+            },
+            {
+              "comp": "UEL",
+              "text": "EL ×1"
+            },
+            {
+              "comp": "UECL",
+              "text": "ECL ×2"
+            }
+          ]
         }
       ]
     },
@@ -1023,26 +1039,60 @@
       "kind": "chart",
       "chart": "bar",
       "title": "Where Denmark could stand after the round",
-      "subtitle": "Coefficient points (5 years) in three scenarios",
+      "subtitle": "Coefficient points (5 years). Denmark's results and the rivals' results both count",
       "unit": "coefficient points",
       "asOf": "10 December 2026",
       "highlight": "Denmark",
+      "footnote": "The difference between the top two is not Denmark: the Danish clubs win in both. The rivals' matches decide whether Denmark also passes Czechia.",
       "series": [
         {
           "name": "Coefficient points",
           "data": [
             {
-              "x": "Best case (No. 11)",
+              "x": "No. 11",
+              "caption": "Best case",
+              "chips": [
+                {
+                  "tone": "focus",
+                  "text": "4 Danish wins"
+                },
+                {
+                  "tone": "good",
+                  "text": "rivals lose"
+                }
+              ],
               "y": 48.056,
               "highlight": true
             },
             {
-              "x": "All win (No. 12)",
+              "x": "No. 12",
+              "caption": "All Danish clubs win",
+              "chips": [
+                {
+                  "tone": "focus",
+                  "text": "4 Danish wins"
+                },
+                {
+                  "tone": "neutral",
+                  "text": "rivals draw"
+                }
+              ],
               "y": 47.868,
               "highlight": true
             },
             {
-              "x": "Worst case (No. 13)",
+              "x": "No. 13",
+              "caption": "Worst case",
+              "chips": [
+                {
+                  "tone": "focus",
+                  "text": "4 Danish defeats"
+                },
+                {
+                  "tone": "bad",
+                  "text": "rivals win"
+                }
+              ],
               "y": 44.774,
               "highlight": false
             }
@@ -1081,23 +1131,52 @@
       ]
     },
     "access": {
-      "kind": "factbox",
-      "title": "What No. 12 gives instead of No. 13",
-      "items": [
-        {
-          "label": "Third place",
-          "value": "Conference League, the second qualifying round → Europa League, the second qualifying round"
-        },
-        {
-          "label": "Cup winners",
-          "value": "Europa League, the third qualifying round → Europa League, the play-off round"
-        }
+      "kind": "table",
+      "title": "What No. 12 means for the Superliga",
+      "subtitle": "Where Denmark's clubs start in Europe in 2028/29",
+      "asOf": "10 December 2026",
+      "source": "UEFA access list",
+      "columns": [
+        "Superligaen",
+        "At No. 13 (now)",
+        "At No. 12"
+      ],
+      "rows": [
+        [
+          "League champions",
+          "CL play-off round",
+          "CL play-off round"
+        ],
+        [
+          "Runners-up",
+          "CL 2nd qualifying round",
+          "CL 2nd qualifying round"
+        ],
+        [
+          "Third place",
+          "ECL 2nd qualifying round",
+          "EL 2nd qualifying round ↑"
+        ],
+        [
+          "European play-off",
+          "ECL 2nd qualifying round",
+          "ECL 2nd qualifying round"
+        ],
+        [
+          "Cup winners",
+          "EL 3rd qualifying round",
+          "EL play-off round ↑"
+        ]
+      ],
+      "highlightRows": [
+        2,
+        4
       ]
     }
   },
   "seoTitle": "Denmark can climb to No. 12 in UEFA's country ranking",
   "metaDescription": "All four Danish clubs play Thursday in the Conference League. What wins are worth in coefficient points, who to support and how high Denmark can climb.",
-  "updatedAt": "2026-12-16T12:26:49.621Z",
+  "updatedAt": "2026-12-16T13:00:20.021Z",
   "translationKey": "2026-12-17-den-optakt",
   "translations": {
     "da": "2026-12-17-optakt-danmark",

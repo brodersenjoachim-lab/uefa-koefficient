@@ -723,31 +723,47 @@
   "assets": {
     "status": {
       "kind": "factbox",
+      "layout": "cards",
       "title": "Danmark lige nu",
       "items": [
         {
-          "label": "Placering",
-          "value": "nr. 13"
+          "hero": true,
+          "label": "Danmark på UEFA's rangliste",
+          "value": "nr. 13",
+          "sub": "44,056 koefficientpoint (5 år)"
         },
         {
-          "label": "Koefficientpoint (5 år)",
-          "value": "44,056"
+          "label": "Afstand op til nr. 12 (Polen)",
+          "value": "2,669",
+          "sub": "koefficientpoint"
         },
         {
-          "label": "Koefficientpoint denne sæson",
-          "value": "9,750"
+          "label": "Forspring til nr. 14 (Norge)",
+          "value": "1,444",
+          "sub": "koefficientpoint"
         },
         {
-          "label": "Op til nr. 12 (Polen)",
-          "value": "2,669"
+          "label": "Denne sæson",
+          "value": "9,750",
+          "sub": "koefficientpoint i 2026/27"
         },
         {
-          "label": "Foran nr. 14 (Norge)",
-          "value": "1,444"
-        },
-        {
-          "label": "Pladser i 2028/29",
-          "value": "CL 2 · EL 1 · ECL 2"
+          "label": "Europæiske pladser i 2028/29 med nr. 13",
+          "value": "CL 2 · EL 1 · ECL 2",
+          "pills": [
+            {
+              "comp": "UCL",
+              "text": "CL ×2"
+            },
+            {
+              "comp": "UEL",
+              "text": "EL ×1"
+            },
+            {
+              "comp": "UECL",
+              "text": "ECL ×2"
+            }
+          ]
         }
       ]
     },
@@ -1025,26 +1041,60 @@
       "kind": "chart",
       "chart": "bar",
       "title": "Sådan kan Danmark ende efter runden",
-      "subtitle": "Koefficientpoint (5 år) i tre scenarier",
+      "subtitle": "Koefficientpoint (5 år). Både Danmarks og konkurrenternes resultater tæller",
       "unit": "koefficientpoint",
       "asOf": "10. december 2026",
       "highlight": "Danmark",
+      "footnote": "Forskellen på de to øverste er ikke Danmark: de danske hold vinder i begge. Det er konkurrenternes kampe, der afgør, om Danmark også går forbi Tjekkiet.",
       "series": [
         {
           "name": "Koefficientpoint",
           "data": [
             {
-              "x": "Bedste udfald (nr. 11)",
+              "x": "nr. 11",
+              "caption": "Bedste udfald",
+              "chips": [
+                {
+                  "tone": "focus",
+                  "text": "4 danske sejre"
+                },
+                {
+                  "tone": "good",
+                  "text": "konkurrenterne taber"
+                }
+              ],
               "y": 48.056,
               "highlight": true
             },
             {
-              "x": "Alle vinder (nr. 12)",
+              "x": "nr. 12",
+              "caption": "Alle danske vinder",
+              "chips": [
+                {
+                  "tone": "focus",
+                  "text": "4 danske sejre"
+                },
+                {
+                  "tone": "neutral",
+                  "text": "konkurrenterne spiller uafgjort"
+                }
+              ],
               "y": 47.868,
               "highlight": true
             },
             {
-              "x": "Værste udfald (nr. 13)",
+              "x": "nr. 13",
+              "caption": "Værste udfald",
+              "chips": [
+                {
+                  "tone": "focus",
+                  "text": "4 danske nederlag"
+                },
+                {
+                  "tone": "bad",
+                  "text": "konkurrenterne vinder"
+                }
+              ],
               "y": 44.774,
               "highlight": false
             }
@@ -1083,23 +1133,52 @@
       ]
     },
     "access": {
-      "kind": "factbox",
-      "title": "Det giver nr. 12 i stedet for nr. 13",
-      "items": [
-        {
-          "label": "Nr. 3",
-          "value": "Conference League, 2. kvalifikationsrunde → Europa League, 2. kvalifikationsrunde"
-        },
-        {
-          "label": "Pokalvinderen",
-          "value": "Europa League, 3. kvalifikationsrunde → Europa League, playoff-runden"
-        }
+      "kind": "table",
+      "title": "Hvad 12.-pladsen betyder for Superligaen",
+      "subtitle": "Hvor Danmarks hold starter i Europa i 2028/29",
+      "asOf": "10. december 2026",
+      "source": "UEFA's adgangsliste",
+      "columns": [
+        "Superligaen",
+        "Med nr. 13 (nu)",
+        "Med nr. 12"
+      ],
+      "rows": [
+        [
+          "Mesteren",
+          "CL playoff-runde",
+          "CL playoff-runde"
+        ],
+        [
+          "Nr. 2",
+          "CL 2. kvalifikationsrunde",
+          "CL 2. kvalifikationsrunde"
+        ],
+        [
+          "Nr. 3",
+          "ECL 2. kvalifikationsrunde",
+          "EL 2. kvalifikationsrunde ↑"
+        ],
+        [
+          "Europa-playoff",
+          "ECL 2. kvalifikationsrunde",
+          "ECL 2. kvalifikationsrunde"
+        ],
+        [
+          "Pokalvinderen",
+          "EL 3. kvalifikationsrunde",
+          "EL playoff-runde ↑"
+        ]
+      ],
+      "highlightRows": [
+        2,
+        4
       ]
     }
   },
   "seoTitle": "Danmark kan rykke op som nr. 12 på UEFA's rangliste",
   "metaDescription": "Alle fire danske hold spiller torsdag i Conference League. Se hvad sejre giver i koefficientpoint, hvem du skal holde med, og hvor højt Danmark kan nå.",
-  "updatedAt": "2026-12-16T12:26:49.617Z",
+  "updatedAt": "2026-12-16T13:00:20.016Z",
   "translations": {
     "da": "2026-12-17-optakt-danmark",
     "en": "2026-12-17-denmark-uefa-ranking-preview"
