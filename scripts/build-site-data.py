@@ -66,6 +66,15 @@ clubs = [{"id": c["association"] + ":" + c["name"], "name": c["name"], "short": 
           "shortDa": SHORT.get(c["name"], c["name"]), "logo": LOGOS.get(c["association"] + ":" + c["name"]), "association": c["association"],
           "competition": c["competition"], "active": c["active"], "points": c["points"]} for c in C]
 upcoming = [m for m in M if m["homeGoals"] is None]
+# Klubbokse for afsluttede sæsoner (landepoint pr. klub, se scripts/season_tiles.py)
+_SC = P("data", "season-clubs.json")
+PAST_CLUBS = {}
+if os.path.exists(_SC):
+    for sk, cl in json.load(open(_SC, encoding="utf-8"))["seasons"].items():
+        PAST_CLUBS[sk] = sorted([{"id": cid, "name": cid.split(":", 1)[1], "short": SHORT_EN.get(cid.split(":", 1)[1], cid.split(":", 1)[1]),
+            "shortDa": SHORT.get(cid.split(":", 1)[1], cid.split(":", 1)[1]), "logo": LOGOS.get(cid), "association": cid.split(":", 1)[0],
+            "competition": v["competition"], "mainStage": v["mainStage"], "points": v["points"]} for cid, v in cl.items()],
+            key=lambda c: (c["association"], -c["points"], c["name"]))
 
 # Seneste kamprunde: spillede kampe inden for 3 dage før sidste spilledag (en UEFA-kampuge).
 # Bruges til pile op/ned: placering før runden vs. nu.
@@ -141,7 +150,7 @@ def lm(i, m):
 league = [lm(i, m) for i, m in enumerate(M) if m["phase"] == "main"]
 qualifying = [lm(i, m) for i, m in enumerate(M) if m["phase"] == "qualifying"]
 import datetime
-out = {"season": "2026/27", "asOf": R["asOf"], "generatedAt": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+out = {"season": "2026/27", "pastSeasonClubs": PAST_CLUBS, "asOf": R["asOf"], "generatedAt": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
        "verification": json.load(open(P("data", "verification.json"))) if os.path.exists(P("data", "verification.json")) else None, "source": "UEFA via Wikipedia (CC BY-SA 4.0)",
        "lastRound": last_round, "matchesPlayed": len(M) - len(upcoming), "matchesTotal": len(M),
        "associations": assoc, "clubs": clubs, "logos": LOGOS, "leaguePhase": league, "leagueTables": json.load(open(P("data", "league-tables-2026-27.json"), encoding="utf-8")) if os.path.exists(P("data", "league-tables-2026-27.json")) else {}, "qualifying": qualifying,
