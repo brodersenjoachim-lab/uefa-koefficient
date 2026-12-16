@@ -36,7 +36,8 @@ const internalLinks: { path: string; title: string }[] = [
   { path: L.sim, title: "Simulator" }, { path: L.live, title: "Live" }, { path: L.metode, title: lang === "da" ? "Metode" : "Methodology" },
   ...data.associations.filter((a) => a.code === pitch.country || facts.neighbours.some((n) => n.code === a.code))
     .map((a) => ({ path: L.land + a.code.toLowerCase(), title: lang === "da" ? a.name : (a.nameEn ?? a.name) })),
-  ...data.clubs.filter((c) => c.association === pitch.country).map((c) => ({ path: L.klub + slugifyClubId(c.id), title: c.shortDa ?? c.name })),
+  ...data.clubs.filter((c) => c.association === pitch.country || facts.neighbours.some((n) => n.code === c.association))
+    .map((c) => ({ path: L.klub + slugifyClubId(c.id), title: c.shortDa ?? c.name })),
 ];
 if (facts.type === "round-preview") {
   // modstandere og "hold med"-klubber får også links

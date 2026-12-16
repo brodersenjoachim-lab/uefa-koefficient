@@ -58,7 +58,10 @@ export interface PreviewFacts {
   round: { from: string; to: string; matchCount: number; competitions: Comp[]; finalLeagueRound: Comp[] };
   country: { rank: number; total: number; season: number; places2028: number[]; teamsTotal: number; activeTeams: number;
     pointsPerWin: number; pointsPerDraw: number };
-  neighbours: { code: string; name: string; rank: number; total: number; gap: number; teamsTotal: number; clubsInRound: number }[];
+  neighbours: { code: string; name: string; rank: number; total: number; gap: number; teamsTotal: number; clubsInRound: number;
+    /** Klubber der stadig spiller ligafase efter denne runde: placering nu og kampe tilbage (efter runden) */
+    clubsLater: { club: string; competition: Comp; tablePosition: number; tablePoints: number; matchesLeftAfterRound: number }[];
+    potentialMaxTotal: number; potentialMinTotal: number; pointsPerWin: number }[];
   clubMatches: { id: string; club: string; opponent: string; opponentCountry: string; home: boolean; competition: Comp; date: string; time?: string;
     tablePosition: number; tablePoints: number;
     outcomes: { result: "W" | "D" | "L"; countryPoints: number; positionBest: number; positionWorst: number; zone: string;
@@ -147,7 +150,8 @@ export function previewFacts(data: ContentData, focus = "DEN", window = 3): Prev
   };
   const scenarios = [run("best", "W", "L"), run("allWin", "W", "X"), run("worst", "L", "W")];
 
-  const pot = potential(data).find((p) => p.code === focus)!;
+  const pots = potential(data);
+  const pot = pots.find((p) => p.code === focus)!;
   const clubsIn = (code: string) => round.matches.reduce((t, m) => t + (n.assocOf(m.home) === code ? 1 : 0) + (n.assocOf(m.away) === code ? 1 : 0), 0);
   const cur = Object.keys(me.seasons).sort().at(-1)!;
   return {
@@ -155,7 +159,16 @@ export function previewFacts(data: ContentData, focus = "DEN", window = 3): Prev
     round: { from: round.from, to: round.to, matchCount: round.matches.length, competitions: comps, finalLeagueRound },
     country: { rank: me.rank, total: me.total, season: me.seasons[cur], places2028: me.places2028 ?? placesFor(me.rank, focus), teamsTotal: me.teamsTotal,
       activeTeams: me.teamsActive, pointsPerWin: r3(2 / (me.teamsTotal || 1)), pointsPerDraw: r3(1 / (me.teamsTotal || 1)) },
-    neighbours: nbrs.map((a) => ({ code: a.code, name: a.name, rank: a.rank, total: a.total, gap: r3(a.total - me.total), teamsTotal: a.teamsTotal, clubsInRound: clubsIn(a.code) })),
+    neighbours: nbrs.map((a) => {
+      const pa = pots.find((p) => p.code === a.code)!;
+      const clubsLater = (["UCL", "UEL", "UECL"] as Comp[]).flatMap((c) => leagueTable(data.leaguePhase, c)
+        .filter((r) => n.assocOf(r.id) === a.code)
+        .map((r) => ({ club: n.club(r.id), competition: c, tablePosition: r.position, tablePoints: r.pts,
+          matchesLeftAfterRound: r.remaining - round.matches.filter((m) => m.home === r.id || m.away === r.id).length })))
+        .filter((x) => x.matchesLeftAfterRound > 0);
+      return { code: a.code, name: a.name, rank: a.rank, total: a.total, gap: r3(a.total - me.total), teamsTotal: a.teamsTotal, clubsInRound: clubsIn(a.code),
+        clubsLater, potentialMaxTotal: pa.maxTotal, potentialMinTotal: pa.minTotal, pointsPerWin: r3(2 / (a.teamsTotal || 1)) };
+    }),
     clubMatches, rivalMatches, scenarios,
     potential: { maxTotal: pot.maxTotal, minTotal: pot.minTotal, bestRank: pot.bestRank, worstRank: pot.worstRank },
     placesByRank: [...new Set(ranked.filter((a) => Math.abs(a.rank - me.rank) <= window).map((a) => a.rank))].map((rank) => ({ rank, places: placesFor(rank, focus) })),
@@ -164,6 +177,7 @@ export function previewFacts(data: ContentData, focus = "DEN", window = 3): Prev
       "Landepoint = klubbernes samlede point delt med antal klubber landet havde med i Europa (teamsTotal).",
       "Ligafase: sejr 2 point, uafgjort 1 point. Placeringsbonus og 1/8-finalebonus lægges til, når ligafasen er færdigspillet.",
       "Placeringsintervaller i ligafasen er beregnet ud fra point alene (målforskel ignoreres) og er derfor yderpunkter.",
+      "Scenarier dækker kun denne runde. Lande med klubber, der spiller ligafase senere (clubsLater), kan stadig hente kamppoint og placeringsbonus i de kampe; deres bonus er ikke med i scenarierne.",
       "Scenarier: øvrige kampe sat uafgjort; i 'best' taber nabolandenes klubber, i 'worst' vinder de og de danske taber; resultater sat som 1-0/1-1/0-1.",
     ],
   };
