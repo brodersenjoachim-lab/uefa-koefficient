@@ -44,10 +44,12 @@ const r3 = (x: number) => Math.round(x * 1000) / 1000;
 
 type Strengths = Map<string, number>;
 const HOME = 0.3;
+/** Hældning i 1X2-modellen (samme som build-site-data.py); valgt ved backtest, se scripts/backtest.py. */
+export const SLOPE = 1.1;
 /** Samme formel som reservemodellen i build-site-data.py: d = styrkeforskel (+ hjemmebane). */
 export function probsFromStrength(d: number): [number, number, number] {
   const pd = Math.max(0.18, 0.28 - 0.06 * Math.min(Math.abs(d), 1.7));
-  const ph = (1 - pd) / (1 + Math.exp(-1.6 * d));
+  const ph = (1 - pd) / (1 + Math.exp(-SLOPE * d));
   return [ph, pd, 1 - pd - ph];
 }
 
@@ -66,7 +68,7 @@ function playKnockout(order: string[], comp: Comp, str: Strengths, rand: () => n
   const tie = (a: string, b: string) => { // a er seedet (hjemme i 2. kamp)
     const score = -leg(b, a) + leg(a, b);
     if (score !== 0) return score > 0 ? a : b;
-    return rand() < 1 / (1 + Math.exp(-1.6 * (s(a) - s(b)))) ? a : b;
+    return rand() < 1 / (1 + Math.exp(-SLOPE * (s(a) - s(b)))) ? a : b;
   };
   const bonus = (id: string, round: number) => { add(id, KO_BONUS[comp]); reached.set(id, Math.max(reached.get(id) ?? 0, round)); };
   const pos = (p: number) => order[p - 1];
@@ -98,7 +100,7 @@ function playKnockout(order: string[], comp: Comp, str: Strengths, rand: () => n
   // Finale: én kamp på neutral bane
   const [a, b] = ties[0];
   const r = leg(a, b, true);
-  const champ = r === 1 ? a : r === -1 ? b : (rand() < 1 / (1 + Math.exp(-1.6 * (s(a) - s(b)))) ? a : b);
+  const champ = r === 1 ? a : r === -1 ? b : (rand() < 1 / (1 + Math.exp(-SLOPE * (s(a) - s(b)))) ? a : b);
   reached.set(champ, 5);
 }
 

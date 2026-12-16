@@ -78,6 +78,17 @@ def score(f):
     return (int(m.group(1)), int(m.group(2))) if m else None
 
 
+def _date(raw):
+    """Kampdato som ISO ('2024-12-12') fra {{Start date|2024|12|12}} eller '12 December 2024'."""
+    m = re.search(r"(\d{4})\|(\d{1,2})\|(\d{1,2})", raw)
+    if m: return f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
+    months = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]
+    m = re.search(r"(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})", raw)
+    if m and m.group(2).lower() in months:
+        return f"{m.group(3)}-{months.index(m.group(2).lower()) + 1:02d}-{int(m.group(1)):02d}"
+    return None
+
+
 def parse_season(season, raw=RAW):
     """Kampe og tabeller for en afsluttet sæson ('2024–25')."""
     files = sorted(f for f in os.listdir(raw) if f.endswith(".txt"))
@@ -107,7 +118,8 @@ def parse_season(season, raw=RAW):
                 pen = re.search(r"(\d+)\s*[–-]\s*(\d+)", f.get("penaltyscore", "").replace("−", "–"))
                 matches.append({"comp": comp, "round": rnd, "group": path if rnd == "GS" else None,
                                 "home": f"{hc}:{h}", "away": f"{ac}:{a}", "hg": sc[0], "ag": sc[1],
-                                "pen": (int(pen.group(1)), int(pen.group(2))) if pen else None, "file": fn})
+                                "pen": (int(pen.group(1)), int(pen.group(2))) if pen else None, "file": fn,
+                                "date": _date(f.get("date", ""))})
             # tabeller (ligafase / grupper)
             for tm in re.finditer(r"\|\s*team_order\s*=\s*([A-Z0-9, ]+)", text):
                 order = [c.strip() for c in tm.group(1).split(",") if c.strip()]
