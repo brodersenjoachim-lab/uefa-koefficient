@@ -13,7 +13,7 @@ export interface Research {
 }
 export interface Article {
   slug: string; lang: "da" | "en"; type: "round-preview" | "round-report" | "country-status"; focus: string; status: ArticleStatus;
-  pitchId?: string; createdAt: string; publishedAt?: string; roundFrom: string; roundTo: string;
+  pitchId?: string; createdAt: string; publishedAt?: string; updatedAt?: string; roundFrom: string; roundTo: string;
   title: string; dek: string; body: string; social: string; keywords: string[];
   seoTitle?: string; metaDescription?: string;
   author: string; model: string; assets?: Record<string, unknown>; research?: Research;
@@ -24,6 +24,7 @@ const DIR = "data/articles";
 
 export function saveArticle(a: Article) {
   mkdirSync(DIR, { recursive: true });
+  a.updatedAt = new Date().toISOString(); // til dateModified i article markup
   writeFileSync(`${DIR}/${a.slug}.json`, JSON.stringify(a, null, 2) + "\n");
   rebuildIndex();
 }
