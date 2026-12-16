@@ -1,6 +1,7 @@
 // Faktamotor til content: regner vinkler ud for et fokusland før/efter en kamprunde.
 // Alle tal i artiklerne skal komme herfra (aldrig fra fri tekst), så de kan kontrolleres.
 // Input: data/site-data.json. Bygger på src/scenario.ts.
+import { accessFor, accessChanges } from "./access.ts";
 import { simulate, leagueTable, positionBonus, placesFor, potential, type SiteData, type LeagueMatch, type Pick, type Comp } from "../scenario.ts";
 
 export interface ContentData extends SiteData {
@@ -72,6 +73,7 @@ export interface PreviewFacts {
   potential: { maxTotal: number; minTotal: number; bestRank: number; worstRank: number };
   /** Hvad placeringer omkring fokuslandet betyder i pladser i 2028/29 [CL, EL, ECL] */
   placesByRank: { rank: number; places: number[] }[];
+  access: AccessFacts;
   notes: string[];
 }
 
@@ -171,11 +173,13 @@ export function previewFacts(data: ContentData, focus = "DEN", window = 3): Prev
     }),
     clubMatches, rivalMatches, scenarios,
     potential: { maxTotal: pot.maxTotal, minTotal: pot.minTotal, bestRank: pot.bestRank, worstRank: pot.worstRank },
+    access: accessFacts(me.rank, focus),
     placesByRank: [...new Set(ranked.filter((a) => Math.abs(a.rank - me.rank) <= window).map((a) => a.rank))].map((rank) => ({ rank, places: placesFor(rank, focus) })),
     notes: [
       "Rangliste-placeringen efter hele sæsonen 2026/27 afgør antallet af europæiske pladser i 2028/29; placeringen undervejs er et øjebliksbillede.",
       "Landepoint = klubbernes samlede point delt med antal klubber landet havde med i Europa (teamsTotal).",
       "Ligafase: sejr 2 point, uafgjort 1 point. Placeringsbonus og 1/8-finalebonus lægges til, når ligafasen er færdigspillet.",
+      "access: hvor landets klubber starter i Europa (2028/29) ved den nuværende placering og ved naboplaceringerne, efter UEFA's nuværende adgangsliste. Brug det til at forklare, hvad en placering betyder for ligaens hold (mester, nr. 2, pokalvinder osv.).",
       "Placeringsintervaller i ligafasen er beregnet ud fra point alene (målforskel ignoreres) og er derfor yderpunkter.",
       "Scenarier dækker kun denne runde. Lande med klubber, der spiller ligafase senere (clubsLater), kan stadig hente kamppoint og placeringsbonus i de kampe; deres bonus er ikke med i scenarierne.",
       "Scenarier: øvrige kampe sat uafgjort; i 'best' taber nabolandenes klubber, i 'worst' vinder de og de danske taber; resultater sat som 1-0/1-1/0-1.",
@@ -184,3 +188,16 @@ export function previewFacts(data: ContentData, focus = "DEN", window = 3): Prev
 }
 
 export { positionBonus };
+
+export interface AccessFacts {
+  now: { rank: number; da: { slot: string; start: string }[]; en: { slot: string; start: string }[] };
+  ifRank: { rank: number; changesDa: ReturnType<typeof accessChanges>; changesEn: ReturnType<typeof accessChanges> }[];
+}
+/** Adgang ved nuværende placering + hvad der ændrer sig én og to pladser op og ned. */
+export function accessFacts(rank: number, code?: string): AccessFacts {
+  const ranks = [rank - 2, rank - 1, rank + 1, rank + 2].filter((r) => r >= 1 && r <= 55);
+  return {
+    now: { rank, da: accessFor(rank, "da", code), en: accessFor(rank, "en", code) },
+    ifRank: ranks.map((r) => ({ rank: r, changesDa: accessChanges(rank, r, "da", code), changesEn: accessChanges(rank, r, "en", code) })),
+  };
+}

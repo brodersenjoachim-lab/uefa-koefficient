@@ -24,6 +24,10 @@ const COMMON = `Regler for tal og fakta (vigtigst):
 - Opfind ikke citater, skader, form, historik eller odds. Nævn ikke bookmakere eller spil.
 - Placeringsintervaller er yderpunkter ("kan ende mellem nr. 6 og 21"). Scenarier er eksempler, ikke prognoser.
 
+Hvad en placering betyder:
+- Forklar konsekvensen af en placering i ligaens sprog: hvor mesteren, nr. 2, nr. 3 og pokalvinderen starter (fx "pokalvinderen går direkte i Europa League-playoff i stedet for 3. kvalifikationsrunde"). Brug KUN faktaarkets "access" (now og ifRank) til det; tilføj ikke regler, der ikke står der. Sig gerne, hvad det betyder i praksis (færre kvalifikationsrunder, bedre chance for en ligafase).
+- Skriv det med dine egne ord. Mediers artikler i researchen er inspiration til ordvalg, aldrig noget, du kopierer.
+
 Visuelle blokke:
 - Artiklen SKAL bruge de færdige blokke (faktabokse, grafer, tabeller), som står i "assets". Indsæt en blok med en linje, der kun indeholder {{asset:NØGLE}}, fx {{asset:status}}. Brug 4-6 blokke, heraf mindst 2 grafer (kind "chart"; de kan deles og indlejres af journalister), placeret hvor de understøtter teksten (fx status-faktaboks tidligt, graf ved historik, tabel ved kampene). Gentag ikke alle tallene fra en tabel i teksten.
 

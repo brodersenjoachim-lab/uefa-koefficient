@@ -54,3 +54,14 @@ test("torsdagens to artikler består de faste logikregler", () => {
 test("sentences splitter afsnit og sætninger", () => {
   assert.deepEqual(sentences("A b. C d!\n\n{{asset:x}}\nE f"), ["A b.", "C d!", "E f"]);
 });
+
+import { accessChanges, entry } from "../src/content/access.ts";
+test("adgangsliste: nr. 12 i stedet for 13 (Danmark)", () => {
+  assert.deepEqual(entry(12).cup, ["UEL", "PO"]);
+  assert.deepEqual(entry(13).cup, ["UEL", "Q3"]);
+  const ch = accessChanges(13, 12, "da", "DEN");
+  assert.deepEqual(ch.map((c) => c.slot), ["Nr. 3", "Pokalvinderen"]);
+  assert.ok(ch.every((c) => c.better));
+  assert.equal(ch[1].to, "Europa League, playoff-runden");
+  assert.equal(accessChanges(13, 14, "da", "DEN").length, 0);
+});

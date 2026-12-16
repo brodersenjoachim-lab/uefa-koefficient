@@ -1,5 +1,7 @@
 // Vinkler og forslag: landefakta, runde-opsamling, grafer/faktabokse og en liste af artikelforslag.
 // Alle tal kommer fra data; grafer og tabeller bygges her (ikke af skribenten), så de altid er korrekte.
+import { accessChanges } from "./access.ts";
+import { accessFacts, type AccessFacts } from "./facts.ts";
 import { potential, placesFor, truncate3, type Comp } from "../scenario.ts";
 import { previewFacts, nextRound, type ContentData, type PreviewFacts } from "./facts.ts";
 
@@ -28,6 +30,7 @@ export interface CountryFacts {
   type: "country-status"; focus: string; focusName: string; focusNameEn: string; season: string; dataAsOf?: string;
   country: { rank: number; rankBeforeRound: number | null; previousSeasonRank: number | null; total: number; season: number;
     places2028: number[]; teamsTotal: number; activeTeams: number };
+  access: AccessFacts;
   neighbours: { code: string; name: string; rank: number; total: number; gap: number }[];
   potential: { maxTotal: number; minTotal: number; bestRank: number; worstRank: number; remainingMatches: number };
   history: { season: string; rank: number; total: number }[];
@@ -55,6 +58,7 @@ export function countryFacts(data: ContentData, history: History, code: string, 
     type: "country-status", focus: code, focusName: a.name, focusNameEn: a.nameEn ?? a.name, season: data.season, dataAsOf: data.asOf,
     country: { rank: a.rank, rankBeforeRound: a.rankBeforeRound ?? null, previousSeasonRank: hist.at(-1)?.rank ?? null, total: a.total,
       season: a.seasons[cur], places2028: a.places2028 ?? myPlaces, teamsTotal: a.teamsTotal, activeTeams: a.teamsActive },
+    access: accessFacts(a.rank, code),
     neighbours: ranked.filter((x) => x.code !== code && Math.abs(x.rank - a.rank) <= window)
       .map((x) => ({ code: x.code, name: x.name, rank: x.rank, total: x.total, gap: r3(x.total - a.total) })),
     potential: { maxTotal: pot.maxTotal, minTotal: pot.minTotal, bestRank: pot.bestRank, worstRank: pot.worstRank, remainingMatches: pot.remainingMatches },
@@ -124,6 +128,13 @@ export function assetsFor(facts: PreviewFacts | CountryFacts, data: ContentData,
   out.clubs = { kind: "table", icons: clubRows.map((c) => ({ logo: c.logo ?? undefined, flag: flagOf.get(c.association) })), title: da ? `${name}s klubber i Europa` : `${name}'s clubs in Europe`,
     columns: da ? ["Klub", "Turnering", "Point", "Status"] : ["Club", "Competition", "Points", "Status"],
     rows: cf.clubs.map((c) => [tr(c.name), c.competition, c.points, c.active ? (da ? "Med" : "In") : (da ? "Ude" : "Out")]) };
+  // Hvad én plads op betyder for ligaens hold (Superliga-sprog): kun hvis der er en forskel
+  {
+    const up = cf.country.rank - 1;
+    const ch = up >= 1 ? accessChanges(cf.country.rank, up, lang, code) : [];
+    if (ch.length) out.access = { kind: "factbox", title: da ? `Det giver nr. ${up} i stedet for nr. ${cf.country.rank}` : `What No. ${up} gives instead of No. ${cf.country.rank}`,
+      items: ch.map((c) => ({ label: c.slot, value: `${c.from} → ${c.to}` })) };
+  }
   if (facts.type === "round-preview") {
     out.matches = { kind: "table", title: da ? "Rundens kampe" : "This round's matches",
       icons: facts.clubMatches.map((c) => { const opp = idByName(c.opponent); const own = logoOf(c.id), o = opp ? logoOf(opp) : undefined;
