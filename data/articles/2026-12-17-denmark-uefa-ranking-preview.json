@@ -1172,11 +1172,50 @@
         2,
         4
       ]
+    },
+    "ladder": {
+      "kind": "ladder",
+      "title": "Denmark right now",
+      "subtitle": "UEFA country ranking · coefficient points (5 years)",
+      "asOf": "10 December 2026",
+      "rows": [
+        {
+          "rank": 12,
+          "name": "Poland",
+          "total": "46.725"
+        },
+        {
+          "rank": 13,
+          "name": "Denmark",
+          "total": "44.056",
+          "focus": true
+        },
+        {
+          "rank": 14,
+          "name": "Norway",
+          "total": "42.612"
+        }
+      ],
+      "gaps": [
+        {
+          "after": 0,
+          "dir": "up",
+          "value": "2.669",
+          "text": "coefficient points up to Poland"
+        },
+        {
+          "after": 1,
+          "dir": "down",
+          "value": "1.444",
+          "text": "coefficient points down to Norway"
+        }
+      ],
+      "footer": "This season: 9.750 · Places 2028/29: CL 2 · EL 1 · ECL 2"
     }
   },
   "seoTitle": "Denmark can climb to No. 12 in UEFA's country ranking",
   "metaDescription": "All four Danish clubs play Thursday in the Conference League. What wins are worth in coefficient points, who to support and how high Denmark can climb.",
-  "updatedAt": "2026-12-16T13:00:20.021Z",
+  "updatedAt": "2026-12-16T13:03:51.984Z",
   "translationKey": "2026-12-17-den-optakt",
   "translations": {
     "da": "2026-12-17-optakt-danmark",

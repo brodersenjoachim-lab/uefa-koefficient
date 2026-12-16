@@ -1174,11 +1174,50 @@
         2,
         4
       ]
+    },
+    "ladder": {
+      "kind": "ladder",
+      "title": "Danmark lige nu",
+      "subtitle": "UEFA's landerangliste · koefficientpoint (5 år)",
+      "asOf": "10. december 2026",
+      "rows": [
+        {
+          "rank": 12,
+          "name": "Polen",
+          "total": "46,725"
+        },
+        {
+          "rank": 13,
+          "name": "Danmark",
+          "total": "44,056",
+          "focus": true
+        },
+        {
+          "rank": 14,
+          "name": "Norge",
+          "total": "42,612"
+        }
+      ],
+      "gaps": [
+        {
+          "after": 0,
+          "dir": "up",
+          "value": "2,669",
+          "text": "koefficientpoint op til Polen"
+        },
+        {
+          "after": 1,
+          "dir": "down",
+          "value": "1,444",
+          "text": "koefficientpoint ned til Norge"
+        }
+      ],
+      "footer": "Denne sæson: 9,750 · Pladser 2028/29: CL 2 · EL 1 · ECL 2"
     }
   },
   "seoTitle": "Danmark kan rykke op som nr. 12 på UEFA's rangliste",
   "metaDescription": "Alle fire danske hold spiller torsdag i Conference League. Se hvad sejre giver i koefficientpoint, hvem du skal holde med, og hvor højt Danmark kan nå.",
-  "updatedAt": "2026-12-16T13:00:20.016Z",
+  "updatedAt": "2026-12-16T13:03:51.979Z",
   "translations": {
     "da": "2026-12-17-optakt-danmark",
     "en": "2026-12-17-denmark-uefa-ranking-preview"
