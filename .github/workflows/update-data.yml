@@ -18,6 +18,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: bash scripts/update.sh
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
       - name: Commit ændrede data
         run: |
           git config user.name "uefa-koefficient-bot"

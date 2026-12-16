@@ -30,3 +30,14 @@ Rå tekst fra Wikipedia er under CC BY-SA 4.0.
 Content-motoren (forslag, research, skrivning, tjek, kladder, outreach) ligger i det private repo `coefficient-content`.
 Her ligger kun de **udgivne** artikler i `data/articles/` (uden research og outreach); de skrives automatisk af
 workflowet "Udgiv på sitet" i det private repo, når en artikel-PR er merget dér. Sitet læser `data/articles/index.json`.
+
+## Bookmakerodds og prognose
+- `scripts/fetch_odds.py` henter 1X2-odds fra The Odds API (CL, CL-kvali, EL, ECL; region eu) med secret `ODDS_API_KEY`.
+  Uden nøgle springer scriptet over. Højst én hentning pr. 12 timer (`ODDS_MIN_HOURS`), ca. 240 af 500 gratis credits/md.
+- Odds renses for margin og samles som median pr. kamp (`scripts/odds_lib.py`). Kun sandsynlighederne gemmes
+  (`data/odds-consensus.json`); rå odds ligger i `.cache/` og må ikke videredistribueres.
+- `build-site-data.py` matcher kampene på dato og holdnavn (`data/odds-aliases.json` til navne, der ikke matcher).
+  Kampe uden odds får reservemodellen (`source: "placeholder"`); med odds er `source: "bookmakers"`.
+- `src/forecast.ts` + `scripts/forecast.ts`: Monte Carlo (10.000 kørsler) over de resterende ligafasekampe →
+  `data/forecast.json` og nøglen `forecast` i `site-data.json` (placeringssandsynligheder pr. land, klubbernes top 8/top 24).
+  Knockoutrunder er ikke med endnu.

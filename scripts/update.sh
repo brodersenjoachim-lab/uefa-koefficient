@@ -28,7 +28,11 @@ node --test test/shortnames.test.ts || echo "ADVARSEL: klubber uden kort navn (s
 python3 -I scripts/league-tables.py
 node scripts/check-season.ts
 node scripts/club-points.ts > data/clubs-2026-27.json
+python3 -I scripts/fetch_odds.py || echo "ADVARSEL: odds kunne ikke hentes, bruger reservemodel"
+python3 -I test/test_odds.py
 python3 -I scripts/build-site-data.py
+node scripts/forecast.ts 10000
+node --test test/forecast.test.ts
 python3 -I scripts/build-history.py
 python3 -I scripts/club_history.py
 python3 -I scripts/check-club-ranking.py "$RAW/coef.txt" | tail -1
