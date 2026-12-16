@@ -1,0 +1,867 @@
+{
+  "slug": "2026-12-17-denmark-uefa-ranking-preview",
+  "lang": "en",
+  "type": "round-preview",
+  "focus": "DEN",
+  "status": "published",
+  "createdAt": "2026-12-16T10:51:54.926Z",
+  "roundFrom": "2026-12-17",
+  "roundTo": "2026-12-17",
+  "title": "Conference League final round: how Denmark can climb to No. 12 in UEFA's ranking",
+  "dek": "All four Danish clubs play on Thursday at 21:00 CET. Four wins could lift Denmark past Poland into 12th place, but Poland still has matches left in January.",
+  "body": "Thursday night settles the Conference League league phase, and all four Danish clubs kick off at the same time, 21:00 CET. It is the night the league-phase position bonuses are handed out, and in the best case Denmark can climb two places in UEFA's country ranking.\n\nThe country ranking matters because it decides how many European places each country gets. The ranking after the 2026/27 season sets the number of Champions League, Europa League and Conference League places for the 2028/29 season.\n\n## Where Denmark stands\n\n{{asset:status}}\n\n[Denmark](/country/den) is No. 13 with 44.056 points in [UEFA's ranking](https://www.uefa.com/nationalassociations/uefarankings/). [Poland](/country/pol) is the nearest country above at 12th place on 46.725 points, 2.669 points ahead, and Poland has no clubs playing on Thursday. [Czechia](/country/cze) (47.925) and [Greece](/country/gre) (48.012) are No. 11 and No. 10. Behind, [Norway](/country/nor) sits on 42.612 points, 1.444 points back.\n\nThe gap between 12th and 13th place is not cosmetic. A top-12 finish gives Danish clubs two Europa League places and one Conference League place in 2028/29. At 13th place it is one Europa League place and two in the Conference League. The Champions League places are the same: two.\n\n{{asset:neighbours}}\n\n## Denmark's four matches\n\nEach Danish win is worth 0.5 points to Denmark's coefficient and each draw 0.25 points, because the country's points are divided between its four clubs. On top of that comes the position bonus once the league phase is complete. Places 1-8 go straight to the round of 16, places 9-24 go into the knockout play-offs, and 25th and below are out.\n\n{{asset:matches}}\n\n**[Midtjylland](/club/den-midtjylland) v Hajduk Split (Croatia), 21:00.** Midtjylland are 21st on 7 points and have the most at stake. With a win they finish between 6th and 21st, at best going straight into the round of 16. A draw secures the play-offs (between 13th and 24th). A defeat could end their European season: they would finish somewhere between 19th and 29th.\n\n**[Nordsjælland](/club/den-nordsjaelland) v KuPS (Finland), 21:00.** Nordsjælland are 13th on 8 points and already sure of a play-off place. A win means a final position between 5th and 18th, and a shot at the top 8.\n\n**Inter Club d'Escaldes (Andorra) v [AGF](/club/den-agf), 21:00.** AGF are 14th on 8 points and, like Nordsjælland, sure of the play-offs. With a win AGF can finish between 5th and 18th.\n\n**Universitatea Craiova (Romania) v [Copenhagen](/club/den-copenhagen), 21:00.** Copenhagen are 15th on 8 points with the same starting point: the play-offs are secured, and a win can lift them to between 5th and 18th.\n\nThe bonus matters a lot. For a Danish club that wins and finishes in the top 8, the position and round-of-16 bonus is worth up to 0.875 points for Denmark, on top of the 0.5 points for the win.\n\n## Who Danish fans should support\n\n- Iberia 1999 (Georgia) against Jablonec (Czechia).\n- Brighton & Hove Albion (England) against Panathinaikos (Greece).\n- Gent (Belgium) against Brann (Norway).\n- Heart of Midlothian (Scotland) against Pafos (Cyprus).\n\nLugano and Thun from Switzerland also play, but Switzerland is too far behind to threaten Denmark.\n\n## Scenarios\n\n{{asset:scenarios}}\n\nIf all four Danish clubs win and the clubs from the countries around Denmark lose, Denmark climbs to No. 11 on 48.056 points, passing both Czechia and Poland. If the Danish clubs win and every other match is drawn, Denmark is No. 12 on 47.868 points. That is enough to pass Poland, and would mean two Europa League places if the position holds until the end of the season. That is far from certain, as explained below.\n\nThe worst outcome of the round is that all four Danish clubs lose and their rivals win. Even then Denmark stays 13th, and the secured position bonus lifts the coefficient to 44.774 points. By our calculation, Norway cannot pass Denmark on Thursday, but Norway can still collect points in January.\n\n### Poland is not done yet\n\nThe ranking after Thursday is not the final word. Poland's two remaining clubs, [Lech Poznań](/club/pol-lech-poznan) and [Jagiellonia Białystok](/club/pol-jagiellonia-bialystok), do not play on Thursday, but each has 2 Europa League league-phase matches left in January. They are currently 30th and 29th on 5 points each, outside the top 24. Each Polish win is worth 0.4 points to Poland, and reaching the top 24 adds a position bonus. That bonus is not included in the scenarios above, because it is only awarded once the Europa League league phase is complete. A Danish jump past Poland on Thursday could therefore be reversed in January.\n\nThe same goes for Norway, with [Bodø/Glimt](/club/nor-bodo-glimt) and [Viking](/club/nor-viking) still in the Champions League and [Lillestrøm](/club/nor-lillestrom) in the Europa League, each with 2 matches left in January.\n\nThe ranking after Thursday is a snapshot. Denmark has gone from No. 17 in 2022/23 to No. 13 today.\n\n{{asset:history}}\n\nTry the scenarios yourself in the [simulator](/simulator), and follow Thursday's matches on the [Live page](/live).\n",
+  "social": "Thursday settles the Conference League league phase. Four Danish wins could lift Denmark to No. 12 in UEFA's country ranking, past Poland, but Poland can strike back in January. The matches and who to support: coefficientindex.com",
+  "keywords": [
+    "UEFA coefficient",
+    "UEFA country ranking",
+    "Denmark UEFA ranking",
+    "Conference League",
+    "European places",
+    "Copenhagen",
+    "Midtjylland"
+  ],
+  "author": "Coefficient Index",
+  "model": "claude-opus-5-5 (manuel første version)",
+  "check": {
+    "ok": true,
+    "problems": [],
+    "unknown": []
+  },
+  "facts": {
+    "type": "round-preview",
+    "focus": "DEN",
+    "focusName": "Danmark",
+    "season": "2026/27",
+    "generatedAt": "2026-12-16T08:32:26.286Z",
+    "dataAsOf": "10 December 2026",
+    "round": {
+      "from": "2026-12-17",
+      "to": "2026-12-17",
+      "matchCount": 18,
+      "competitions": [
+        "UECL"
+      ],
+      "finalLeagueRound": [
+        "UECL"
+      ]
+    },
+    "country": {
+      "rank": 13,
+      "total": 44.056,
+      "season": 9.75,
+      "places2028": [
+        2,
+        1,
+        2
+      ],
+      "teamsTotal": 4,
+      "activeTeams": 4,
+      "pointsPerWin": 0.5,
+      "pointsPerDraw": 0.25
+    },
+    "neighbours": [
+      {
+        "code": "GRE",
+        "name": "Grækenland",
+        "rank": 10,
+        "total": 48.012,
+        "gap": 3.956,
+        "teamsTotal": 5,
+        "clubsInRound": 1,
+        "clubsLater": [
+          {
+            "club": "AEK Athens",
+            "competition": "UCL",
+            "tablePosition": 33,
+            "tablePoints": 4,
+            "matchesLeftAfterRound": 2
+          },
+          {
+            "club": "Olympiacos",
+            "competition": "UEL",
+            "tablePosition": 9,
+            "tablePoints": 11,
+            "matchesLeftAfterRound": 2
+          },
+          {
+            "club": "OFI",
+            "competition": "UEL",
+            "tablePosition": 28,
+            "tablePoints": 6,
+            "matchesLeftAfterRound": 2
+          }
+        ],
+        "potentialMaxTotal": 71.162,
+        "potentialMinTotal": 48.087,
+        "pointsPerWin": 0.4
+      },
+      {
+        "code": "CZE",
+        "name": "Tjekkiet",
+        "rank": 11,
+        "total": 47.925,
+        "gap": 3.869,
+        "teamsTotal": 5,
+        "clubsInRound": 1,
+        "clubsLater": [
+          {
+            "club": "Slavia Prague",
+            "competition": "UCL",
+            "tablePosition": 32,
+            "tablePoints": 4,
+            "matchesLeftAfterRound": 2
+          },
+          {
+            "club": "Viktoria Plzeň",
+            "competition": "UEL",
+            "tablePosition": 16,
+            "tablePoints": 9,
+            "matchesLeftAfterRound": 2
+          },
+          {
+            "club": "Sparta Prague",
+            "competition": "UEL",
+            "tablePosition": 31,
+            "tablePoints": 4,
+            "matchesLeftAfterRound": 2
+          }
+        ],
+        "potentialMaxTotal": 70.925,
+        "potentialMinTotal": 47.925,
+        "pointsPerWin": 0.4
+      },
+      {
+        "code": "POL",
+        "name": "Polen",
+        "rank": 12,
+        "total": 46.725,
+        "gap": 2.669,
+        "teamsTotal": 5,
+        "clubsInRound": 0,
+        "clubsLater": [
+          {
+            "club": "Jagiellonia Białystok",
+            "competition": "UEL",
+            "tablePosition": 29,
+            "tablePoints": 5,
+            "matchesLeftAfterRound": 2
+          },
+          {
+            "club": "Lech Poznań",
+            "competition": "UEL",
+            "tablePosition": 30,
+            "tablePoints": 5,
+            "matchesLeftAfterRound": 2
+          }
+        ],
+        "potentialMaxTotal": 58.725,
+        "potentialMinTotal": 46.725,
+        "pointsPerWin": 0.4
+      },
+      {
+        "code": "NOR",
+        "name": "Norge",
+        "rank": 14,
+        "total": 42.612,
+        "gap": -1.444,
+        "teamsTotal": 5,
+        "clubsInRound": 1,
+        "clubsLater": [
+          {
+            "club": "Viking",
+            "competition": "UCL",
+            "tablePosition": 24,
+            "tablePoints": 7,
+            "matchesLeftAfterRound": 2
+          },
+          {
+            "club": "Bodø/Glimt",
+            "competition": "UCL",
+            "tablePosition": 28,
+            "tablePoints": 7,
+            "matchesLeftAfterRound": 2
+          },
+          {
+            "club": "Lillestrøm",
+            "competition": "UEL",
+            "tablePosition": 34,
+            "tablePoints": 3,
+            "matchesLeftAfterRound": 2
+          }
+        ],
+        "potentialMaxTotal": 66.012,
+        "potentialMinTotal": 42.712,
+        "pointsPerWin": 0.4
+      },
+      {
+        "code": "CYP",
+        "name": "Cypern",
+        "rank": 15,
+        "total": 35.943,
+        "gap": -8.113,
+        "teamsTotal": 4,
+        "clubsInRound": 1,
+        "clubsLater": [
+          {
+            "club": "Omonia",
+            "competition": "UEL",
+            "tablePosition": 27,
+            "tablePoints": 6,
+            "matchesLeftAfterRound": 2
+          }
+        ],
+        "potentialMaxTotal": 49.13,
+        "potentialMinTotal": 35.943,
+        "pointsPerWin": 0.5
+      },
+      {
+        "code": "SUI",
+        "name": "Schweiz",
+        "rank": 16,
+        "total": 32.45,
+        "gap": -11.606,
+        "teamsTotal": 4,
+        "clubsInRound": 2,
+        "clubsLater": [],
+        "potentialMaxTotal": 44.043,
+        "potentialMinTotal": 32.575,
+        "pointsPerWin": 0.5
+      }
+    ],
+    "clubMatches": [
+      {
+        "id": "DEN:Midtjylland",
+        "club": "Midtjylland",
+        "opponent": "Hajduk Split",
+        "opponentCountry": "Kroatien",
+        "home": true,
+        "competition": "UECL",
+        "date": "2026-12-17",
+        "time": "21:00",
+        "tablePosition": 21,
+        "tablePoints": 7,
+        "outcomes": [
+          {
+            "result": "W",
+            "countryPoints": 0.5,
+            "positionBest": 6,
+            "positionWorst": 21,
+            "zone": "open",
+            "bonusCountryPointsMin": 0.125,
+            "bonusCountryPointsMax": 0.813
+          },
+          {
+            "result": "D",
+            "countryPoints": 0.25,
+            "positionBest": 13,
+            "positionWorst": 24,
+            "zone": "playoff",
+            "bonusCountryPointsMin": 0.031,
+            "bonusCountryPointsMax": 0.375
+          },
+          {
+            "result": "L",
+            "countryPoints": 0,
+            "positionBest": 19,
+            "positionWorst": 29,
+            "zone": "open",
+            "bonusCountryPointsMin": 0,
+            "bonusCountryPointsMax": 0.188
+          }
+        ]
+      },
+      {
+        "id": "DEN:Nordsjælland",
+        "club": "Nordsjælland",
+        "opponent": "KuPS",
+        "opponentCountry": "Finland",
+        "home": true,
+        "competition": "UECL",
+        "date": "2026-12-17",
+        "time": "21:00",
+        "tablePosition": 13,
+        "tablePoints": 8,
+        "outcomes": [
+          {
+            "result": "W",
+            "countryPoints": 0.5,
+            "positionBest": 5,
+            "positionWorst": 18,
+            "zone": "open",
+            "bonusCountryPointsMin": 0.219,
+            "bonusCountryPointsMax": 0.875
+          },
+          {
+            "result": "D",
+            "countryPoints": 0.25,
+            "positionBest": 10,
+            "positionWorst": 22,
+            "zone": "playoff",
+            "bonusCountryPointsMin": 0.094,
+            "bonusCountryPointsMax": 0.469
+          },
+          {
+            "result": "L",
+            "countryPoints": 0,
+            "positionBest": 13,
+            "positionWorst": 24,
+            "zone": "playoff",
+            "bonusCountryPointsMin": 0.031,
+            "bonusCountryPointsMax": 0.375
+          }
+        ]
+      },
+      {
+        "id": "DEN:AGF",
+        "club": "AGF",
+        "opponent": "Inter Club d'Escaldes",
+        "opponentCountry": "Andorra",
+        "home": false,
+        "competition": "UECL",
+        "date": "2026-12-17",
+        "time": "21:00",
+        "tablePosition": 14,
+        "tablePoints": 8,
+        "outcomes": [
+          {
+            "result": "W",
+            "countryPoints": 0.5,
+            "positionBest": 5,
+            "positionWorst": 18,
+            "zone": "open",
+            "bonusCountryPointsMin": 0.219,
+            "bonusCountryPointsMax": 0.875
+          },
+          {
+            "result": "D",
+            "countryPoints": 0.25,
+            "positionBest": 10,
+            "positionWorst": 22,
+            "zone": "playoff",
+            "bonusCountryPointsMin": 0.094,
+            "bonusCountryPointsMax": 0.469
+          },
+          {
+            "result": "L",
+            "countryPoints": 0,
+            "positionBest": 13,
+            "positionWorst": 24,
+            "zone": "playoff",
+            "bonusCountryPointsMin": 0.031,
+            "bonusCountryPointsMax": 0.375
+          }
+        ]
+      },
+      {
+        "id": "DEN:Copenhagen",
+        "club": "FC København",
+        "opponent": "Universitatea Craiova",
+        "opponentCountry": "Rumænien",
+        "home": false,
+        "competition": "UECL",
+        "date": "2026-12-17",
+        "time": "21:00",
+        "tablePosition": 15,
+        "tablePoints": 8,
+        "outcomes": [
+          {
+            "result": "W",
+            "countryPoints": 0.5,
+            "positionBest": 5,
+            "positionWorst": 18,
+            "zone": "open",
+            "bonusCountryPointsMin": 0.219,
+            "bonusCountryPointsMax": 0.875
+          },
+          {
+            "result": "D",
+            "countryPoints": 0.25,
+            "positionBest": 10,
+            "positionWorst": 22,
+            "zone": "playoff",
+            "bonusCountryPointsMin": 0.094,
+            "bonusCountryPointsMax": 0.469
+          },
+          {
+            "result": "L",
+            "countryPoints": 0,
+            "positionBest": 13,
+            "positionWorst": 24,
+            "zone": "playoff",
+            "bonusCountryPointsMin": 0.031,
+            "bonusCountryPointsMax": 0.375
+          }
+        ]
+      }
+    ],
+    "rivalMatches": [
+      {
+        "matchId": "UECL-809",
+        "competition": "UECL",
+        "date": "2026-12-17",
+        "time": "21:00",
+        "home": "Lugano",
+        "homeCountry": "Schweiz",
+        "away": "Sint-Truiden",
+        "awayCountry": "Belgien",
+        "cheerFor": "away",
+        "reason": "rival:SUI"
+      },
+      {
+        "matchId": "UECL-815",
+        "competition": "UECL",
+        "date": "2026-12-17",
+        "time": "21:00",
+        "home": "Jablonec",
+        "homeCountry": "Tjekkiet",
+        "away": "Iberia 1999",
+        "awayCountry": "Georgien",
+        "cheerFor": "away",
+        "reason": "rival:CZE"
+      },
+      {
+        "matchId": "UECL-818",
+        "competition": "UECL",
+        "date": "2026-12-17",
+        "time": "21:00",
+        "home": "Gent",
+        "homeCountry": "Belgien",
+        "away": "Brann",
+        "awayCountry": "Norge",
+        "cheerFor": "home",
+        "reason": "rival:NOR"
+      },
+      {
+        "matchId": "UECL-819",
+        "competition": "UECL",
+        "date": "2026-12-17",
+        "time": "21:00",
+        "home": "Pafos",
+        "homeCountry": "Cypern",
+        "away": "Heart of Midlothian",
+        "awayCountry": "Skotland",
+        "cheerFor": "away",
+        "reason": "rival:CYP"
+      },
+      {
+        "matchId": "UECL-820",
+        "competition": "UECL",
+        "date": "2026-12-17",
+        "time": "21:00",
+        "home": "Panathinaikos",
+        "homeCountry": "Grækenland",
+        "away": "Brighton & Hove Albion",
+        "awayCountry": "England",
+        "cheerFor": "away",
+        "reason": "rival:GRE"
+      },
+      {
+        "matchId": "UECL-821",
+        "competition": "UECL",
+        "date": "2026-12-17",
+        "time": "21:00",
+        "home": "CSKA Sofia",
+        "homeCountry": "Bulgarien",
+        "away": "Thun",
+        "awayCountry": "Schweiz",
+        "cheerFor": "home",
+        "reason": "rival:SUI"
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "best",
+        "rank": 11,
+        "total": 48.056,
+        "season": 13.75,
+        "places2028": [
+          2,
+          2,
+          1
+        ],
+        "passed": [
+          "Tjekkiet",
+          "Polen"
+        ],
+        "passedBy": []
+      },
+      {
+        "name": "allWin",
+        "rank": 12,
+        "total": 47.868,
+        "season": 13.562,
+        "places2028": [
+          2,
+          2,
+          1
+        ],
+        "passed": [
+          "Polen"
+        ],
+        "passedBy": []
+      },
+      {
+        "name": "worst",
+        "rank": 13,
+        "total": 44.774,
+        "season": 10.468,
+        "places2028": [
+          2,
+          1,
+          2
+        ],
+        "passed": [],
+        "passedBy": []
+      }
+    ],
+    "potential": {
+      "maxTotal": 68.056,
+      "minTotal": 44.149,
+      "bestRank": 7,
+      "worstRank": 16
+    },
+    "placesByRank": [
+      {
+        "rank": 10,
+        "places": [
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "rank": 11,
+        "places": [
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "rank": 12,
+        "places": [
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "rank": 13,
+        "places": [
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "rank": 14,
+        "places": [
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "rank": 15,
+        "places": [
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "rank": 16,
+        "places": [
+          1,
+          1,
+          2
+        ]
+      }
+    ],
+    "notes": [
+      "Rangliste-placeringen efter hele sæsonen 2026/27 afgør antallet af europæiske pladser i 2028/29; placeringen undervejs er et øjebliksbillede.",
+      "Landepoint = klubbernes samlede point delt med antal klubber landet havde med i Europa (teamsTotal).",
+      "Ligafase: sejr 2 point, uafgjort 1 point. Placeringsbonus og 1/8-finalebonus lægges til, når ligafasen er færdigspillet.",
+      "Placeringsintervaller i ligafasen er beregnet ud fra point alene (målforskel ignoreres) og er derfor yderpunkter.",
+      "Scenarier dækker kun denne runde. Lande med klubber, der spiller ligafase senere (clubsLater), kan stadig hente kamppoint og placeringsbonus i de kampe; deres bonus er ikke med i scenarierne.",
+      "Scenarier: øvrige kampe sat uafgjort; i 'best' taber nabolandenes klubber, i 'worst' vinder de og de danske taber; resultater sat som 1-0/1-1/0-1."
+    ]
+  },
+  "assets": {
+    "status": {
+      "kind": "factbox",
+      "title": "Denmark right now",
+      "items": [
+        {
+          "label": "Rank",
+          "value": "No. 13"
+        },
+        {
+          "label": "Points (5 years)",
+          "value": "44.056"
+        },
+        {
+          "label": "Points this season",
+          "value": "9.750"
+        },
+        {
+          "label": "To No. 12 (Poland)",
+          "value": "2.669"
+        },
+        {
+          "label": "Ahead of No. 14 (Norway)",
+          "value": "1.444"
+        },
+        {
+          "label": "Places in 2028/29",
+          "value": "CL 2 · EL 1 · ECL 2"
+        }
+      ]
+    },
+    "neighbours": {
+      "kind": "chart",
+      "chart": "bar",
+      "title": "The ranking around Denmark",
+      "unit": "points",
+      "highlight": "Denmark",
+      "series": [
+        {
+          "name": "Points (5 years)",
+          "data": [
+            {
+              "x": "10. Greece",
+              "y": 48.012
+            },
+            {
+              "x": "11. Czechia",
+              "y": 47.925
+            },
+            {
+              "x": "12. Poland",
+              "y": 46.725
+            },
+            {
+              "x": "13. Denmark",
+              "y": 44.056
+            },
+            {
+              "x": "14. Norway",
+              "y": 42.612
+            },
+            {
+              "x": "15. Cyprus",
+              "y": 35.943
+            },
+            {
+              "x": "16. Switzerland",
+              "y": 32.45
+            }
+          ]
+        }
+      ]
+    },
+    "history": {
+      "kind": "chart",
+      "chart": "line",
+      "invertY": true,
+      "title": "Denmark's rank season by season",
+      "unit": "rank",
+      "series": [
+        {
+          "name": "Denmark",
+          "data": [
+            {
+              "x": "2022/23",
+              "y": 17
+            },
+            {
+              "x": "2023/24",
+              "y": 16
+            },
+            {
+              "x": "2024/25",
+              "y": 16
+            },
+            {
+              "x": "2025/26",
+              "y": 13
+            },
+            {
+              "x": "2026/27*",
+              "y": 13
+            }
+          ]
+        }
+      ]
+    },
+    "potential": {
+      "kind": "factbox",
+      "title": "How far it can go this season",
+      "items": [
+        {
+          "label": "Best possible rank",
+          "value": "No. 7"
+        },
+        {
+          "label": "Worst possible rank",
+          "value": "No. 16"
+        },
+        {
+          "label": "Max points",
+          "value": "68.056"
+        },
+        {
+          "label": "Min points (secured)",
+          "value": "44.149"
+        }
+      ]
+    },
+    "clubs": {
+      "kind": "table",
+      "title": "Denmark's clubs in Europe",
+      "columns": [
+        "Club",
+        "Competition",
+        "Points",
+        "Status"
+      ],
+      "rows": [
+        [
+          "Nordsjælland",
+          "UECL",
+          11,
+          "In"
+        ],
+        [
+          "Copenhagen",
+          "UECL",
+          11,
+          "In"
+        ],
+        [
+          "Midtjylland",
+          "UECL",
+          9,
+          "In"
+        ],
+        [
+          "AGF",
+          "UECL",
+          8,
+          "In"
+        ]
+      ]
+    },
+    "matches": {
+      "kind": "table",
+      "title": "This round's matches",
+      "columns": [
+        "Match",
+        "Kick-off",
+        "Win gives",
+        "Position if win",
+        "Position if loss"
+      ],
+      "rows": [
+        [
+          "Midtjylland – Hajduk Split",
+          "17/12 21:00",
+          "0.500 + bonus",
+          "6-21",
+          "19-29"
+        ],
+        [
+          "Nordsjælland – KuPS",
+          "17/12 21:00",
+          "0.500 + bonus",
+          "5-18",
+          "13-24"
+        ],
+        [
+          "Inter Club d'Escaldes d'Escaldes – AGF",
+          "17/12 21:00",
+          "0.500 + bonus",
+          "5-18",
+          "13-24"
+        ],
+        [
+          "Universitatea Craiova – Copenhagen",
+          "17/12 21:00",
+          "0.500 + bonus",
+          "5-18",
+          "13-24"
+        ]
+      ]
+    },
+    "scenarios": {
+      "kind": "table",
+      "title": "Scenarios for the round",
+      "columns": [
+        "Scenario",
+        "Rank",
+        "Points",
+        "Places 2028/29"
+      ],
+      "rows": [
+        [
+          "Best case",
+          11,
+          "48.056",
+          "CL 2 · EL 2 · ECL 1"
+        ],
+        [
+          "All wins, rest drawn",
+          12,
+          "47.868",
+          "CL 2 · EL 2 · ECL 1"
+        ],
+        [
+          "Worst case",
+          13,
+          "44.774",
+          "CL 2 · EL 1 · ECL 2"
+        ]
+      ]
+    }
+  },
+  "pitchId": "2026-12-17-den-optakt",
+  "seoTitle": "Denmark can climb to No. 12 in UEFA's country ranking",
+  "metaDescription": "All four Danish clubs play Thursday in the Conference League. What wins are worth in coefficient points, who to support and how high Denmark can climb.",
+  "research": {
+    "similarArticles": [],
+    "journalists": [],
+    "keywords": [],
+    "externalLinks": [
+      {
+        "url": "https://www.uefa.com/nationalassociations/uefarankings/",
+        "title": "UEFA's officielle rangliste",
+        "why": "Officiel kilde"
+      }
+    ],
+    "outreach": [
+      {
+        "outlet": "Bold.dk",
+        "contact": "redaktionen",
+        "why": "Refererer jævnligt til koefficientregnskabet og danske Europa-pladser"
+      },
+      {
+        "outlet": "Tipsbladet",
+        "contact": "redaktionen",
+        "why": "Dækker de danske klubber i Europa"
+      },
+      {
+        "outlet": "TV 2 Sport",
+        "contact": "fodboldredaktionen",
+        "why": "Dækker torsdagens kampe"
+      }
+    ],
+    "summary": "Første artikel er skrevet før research-fasen fandtes; fremtidige artikler får research fra web-søgning (bold.dk m.fl.)."
+  },
+  "updatedAt": "2026-12-16T10:52:03.355Z",
+  "translationKey": "2026-12-17-den-optakt",
+  "translations": {
+    "da": "2026-12-17-optakt-danmark",
+    "en": "2026-12-17-denmark-uefa-ranking-preview"
+  },
+  "publishedAt": "2026-12-16T10:52:03.355Z"
+}
