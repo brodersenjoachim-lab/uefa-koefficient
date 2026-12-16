@@ -25,3 +25,11 @@ Data fra en.wikipedia.org under CC BY-SA 4.0. Sitet skal angive Wikipedia som ki
 Klubregler: gamle (2022/23–2023/24) og nye (fra 2024/25) pointtabeller, 20 %-gulv af landets koefficient.
 Kontrol: `scripts/check-club-ranking.py` sammenligner med Wikipedias top 25 (25/25 ens pr. 14. dec. 2026).
 Rå tekst fra Wikipedia er under CC BY-SA 4.0.
+
+## Content-motor (artikler)
+
+- `src/content/facts.ts` regner vinkler ud for et fokusland før en runde (status, danske kampe, "hold med", scenarier). Alle tal i artikler kommer herfra.
+- `scripts/write-article.ts` lader Claude (`claude-opus-5-5`) skrive artiklen ud fra faktaarket; `src/content/validate.ts` afviser tal, der ikke står i arket (ét nyt forsøg, ellers markeres kladden).
+- Artikler ligger i `data/articles/<slug>.json` + `index.json`. Sitet viser kun `status: "published"`.
+- Workflow "Skriv artikler" kører dagligt, skriver en optakt tidligst 3 dage før næste runde og åbner en PR. **Merge = udgiv.** Kræver secret `ANTHROPIC_API_KEY`.
+- Lokalt: `node scripts/write-article.ts preview --dry` viser faktaarket uden API-kald.
