@@ -962,8 +962,22 @@
   "seoTitle": "Denmark can climb to No. 12 in UEFA's country ranking",
   "metaDescription": "All four Danish clubs play Thursday in the Conference League. What wins are worth in coefficient points, who to support and how high Denmark can climb.",
   "research": {
-    "similarArticles": [],
-    "journalists": [],
+    "similarArticles": [
+      {
+        "outlet": "Bold.dk",
+        "title": "Fremragende dansk høst: Nærmer sig afgørende 12. plads",
+        "url": "https://bold.dk/fodbold/stillinger/conference-league/nyheder/fremragende-dansk-host-naermer-sig-afgorende-12-plads",
+        "date": "2026-12-11",
+        "angle": "Danmark nærmer sig Polen på 12.-pladsen; hvad top 12 giver danske klubber i kvalifikationen"
+      }
+    ],
+    "journalists": [
+      {
+        "name": "Malthe Bech",
+        "outlet": "Bold.dk",
+        "articleUrl": "https://bold.dk/fodbold/stillinger/conference-league/nyheder/fremragende-dansk-host-naermer-sig-afgorende-12-plads"
+      }
+    ],
     "keywords": [],
     "externalLinks": [
       {
@@ -975,8 +989,8 @@
     "outreach": [
       {
         "outlet": "Bold.dk",
-        "contact": "redaktionen",
-        "why": "Refererer jævnligt til koefficientregnskabet og danske Europa-pladser"
+        "contact": "Malthe Bech (X: @MGraungaard)",
+        "why": "Wrote on 11 December about Denmark closing in on 12th place using the same figures; our preview is the natural follow-up before Thursday"
       },
       {
         "outlet": "Tipsbladet",

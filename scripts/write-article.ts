@@ -88,6 +88,14 @@ if (!args.includes("--no-research")) {
   try { research = { ...research, ...lastJson(text) }; } catch { research.summary = "Research gav ikke gyldig JSON: " + text.slice(0, 300); }
 }
 
+// Kendte journalister (data/outreach-contacts.json) lægges altid ind i outreach for landet
+const contacts: { name: string; outlet: string; profile?: string; beat: string; articles: { url: string }[] }[] =
+  existsSync("data/outreach-contacts.json") ? (JSON.parse(readFileSync("data/outreach-contacts.json", "utf8"))[pitch.country] ?? []) : [];
+for (const c of contacts) {
+  if (!research.journalists.some((j) => j.name === c.name)) research.journalists.unshift({ name: c.name, outlet: c.outlet, articleUrl: c.articles[0]?.url ?? "" });
+  research.outreach.unshift({ outlet: c.outlet, contact: c.name + (c.profile ? ` (${c.profile})` : ""), why: `Kendt kontakt: ${c.beat}` });
+}
+
 // 3) Skriv  4) Tjek (ét nyt forsøg ved fejl) – pr. sprog
 type Draft = { title: string; dek: string; body: string; social: string; keywords: string[]; seoTitle: string; metaDescription: string; slug: string };
 const allowedExternal = [...research.externalLinks.map((l) => l.url), ...research.similarArticles.map((a) => a.url), "https://www.uefa.com/nationalassociations/uefarankings/"];

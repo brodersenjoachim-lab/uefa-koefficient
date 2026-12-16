@@ -1,0 +1,20 @@
+{
+  "_note": "Journalister, der dækker koefficienten. Kun offentlige oplysninger (byline og offentlig profil fra deres artikler). Motoren lægger dem automatisk ind i outreach for artikler om landet.",
+  "DEN": [
+    {
+      "name": "Malthe Bech",
+      "outlet": "Bold.dk",
+      "profile": "X: @MGraungaard",
+      "beat": "Danmarks placering på UEFA's koefficientliste og de danske hold i Europa",
+      "articles": [
+        {
+          "title": "Fremragende dansk høst: Nærmer sig afgørende 12. plads",
+          "url": "https://bold.dk/fodbold/stillinger/conference-league/nyheder/fremragende-dansk-host-naermer-sig-afgorende-12-plads",
+          "date": "2026-12-11"
+        }
+      ],
+      "addedBy": "Joachim",
+      "addedAt": "2026-12-16"
+    }
+  ]
+}
