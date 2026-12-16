@@ -25,3 +25,12 @@ Data fra en.wikipedia.org under CC BY-SA 4.0. Sitet skal angive Wikipedia som ki
 Klubregler: gamle (2022/23–2023/24) og nye (fra 2024/25) pointtabeller, 20 %-gulv af landets koefficient.
 Kontrol: `scripts/check-club-ranking.py` sammenligner med Wikipedias top 25 (25/25 ens pr. 14. dec. 2026).
 Rå tekst fra Wikipedia er under CC BY-SA 4.0.
+
+## Content-motor (artikler)
+
+1. **Forslag** (`scripts/pitches.ts`, `src/content/angles.ts`): workflow "Artikelforslag" laver dagligt forslag (Danmark først, andre lande med spring/milepæle/bedste placering) og opretter én issue pr. runde med afkrydsningsbokse.
+2. **Valg**: når Joachim krydser et forslag af, kører "Skriv valgt artikel": research med web-søgning i landets medier (`data/media.json`), faktaark og færdige blokke (faktabokse, grafer, tabeller), Claude (`claude-opus-5-5`) skriver.
+3. **Tjek** (`src/content/validate.ts`): alle tal skal stå i faktaarket, blokke skal findes, interne links skal være kendte sider, eksterne links skal stamme fra researchen. Ét nyt forsøg, ellers vises problemerne i PR'en.
+4. **Godkendelse**: PR med artiklen, research, søgeord og outreach-forslag. **Merge = udgiv.** Sitet viser kun `status: "published"`.
+- Kræver secret `ANTHROPIC_API_KEY` og at Actions må oprette PR'er.
+- Lokalt: `node scripts/pitches.ts --issue-body` og `node scripts/write-article.ts --pitch <id> --dry`.

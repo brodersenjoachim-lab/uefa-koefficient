@@ -1,0 +1,34 @@
+{
+  "updatedAt": "2026-12-16T08:34:52.883Z",
+  "articles": [
+    {
+      "slug": "2026-12-17-optakt-danmark",
+      "lang": "da",
+      "type": "round-preview",
+      "focus": "DEN",
+      "status": "published",
+      "createdAt": "2026-12-16T07:52:47.601Z",
+      "roundFrom": "2026-12-17",
+      "roundTo": "2026-12-17",
+      "title": "Sidste runde i Conference League: Sådan kan Danmark rykke op som nr. 12",
+      "dek": "Alle fire danske hold spiller torsdag kl. 21:00. Fire sejre kan sende Danmark forbi Polen til 12.-pladsen, men Polen har kampe tilbage i januar.",
+      "keywords": [
+        "UEFA koefficient",
+        "UEFA rangliste Danmark",
+        "Conference League",
+        "Europa-pladser",
+        "FC København",
+        "Midtjylland",
+        "AGF",
+        "Nordsjælland"
+      ],
+      "author": "Coefficient Index",
+      "model": "claude-opus-5-5 (manuel første kladde)",
+      "publishedAt": "2026-12-16T07:53:21.037Z",
+      "pitchId": "2026-12-17-den-optakt",
+      "seoTitle": "Danmark kan rykke op som nr. 12 på UEFA's rangliste",
+      "metaDescription": "Alle fire danske hold spiller torsdag i Conference League. Se hvad sejre giver i koefficientpoint, hvem du skal holde med, og hvor højt Danmark kan nå.",
+      "updatedAt": "2026-12-16T08:34:52.880Z"
+    }
+  ]
+}

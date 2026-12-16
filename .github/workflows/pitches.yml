@@ -1,0 +1,39 @@
+name: Artikelforslag
+# Content-motor trin 1: laver forslag (DK + andre lande med en god historie) og opretter en issue
+# med afkrydsningsbokse, én gang pr. runde. Intet skrives eller udgives uden Joachims valg.
+on:
+  schedule:
+    - cron: "40 5 * * *"   # dagligt kl. 06:40 dansk vintertid, efter dataopdateringen
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+jobs:
+  pitches:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Lav forslag
+        id: p
+        run: |
+          echo "needs=$(node scripts/pitches.ts --needs-issue | tail -1)" >> "$GITHUB_OUTPUT"
+          node scripts/pitches.ts --issue-body > body.md
+          echo "tag=$(node -e "console.log(require('./data/pitches/latest.json').tag)")" >> "$GITHUB_OUTPUT"
+      - name: Opret issue
+        if: steps.p.outputs.needs == 'yes' || github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh label create artikelforslag --color 1D4ED8 --description "Forslag fra content-motoren" 2>/dev/null || true
+          gh issue create --title "Artikelforslag – runde ${{ steps.p.outputs.tag }}" --body-file body.md --label artikelforslag --assignee brodersenjoachim-lab
+          node -e "const f='data/pitches/latest.json',j=require('./'+f);j.issuedFor=j.tag;require('fs').writeFileSync(f,JSON.stringify(j,null,2)+'\n')"
+      - name: Gem forslag
+        run: |
+          git config user.name "uefa-koefficient-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/pitches
+          git diff --cached --quiet || git commit -m "Artikelforslag ${{ steps.p.outputs.tag }}"
+          git pull --rebase -q && git push
