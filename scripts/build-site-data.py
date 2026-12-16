@@ -119,6 +119,8 @@ for i, c in enumerate(sorted(clubs, key=lambda c: -c["points"])):
 # PLACEHOLDER-odds (ikke rigtige bookmakerodds): simpel styrkemodel ud fra landets
 # 5-års-koefficient og klubbens point pr. ligafasekamp. Erstattes af rigtige odds senere.
 import math
+# Hældning i 1X2-modellen; 1,1 gav bedst log-loss i backtest på 2024/25 og 2025/26 (scripts/backtest.py)
+SLOPE = 1.1
 TOTAL = {a["code"]: a["total"] for a in assoc}
 ppg = {}
 for m in M:
@@ -138,7 +140,7 @@ def rating(assoc_code, club):
 def placeholder_odds(m):
     d = rating(m["homeAssoc"], m["home"]) - rating(m["awayAssoc"], m["away"]) + 0.3
     p_draw = max(0.18, 0.28 - 0.06 * min(abs(d), 1.7))
-    p_home = (1 - p_draw) / (1 + math.exp(-1.6 * d))
+    p_home = (1 - p_draw) / (1 + math.exp(-SLOPE * d))
     p_away = 1 - p_draw - p_home
     probs = [p_home, p_draw, p_away]
     return {"source": "placeholder", "probs": [round(x, 3) for x in probs],
@@ -170,7 +172,7 @@ for i, ev in BOOK.items():
     ph, pa = ev["probs"][0], ev["probs"][2]
     h, a = mm["homeAssoc"] + ":" + mm["home"], mm["awayAssoc"] + ":" + mm["away"]
     if h in STRENGTH and a in STRENGTH and ph > 0 and pa > 0:
-        _obs.append((h, a, _logit(ph / (ph + pa)) / 1.6 - 0.3))
+        _obs.append((h, a, _logit(ph / (ph + pa)) / SLOPE - 0.3))
 LAMBDA = 0.3
 for _ in range(300):
     grad = {k: LAMBDA * (STRENGTH[k] - STRENGTH0[k]) for k in STRENGTH}
@@ -182,7 +184,7 @@ def placeholder_odds(m):
     h, a = m["homeAssoc"] + ":" + m["home"], m["awayAssoc"] + ":" + m["away"]
     d = STRENGTH.get(h, rating(m["homeAssoc"], m["home"])) - STRENGTH.get(a, rating(m["awayAssoc"], m["away"])) + 0.3
     p_draw = max(0.18, 0.28 - 0.06 * min(abs(d), 1.7))
-    p_home = (1 - p_draw) / (1 + math.exp(-1.6 * d))
+    p_home = (1 - p_draw) / (1 + math.exp(-SLOPE * d))
     probs = [p_home, p_draw, 1 - p_draw - p_home]
     return {"source": "placeholder", "probs": [round(x, 3) for x in probs],
             "odds": [round(1 / (x * 1.06), 2) for x in probs]}
