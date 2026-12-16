@@ -138,6 +138,23 @@ def placeholder_odds(m):
     probs = [p_home, p_draw, p_away]
     return {"source": "placeholder", "probs": [round(x, 3) for x in probs],
             "odds": [round(1 / (x * 1.06), 2) for x in probs]}
+# Rigtige bookmakerodds (konsensus fra scripts/fetch_odds.py), hvis de findes. Kampe uden odds
+# (fx kvalifikation i EL/ECL eller kampe langt ude) får reservemodellen ovenfor.
+import sys
+sys.path.insert(0, P("scripts"))
+from odds_lib import match_events
+_OC = json.load(open(P("data", "odds-consensus.json"), encoding="utf-8")) if os.path.exists(P("data", "odds-consensus.json")) else {"events": []}
+_ALIAS = json.load(open(P("data", "odds-aliases.json"), encoding="utf-8")) if os.path.exists(P("data", "odds-aliases.json")) else {}
+_open = [{"id": i, "date": m["date"], "home": m["home"], "away": m["away"]} for i, m in enumerate(M) if m["homeGoals"] is None]
+BOOK = match_events(_open, [{**e, "home_team": e["home"], "away_team": e["away"], "commence_time": e["commence"]} for e in _OC["events"]], _ALIAS)
+_unmatched = len(_OC["events"]) - len(BOOK)
+if _OC["events"]: print(f"odds: {len(BOOK)} kampe matchet med bookmakerodds, {_unmatched} uden match (tilføj evt. i data/odds-aliases.json)")
+def match_odds(i, m):
+    ev = BOOK.get(i)
+    if ev:
+        return {"source": "bookmakers", "probs": ev["probs"], "books": ev["books"], "fetchedAt": _OC.get("fetchedAt"),
+                "odds": [round(1 / x, 2) for x in ev["probs"]]}  # fair odds uden margin
+    return placeholder_odds(m)
 # Alle ligafasekampe (spillede og kommende) til simulator og maks. potentiale
 def lm(i, m):
     o = {"id": f'{m["competition"]}-{i}', "competition": m["competition"], "date": m["date"],
@@ -145,14 +162,14 @@ def lm(i, m):
          "homeGoals": m["homeGoals"], "awayGoals": m["awayGoals"]}
     if m.get("aet"): o["aet"] = True
     if m.get("time"): o["time"] = m["time"]  # lokal tid (CET) som på Wikipedia
-    if m["homeGoals"] is None: o["odds"] = placeholder_odds(m)
+    if m["homeGoals"] is None: o["odds"] = match_odds(i, m)
     return o
 league = [lm(i, m) for i, m in enumerate(M) if m["phase"] == "main"]
 qualifying = [lm(i, m) for i, m in enumerate(M) if m["phase"] == "qualifying"]
 import datetime
 out = {"season": "2026/27", "pastSeasonClubs": PAST_CLUBS, "asOf": R["asOf"], "generatedAt": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
        "verification": json.load(open(P("data", "verification.json"))) if os.path.exists(P("data", "verification.json")) else None, "source": "UEFA via Wikipedia (CC BY-SA 4.0)",
-       "lastRound": last_round, "matchesPlayed": len(M) - len(upcoming), "matchesTotal": len(M),
+       "oddsSource": {"fetchedAt": _OC.get("fetchedAt"), "matched": len(BOOK)}, "lastRound": last_round, "matchesPlayed": len(M) - len(upcoming), "matchesTotal": len(M),
        "associations": assoc, "clubs": clubs, "logos": LOGOS, "leaguePhase": league, "leagueTables": json.load(open(P("data", "league-tables-2026-27.json"), encoding="utf-8")) if os.path.exists(P("data", "league-tables-2026-27.json")) else {}, "qualifying": qualifying,
        "upcoming": [{"id": f'{m["competition"]}-{M.index(m)}', "date": m["date"], "time": m.get("time"), "competition": m["competition"], "home": SHORT.get(m["home"], m["home"]), "homeAssoc": m["homeAssoc"],
                      "away": SHORT.get(m["away"], m["away"]), "awayAssoc": m["awayAssoc"]} for m in upcoming]}
