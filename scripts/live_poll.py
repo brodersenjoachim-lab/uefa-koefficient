@@ -43,7 +43,7 @@ def api_date(day: str, key: str) -> tuple[list, int | None]:
         left = r.headers.get("x-ratelimit-requests-remaining")
         body = json.load(r)
     if body.get("errors"):
-        print("API-fejl:", body["errors"], flush=True)
+        print("API-fejl:", body["errors"], "headers:", dict(r.headers), flush=True)
     return body.get("response") or [], int(left) if left and left.isdigit() else None
 
 
