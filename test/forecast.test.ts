@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { forecast, outcomeRealism, picksLikelihood } from "../src/forecast.ts";
+import { forecast, outcomeRealism, picksLikelihood, simulateWithExpectedBonus } from "../src/forecast.ts";
 import { simulate, type Pick } from "../src/scenario.ts";
 
 const data = JSON.parse(readFileSync(new URL("../data/site-data.json", import.meta.url), "utf8"));
@@ -66,4 +66,21 @@ test("realisme: mest sandsynlige placering er sandsynlig, og valg giver gennemsn
   const l = picksLikelihood(data.leaguePhase, { [m.id]: "1" })!;
   assert.equal(l.picks, 1);
   assert.ok(Math.abs(l.perMatch - m.odds.probs[0]) < 0.001);
+});
+
+test("forventet bonus: ligger mellem sikret og maks., og forsvinder når ligafasen er udfyldt", () => {
+  const open = data.leaguePhase.filter((m: any) => m.homeGoals == null);
+  const none = simulateWithExpectedBonus(data, {}, 200, 7);
+  const plain = simulate(data, {}).associations;
+  for (const a of none.associations) {
+    const p = plain.find((x) => x.code === a.code)!;
+    assert.ok(a.expectedBonus >= 0 && a.total >= p.total - 0.002, a.code);
+  }
+  const all = Object.fromEntries(open.map((m: any) => [m.id, "X" as Pick]));
+  const full = simulateWithExpectedBonus(data, all, 50, 7);
+  const sim = simulate(data, all).associations;
+  for (const a of full.associations) {
+    assert.equal(a.expectedBonus, 0, a.code);
+    assert.equal(a.total, sim.find((x) => x.code === a.code)!.total);
+  }
 });

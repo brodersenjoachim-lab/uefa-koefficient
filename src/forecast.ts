@@ -4,7 +4,7 @@
 // hvor ofte hvert land ender på hver placering ved sæsonens afslutning.
 // Forenklinger: lodtrækning inden for UEFA's seedningspar er tilfældig, fra kvartfinalen parres
 // vinderne tilfældigt, og en uafgjort dobbeltkamp afgøres efter styrke (forlænget spilletid/straffe).
-import { simulate, rankFromClubPoints, COMPS, KO_BONUS, type SiteData, type Pick, type LeagueMatch, type Comp } from "./scenario.ts";
+import { simulate, rankFromClubPoints, positionBonus, COMPS, KO_BONUS, type SiteData, type Pick, type LeagueMatch, type Comp, type RankedAssociation } from "./scenario.ts";
 
 export interface MatchProbs { probs: [number, number, number]; source: string }
 export type ForecastMatch = LeagueMatch & { odds?: MatchProbs };
@@ -212,4 +212,43 @@ export function outcomeRealism(fc: Forecast, code: string, rank: number) {
     Object.entries(a.rankProbs).reduce((t, [r, v]) => t + (pred(Number(r)) ? v : 0), 0);
   const chance = rank < a.mostLikelyRank ? p((r) => r <= rank) : rank > a.mostLikelyRank ? p((r) => r >= rank) : a.rankProbs[rank] ?? 0;
   return { chance: r3(chance), label: realismLabel(chance) };
+}
+
+/**
+ * Simulatorens rangliste inkl. forventet placeringsbonus. `simulate` lægger først bonussen til, når en
+ * turnerings ligafase er helt udfyldt; her lægges den forventede bonus til for de turneringer, der ikke er.
+ * Valgte kampe ligger fast, de øvrige trækkes med 1X2-sandsynlighederne (samme tilfældigheder som `forecast`),
+ * og hver klubs bonus (placering, inkl. 1/8-finalebonus) tages som gennemsnit over kørslerne.
+ * Kun bonussen er forventet: point fra kampe, brugeren ikke har valgt, regnes ikke med.
+ */
+export function simulateWithExpectedBonus(data: SiteData & { leaguePhase: ForecastMatch[] },
+  fixed: Record<string, Pick> = {}, runs = 2000, seed = 20261216): {
+  associations: (RankedAssociation & { expectedBonus: number })[]; bonusApplied: Record<Comp, boolean>;
+} {
+  const s = simulate(data, fixed);
+  const pending = COMPS.filter((c) => !s.bonusApplied[c] && s.tables[c].length > 0);
+  const bonusSum = new Map<string, number>();
+  if (pending.length) {
+    const open = data.leaguePhase.filter((m) => m.homeGoals == null);
+    const probs = open.map((m) => m.odds?.probs ?? [0.4, 0.27, 0.33]);
+    const rand = rng(seed);
+    for (let r = 0; r < runs; r++) {
+      const picks: Record<string, Pick> = {};
+      open.forEach((m, i) => {
+        const u = rand(), [p1, px] = probs[i];
+        picks[m.id] = fixed[m.id] ?? (u < p1 ? "1" : u < p1 + px ? "X" : "2");
+      });
+      const sim = simulate(data, picks);
+      for (const comp of pending) for (const row of sim.tables[comp])
+        bonusSum.set(row.id, (bonusSum.get(row.id) ?? 0) + positionBonus(comp, row.position));
+    }
+  }
+  const pts = new Map(s.clubPoints);
+  for (const [id, b] of bonusSum) pts.set(id, (pts.get(id) ?? 0) + b / runs);
+  const ranked = rankFromClubPoints(data, pts);
+  const before = new Map(s.associations.map((a) => [a.code, a.total]));
+  return {
+    associations: ranked.map((a) => ({ ...a, expectedBonus: r3(a.total - (before.get(a.code) ?? a.total)) })),
+    bonusApplied: s.bonusApplied,
+  };
 }
