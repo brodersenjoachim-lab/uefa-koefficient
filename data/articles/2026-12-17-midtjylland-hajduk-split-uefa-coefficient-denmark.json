@@ -10,7 +10,7 @@
   "roundTo": "2026-12-17",
   "title": "Midtjylland vs Hajduk Split: a draw is enough for the play-offs",
   "dek": "Midtjylland are the only Danish club not yet safe in the Conference League. The betting market gives them a 61% chance of beating a Hajduk Split side that have lost three in a row.",
-  "body": "Midtjylland host Hajduk Split at 21:00 CET on Thursday in the final round of the Conference League league phase. They are the only one of Denmark's four clubs not yet sure of European football after Christmas. Midtjylland are 21st on 7 points, three places above the cut-off at 24th.\n\n{{asset:outcomes}}\n\n## A draw takes Midtjylland into the play-offs\n\nOne point guarantees a finish between 13th and 24th, which means a knockout play-off in February. A win could lift them as high as 6th, and a top-8 finish skips the play-offs and goes straight to the round of 16. That needs several other results to go their way, and the worst case with a win is still 21st.\n\nA defeat opens everything up. Midtjylland could then finish anywhere from 19th to 29th, and from 25th down their European season is over. All ranges are extremes based on points only, ignoring goal difference.\n\n## The betting market makes Midtjylland clear favourites\n\nThe combined view of 15 international bookmakers, with their margin removed, gives Midtjylland a 61% chance of winning. The draw is at 22% and a Hajduk Split win at 17%. That puts the chance of at least the one point they need at 83%.\n\nForm points the same way. Midtjylland have won their last two games, 4-0 away at Lincoln Red Imps and 2-0 away at Pafos. Hajduk Split have lost three in a row without scoring, most recently 0-4 at home to Nordsjælland last week.\n\n{{asset:form}}\n\n## What Midtjylland are worth to Denmark's coefficient\n\nA win adds 0.5 coefficient points to Denmark's total and a draw 0.25. The league-phase position bonus comes on top once all matches are played: between 0.125 and 0.813 for Denmark with a win, between 0.031 and 0.375 with a draw, and at most 0.188 with a defeat. Midtjylland have earned 9 coefficient points this season, behind only Nordsjælland and FC København.\n\nFor the bigger picture, including how all four Danish games affect the UEFA country ranking and the race with Poland and Czechia, read our [preview of the round](/analysis/2026-12-17-denmark-uefa-ranking-preview).\n\nFollow the match on our [live page](/live) and see the numbers on [Midtjylland's club page](/club/den-midtjylland).",
+  "body": "Midtjylland host Hajduk Split at 21:00 CET on Thursday in the final round of the Conference League league phase. They are the only one of Denmark's four clubs not yet sure of European football after Christmas. Midtjylland are 21st on 7 points, three places above the cut-off at 24th.\n\n{{asset:outcomes}}\n\n## A draw takes Midtjylland into the play-offs\n\nOne point guarantees a finish between 14th and 23rd, which means a knockout play-off in February. A win could lift them as high as 8th, and a top-8 finish skips the play-offs and goes straight to the round of 16. That needs several other results to go their way, and the worst case with a win is still 20th.\n\nA defeat opens everything up. Midtjylland could then finish anywhere from 20th to 27th, and from 25th down their European season is over. All ranges are extremes based on points only, ignoring goal difference.\n\n## The betting market makes Midtjylland clear favourites\n\nThe combined view of 15 international bookmakers, with their margin removed, gives Midtjylland a 61% chance of winning. The draw is at 22% and a Hajduk Split win at 17%. That puts the chance of at least the one point they need at 83%.\n\nForm points the same way. Midtjylland have won their last two games, 4-0 away at Lincoln Red Imps and 2-0 away at Pafos. Hajduk Split have lost three in a row without scoring, most recently 0-4 at home to Nordsjælland last week.\n\n{{asset:form}}\n\n## What Midtjylland are worth to Denmark's coefficient\n\nA win adds 0.5 coefficient points to Denmark's total and a draw 0.25. The league-phase position bonus comes on top once all matches are played: between 0.156 and 0.688 for Denmark with a win, between 0.063 and 0.344 with a draw, and at most 0.156 with a defeat. Midtjylland have earned 9 coefficient points this season, behind only Nordsjælland and Copenhagen.\n\nFor the bigger picture, including how all four Danish games affect the UEFA country ranking and the race with Poland and Czechia, read our [preview of the round](/analysis/2026-12-17-denmark-uefa-ranking-preview).\n\nFollow the match on our [live page](/live) and see the numbers on [Midtjylland's club page](/club/den-midtjylland).",
   "social": "Midtjylland are the only Danish club not yet safe in the Conference League. A draw against Hajduk Split is enough for the play-offs, and the market gives them a 61% chance of winning.",
   "keywords": [
     "Midtjylland",
@@ -221,7 +221,7 @@
       "kind": "chart",
       "chart": "bar",
       "title": "Coefficient points per club: Denmark",
-      "subtitle": "Club coefficient points this season (not league-phase points)",
+      "subtitle": "Points each club has earned for its country's coefficient this season (not league-phase points)",
       "unit": "coefficient points",
       "asOf": "10 December 2026",
       "highlight": "Denmark",
@@ -387,29 +387,29 @@
           "Midtjylland – Hajduk Split",
           "17/12 21:00",
           "0.500 + bonus",
-          "6-21",
-          "19-29"
+          "8-20",
+          "20-27"
         ],
         [
           "Nordsjælland – KuPS",
           "17/12 21:00",
           "0.500 + bonus",
-          "5-18",
-          "13-24"
+          "6-16",
+          "14-23"
         ],
         [
           "Inter Club d'Escaldes d'Escaldes – AGF",
           "17/12 21:00",
           "0.500 + bonus",
-          "5-18",
-          "13-24"
+          "6-16",
+          "14-23"
         ],
         [
           "Universitatea Craiova – Copenhagen",
           "17/12 21:00",
           "0.500 + bonus",
-          "5-18",
-          "13-24"
+          "6-16",
+          "14-23"
         ]
       ]
     },
@@ -838,29 +838,29 @@
           {
             "result": "W",
             "countryPoints": 0.5,
-            "positionBest": 6,
-            "positionWorst": 21,
+            "positionBest": 8,
+            "positionWorst": 20,
             "zone": "open",
-            "bonusCountryPointsMin": 0.125,
-            "bonusCountryPointsMax": 0.813
+            "bonusCountryPointsMin": 0.156,
+            "bonusCountryPointsMax": 0.688
           },
           {
             "result": "D",
             "countryPoints": 0.25,
-            "positionBest": 13,
-            "positionWorst": 24,
+            "positionBest": 14,
+            "positionWorst": 23,
             "zone": "playoff",
-            "bonusCountryPointsMin": 0.031,
-            "bonusCountryPointsMax": 0.375
+            "bonusCountryPointsMin": 0.063,
+            "bonusCountryPointsMax": 0.344
           },
           {
             "result": "L",
             "countryPoints": 0,
-            "positionBest": 19,
-            "positionWorst": 29,
+            "positionBest": 20,
+            "positionWorst": 27,
             "zone": "open",
             "bonusCountryPointsMin": 0,
-            "bonusCountryPointsMax": 0.188
+            "bonusCountryPointsMax": 0.156
           }
         ]
       },
@@ -879,29 +879,29 @@
           {
             "result": "W",
             "countryPoints": 0.5,
-            "positionBest": 5,
-            "positionWorst": 18,
+            "positionBest": 6,
+            "positionWorst": 16,
             "zone": "open",
-            "bonusCountryPointsMin": 0.219,
-            "bonusCountryPointsMax": 0.875
+            "bonusCountryPointsMin": 0.281,
+            "bonusCountryPointsMax": 0.813
           },
           {
             "result": "D",
             "countryPoints": 0.25,
             "positionBest": 10,
-            "positionWorst": 22,
+            "positionWorst": 20,
             "zone": "playoff",
-            "bonusCountryPointsMin": 0.094,
+            "bonusCountryPointsMin": 0.156,
             "bonusCountryPointsMax": 0.469
           },
           {
             "result": "L",
             "countryPoints": 0,
-            "positionBest": 13,
-            "positionWorst": 24,
+            "positionBest": 14,
+            "positionWorst": 23,
             "zone": "playoff",
-            "bonusCountryPointsMin": 0.031,
-            "bonusCountryPointsMax": 0.375
+            "bonusCountryPointsMin": 0.063,
+            "bonusCountryPointsMax": 0.344
           }
         ]
       },
@@ -920,29 +920,29 @@
           {
             "result": "W",
             "countryPoints": 0.5,
-            "positionBest": 5,
-            "positionWorst": 18,
+            "positionBest": 6,
+            "positionWorst": 16,
             "zone": "open",
-            "bonusCountryPointsMin": 0.219,
-            "bonusCountryPointsMax": 0.875
+            "bonusCountryPointsMin": 0.281,
+            "bonusCountryPointsMax": 0.813
           },
           {
             "result": "D",
             "countryPoints": 0.25,
             "positionBest": 10,
-            "positionWorst": 22,
+            "positionWorst": 20,
             "zone": "playoff",
-            "bonusCountryPointsMin": 0.094,
+            "bonusCountryPointsMin": 0.156,
             "bonusCountryPointsMax": 0.469
           },
           {
             "result": "L",
             "countryPoints": 0,
-            "positionBest": 13,
-            "positionWorst": 24,
+            "positionBest": 14,
+            "positionWorst": 23,
             "zone": "playoff",
-            "bonusCountryPointsMin": 0.031,
-            "bonusCountryPointsMax": 0.375
+            "bonusCountryPointsMin": 0.063,
+            "bonusCountryPointsMax": 0.344
           }
         ]
       },
@@ -961,29 +961,29 @@
           {
             "result": "W",
             "countryPoints": 0.5,
-            "positionBest": 5,
-            "positionWorst": 18,
+            "positionBest": 6,
+            "positionWorst": 16,
             "zone": "open",
-            "bonusCountryPointsMin": 0.219,
-            "bonusCountryPointsMax": 0.875
+            "bonusCountryPointsMin": 0.281,
+            "bonusCountryPointsMax": 0.813
           },
           {
             "result": "D",
             "countryPoints": 0.25,
             "positionBest": 10,
-            "positionWorst": 22,
+            "positionWorst": 20,
             "zone": "playoff",
-            "bonusCountryPointsMin": 0.094,
+            "bonusCountryPointsMin": 0.156,
             "bonusCountryPointsMax": 0.469
           },
           {
             "result": "L",
             "countryPoints": 0,
-            "positionBest": 13,
-            "positionWorst": 24,
+            "positionBest": 14,
+            "positionWorst": 23,
             "zone": "playoff",
-            "bonusCountryPointsMin": 0.031,
-            "bonusCountryPointsMax": 0.375
+            "bonusCountryPointsMin": 0.063,
+            "bonusCountryPointsMax": 0.344
           }
         ]
       }
@@ -1314,7 +1314,7 @@
       "Landepoint = klubbernes samlede point delt med antal klubber landet havde med i Europa (teamsTotal).",
       "Ligafase: sejr 2 point, uafgjort 1 point. Placeringsbonus og 1/8-finalebonus lægges til, når ligafasen er færdigspillet.",
       "access: hvor landets klubber starter i Europa (2028/29) ved den nuværende placering og ved naboplaceringerne, efter UEFA's nuværende adgangsliste. Brug det til at forklare, hvad en placering betyder for ligaens hold (mester, nr. 2, pokalvinder osv.).",
-      "Placeringsintervaller i ligafasen er beregnet ud fra point alene (målforskel ignoreres) og er derfor yderpunkter.",
+      "Placeringsintervaller i ligafasen er beregnet ud fra point alene (målforskel ignoreres): ved pointlighed regnes klubben over i bedste fald og under i værste fald. De to hold i samme kamp kan ikke begge vinde. Intervallerne er derfor yderpunkter, der faktisk kan lade sig gøre.",
       "Scenarier dækker kun denne runde. Lande med klubber, der spiller ligafase senere (clubsLater), kan stadig hente kamppoint og placeringsbonus i de kampe; deres bonus er ikke med i scenarierne.",
       "Scenarier: øvrige kampe sat uafgjort; i 'best' taber nabolandenes klubber, i 'worst' vinder de og de danske taber; resultater sat som 1-0/1-1/0-1."
     ],
@@ -1423,6 +1423,6 @@
     "da": "2026-12-17-fcm-hajduk-split-uefa-koefficient-sidste-runde",
     "en": "2026-12-17-midtjylland-hajduk-split-uefa-coefficient-denmark"
   },
-  "updatedAt": "2026-12-17T13:40:00Z",
+  "updatedAt": "2026-12-17T16:45:00.000Z",
   "publishedAt": "2026-12-17T12:46:03.127Z"
 }
