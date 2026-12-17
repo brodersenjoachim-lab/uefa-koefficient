@@ -1,8 +1,8 @@
 {
  "date": "2026-12-17",
- "updatedAt": "2026-12-17T19:59:23Z",
+ "updatedAt": "2026-12-17T20:01:24Z",
  "source": "API-Football",
- "callsLeft": 91,
+ "callsLeft": 90,
  "matches": {
   "UECL-806": {
    "status": "NS",
@@ -12,11 +12,11 @@
    "awayGoals": null
   },
   "UECL-807": {
-   "status": "NS",
-   "elapsed": null,
+   "status": "LIVE",
+   "elapsed": 1,
    "time": "21:00",
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   "UECL-808": {
    "status": "NS",
@@ -26,32 +26,32 @@
    "awayGoals": null
   },
   "UECL-809": {
-   "status": "NS",
-   "elapsed": null,
+   "status": "LIVE",
+   "elapsed": 1,
    "time": "21:00",
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   "UECL-810": {
-   "status": "NS",
-   "elapsed": null,
+   "status": "LIVE",
+   "elapsed": 1,
    "time": "21:00",
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   "UECL-811": {
-   "status": "NS",
-   "elapsed": null,
+   "status": "LIVE",
+   "elapsed": 1,
    "time": "21:00",
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   "UECL-812": {
-   "status": "NS",
-   "elapsed": null,
+   "status": "LIVE",
+   "elapsed": 1,
    "time": "21:00",
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   "UECL-813": {
    "status": "NS",
@@ -61,18 +61,18 @@
    "awayGoals": null
   },
   "UECL-814": {
-   "status": "NS",
-   "elapsed": null,
+   "status": "LIVE",
+   "elapsed": 1,
    "time": "21:00",
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   "UECL-815": {
-   "status": "NS",
-   "elapsed": null,
+   "status": "LIVE",
+   "elapsed": 1,
    "time": "21:00",
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   "UECL-816": {
    "status": "NS",
@@ -89,46 +89,46 @@
    "awayGoals": null
   },
   "UECL-818": {
-   "status": "NS",
-   "elapsed": null,
+   "status": "LIVE",
+   "elapsed": 1,
    "time": "21:00",
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   "UECL-819": {
-   "status": "NS",
-   "elapsed": null,
+   "status": "LIVE",
+   "elapsed": 1,
    "time": "21:00",
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   "UECL-820": {
-   "status": "NS",
-   "elapsed": null,
+   "status": "LIVE",
+   "elapsed": 1,
    "time": "21:00",
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   "UECL-821": {
-   "status": "NS",
-   "elapsed": null,
+   "status": "LIVE",
+   "elapsed": 1,
    "time": "21:00",
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   "UECL-822": {
-   "status": "NS",
-   "elapsed": null,
+   "status": "LIVE",
+   "elapsed": 2,
    "time": "21:00",
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 0,
+   "awayGoals": 0
   },
   "UECL-823": {
-   "status": "NS",
-   "elapsed": null,
+   "status": "LIVE",
+   "elapsed": 1,
    "time": "21:00",
-   "homeGoals": null,
-   "awayGoals": null
+   "homeGoals": 0,
+   "awayGoals": 0
   }
  }
 }
