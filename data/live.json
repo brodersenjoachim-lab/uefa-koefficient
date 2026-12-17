@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-17-paused",
  "updatedAt": "2026-12-17T21:26:41Z",
  "source": "API-Football",
  "callsLeft": 99,
@@ -130,5 +130,6 @@
    "homeGoals": 0,
    "awayGoals": 2
   }
- }
+ },
+ "note": "API-Football account suspended 21:26Z; overlay off"
 }
