@@ -1,0 +1,671 @@
+{
+  "slug": "2026-12-17-schweiz-uefa-ranglisten-top-15",
+  "lang": "da",
+  "type": "country-status",
+  "focus": "SUI",
+  "status": "published",
+  "translationKey": "2026-12-17-sui-status",
+  "createdAt": "2026-12-17T12:52:00.887Z",
+  "roundFrom": "2026-12-17",
+  "roundTo": "2026-12-17",
+  "title": "Schweiz kan stadig nå top 15 på UEFA-ranglisten",
+  "dek": "Schweiz er nr. 16 på UEFA-ranglisten med 32,450 koefficientpoint. Cypern på 15.-pladsen er 3,493 foran, og i bedste fald kan landet ende som nr. 14.",
+  "body": "Schweiz er nr. 16 på UEFA-ranglisten med 32,450 koefficientpoint efter runden 8.-10. december 2026. Det er samme placering som før runden og samme placering som sidste sæson. Tallene viser dog, at top 15 stadig kan nås i 2026/27. I bedste fald kan Schweiz ende som nr. 14 på femårsranglisten, og det vil give flere og bedre Europa-pladser til den schweiziske liga.\n\nDet er et andet billede end det, schweizisk presse har tegnet i løbet af året. Allerede i sommer kaldte [kicker.ch en femte Europa-plads fjern](https://www.kicker.ch/ein-fuenfter-europacup-startplatz-rueckt-in-weite-ferne-1236538/artikel).\n\n## Afstanden til top 15 og til Østrig\n\n{{asset:ladder}}\n\nLandet lige over Schweiz er [Cypern](/da/land/cyp), som er nr. 15 med 35,943 koefficientpoint. Afstanden er 3,493. Længere oppe ligger Norge som nr. 14 med 42,612 og Danmark som nr. 13 med 44,056. De er henholdsvis 10,162 og 11,606 koefficientpoint foran.\n\nBagfra er presset tættere på:\n\n- [Østrig](/da/land/aut) er nr. 17 med 30,650 koefficientpoint, 1,800 efter Schweiz.\n- Ungarn er nr. 18 med 29,562, 2,888 efter.\n- Skotland er nr. 19 med 28,050, 4,400 efter.\n\n{{asset:neighbours}}\n\n## Hvad 15.-pladsen betyder for Europa-pladserne\n\nSom nr. 16 starter de schweiziske hold sådan her:\n\n- Mesteren starter i Champions Leagues 2. kvalifikationsrunde.\n- Nr. 2 og nr. 3 starter begge i Conference Leagues 2. kvalifikationsrunde.\n- Pokalvinderen starter i Europa Leagues 2. kvalifikationsrunde.\n\nEn 15.-plads ændrer billedet mærkbart. Ligaens nr. 2 rykker fra Conference League op i Champions Leagues 2. kvalifikationsrunde. Nr. 4, som i dag ikke har nogen plads, får adgang til Conference Leagues 2. kvalifikationsrunde. Pokalvinderen springer en runde over og starter i Europa Leagues 3. kvalifikationsrunde.\n\nI praksis betyder det en ekstra klub i Europa, endnu et hold i Champions League-kvalifikationen og færre kvalifikationskampe for pokalvinderen.\n\n{{asset:access}}\n\nNår Schweiz helt op som nr. 14, kommer endnu en forbedring oveni. Så går mesteren direkte i Champions Leagues playoff-runde i stedet for at starte i 2. kvalifikationsrunde. Det er kun ét skridt fra ligafasen.\n\nFalder Schweiz til nr. 17 eller nr. 18, ændrer det ikke ved ligaens adgang ifølge faktaarket.\n\n## Lugano bærer koefficientregnskabet\n\nSchweiz har 5,500 koefficientpoint i denne sæson. To af landets fire klubber er stadig med, og begge spiller i Conference League.\n\n[Lugano](/da/klub/sui-lugano) står for langt det meste med 12 koefficientpoint og er nr. 19 på sæsonens klubrangliste. [Thun](/da/klub/sui-thun) har 4 koefficientpoint. St. Gallen og Sion er ude med 3 koefficientpoint hver.\n\n{{asset:clubPoints}}\n\nNæste runde spilles 17. december 2026.\n\n## Så langt kan det gå resten af sæsonen\n\n{{asset:potential}}\n\nDer er 2 kampe tilbage i beregningen. Schweiz kan ende med mellem 32,575 og 43,543 koefficientpoint og mellem nr. 14 og nr. 24. Det er yderpunkter, ikke en prognose. Det bedste udfald kræver, at de schweiziske klubber leverer, og at konkurrenterne samtidig ikke gør det.\n\n## Schweiz på femårsranglisten over tid\n\n{{asset:history}}\n\nI 2022/23 var Schweiz nr. 13, og i 2023/24 nr. 12. Det er landets bedste placering i de 4 sæsoner, som historikken dækker. Siden faldt landet til nr. 17 i 2024/25, men rykkede igen en plads op til nr. 16 i 2025/26. Swiss Football League har selv [en oversigt over Schweiz' UEFA-koefficient](https://sfl.ch/de/uefa-koeffizient) med ligaens historik.\n\nFølg tallene på [Schweiz' landeside](/da/land/sui), og prøv selv dine egne scenarier i [simulatoren](/da/simulator).",
+  "social": "Schweiz er nr. 16 på UEFA-ranglisten, 3,493 koefficientpoint efter Cypern. Top 15 kan stadig nås, og det vil give ligaens nr. 2 en Champions League-plads og nr. 4 en vej ind i Conference League.",
+  "keywords": [
+    "UEFA-ranglisten",
+    "Schweiz UEFA-koefficient",
+    "femårsranglisten",
+    "top 15",
+    "Europa-pladser",
+    "koefficientpoint",
+    "Lugano"
+  ],
+  "seoTitle": "Schweiz på UEFA-ranglisten: Kan stadig nå top 15",
+  "metaDescription": "Schweiz er nr. 16 på UEFA-ranglisten med 32,450 koefficientpoint. Se afstanden til top 15, og hvad en bedre placering betyder for Europa-pladserne.",
+  "author": "Coefficient Index",
+  "assets": {
+    "status": {
+      "kind": "factbox",
+      "layout": "cards",
+      "title": "Schweiz lige nu",
+      "items": [
+        {
+          "hero": true,
+          "label": "Schweiz på UEFA's rangliste",
+          "value": "nr. 16",
+          "sub": "32,450 koefficientpoint (5 år)"
+        },
+        {
+          "label": "Denne sæson",
+          "value": "5,500",
+          "sub": "koefficientpoint i 2026/27"
+        },
+        {
+          "label": "Europæiske pladser i 2028/29 med nr. 16",
+          "value": "CL 1 · EL 1 · ECL 2",
+          "pills": [
+            {
+              "comp": "UCL",
+              "text": "CL ×1"
+            },
+            {
+              "comp": "UEL",
+              "text": "EL ×1"
+            },
+            {
+              "comp": "UECL",
+              "text": "ECL ×2"
+            }
+          ]
+        }
+      ]
+    },
+    "ladder": {
+      "kind": "ladder",
+      "title": "Schweiz lige nu",
+      "subtitle": "UEFA's landerangliste · koefficientpoint (5 år)",
+      "asOf": "10. december 2026",
+      "rows": [
+        {
+          "rank": 15,
+          "name": "Cypern",
+          "total": "35,943"
+        },
+        {
+          "rank": 16,
+          "name": "Schweiz",
+          "total": "32,450",
+          "focus": true
+        },
+        {
+          "rank": 17,
+          "name": "Østrig",
+          "total": "30,650"
+        }
+      ],
+      "gaps": [
+        {
+          "after": 0,
+          "dir": "up",
+          "value": "3,493",
+          "text": "koefficientpoint op til Cypern"
+        },
+        {
+          "after": 1,
+          "dir": "down",
+          "value": "1,800",
+          "text": "koefficientpoint ned til Østrig"
+        }
+      ],
+      "footer": "Denne sæson: 5,500 · Pladser 2028/29: CL 1 · EL 1 · ECL 2"
+    },
+    "neighbours": {
+      "kind": "chart",
+      "chart": "bar",
+      "title": "Ranglisten omkring Schweiz",
+      "unit": "koefficientpoint",
+      "subtitle": "Koefficientpoint over 5 sæsoner (UEFA's landerangliste)",
+      "asOf": "10. december 2026",
+      "highlight": "Schweiz",
+      "series": [
+        {
+          "name": "Koefficientpoint (5 år)",
+          "data": [
+            {
+              "x": "13. Danmark",
+              "y": 44.056,
+              "flag": "dk",
+              "highlight": false
+            },
+            {
+              "x": "14. Norge",
+              "y": 42.612,
+              "flag": "no",
+              "highlight": false
+            },
+            {
+              "x": "15. Cypern",
+              "y": 35.943,
+              "flag": "cy",
+              "highlight": false
+            },
+            {
+              "x": "16. Schweiz",
+              "y": 32.45,
+              "flag": "ch",
+              "highlight": true
+            },
+            {
+              "x": "17. Østrig",
+              "y": 30.65,
+              "flag": "at",
+              "highlight": false
+            },
+            {
+              "x": "18. Ungarn",
+              "y": 29.562,
+              "flag": "hu",
+              "highlight": false
+            },
+            {
+              "x": "19. Skotland",
+              "y": 28.05,
+              "flag": "gb-sct",
+              "highlight": false
+            }
+          ]
+        }
+      ]
+    },
+    "history": {
+      "kind": "chart",
+      "chart": "line",
+      "invertY": true,
+      "title": "Schweizs placering sæson for sæson",
+      "subtitle": "Slutplacering pr. sæson (* = lige nu)",
+      "asOf": "10. december 2026",
+      "unit": "placering",
+      "series": [
+        {
+          "name": "Schweiz",
+          "data": [
+            {
+              "x": "2022/23",
+              "y": 13
+            },
+            {
+              "x": "2023/24",
+              "y": 12
+            },
+            {
+              "x": "2024/25",
+              "y": 17
+            },
+            {
+              "x": "2025/26",
+              "y": 16
+            },
+            {
+              "x": "2026/27*",
+              "y": 16,
+              "highlight": true
+            }
+          ]
+        }
+      ]
+    },
+    "potential": {
+      "kind": "factbox",
+      "title": "Så langt kan det gå i resten af sæsonen",
+      "items": [
+        {
+          "label": "Teoretisk bedste placering",
+          "value": "nr. 14"
+        },
+        {
+          "label": "Teoretisk værste placering",
+          "value": "nr. 24"
+        },
+        {
+          "label": "Maks. point",
+          "value": "43,543"
+        },
+        {
+          "label": "Min. point (sikret)",
+          "value": "32,575"
+        }
+      ]
+    },
+    "clubPoints": {
+      "kind": "chart",
+      "chart": "bar",
+      "title": "Koefficientpoint pr. klub: Schweiz",
+      "subtitle": "Klubbernes koefficientpoint i denne sæson (ikke point i turneringen)",
+      "unit": "koefficientpoint",
+      "asOf": "10. december 2026",
+      "highlight": "Schweiz",
+      "series": [
+        {
+          "name": "Koefficientpoint",
+          "data": [
+            {
+              "x": "Lugano",
+              "y": 12,
+              "logo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/sui-lugano.png",
+              "highlight": true
+            },
+            {
+              "x": "Thun",
+              "y": 4,
+              "logo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/sui-thun.png",
+              "highlight": true
+            },
+            {
+              "x": "St. Gallen",
+              "y": 3,
+              "logo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/sui-st-gallen.png",
+              "highlight": false
+            },
+            {
+              "x": "Sion",
+              "y": 3,
+              "logo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/sui-sion.png",
+              "highlight": false
+            }
+          ]
+        }
+      ]
+    },
+    "clubs": {
+      "kind": "table",
+      "icons": [
+        {
+          "logo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/sui-lugano.png",
+          "flag": "ch"
+        },
+        {
+          "logo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/sui-thun.png",
+          "flag": "ch"
+        },
+        {
+          "logo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/sui-st-gallen.png",
+          "flag": "ch"
+        },
+        {
+          "logo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/sui-sion.png",
+          "flag": "ch"
+        }
+      ],
+      "title": "Schweizs klubber i Europa",
+      "columns": [
+        "Klub",
+        "Turnering",
+        "Koefficientpoint",
+        "Status"
+      ],
+      "rows": [
+        [
+          "Lugano",
+          "UECL",
+          12,
+          "Med"
+        ],
+        [
+          "Thun",
+          "UECL",
+          4,
+          "Med"
+        ],
+        [
+          "St. Gallen",
+          "UECL",
+          3,
+          "Ude"
+        ],
+        [
+          "Sion",
+          "UECL",
+          3,
+          "Ude"
+        ]
+      ]
+    },
+    "access": {
+      "kind": "table",
+      "title": "Hvad 15.-pladsen betyder for ligaen",
+      "subtitle": "Hvor Schweizs hold starter i Europa i 2028/29",
+      "asOf": "10. december 2026",
+      "source": "UEFA's adgangsliste",
+      "columns": [
+        "Ligaen",
+        "Med nr. 16 (nu)",
+        "Med nr. 15"
+      ],
+      "rows": [
+        [
+          "Mesteren",
+          "CL 2. kvalifikationsrunde",
+          "CL 2. kvalifikationsrunde"
+        ],
+        [
+          "Nr. 2",
+          "ECL 2. kvalifikationsrunde",
+          "CL 2. kvalifikationsrunde ↑"
+        ],
+        [
+          "Nr. 3",
+          "ECL 2. kvalifikationsrunde",
+          "ECL 2. kvalifikationsrunde"
+        ],
+        [
+          "Nr. 4",
+          "–",
+          "ECL 2. kvalifikationsrunde ↑"
+        ],
+        [
+          "Pokalvinderen",
+          "EL 2. kvalifikationsrunde",
+          "EL 3. kvalifikationsrunde ↑"
+        ]
+      ],
+      "highlightRows": [
+        1,
+        3,
+        4
+      ]
+    }
+  },
+  "facts": {
+    "type": "country-status",
+    "focus": "SUI",
+    "focusName": "Schweiz",
+    "focusNameEn": "Switzerland",
+    "season": "2026/27",
+    "dataAsOf": "10 December 2026",
+    "country": {
+      "rank": 16,
+      "rankBeforeRound": 16,
+      "previousSeasonRank": 16,
+      "total": 32.45,
+      "season": 5.5,
+      "places2028": [
+        1,
+        1,
+        2
+      ],
+      "teamsTotal": 4,
+      "activeTeams": 2
+    },
+    "access": {
+      "now": {
+        "rank": 16,
+        "da": [
+          {
+            "slot": "Mesteren",
+            "start": "Champions League, 2. kvalifikationsrunde"
+          },
+          {
+            "slot": "Nr. 2",
+            "start": "Conference League, 2. kvalifikationsrunde"
+          },
+          {
+            "slot": "Nr. 3",
+            "start": "Conference League, 2. kvalifikationsrunde"
+          },
+          {
+            "slot": "Pokalvinderen",
+            "start": "Europa League, 2. kvalifikationsrunde"
+          }
+        ],
+        "en": [
+          {
+            "slot": "League champions",
+            "start": "Champions League, the second qualifying round"
+          },
+          {
+            "slot": "Runners-up",
+            "start": "Conference League, the second qualifying round"
+          },
+          {
+            "slot": "Third place",
+            "start": "Conference League, the second qualifying round"
+          },
+          {
+            "slot": "Cup winners",
+            "start": "Europa League, the second qualifying round"
+          }
+        ]
+      },
+      "ifRank": [
+        {
+          "rank": 14,
+          "changesDa": [
+            {
+              "slot": "Mesteren",
+              "from": "Champions League, 2. kvalifikationsrunde",
+              "to": "Champions League, playoff-runden",
+              "better": true
+            },
+            {
+              "slot": "Nr. 2",
+              "from": "Conference League, 2. kvalifikationsrunde",
+              "to": "Champions League, 2. kvalifikationsrunde",
+              "better": true
+            },
+            {
+              "slot": "Nr. 4",
+              "from": "ingen plads",
+              "to": "Conference League, 2. kvalifikationsrunde",
+              "better": true
+            },
+            {
+              "slot": "Pokalvinderen",
+              "from": "Europa League, 2. kvalifikationsrunde",
+              "to": "Europa League, 3. kvalifikationsrunde",
+              "better": true
+            }
+          ],
+          "changesEn": [
+            {
+              "slot": "League champions",
+              "from": "Champions League, the second qualifying round",
+              "to": "Champions League, the play-off round",
+              "better": true
+            },
+            {
+              "slot": "Runners-up",
+              "from": "Conference League, the second qualifying round",
+              "to": "Champions League, the second qualifying round",
+              "better": true
+            },
+            {
+              "slot": "Fourth place",
+              "from": "no place",
+              "to": "Conference League, the second qualifying round",
+              "better": true
+            },
+            {
+              "slot": "Cup winners",
+              "from": "Europa League, the second qualifying round",
+              "to": "Europa League, the third qualifying round",
+              "better": true
+            }
+          ]
+        },
+        {
+          "rank": 15,
+          "changesDa": [
+            {
+              "slot": "Nr. 2",
+              "from": "Conference League, 2. kvalifikationsrunde",
+              "to": "Champions League, 2. kvalifikationsrunde",
+              "better": true
+            },
+            {
+              "slot": "Nr. 4",
+              "from": "ingen plads",
+              "to": "Conference League, 2. kvalifikationsrunde",
+              "better": true
+            },
+            {
+              "slot": "Pokalvinderen",
+              "from": "Europa League, 2. kvalifikationsrunde",
+              "to": "Europa League, 3. kvalifikationsrunde",
+              "better": true
+            }
+          ],
+          "changesEn": [
+            {
+              "slot": "Runners-up",
+              "from": "Conference League, the second qualifying round",
+              "to": "Champions League, the second qualifying round",
+              "better": true
+            },
+            {
+              "slot": "Fourth place",
+              "from": "no place",
+              "to": "Conference League, the second qualifying round",
+              "better": true
+            },
+            {
+              "slot": "Cup winners",
+              "from": "Europa League, the second qualifying round",
+              "to": "Europa League, the third qualifying round",
+              "better": true
+            }
+          ]
+        },
+        {
+          "rank": 17,
+          "changesDa": [],
+          "changesEn": []
+        },
+        {
+          "rank": 18,
+          "changesDa": [],
+          "changesEn": []
+        }
+      ]
+    },
+    "neighbours": [
+      {
+        "code": "DEN",
+        "name": "Danmark",
+        "rank": 13,
+        "total": 44.056,
+        "gap": 11.606
+      },
+      {
+        "code": "NOR",
+        "name": "Norge",
+        "rank": 14,
+        "total": 42.612,
+        "gap": 10.162
+      },
+      {
+        "code": "CYP",
+        "name": "Cypern",
+        "rank": 15,
+        "total": 35.943,
+        "gap": 3.493
+      },
+      {
+        "code": "AUT",
+        "name": "Østrig",
+        "rank": 17,
+        "total": 30.65,
+        "gap": -1.8
+      },
+      {
+        "code": "HUN",
+        "name": "Ungarn",
+        "rank": 18,
+        "total": 29.562,
+        "gap": -2.888
+      },
+      {
+        "code": "SCO",
+        "name": "Skotland",
+        "rank": 19,
+        "total": 28.05,
+        "gap": -4.4
+      }
+    ],
+    "potential": {
+      "maxTotal": 43.543,
+      "minTotal": 32.575,
+      "bestRank": 14,
+      "worstRank": 24,
+      "remainingMatches": 2
+    },
+    "history": [
+      {
+        "season": "2022/23",
+        "rank": 13,
+        "total": 31.675
+      },
+      {
+        "season": "2023/24",
+        "rank": 12,
+        "total": 32.975
+      },
+      {
+        "season": "2024/25",
+        "rank": 17,
+        "total": 33.625
+      },
+      {
+        "season": "2025/26",
+        "rank": 16,
+        "total": 34.7
+      }
+    ],
+    "bestRankInHistory": 12,
+    "historySeasons": 4,
+    "zoneAbove": {
+      "rank": 15,
+      "places": [
+        2,
+        1,
+        2
+      ]
+    },
+    "zoneBelow": {
+      "rank": 34,
+      "places": [
+        1,
+        0,
+        3
+      ]
+    },
+    "clubs": [
+      {
+        "name": "Lugano",
+        "competition": "UECL",
+        "points": 12,
+        "active": true,
+        "seasonRank": 19,
+        "link": "/da/klub/sui-lugano"
+      },
+      {
+        "name": "Thun",
+        "competition": "UECL",
+        "points": 4,
+        "active": true,
+        "seasonRank": 108,
+        "link": "/da/klub/sui-thun"
+      },
+      {
+        "name": "St. Gallen",
+        "competition": "UECL",
+        "points": 3,
+        "active": false,
+        "seasonRank": 124,
+        "link": "/da/klub/sui-st-gallen"
+      },
+      {
+        "name": "Sion",
+        "competition": "UECL",
+        "points": 3,
+        "active": false,
+        "seasonRank": 124,
+        "link": "/da/klub/sui-sion"
+      }
+    ],
+    "lastRound": {
+      "from": "2026-12-08",
+      "to": "2026-12-10"
+    },
+    "nextRound": {
+      "from": "2026-12-17",
+      "to": "2026-12-17"
+    }
+  },
+  "translations": {
+    "en": "2026-12-17-switzerland-uefa-coefficient-top-15",
+    "da": "2026-12-17-schweiz-uefa-ranglisten-top-15"
+  },
+  "updatedAt": "2026-12-17T12:52:01.266Z",
+  "publishedAt": "2026-12-17T12:52:01.266Z"
+}

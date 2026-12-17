@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-12-17T12:58:51.587Z",
+  "updatedAt": "2026-12-17T13:01:09.146Z",
   "articles": [
+    {
+      "slug": "2026-12-17-schweiz-uefa-ranglisten-top-15",
+      "lang": "da",
+      "type": "country-status",
+      "focus": "SUI",
+      "status": "published",
+      "translationKey": "2026-12-17-sui-status",
+      "createdAt": "2026-12-17T12:52:00.887Z",
+      "roundFrom": "2026-12-17",
+      "roundTo": "2026-12-17",
+      "title": "Schweiz kan stadig nå top 15 på UEFA-ranglisten",
+      "dek": "Schweiz er nr. 16 på UEFA-ranglisten med 32,450 koefficientpoint. Cypern på 15.-pladsen er 3,493 foran, og i bedste fald kan landet ende som nr. 14.",
+      "keywords": [
+        "UEFA-ranglisten",
+        "Schweiz UEFA-koefficient",
+        "femårsranglisten",
+        "top 15",
+        "Europa-pladser",
+        "koefficientpoint",
+        "Lugano"
+      ],
+      "seoTitle": "Schweiz på UEFA-ranglisten: Kan stadig nå top 15",
+      "metaDescription": "Schweiz er nr. 16 på UEFA-ranglisten med 32,450 koefficientpoint. Se afstanden til top 15, og hvad en bedre placering betyder for Europa-pladserne.",
+      "author": "Coefficient Index",
+      "translations": {
+        "en": "2026-12-17-switzerland-uefa-coefficient-top-15",
+        "da": "2026-12-17-schweiz-uefa-ranglisten-top-15"
+      },
+      "updatedAt": "2026-12-17T12:52:01.266Z",
+      "publishedAt": "2026-12-17T12:52:01.266Z"
+    },
+    {
+      "slug": "2026-12-17-switzerland-uefa-coefficient-top-15",
+      "lang": "en",
+      "type": "country-status",
+      "focus": "SUI",
+      "status": "published",
+      "translationKey": "2026-12-17-sui-status",
+      "createdAt": "2026-12-17T12:48:34.617Z",
+      "roundFrom": "2026-12-17",
+      "roundTo": "2026-12-17",
+      "title": "Switzerland can still reach UEFA's top 15: the gap, the clubs, the prize",
+      "dek": "Switzerland sit 16th in the UEFA country ranking on 32.450 coefficient points. Cyprus are 3.493 ahead in 15th, and the season's range still runs as high as No. 14.",
+      "keywords": [
+        "UEFA coefficient Switzerland",
+        "UEFA country ranking",
+        "Switzerland top 15 UEFA",
+        "European places Switzerland",
+        "UEFA association ranking",
+        "Swiss Super League Europe"
+      ],
+      "seoTitle": "Switzerland UEFA coefficient: can it still reach top 15?",
+      "metaDescription": "Switzerland are 16th in the UEFA country ranking on 32.450 points, 3.493 behind Cyprus. What top 15 would mean for Swiss clubs and how far they can climb.",
+      "author": "Coefficient Index",
+      "translations": {
+        "en": "2026-12-17-switzerland-uefa-coefficient-top-15",
+        "da": "2026-12-17-schweiz-uefa-ranglisten-top-15"
+      },
+      "updatedAt": "2026-12-17T12:52:01.076Z",
+      "publishedAt": "2026-12-17T12:52:01.076Z"
+    },
     {
       "slug": "2026-12-17-midtjylland-hajduk-split-uefa-coefficient-denmark",
       "lang": "en",
