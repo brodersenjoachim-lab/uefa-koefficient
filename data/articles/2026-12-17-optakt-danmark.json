@@ -510,9 +510,9 @@
       }
     ],
     "potential": {
-      "maxTotal": 68.056,
+      "maxTotal": 64.118,
       "minTotal": 44.149,
-      "bestRank": 7,
+      "bestRank": 8,
       "worstRank": 16
     },
     "placesByRank": [
@@ -870,7 +870,7 @@
       "items": [
         {
           "label": "Teoretisk bedste placering",
-          "value": "nr. 7"
+          "value": "nr. 8"
         },
         {
           "label": "Teoretisk værste placering",
@@ -878,7 +878,7 @@
         },
         {
           "label": "Maks. point",
-          "value": "68,056"
+          "value": "64,118"
         },
         {
           "label": "Min. point (sikret)",

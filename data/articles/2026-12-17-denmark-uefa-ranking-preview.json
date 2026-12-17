@@ -509,7 +509,7 @@
       }
     ],
     "potential": {
-      "maxTotal": 68.056,
+      "maxTotal": 64.118,
       "minTotal": 44.149,
       "bestRank": 7,
       "worstRank": 16
@@ -868,7 +868,7 @@
       "items": [
         {
           "label": "Best possible rank",
-          "value": "No. 7"
+          "value": "No. 8"
         },
         {
           "label": "Worst possible rank",
@@ -876,7 +876,7 @@
         },
         {
           "label": "Max points",
-          "value": "68.056"
+          "value": "64.118"
         },
         {
           "label": "Min points (secured)",
