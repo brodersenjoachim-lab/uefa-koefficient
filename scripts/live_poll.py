@@ -56,11 +56,18 @@ def main() -> int:
 
     site = json.loads((DATA / "site-data.json").read_text())
     tonight = [m for m in site["leaguePhase"] if m.get("date") == day]
+    until = os.environ.get("UNTIL")  # fx "20:55": jobbet stopper her (GitHub-job max 6 t), næste job tager over
+    stop_at = dt.datetime.fromisoformat(f"{day}T{until}").replace(tzinfo=CPH) if until else None
+    probe = os.environ.get("PROBE")  # fx "18:40": ét kald der henter de rigtige kickoff-tider
     if not tonight:
         print(f"Ingen ligafasekampe {day}; stopper.")
         return 0
     by_pair = {(m["home"], m["away"]): m for m in tonight}
-    api_to_club = {v["apiId"]: k for k, v in json.loads((DATA / "logo-map.json").read_text())["clubs"].items()}
+    logo_map = json.loads((DATA / "logo-map.json").read_text())["clubs"]
+    # Kun aftenens klubber: undgår dubletter (omdøbte klubber deler API-id).
+    api_to_club = {logo_map[c]["apiId"]: c for m in tonight for c in (m["home"], m["away"]) if c in logo_map}
+    by_home = {m["home"]: m for m in tonight}
+    by_away = {m["away"]: m for m in tonight}
     kick = {m["id"]: dt.datetime.fromisoformat(f"{day}T{m.get('time') or '18:45'}").replace(tzinfo=CPH) for m in tonight}
 
     out_path = DATA / "live.json"
@@ -76,19 +83,43 @@ def main() -> int:
         if body == last_written:
             return
         last_written = body
+        if out_path.exists():  # bevar den anden kampbloks kampe fra samme dag
+            try:
+                old = json.loads(out_path.read_text())
+                if old.get("date") == day:
+                    doc["matches"] = {**old.get("matches", {}), **state}
+            except ValueError:
+                pass
         out_path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n")
         if push:
             subprocess.run(push, shell=True, check=False)
 
+    if probe and not once:
+        p_at = dt.datetime.fromisoformat(f"{day}T{probe}").replace(tzinfo=CPH)
+        if now() < p_at and min(kick.values()) - BEFORE > p_at:
+            write()
+            print(f"Venter på kontrolkald {p_at:%H:%M}", flush=True)
+            time.sleep((p_at - now()).total_seconds())
+            kick_from_api = True
+        else:
+            kick_from_api = False
+    else:
+        kick_from_api = once
+
     while True:
         t = now()
+        if stop_at and t >= stop_at:
+            print("Tidsgrænse for dette job; næste job tager over.", flush=True)
+            write()
+            return 0
         pending = [i for i, s in state.items() if s["status"] not in DONE and t < kick[i] + MAX_LEN]
         if not pending:
             print("Alle dagens kampe er slut.", flush=True)
             write()
             return 0
         active = [i for i in pending if t >= kick[i] - BEFORE]
-        if active or once:
+        if active or once or kick_from_api:
+            kick_from_api = False
             try:
                 fixtures, calls_left = api_date(day, key)
             except Exception as e:  # netværk o.l.: prøv igen næste runde
@@ -99,22 +130,30 @@ def main() -> int:
                 if f["league"]["id"] not in LEAGUES:
                     continue
                 pair = (api_to_club.get(f["teams"]["home"]["id"]), api_to_club.get(f["teams"]["away"]["id"]))
-                m = by_pair.get(pair)
+                # Begge hold, ellers ét kendt hold (API-Football kan have et andet id for modstanderen).
+                m = by_pair.get(pair) or by_home.get(pair[0]) or by_away.get(pair[1])
                 if not m:
                     print("Ukendt kamp:", f["teams"]["home"]["name"], "-", f["teams"]["away"]["name"], pair, flush=True)
                     continue
                 seen += 1
+                ko = dt.datetime.fromisoformat(f["fixture"]["date"]).astimezone(CPH)
+                if ko != kick[m["id"]]:
+                    print(f"Kickoff {m['id']}: {kick[m['id']]:%H:%M} -> {ko:%H:%M}", flush=True)
+                    kick[m["id"]] = ko
                 short = f["fixture"]["status"]["short"]
                 status = "HT" if short == "HT" else "FT" if short in DONE else "LIVE" if short in LIVE else "NS"
                 if short in {"PST", "CANC", "ABD", "SUSP", "INT"}:
                     status = short
                 g = f.get("goals") or {}
                 state[m["id"]] = {"status": status, "elapsed": f["fixture"]["status"].get("elapsed"),
+                                  "time": f"{ko:%H:%M}",
                                   "homeGoals": g.get("home"), "awayGoals": g.get("away")}
             live = sum(s["status"] in ("LIVE", "HT") for s in state.values())
             print(f"{t:%H:%M:%S} kampe fundet {seen}/{len(tonight)}, i gang {live}, kald tilbage {calls_left}", flush=True)
             write()
-            if once:
+            if once or not active:
+                if not once:
+                    continue
                 print(json.dumps(state, indent=1))
                 return 0
             if calls_left is not None and calls_left <= 2:
