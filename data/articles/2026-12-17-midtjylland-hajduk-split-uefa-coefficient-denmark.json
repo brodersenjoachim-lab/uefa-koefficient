@@ -532,37 +532,91 @@
       ]
     },
     "form": {
-      "kind": "factbox",
-      "layout": "list",
-      "title": "Form: last five matches",
-      "items": [
+      "kind": "form",
+      "title": "Form: last 5 matches",
+      "note": "Most recent first",
+      "teams": [
         {
-          "label": "Midtjylland",
-          "value": "W W L L D"
+          "name": "Midtjylland",
+          "logo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/den-midtjylland.png",
+          "highlight": true,
+          "results": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "D"
+          ],
+          "matches": [
+            {
+              "opponent": "Lincoln Red Imps",
+              "opponentLogo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/gib-lincoln-red-imps.png",
+              "home": false,
+              "goalsFor": 4,
+              "goalsAgainst": 0,
+              "result": "W",
+              "date": "2026-12-10"
+            },
+            {
+              "opponent": "Pafos",
+              "opponentLogo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/cyp-pafos.png",
+              "home": false,
+              "goalsFor": 2,
+              "goalsAgainst": 0,
+              "result": "W",
+              "date": "2026-11-26"
+            },
+            {
+              "opponent": "Ajax",
+              "opponentLogo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/ned-ajax.png",
+              "home": true,
+              "goalsFor": 1,
+              "goalsAgainst": 6,
+              "result": "L",
+              "date": "2026-11-05"
+            }
+          ]
         },
         {
-          "label": "Lincoln Red Imps (away)",
-          "value": "4-0"
-        },
-        {
-          "label": "Pafos (away)",
-          "value": "2-0"
-        },
-        {
-          "label": "Hajduk Split",
-          "value": "L L L W W"
-        },
-        {
-          "label": "Nordsjælland (home)",
-          "value": "0-4"
-        },
-        {
-          "label": "Sint-Truiden (home)",
-          "value": "0-2"
-        },
-        {
-          "label": "Lincoln Red Imps (away)",
-          "value": "0-1"
+          "name": "Hajduk Split",
+          "logo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/cro-hajduk-split.png",
+          "highlight": false,
+          "results": [
+            "L",
+            "L",
+            "L",
+            "W",
+            "W"
+          ],
+          "matches": [
+            {
+              "opponent": "Nordsjælland",
+              "opponentLogo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/den-nordsjlland.png",
+              "home": true,
+              "goalsFor": 0,
+              "goalsAgainst": 4,
+              "result": "L",
+              "date": "2026-12-10"
+            },
+            {
+              "opponent": "Sint-Truiden",
+              "opponentLogo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/bel-sint-truiden.png",
+              "home": true,
+              "goalsFor": 0,
+              "goalsAgainst": 2,
+              "result": "L",
+              "date": "2026-11-26"
+            },
+            {
+              "opponent": "Lincoln Red Imps",
+              "opponentLogo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/gib-lincoln-red-imps.png",
+              "home": false,
+              "goalsFor": 0,
+              "goalsAgainst": 1,
+              "result": "L",
+              "date": "2026-11-05"
+            }
+          ]
         }
       ]
     }
