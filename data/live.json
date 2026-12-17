@@ -1,8 +1,8 @@
 {
  "date": "2026-12-17",
- "updatedAt": "2026-12-17T20:46:05Z",
+ "updatedAt": "2026-12-17T20:48:06Z",
  "source": "API-Football",
- "callsLeft": 68,
+ "callsLeft": 67,
  "matches": {
   "UECL-806": {
    "status": "LIVE",
@@ -12,10 +12,10 @@
    "awayGoals": 0
   },
   "UECL-807": {
-   "status": "LIVE",
+   "status": "HT",
    "elapsed": 45,
    "time": "21:00",
-   "homeGoals": 4,
+   "homeGoals": 5,
    "awayGoals": 0
   },
   "UECL-808": {
@@ -33,35 +33,35 @@
    "awayGoals": 0
   },
   "UECL-810": {
-   "status": "LIVE",
+   "status": "HT",
    "elapsed": 45,
    "time": "21:00",
    "homeGoals": 0,
    "awayGoals": 0
   },
   "UECL-811": {
-   "status": "LIVE",
+   "status": "HT",
    "elapsed": 45,
    "time": "21:00",
    "homeGoals": 2,
    "awayGoals": 0
   },
   "UECL-812": {
-   "status": "LIVE",
+   "status": "HT",
    "elapsed": 45,
    "time": "21:00",
    "homeGoals": 1,
    "awayGoals": 0
   },
   "UECL-813": {
-   "status": "LIVE",
+   "status": "HT",
    "elapsed": 45,
    "time": "21:00",
    "homeGoals": 0,
    "awayGoals": 1
   },
   "UECL-814": {
-   "status": "LIVE",
+   "status": "HT",
    "elapsed": 45,
    "time": "21:00",
    "homeGoals": 0,
@@ -103,28 +103,28 @@
    "awayGoals": 1
   },
   "UECL-820": {
-   "status": "LIVE",
+   "status": "HT",
    "elapsed": 45,
    "time": "21:00",
    "homeGoals": 0,
    "awayGoals": 1
   },
   "UECL-821": {
-   "status": "LIVE",
+   "status": "HT",
    "elapsed": 45,
    "time": "21:00",
    "homeGoals": 1,
    "awayGoals": 0
   },
   "UECL-822": {
-   "status": "LIVE",
+   "status": "HT",
    "elapsed": 45,
    "time": "21:00",
    "homeGoals": 2,
    "awayGoals": 2
   },
   "UECL-823": {
-   "status": "LIVE",
+   "status": "HT",
    "elapsed": 45,
    "time": "21:00",
    "homeGoals": 0,
