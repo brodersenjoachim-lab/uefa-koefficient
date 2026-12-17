@@ -154,34 +154,87 @@ export interface Potential {
  * Min.: ingen flere point, men sikker placeringsbonus (og 1/8-finalebonus hvis top 8 er sikret) medregnes.
  * Bedste placering: landet når sit maks., alle andre bliver på min. Værste: omvendt.
  */
+/**
+ * Højst mulige ekstra klubpoint for et lands klubber i én turnering, samlet. Klubberne får hver sin
+ * ligafaseplacering, og i knockoutfasen kan de ikke alle gå videre: når der er flere af landets klubber
+ * end dobbeltkampe i en runde, må nogle møde hinanden, og kun én går videre fra hvert indbyrdes opgør
+ * (kun to kan nå finalen, kun én kan vinde). Landet undgår indbyrdes opgør så længe som muligt.
+ */
+function maxForAssociation(comp: Comp, rows: { remaining: number; bestPos: number; worstPos: number }[], internalMatches: number): number {
+  if (!rows.length) return 0;
+  const league = WIN * (rows.reduce((t, r) => t + r.remaining, 0) - internalMatches);
+  const choices = rows.map((r) => {
+    const c = [r.bestPos];
+    if (r.bestPos <= 8 && r.worstPos >= 9) c.push(9); // playoffvejen kan give flere point end top 8
+    return c;
+  });
+  let best = 0;
+  const combos = choices.reduce<number[][]>((acc, c) => acc.flatMap((a) => c.map((x) => [...a, x])), [[]]);
+  for (const combo of combos) {
+    // Forskellige placeringer: to klubber fra samme land kan ikke begge blive nr. 1.
+    const order = combo.map((pos, i) => ({ pos, i })).sort((a, b) => a.pos - b.pos);
+    const taken = new Set<number>();
+    let ok = true, bonus = 0, top8 = 0, playoff = 0;
+    for (const o of order) {
+      let pos = o.pos;
+      while (taken.has(pos)) pos++;
+      if (pos > rows[o.i].worstPos) { ok = false; break; }
+      taken.add(pos);
+      bonus += positionBonus(comp, pos);
+      if (pos <= 8) top8++; else if (pos <= 24) playoff++;
+    }
+    if (!ok) continue;
+    let pts = 0;
+    // Playoff: 8 dobbeltkampe. Vinderne og top 8 får 1/8-finalebonus.
+    const poAdv = playoff - Math.max(0, playoff - 8);
+    pts += poAdv * 2 * WIN;
+    let alive = top8 + poAdv;
+    bonus += alive * KO_BONUS[comp];
+    for (const [ties, legs, bonusNext] of [[8, 2, true], [4, 2, true], [2, 2, true], [1, 1, false]] as const) {
+      const adv = alive - Math.max(0, alive - ties);
+      pts += adv * legs * WIN;
+      if (bonusNext) bonus += adv * KO_BONUS[comp];
+      alive = adv;
+    }
+    best = Math.max(best, pts + bonus);
+  }
+  return league + best;
+}
+
 export function potential(data: SiteData): Potential[] {
   const tables = Object.fromEntries(COMPS.map((c) => [c, leagueTable(data.leaguePhase, c)])) as Record<Comp, TableRow[]>;
   const clubById = new Map(data.clubs.map((c) => [c.id, c]));
-  const maxAdd = new Map<string, number>(), minAdd = new Map<string, number>(), remaining = new Map<string, number>();
+  const maxAssoc = new Map<string, number>(), minAdd = new Map<string, number>(), remaining = new Map<string, number>();
   for (const comp of COMPS) {
     const t = tables[comp];
+    const groups = new Map<string, { remaining: number; bestPos: number; worstPos: number }[]>();
     for (const r of t) {
       const club = clubById.get(r.id);
       if (!club) continue;
       const myMax = r.pts + 3 * r.remaining;
       const bestPos = 1 + t.filter((o) => o.id !== r.id && o.pts > myMax).length;
       const worstPos = 1 + t.filter((o) => o.id !== r.id && o.pts + 3 * o.remaining >= r.pts).length;
-      const ko4 = 4 * KO_BONUS[comp];
-      const options = [positionBonus(comp, bestPos)]; // ud i ligafasen eller ingen KO-point
-      if (bestPos <= 8) options.push(positionBonus(comp, bestPos) + 7 * WIN + ko4);
-      if (bestPos <= 24 && worstPos >= 9) options.push(positionBonus(comp, Math.max(bestPos, 9)) + 9 * WIN + ko4);
-      maxAdd.set(r.id, WIN * r.remaining + Math.max(...options));
+      const g = groups.get(club.association) ?? [];
+      g.push({ remaining: r.remaining, bestPos, worstPos });
+      groups.set(club.association, g);
       minAdd.set(r.id, positionBonus(comp, worstPos) + (worstPos <= 8 ? KO_BONUS[comp] : 0));
       remaining.set(club.association, (remaining.get(club.association) ?? 0) + r.remaining);
+    }
+    const assocOf = (id: string) => clubById.get(id)?.association;
+    for (const [code, rows] of groups) {
+      const internal = data.leaguePhase.filter((m) => m.competition === comp && m.homeGoals == null
+        && assocOf(m.home) === code && assocOf(m.away) === code).length;
+      maxAssoc.set(code, (maxAssoc.get(code) ?? 0) + maxForAssociation(comp, rows, internal));
     }
   }
   const sums = new Map<string, { cur: number; max: number; min: number; active: number }>();
   for (const c of data.clubs) {
     const s = sums.get(c.association) ?? { cur: 0, max: 0, min: 0, active: 0 };
-    s.cur += c.points; s.max += c.points + (maxAdd.get(c.id) ?? 0); s.min += c.points + (minAdd.get(c.id) ?? 0);
+    s.cur += c.points; s.max += c.points; s.min += c.points + (minAdd.get(c.id) ?? 0);
     if (c.active) s.active++;
     sums.set(c.association, s);
   }
+  for (const [code, add] of maxAssoc) { const s = sums.get(code); if (s) s.max += add; }
   const rows = data.associations.map((a) => {
     const { prev } = seasonKeys(data, a);
     const base = prev.reduce((t, k) => t + a.seasons[k], 0);

@@ -44,6 +44,22 @@ test("maks. potentiale er konsistent", () => {
   }
 });
 
+test("maks. potentiale: klubber fra samme land i samme turnering kan ikke alle vinde den", () => {
+  // Lav et kunstigt land med fire klubber i samme turnering: loftet skal være mindre end fire gange én klubs loft.
+  const d = JSON.parse(JSON.stringify(data));
+  const comp = "UECL";
+  const ids = d.leaguePhase.filter((m: any) => m.competition === comp && m.homeGoals == null).flatMap((m: any) => [m.home, m.away]);
+  const four = [...new Set(ids)].slice(0, 4) as string[];
+  const one = (() => { const x = JSON.parse(JSON.stringify(data)); return x; })();
+  for (const c of d.clubs) if (four.includes(c.id)) c.association = "DEN";
+  const den = potential(d).find((p) => p.code === "DEN")!;
+  const base = potential(one).find((p) => p.code === "DEN")!;
+  assert.ok(den.maxTotal > base.total);
+  // Kun én kan vinde finalen: højst 2 klubber i finalen og 1 finalesejr.
+  const teams = d.associations.find((a: any) => a.code === "DEN").teamsTotal;
+  assert.ok((den.maxTotal - base.maxTotal) * teams < 4 * 9 * 2 + 4 * 4 * 0.5 + 4 * 4, "for højt loft");
+});
+
 test("sikret bonus: ikke negativ, kun for ikke-afgjorte ligafaser, og top-8-sikre klubber får 1/8-finalebonus", async () => {
   const { securedBonus } = await import("../src/scenario.ts");
   const data = JSON.parse(readFileSync(new URL("../data/site-data.json", import.meta.url), "utf8"));
