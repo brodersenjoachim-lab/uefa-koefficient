@@ -86,7 +86,9 @@ function playKnockout(order: string[], comp: Comp, str: Strengths, rand: () => n
     r16.push([pos(top), w[0]], [pos(top + 1), w[1]]);
   });
   let alive = r16.flat();
-  alive.forEach((id) => bonus(id, 1));
+  // Nr. 1-8 har allerede fået 1/8-finalebonussen i simulate(); playoffvinderne får den her
+  const top8 = new Set(order.slice(0, 8));
+  alive.forEach((id) => (top8.has(id) ? reached.set(id, Math.max(reached.get(id) ?? 0, 1)) : bonus(id, 1)));
   let round = 1;
   let ties = r16;
   while (ties.length > 1) {
@@ -136,7 +138,7 @@ export function forecast(data: SiteData & { leaguePhase: ForecastMatch[]; clubs:
       const t = s.tables[comp];
       if (t.length >= 24) playKnockout([...t].sort((x, y) => x.position - y.position).map((r) => r.id), comp, str, rand, pts, reached);
     }
-    const ranked = knockout ? rankFromClubPoints(data, pts) : s.associations;
+    const ranked = knockout ? rankFromClubPoints(data, pts, true) : s.associations;
     for (const a of ranked) {
       rankCount.get(a.code)![a.rank]++;
       totals.get(a.code)!.push(a.total);
