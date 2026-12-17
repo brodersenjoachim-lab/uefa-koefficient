@@ -8,7 +8,7 @@ permissions:
   contents: write
 concurrency: { group: live-scores, cancel-in-progress: true }
 env:
-  INTERVAL: "180"
+  INTERVAL: "120"
   PUSH_CMD: >-
     git add data/live.json &&
     (git diff --cached --quiet || git commit -q -m "Live-stillinger $(date -u +%H:%MZ)") &&
