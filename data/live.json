@@ -4,48 +4,6 @@
  "source": "API-Football",
  "callsLeft": 99,
  "matches": {
-  "UECL-806": {
-   "status": "LIVE",
-   "elapsed": null,
-   "time": "21:00",
-   "homeGoals": 1,
-   "awayGoals": 0
-  },
-  "UECL-807": {
-   "status": "LIVE",
-   "elapsed": null,
-   "time": "21:00",
-   "homeGoals": 5,
-   "awayGoals": 0
-  },
-  "UECL-808": {
-   "status": "LIVE",
-   "elapsed": null,
-   "time": "21:00",
-   "homeGoals": 3,
-   "awayGoals": 0
-  },
-  "UECL-809": {
-   "status": "LIVE",
-   "elapsed": null,
-   "time": "21:00",
-   "homeGoals": 2,
-   "awayGoals": 0
-  },
-  "UECL-810": {
-   "status": "LIVE",
-   "elapsed": null,
-   "time": "21:00",
-   "homeGoals": 0,
-   "awayGoals": 0
-  },
-  "UECL-811": {
-   "status": "LIVE",
-   "elapsed": null,
-   "time": "21:00",
-   "homeGoals": 3,
-   "awayGoals": 0
-  },
   "UECL-812": {
    "status": "LIVE",
    "elapsed": null,
