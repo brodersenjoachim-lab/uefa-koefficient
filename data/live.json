@@ -1,114 +1,132 @@
 {
  "date": "2026-12-17",
- "updatedAt": "2026-12-17T14:04:24Z",
+ "updatedAt": "2026-12-17T14:07:58Z",
  "source": "API-Football",
- "callsLeft": null,
+ "callsLeft": 95,
  "matches": {
   "UECL-806": {
    "status": "NS",
    "elapsed": null,
+   "time": "21:00",
    "homeGoals": null,
    "awayGoals": null
   },
   "UECL-807": {
    "status": "NS",
    "elapsed": null,
+   "time": "21:00",
    "homeGoals": null,
    "awayGoals": null
   },
   "UECL-808": {
    "status": "NS",
    "elapsed": null,
+   "time": "21:00",
    "homeGoals": null,
    "awayGoals": null
   },
   "UECL-809": {
    "status": "NS",
    "elapsed": null,
+   "time": "21:00",
    "homeGoals": null,
    "awayGoals": null
   },
   "UECL-810": {
    "status": "NS",
    "elapsed": null,
+   "time": "21:00",
    "homeGoals": null,
    "awayGoals": null
   },
   "UECL-811": {
    "status": "NS",
    "elapsed": null,
+   "time": "21:00",
    "homeGoals": null,
    "awayGoals": null
   },
   "UECL-812": {
    "status": "NS",
    "elapsed": null,
+   "time": "21:00",
    "homeGoals": null,
    "awayGoals": null
   },
   "UECL-813": {
    "status": "NS",
    "elapsed": null,
+   "time": "21:00",
    "homeGoals": null,
    "awayGoals": null
   },
   "UECL-814": {
    "status": "NS",
    "elapsed": null,
+   "time": "21:00",
    "homeGoals": null,
    "awayGoals": null
   },
   "UECL-815": {
    "status": "NS",
    "elapsed": null,
+   "time": "21:00",
    "homeGoals": null,
    "awayGoals": null
   },
   "UECL-816": {
    "status": "NS",
    "elapsed": null,
+   "time": "21:00",
    "homeGoals": null,
    "awayGoals": null
   },
   "UECL-817": {
    "status": "NS",
    "elapsed": null,
+   "time": "21:00",
    "homeGoals": null,
    "awayGoals": null
   },
   "UECL-818": {
    "status": "NS",
    "elapsed": null,
+   "time": "21:00",
    "homeGoals": null,
    "awayGoals": null
   },
   "UECL-819": {
    "status": "NS",
    "elapsed": null,
+   "time": "21:00",
    "homeGoals": null,
    "awayGoals": null
   },
   "UECL-820": {
    "status": "NS",
    "elapsed": null,
+   "time": "21:00",
    "homeGoals": null,
    "awayGoals": null
   },
   "UECL-821": {
    "status": "NS",
    "elapsed": null,
+   "time": "21:00",
    "homeGoals": null,
    "awayGoals": null
   },
   "UECL-822": {
    "status": "NS",
    "elapsed": null,
+   "time": "21:00",
    "homeGoals": null,
    "awayGoals": null
   },
   "UECL-823": {
    "status": "NS",
    "elapsed": null,
+   "time": "21:00",
    "homeGoals": null,
    "awayGoals": null
   }
