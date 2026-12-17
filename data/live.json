@@ -1,8 +1,8 @@
 {
  "date": "2026-12-17",
- "updatedAt": "2026-12-17T21:04:21Z",
+ "updatedAt": "2026-12-17T21:06:23Z",
  "source": "API-Football",
- "callsLeft": 59,
+ "callsLeft": 58,
  "matches": {
   "UECL-806": {
    "status": "HT",
@@ -13,14 +13,14 @@
   },
   "UECL-807": {
    "status": "LIVE",
-   "elapsed": 46,
+   "elapsed": 48,
    "time": "21:00",
    "homeGoals": 5,
    "awayGoals": 0
   },
   "UECL-808": {
-   "status": "HT",
-   "elapsed": 45,
+   "status": "LIVE",
+   "elapsed": 46,
    "time": "21:00",
    "homeGoals": 3,
    "awayGoals": 0
@@ -40,29 +40,29 @@
    "awayGoals": 0
   },
   "UECL-811": {
-   "status": "HT",
-   "elapsed": 45,
+   "status": "LIVE",
+   "elapsed": 48,
    "time": "21:00",
    "homeGoals": 2,
    "awayGoals": 0
   },
   "UECL-812": {
-   "status": "HT",
-   "elapsed": 45,
+   "status": "LIVE",
+   "elapsed": 47,
    "time": "21:00",
    "homeGoals": 1,
    "awayGoals": 0
   },
   "UECL-813": {
-   "status": "HT",
-   "elapsed": 45,
+   "status": "LIVE",
+   "elapsed": 47,
    "time": "21:00",
    "homeGoals": 0,
    "awayGoals": 1
   },
   "UECL-814": {
-   "status": "HT",
-   "elapsed": 45,
+   "status": "LIVE",
+   "elapsed": 48,
    "time": "21:00",
    "homeGoals": 0,
    "awayGoals": 1
@@ -82,8 +82,8 @@
    "awayGoals": 2
   },
   "UECL-817": {
-   "status": "HT",
-   "elapsed": 45,
+   "status": "LIVE",
+   "elapsed": 46,
    "time": "21:00",
    "homeGoals": 0,
    "awayGoals": 0
@@ -96,36 +96,36 @@
    "awayGoals": 0
   },
   "UECL-819": {
-   "status": "HT",
-   "elapsed": 45,
+   "status": "LIVE",
+   "elapsed": 47,
    "time": "21:00",
    "homeGoals": 0,
    "awayGoals": 1
   },
   "UECL-820": {
-   "status": "HT",
-   "elapsed": 45,
+   "status": "LIVE",
+   "elapsed": 47,
    "time": "21:00",
    "homeGoals": 0,
    "awayGoals": 1
   },
   "UECL-821": {
-   "status": "HT",
-   "elapsed": 45,
+   "status": "LIVE",
+   "elapsed": 46,
    "time": "21:00",
    "homeGoals": 1,
    "awayGoals": 0
   },
   "UECL-822": {
    "status": "LIVE",
-   "elapsed": 47,
+   "elapsed": 48,
    "time": "21:00",
    "homeGoals": 2,
    "awayGoals": 2
   },
   "UECL-823": {
-   "status": "HT",
-   "elapsed": 45,
+   "status": "LIVE",
+   "elapsed": 47,
    "time": "21:00",
    "homeGoals": 0,
    "awayGoals": 1
