@@ -94,18 +94,8 @@ def main() -> int:
         if push:
             subprocess.run(push, shell=True, check=False)
 
-    if probe and not once:
-        p_at = dt.datetime.fromisoformat(f"{day}T{probe}").replace(tzinfo=CPH)
-        if now() < p_at and min(kick.values()) - BEFORE > p_at:
-            write()
-            print(f"Venter på kontrolkald {p_at:%H:%M}", flush=True)
-            time.sleep((p_at - now()).total_seconds())
-            kick_from_api = True
-        else:
-            kick_from_api = False
-    else:
-        kick_from_api = once
-
+    # Første runde: ét kontrolkald, så kickoff-tiderne kommer fra API'et (site-data kan tage fejl).
+    kick_from_api = bool(probe) or once
     while True:
         t = now()
         if stop_at and t >= stop_at:

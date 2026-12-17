@@ -23,7 +23,7 @@ jobs:
         with: {python-version: "3.12"}
       - run: git config user.name "uefa-koefficient-bot" && git config user.email "actions@users.noreply.github.com"
       - run: python3 -I scripts/live_poll.py
-        env: { API_FOOTBALL_KEY: "${{ secrets.API_FOOTBALL_KEY }}", UNTIL: "20:55", PROBE: "18:40" }
+        env: { API_FOOTBALL_KEY: "${{ secrets.API_FOOTBALL_KEY }}", UNTIL: "20:55", PROBE: "1" }
   block2:
     needs: block1
     if: always()
