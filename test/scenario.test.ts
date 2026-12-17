@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { simulate, potential, positionBonus, type SiteData, type Pick } from "../src/scenario.ts";
+import { simulate, potential, positionBonus, rankFromClubPoints, KO_BONUS, type SiteData, type Pick } from "../src/scenario.ts";
 
 const data: SiteData = JSON.parse(readFileSync(new URL("../data/site-data.json", import.meta.url), "utf8"));
 
@@ -40,7 +40,7 @@ test("maks. potentiale er konsistent", () => {
   for (const p of potential(data)) {
     assert.ok(p.minTotal >= p.total - 1e-9 && p.maxTotal >= p.minTotal, p.code);
     assert.ok(p.bestRank <= p.rank && p.rank <= p.worstRank, p.code);
-    if (p.activeClubs === 0) assert.equal(p.maxTotal, p.total, p.code);
+    if (p.activeClubs === 0) assert.equal(p.maxTotal, p.minTotal, p.code); // ingen klubber: intet spænd (Rusland får sin faste værdi)
   }
 });
 
@@ -71,5 +71,34 @@ test("sikret bonus: ikke negativ, kun for ikke-afgjorte ligafaser, og top-8-sikr
       assert.ok(c.worstPos >= 1 && c.worstPos <= 36);
       assert.equal(c.r16Bonus > 0, c.worstPos <= 8);
     }
+  }
+});
+
+test("Rusland får sin faste sæsonværdi ved sæsonens slutning, ikke undervejs", () => {
+  const rus = data.associations.find((a: any) => a.code === "RUS");
+  if (!rus || rus.teamsTotal) return;
+  const prev = Object.keys(rus.seasons).sort().slice(-5, -1);
+  const fixed = rus.seasons[prev[prev.length - 1]];
+  const pts = new Map(data.clubs.map((c: any) => [c.id, c.points]));
+  const end = rankFromClubPoints(data, pts as any, true).find((a) => a.code === "RUS")!;
+  const now = rankFromClubPoints(data, pts as any).find((a) => a.code === "RUS")!;
+  assert.equal(end.season, fixed);
+  assert.equal(now.season, rus.seasons[Object.keys(rus.seasons).sort().at(-1)!]);
+  assert.equal(potential(data).find((p) => p.code === "RUS")!.maxTotal, end.total);
+});
+
+test("1/8-finalebonus til nr. 1-8, når en ligafase er afgjort i simulatoren", () => {
+  for (const comp of ["UCL", "UEL", "UECL"] as const) {
+    const open = data.leaguePhase.filter((m: any) => m.competition === comp && m.homeGoals == null);
+    if (!open.length) continue;
+    const picks = Object.fromEntries(open.map((m: any) => [m.id, "X"]));
+    const s = simulate(data, picks as any);
+    const t = s.tables[comp];
+    const first = t[0], ninth = t[8];
+    const gain = (id: string) => (s.clubPoints.get(id) ?? 0) - (data.clubs.find((c: any) => c.id === id)?.points ?? 0);
+    const draws = (id: string) => open.filter((m: any) => m.home === id || m.away === id).length;
+    assert.equal(gain(first.id), draws(first.id) + positionBonus(comp, 1) + KO_BONUS[comp]);
+    assert.equal(gain(ninth.id), draws(ninth.id) + positionBonus(comp, 9));
+    return;
   }
 });

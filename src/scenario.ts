@@ -116,19 +116,34 @@ export function simulate(data: SiteData, picks: Record<string, Pick>) {
     tables[comp] = t;
     if (t.length && t.every((r) => r.remaining === 0)) {
       bonusApplied[comp] = true;
-      for (const r of t) clubPts.set(r.id, (clubPts.get(r.id) ?? 0) + positionBonus(comp, r.position));
+      // Placeringsbonus til alle, og 1/8-finalebonus til nr. 1-8, som er videre, når ligafasen er slut
+      for (const r of t) clubPts.set(r.id, (clubPts.get(r.id) ?? 0) + positionBonus(comp, r.position) + (r.position <= 8 ? KO_BONUS[comp] : 0));
     }
   }
   return { associations: rankFromClubPoints(data, clubPts), tables, bonusApplied, clubPoints: clubPts };
 }
 
-/** Landenes sæson, total og placering ud fra klubpoint (bruges af simulate og Monte Carlo-prognosen). */
-export function rankFromClubPoints(data: SiteData, clubPts: Map<string, number>): RankedAssociation[] {
+/**
+ * Udelukkede lande (Rusland) har ingen klubber, men UEFA giver dem en fast sæsonkoefficient, når sæsonen er
+ * slut: samme værdi som sæsonen før. Undervejs i sæsonen står de på 0. Returnerer værdien, eller undefined.
+ */
+export function fixedSeasonEnd(data: SiteData, a: SiteAssociation): number | undefined {
+  if (a.code !== "RUS" || a.teamsTotal) return undefined;
+  const { prev } = seasonKeys(data, a);
+  return prev.length ? a.seasons[prev[prev.length - 1]] : undefined;
+}
+
+/**
+ * Landenes sæson, total og placering ud fra klubpoint (bruges af simulate og Monte Carlo-prognosen).
+ * @param seasonEnd Ranglisten efter hele sæsonen: udelukkede lande får deres faste værdi (fixedSeasonEnd).
+ */
+export function rankFromClubPoints(data: SiteData, clubPts: Map<string, number>, seasonEnd = false): RankedAssociation[] {
   const sum = new Map<string, number>();
   for (const c of data.clubs) sum.set(c.association, (sum.get(c.association) ?? 0) + (clubPts.get(c.id) ?? 0));
   const rows = data.associations.map((a) => {
     const { cur, prev } = seasonKeys(data, a);
-    const season = a.teamsTotal ? truncate3((sum.get(a.code) ?? 0) / a.teamsTotal) : 0;
+    const fixed = seasonEnd ? fixedSeasonEnd(data, a) : undefined;
+    const season = fixed ?? (a.teamsTotal ? truncate3((sum.get(a.code) ?? 0) / a.teamsTotal) : 0);
     const total = round3(prev.reduce((t, k) => t + a.seasons[k], 0) + season);
     return { a, season, total, seasonsDesc: [season, ...prev.map((k) => a.seasons[k]).reverse()], cur };
   });
@@ -240,7 +255,9 @@ export function potential(data: SiteData): Potential[] {
     const base = prev.reduce((t, k) => t + a.seasons[k], 0);
     const s = sums.get(a.code) ?? { cur: 0, max: 0, min: 0, active: 0 };
     const div = a.teamsTotal || 1;
-    const maxSeason = truncate3(s.max / div), minSeason = truncate3(s.min / div);
+    // Potentialet gælder slutningen af sæsonen: udelukkede lande får deres faste værdi
+    const fixed = fixedSeasonEnd(data, a);
+    const maxSeason = fixed ?? truncate3(s.max / div), minSeason = fixed ?? truncate3(s.min / div);
     return { a, maxSeason, minTotal: round3(base + minSeason), maxTotal: round3(base + maxSeason), active: s.active };
   });
   return rows.map((r) => {
