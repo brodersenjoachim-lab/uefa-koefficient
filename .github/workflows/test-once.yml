@@ -1,0 +1,11 @@
+name: Test et kald
+on:
+  push:
+    branches: [claude/project-thread-r68lu6]
+    paths: [".github/workflows/test-once.yml"]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl -s -D- -H "x-apisports-key: $(echo $K | tr -d '\n')" "https://v3.football.api-sports.io/status" | head -40
+        env: { K: "${{ secrets.API_FOOTBALL_KEY }}" }
