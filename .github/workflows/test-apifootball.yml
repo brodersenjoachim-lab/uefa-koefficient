@@ -1,18 +1,17 @@
-name: Test API-Football live
+name: Test live-poller (ét kald)
 on:
   push:
     branches: [claude/project-thread-r68lu6]
+    paths: [".github/workflows/test-apifootball.yml"]
 jobs:
   t:
     runs-on: ubuntu-latest
     steps:
-      - run: |
-          H="x-apisports-key: $K"
-          B=https://v3.football.api-sports.io
-          echo "== status"; curl -s -H "$H" "$B/status" | jq -c '.response.subscription, .response.requests, .errors'
-          echo "== leagues 848"; curl -s -H "$H" "$B/leagues?id=848" | jq -c '.errors, ([.response[0].seasons[]? | {year,current,start,end}] | .[-3:])'
-          for S in 2026 2025; do echo "== fixtures 848 $S date"; curl -s -H "$H" "$B/fixtures?league=848&season=$S&date=2026-12-17" | jq -c '.errors, .results, [.response[]? | {id:.fixture.id, d:.fixture.date, s:.fixture.status.short, h:.teams.home.id, hn:.teams.home.name, a:.teams.away.id}][:40]'; done
-          echo "== live all"; curl -s -H "$H" "$B/fixtures?live=all" | jq -c '.errors, .results, ([.response[]? | .league.id] | unique)'
-          echo "== date only"; curl -s -H "$H" "$B/fixtures?date=2026-12-17" | jq -c '.errors, .results, ([.response[]? | select(.league.id==848)] | length)'
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python3 -I scripts/live_poll.py
         env:
-          K: ${{ secrets.API_FOOTBALL_KEY }}
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          ONCE: "1"
+          DATE: "2026-12-17"
