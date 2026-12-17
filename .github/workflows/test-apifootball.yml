@@ -15,3 +15,4 @@ jobs:
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
           ONCE: "1"
           DATE: "2026-12-17"
+# run 2

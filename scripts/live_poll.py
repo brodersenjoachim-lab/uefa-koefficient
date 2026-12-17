@@ -48,7 +48,7 @@ def api_date(day: str, key: str) -> tuple[list, int | None]:
 
 
 def main() -> int:
-    key = os.environ["API_FOOTBALL_KEY"]
+    key = os.environ["API_FOOTBALL_KEY"].strip()
     interval = int(os.environ.get("INTERVAL") or 180)
     day = os.environ.get("DATE") or now().date().isoformat()
     once = os.environ.get("ONCE") == "1"
