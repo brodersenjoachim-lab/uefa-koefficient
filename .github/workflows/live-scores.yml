@@ -26,7 +26,7 @@ jobs:
         env: { API_FOOTBALL_KEY: "${{ secrets.API_FOOTBALL_KEY }}", UNTIL: "20:55", PROBE: "1" }
   block2:
     needs: block1
-    if: always()
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 350
     steps:
