@@ -7,5 +7,8 @@ jobs:
   t:
     runs-on: ubuntu-latest
     steps:
-      - run: curl -s -D- -H "x-apisports-key: $(echo $K | tr -d '\n')" "https://v3.football.api-sports.io/status" | head -40
+      - run: |
+          H="x-apisports-key: $(echo "$K" | tr -d '\n')"
+          curl -s -D- -H "$H" "https://v3.football.api-sports.io/status" | head -40
+          echo; curl -s -H "$H" "https://v3.football.api-sports.io/fixtures?date=2026-12-17" | head -c 400
         env: { K: "${{ secrets.API_FOOTBALL_KEY }}" }
