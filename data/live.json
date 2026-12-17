@@ -1,8 +1,8 @@
 {
  "date": "2026-12-17",
- "updatedAt": "2026-12-17T20:54:12Z",
+ "updatedAt": "2026-12-17T20:56:14Z",
  "source": "API-Football",
- "callsLeft": 64,
+ "callsLeft": 63,
  "matches": {
   "UECL-806": {
    "status": "HT",
@@ -75,7 +75,7 @@
    "awayGoals": 0
   },
   "UECL-816": {
-   "status": "LIVE",
+   "status": "HT",
    "elapsed": 45,
    "time": "21:00",
    "homeGoals": 0,
