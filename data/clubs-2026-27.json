@@ -259,7 +259,7 @@
    "association": "CRO",
    "competition": "UECL",
    "active": true,
-   "points": 9.5
+   "points": 10.5
   },
   {
    "name": "Dinamo Zagreb",
@@ -350,7 +350,7 @@
    "association": "DEN",
    "competition": "UECL",
    "active": true,
-   "points": 11
+   "points": 13
   },
   {
    "name": "Copenhagen",
@@ -364,7 +364,7 @@
    "association": "DEN",
    "competition": "UECL",
    "active": true,
-   "points": 9
+   "points": 10
   },
   {
    "name": "AGF",
@@ -483,7 +483,7 @@
    "association": "ESP",
    "competition": "UECL",
    "active": true,
-   "points": 4
+   "points": 6
   },
   {
    "name": "Celta Vigo",
@@ -556,16 +556,16 @@
    "points": 16
   },
   {
-   "name": "Lille",
-   "association": "FRA",
-   "competition": "UCL",
-   "active": true,
-   "points": 11
-  },
-  {
    "name": "Monaco",
    "association": "FRA",
    "competition": "UECL",
+   "active": true,
+   "points": 13
+  },
+  {
+   "name": "Lille",
+   "association": "FRA",
+   "competition": "UCL",
    "active": true,
    "points": 11
   },
@@ -910,7 +910,7 @@
    "association": "ITA",
    "competition": "UECL",
    "active": true,
-   "points": 8.5
+   "points": 10.5
   },
   {
    "name": "Milan",
@@ -1463,7 +1463,7 @@
    "association": "SUI",
    "competition": "UECL",
    "active": true,
-   "points": 12
+   "points": 14
   },
   {
    "name": "Thun",
