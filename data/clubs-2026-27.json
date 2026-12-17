@@ -35,7 +35,7 @@
    "association": "AND",
    "competition": "UECL",
    "active": true,
-   "points": 5.5
+   "points": 6.5
   },
   {
    "name": "Atlètic Club d'Escaldes",
@@ -150,6 +150,13 @@
    "points": 12
   },
   {
+   "name": "Gent",
+   "association": "BEL",
+   "competition": "UECL",
+   "active": true,
+   "points": 12
+  },
+  {
    "name": "Anderlecht",
    "association": "BEL",
    "competition": "UEL",
@@ -158,13 +165,6 @@
   },
   {
    "name": "Sint-Truiden",
-   "association": "BEL",
-   "competition": "UECL",
-   "active": true,
-   "points": 10
-  },
-  {
-   "name": "Gent",
    "association": "BEL",
    "competition": "UECL",
    "active": true,
@@ -238,7 +238,7 @@
    "association": "BUL",
    "competition": "UECL",
    "active": true,
-   "points": 7
+   "points": 9
   },
   {
    "name": "CSKA 1948",
@@ -311,18 +311,18 @@
    "points": 1
   },
   {
+   "name": "Jablonec",
+   "association": "CZE",
+   "competition": "UECL",
+   "active": true,
+   "points": 10
+  },
+  {
    "name": "Slavia Prague",
    "association": "CZE",
    "competition": "UCL",
    "active": true,
    "points": 9
-  },
-  {
-   "name": "Jablonec",
-   "association": "CZE",
-   "competition": "UECL",
-   "active": true,
-   "points": 8
   },
   {
    "name": "Viktoria Plzeň",
@@ -357,7 +357,7 @@
    "association": "DEN",
    "competition": "UECL",
    "active": true,
-   "points": 11
+   "points": 13
   },
   {
    "name": "Midtjylland",
@@ -371,7 +371,7 @@
    "association": "DEN",
    "competition": "UECL",
    "active": true,
-   "points": 8
+   "points": 9
   },
   {
    "name": "Liverpool",
@@ -409,18 +409,18 @@
    "points": 12
   },
   {
+   "name": "Brighton & Hove Albion",
+   "association": "ENG",
+   "competition": "UECL",
+   "active": true,
+   "points": 10.5
+  },
+  {
    "name": "Bournemouth",
    "association": "ENG",
    "competition": "UEL",
    "active": true,
    "points": 10
-  },
-  {
-   "name": "Brighton & Hove Albion",
-   "association": "ENG",
-   "competition": "UECL",
-   "active": true,
-   "points": 9.5
   },
   {
    "name": "Crystal Palace",
@@ -668,6 +668,13 @@
    "points": 12
   },
   {
+   "name": "SC Freiburg",
+   "association": "GER",
+   "competition": "UECL",
+   "active": true,
+   "points": 12
+  },
+  {
    "name": "VfB Stuttgart",
    "association": "GER",
    "competition": "UCL",
@@ -685,13 +692,6 @@
    "name": "Bayer Leverkusen",
    "association": "GER",
    "competition": "UEL",
-   "active": true,
-   "points": 10
-  },
-  {
-   "name": "SC Freiburg",
-   "association": "GER",
-   "competition": "UECL",
    "active": true,
    "points": 10
   },
@@ -724,16 +724,16 @@
    "points": 0
   },
   {
-   "name": "AEK Athens",
-   "association": "GRE",
-   "competition": "UCL",
-   "active": true,
-   "points": 10.5
-  },
-  {
    "name": "Panathinaikos",
    "association": "GRE",
    "competition": "UECL",
+   "active": true,
+   "points": 11.5
+  },
+  {
+   "name": "AEK Athens",
+   "association": "GRE",
+   "competition": "UCL",
    "active": true,
    "points": 10.5
   },
@@ -1043,7 +1043,7 @@
    "association": "LVA",
    "competition": "UECL",
    "active": true,
-   "points": 9
+   "points": 11
   },
   {
    "name": "RFS",
@@ -1179,6 +1179,13 @@
    "points": 11.5
   },
   {
+   "name": "Twente",
+   "association": "NED",
+   "competition": "UECL",
+   "active": true,
+   "points": 11
+  },
+  {
    "name": "NEC",
    "association": "NED",
    "competition": "UEL",
@@ -1191,13 +1198,6 @@
    "competition": "UCL",
    "active": true,
    "points": 10
-  },
-  {
-   "name": "Twente",
-   "association": "NED",
-   "competition": "UECL",
-   "active": true,
-   "points": 9
   },
   {
    "name": "Feyenoord",
@@ -1337,7 +1337,7 @@
    "association": "POR",
    "competition": "UECL",
    "active": true,
-   "points": 10
+   "points": 12
   },
   {
    "name": "Torreense",
@@ -1386,7 +1386,7 @@
    "association": "SCO",
    "competition": "UECL",
    "active": true,
-   "points": 4.5
+   "points": 6.5
   },
   {
    "name": "Motherwell",
@@ -1435,7 +1435,7 @@
    "association": "SRB",
    "competition": "UECL",
    "active": true,
-   "points": 9
+   "points": 11
   },
   {
    "name": "Partizan",
