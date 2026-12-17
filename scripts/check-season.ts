@@ -48,3 +48,6 @@ if (unknown.length) console.log("Ukendte landekoder:", unknown.join(", "));
 import { writeFileSync } from "node:fs";
 writeFileSync(new URL("../data/verification.json", import.meta.url),
   JSON.stringify({ matching: ok, total: ranking.length, checkedAt: new Date().toISOString() }));
+// Vores egen sæsonkoefficient pr. land: sitet bruger den, så tallene følger kampene, selv når Wikipedias ranglistetabel halter.
+writeFileSync(new URL("../data/season-calc.json", import.meta.url),
+  JSON.stringify(Object.fromEntries(ranking.map((r: any) => [r.code, ours.get(r.code)?.coefficient ?? r.seasons["2026–27"]]))));

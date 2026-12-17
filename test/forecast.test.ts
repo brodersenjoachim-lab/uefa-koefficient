@@ -67,3 +67,13 @@ test("realisme: mest sandsynlige placering er sandsynlig, og valg giver gennemsn
   assert.equal(l.picks, 1);
   assert.ok(Math.abs(l.perMatch - m.odds.probs[0]) < 0.001);
 });
+
+test("prognose-placering: hver plads bruges præcis én gang", async () => {
+  const { readFileSync } = await import("node:fs");
+  const { forecast } = await import("../src/forecast.ts");
+  const data = JSON.parse(readFileSync("data/site-data.json", "utf8"));
+  const fc = forecast(data, 500, 1);
+  const ranks = fc.associations.map((a) => a.forecastRank).sort((x, y) => x - y);
+  assert.deepEqual(ranks, ranks.map((_, i) => i + 1));
+  for (const a of fc.associations) assert.equal(a.pForecastRank, a.rankProbs[a.forecastRank] ?? 0);
+});

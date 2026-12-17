@@ -24,9 +24,6 @@ UECL|main|2026–27 UEFA Conference League league phase
 LIST
 python3 -I $S/parse_wiki_matches.py data/matches-2026-27.json "${args[@]}"
 node --test test/coefficient.test.ts test/wikidata.test.ts
-# På kampaftener er Wikipedias landetabel bagud i forhold til kampsiderne, så motor og tabel
-# kan afvige i nogle timer. Det må ikke stoppe opdateringen af resultater.
-node --test test/scenario.test.ts || echo "ADVARSEL: motor og Wikipedias landetabel afviger (normalt på kampaftener, indtil tabellen opdateres)"
 node --test test/shortnames.test.ts || echo "ADVARSEL: klubber uden kort navn (se data/club-short-names.json)"
 python3 -I scripts/league-tables.py
 node scripts/check-season.ts
@@ -34,6 +31,7 @@ node scripts/club-points.ts > data/clubs-2026-27.json
 python3 -I scripts/fetch_odds.py || echo "ADVARSEL: odds kunne ikke hentes, bruger reservemodel"
 python3 -I test/test_odds.py
 python3 -I scripts/build-site-data.py
+node --test test/scenario.test.ts || echo "ADVARSEL: motor og landetabel afviger (normalt på kampaftener) - opdateringen fortsætter"
 node scripts/forecast.ts 10000
 node --test test/forecast.test.ts
 python3 -I scripts/build-history.py

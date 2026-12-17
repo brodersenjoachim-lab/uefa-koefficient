@@ -16,6 +16,10 @@ export interface AssociationForecast {
   bestRank: number; worstRank: number; // 1%- og 99%-fraktil, ikke teoretisk loft
   expectedTotal: number; totalP10: number; totalP90: number;
   pUp: number; pDown: number;          // sandsynlighed for at stige/falde mindst én plads
+  /** Prognose-placering: landene sorteret efter forventet placering (lige: forventede point), så hver plads 1-55 bruges én gang. */
+  forecastRank: number;
+  /** Chancen for at ende præcis på forecastRank. */
+  pForecastRank: number;
 }
 export interface ClubForecast {
   id: string; comp: Comp; expectedPoints: number;   // koefficientpoint resten af sæsonen inkl. bonus
@@ -86,7 +90,9 @@ function playKnockout(order: string[], comp: Comp, str: Strengths, rand: () => n
     r16.push([pos(top), w[0]], [pos(top + 1), w[1]]);
   });
   let alive = r16.flat();
-  alive.forEach((id) => bonus(id, 1));
+  // Nr. 1-8 har allerede fået 1/8-finalebonussen i simulate(); playoffvinderne får den her
+  const top8 = new Set(order.slice(0, 8));
+  alive.forEach((id) => (top8.has(id) ? reached.set(id, Math.max(reached.get(id) ?? 0, 1)) : bonus(id, 1)));
   let round = 1;
   let ties = r16;
   while (ties.length > 1) {
@@ -136,7 +142,7 @@ export function forecast(data: SiteData & { leaguePhase: ForecastMatch[]; clubs:
       const t = s.tables[comp];
       if (t.length >= 24) playKnockout([...t].sort((x, y) => x.position - y.position).map((r) => r.id), comp, str, rand, pts, reached);
     }
-    const ranked = knockout ? rankFromClubPoints(data, pts) : s.associations;
+    const ranked = knockout ? rankFromClubPoints(data, pts, true) : s.associations;
     for (const a of ranked) {
       rankCount.get(a.code)![a.rank]++;
       totals.get(a.code)!.push(a.total);
@@ -171,8 +177,9 @@ export function forecast(data: SiteData & { leaguePhase: ForecastMatch[]; clubs:
     const down = cnt.slice(a.rank + 1).reduce((x, y) => x + y, 0) / runs;
     return { code: a.code, currentRank: a.rank, rankProbs, mostLikelyRank: mode, expectedRank: r3(exp),
       bestRank, worstRank, expectedTotal: r3(t.reduce((x, y) => x + y, 0) / runs),
-      totalP10: r3(quantile(t, 0.1)), totalP90: r3(quantile(t, 0.9)), pUp: r3(up), pDown: r3(down) };
-  }).sort((x, y) => x.expectedRank - y.expectedRank);
+      totalP10: r3(quantile(t, 0.1)), totalP90: r3(quantile(t, 0.9)), pUp: r3(up), pDown: r3(down), forecastRank: 0, pForecastRank: 0 };
+  }).sort((x, y) => x.expectedRank - y.expectedRank || y.expectedTotal - x.expectedTotal)
+    .map((a, i) => ({ ...a, forecastRank: i + 1, pForecastRank: a.rankProbs[i + 1] ?? 0 }));
 
   const clubs: ClubForecast[] = [...clubAgg.entries()].map(([id, c]) => ({
     id, comp: c.comp, expectedPoints: r3(c.pts / runs), pTop8: r3(c.top8 / runs), pTop24: r3(c.top24 / runs),

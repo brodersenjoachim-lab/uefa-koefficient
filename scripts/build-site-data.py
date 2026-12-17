@@ -48,6 +48,19 @@ for sname, sv in _H.items():
     for a in sv["associations"]:
         SEASON_HIST.setdefault(a["code"], {}).update(a["seasons"])
         RANK_HIST.setdefault(a["code"], {})[sname] = a["rank"]
+# Indeværende sæson: brug vores egen beregning (scripts/check-season.ts), så ranglisten følger kampene live.
+# Wikipedias tabel bruges til tidligere sæsoner og som kontrol (data/verification.json).
+_CALC = P("data", "season-calc.json")
+if os.path.exists(_CALC):
+    _calc = json.load(open(_CALC, encoding="utf-8"))
+    for a in R["associations"]:
+        cur = max(a["seasons"])
+        if a["code"] in _calc and a["code"] != "RUS":
+            a["seasons"][cur] = _calc[a["code"]]
+            a["total"] = round(sum(a["seasons"].values()), 3)
+    _cur = max(R["associations"][0]["seasons"])
+    for i, a in enumerate(sorted(R["associations"], key=lambda a: (-a["total"], -a["seasons"][_cur], a["rank"]))):
+        a["rank"] = i + 1
 assoc = []
 for a in R["associations"]:
     assoc.append({"code": a["code"], "name": DA[a["code"]], "nameEn": a["name"], "flag": FLAG[a["code"]], "rank": a["rank"], "previousRank": a["previousRank"],
