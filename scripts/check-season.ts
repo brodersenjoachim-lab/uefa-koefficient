@@ -27,8 +27,12 @@ for (const comp of ["UCL", "UEL", "UECL"] as const) {
   if (!tables[comp]?.complete) continue;
   tables[comp].order.forEach((cid: string, i: number) => pos.set(cid, { competition: comp, position: i + 1 }));
 }
-const progress: ClubSeasonProgress[] = [...new Set([...ucl, ...pos.keys()])].map((c) => ({
-  clubId: c, leaguePhase: [pos.get(c) ?? { competition: "UCL", position: null }] }));
+// Nr. 1-8 i en færdigspillet ligafase er direkte i 1/8-finalen: UEFA giver 1/8-finalebonus med det samme.
+const progress: ClubSeasonProgress[] = [...new Set([...ucl, ...pos.keys()])].map((c) => {
+  const p = pos.get(c);
+  return { clubId: c, leaguePhase: [p ?? { competition: "UCL", position: null }],
+    knockout: p && p.position !== null && p.position <= 8 ? [{ competition: p.competition, reached: "R16" as const }] : [] };
+});
 const entitled = Object.fromEntries(ranking.map((r: any) => [r.code, r.teamsTotal]));
 const ours = new Map(associationSeason({ season: "2026/27", clubs: [...clubs.values()], matches, progress, entitledClubs: entitled })
   .map((r) => [r.association, r]));

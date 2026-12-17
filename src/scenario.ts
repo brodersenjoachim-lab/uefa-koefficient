@@ -58,7 +58,7 @@ function scoreOf(m: LeagueMatch, picks: Record<string, Pick>): [number, number] 
 export interface TableRow { id: string; played: number; remaining: number; w: number; d: number; l: number; gf: number; ga: number; awayGf: number; awayW: number; pts: number; position: number }
 
 /** Ligafasestilling. Tiebreak (forenklet): point, målforskel, mål, udebanemål, sejre, udesejre. */
-export function leagueTable(matches: LeagueMatch[], comp: Comp, picks: Record<string, Pick> = {}): TableRow[] {
+export function leagueTable(matches: LeagueMatch[], comp: Comp, picks: Record<string, Pick> = {}, official?: string[]): TableRow[] {
   const rows = new Map<string, TableRow>();
   const row = (id: string) => rows.get(id) ?? rows.set(id, { id, played: 0, remaining: 0, w: 0, d: 0, l: 0, gf: 0, ga: 0, awayGf: 0, awayW: 0, pts: 0, position: 0 }).get(id)!;
   for (const m of matches) {
@@ -70,8 +70,20 @@ export function leagueTable(matches: LeagueMatch[], comp: Comp, picks: Record<st
     if (hg > ag) { h.w++; a.l++; h.pts += 3; } else if (hg < ag) { a.w++; a.awayW++; h.l++; a.pts += 3; } else { h.d++; a.d++; h.pts++; a.pts++; }
   }
   const t = [...rows.values()].sort((x, y) => y.pts - x.pts || (y.gf - y.ga) - (x.gf - x.ga) || y.gf - x.gf || y.awayGf - x.awayGf || y.w - x.w || y.awayW - x.awayW || x.id.localeCompare(y.id));
+  // Færdigspillet ligafase uden egne valg: brug den officielle stilling (UEFA's fulde tiebreak).
+  if (official && official.length === t.length && t.every((r) => r.remaining === 0) &&
+      matches.every((m) => m.competition !== comp || !picks[m.id]) && official.every((id) => rows.has(id))) {
+    const order = official.map((id) => rows.get(id)!);
+    order.forEach((r, i) => (r.position = i + 1));
+    return order;
+  }
   t.forEach((r, i) => (r.position = i + 1));
   return t;
+}
+
+function officialOrder(data: SiteData, comp: Comp): string[] | undefined {
+  const t = (data as any).leagueTables?.[comp];
+  return t?.complete ? t.order : undefined;
 }
 
 export interface RankedAssociation {
@@ -112,7 +124,7 @@ export function simulate(data: SiteData, picks: Record<string, Pick>) {
   }
   const tables = {} as Record<Comp, TableRow[]>;
   for (const comp of COMPS) {
-    const t = leagueTable(data.leaguePhase, comp, picks);
+    const t = leagueTable(data.leaguePhase, comp, picks, officialOrder(data, comp));
     tables[comp] = t;
     if (t.length && t.every((r) => r.remaining === 0)) {
       bonusApplied[comp] = true;
@@ -217,7 +229,7 @@ function maxForAssociation(comp: Comp, rows: { remaining: number; bestPos: numbe
 }
 
 export function potential(data: SiteData): Potential[] {
-  const tables = Object.fromEntries(COMPS.map((c) => [c, leagueTable(data.leaguePhase, c)])) as Record<Comp, TableRow[]>;
+  const tables = Object.fromEntries(COMPS.map((c) => [c, leagueTable(data.leaguePhase, c, {}, officialOrder(data, c))])) as Record<Comp, TableRow[]>;
   const clubById = new Map(data.clubs.map((c) => [c.id, c]));
   const maxAssoc = new Map<string, number>(), minAdd = new Map<string, number>(), remaining = new Map<string, number>();
   for (const comp of COMPS) {
@@ -227,8 +239,9 @@ export function potential(data: SiteData): Potential[] {
       const club = clubById.get(r.id);
       if (!club) continue;
       const myMax = r.pts + 3 * r.remaining;
-      const bestPos = 1 + t.filter((o) => o.id !== r.id && o.pts > myMax).length;
-      const worstPos = 1 + t.filter((o) => o.id !== r.id && o.pts + 3 * o.remaining >= r.pts).length;
+      const done = t.every((o) => o.remaining === 0); // færdigspillet: placeringen ligger fast
+      const bestPos = done ? r.position : 1 + t.filter((o) => o.id !== r.id && o.pts > myMax).length;
+      const worstPos = done ? r.position : 1 + t.filter((o) => o.id !== r.id && o.pts + 3 * o.remaining >= r.pts).length;
       const g = groups.get(club.association) ?? [];
       g.push({ remaining: r.remaining, bestPos, worstPos });
       groups.set(club.association, g);
@@ -281,7 +294,7 @@ export function securedBonus(data: SiteData): SecuredAssociation[] {
   const clubById = new Map(data.clubs.map((c) => [c.id, c]));
   const byAssoc = new Map<string, SecuredClub[]>();
   for (const comp of COMPS) {
-    const t = leagueTable(data.leaguePhase, comp);
+    const t = leagueTable(data.leaguePhase, comp, {}, officialOrder(data, comp));
     if (!t.length || t.every((r) => r.remaining === 0)) continue; // afgjort: bonus lægges til som normalt
     for (const r of t) {
       const club = clubById.get(r.id);
