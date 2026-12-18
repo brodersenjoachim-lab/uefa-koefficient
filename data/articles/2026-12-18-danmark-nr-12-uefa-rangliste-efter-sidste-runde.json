@@ -1,0 +1,833 @@
+{
+  "slug": "2026-12-18-danmark-nr-12-uefa-rangliste-efter-sidste-runde",
+  "lang": "da",
+  "type": "round-report",
+  "focus": "DEN",
+  "status": "published",
+  "translationKey": "2026-12-17-den-runde",
+  "createdAt": "2026-12-18T06:33:46.484Z",
+  "roundFrom": "2026-12-17",
+  "roundTo": "2026-12-17",
+  "title": "Danmark rykker op som nr. 12 efter 2,875 koefficientpoint",
+  "dek": "Sejre til Nordsjælland og FC København og to uafgjorte sendte Danmark forbi Polen på UEFA-ranglisten. Alle fire danske klubber spiller playoff i Conference League i februar.",
+  "body": "Torsdagens sidste runde i Conference Leagues ligafase gav Danmark 2,875 koefficientpoint. Det var nok til at gå forbi Polen. Danmark ligger nu nr. 12 på UEFA's landerangliste med 46,931 koefficientpoint, 0,206 foran Polen.\n\n{{asset:haul}}\n\n## To sejre, to uafgjorte og fire hold i playoff\n\nNordsjælland vandt 5-1 hjemme over KuPS, og FC København vandt 3-0 ude mod Universitatea Craiova. AGF spillede 0-0 ude mod Inter Club d'Escaldes, og FC Midtjylland spillede 0-0 hjemme mod Hajduk Split. Uafgjort var nok for FCM til at sikre en plads blandt de 24, der spiller videre.\n\n{{asset:results}}\n\nResultaterne gav 1,500 koefficientpoint. Placeringsbonussen for ligafasen gav yderligere 1,375, fordi klubbernes samlede bonus på 5,500 deles med de fire danske klubber. Nordsjælland sluttede nr. 9 og FC København nr. 10, så begge missede top 8 og den direkte vej til 1/8-finalen med en eller to placeringer. AGF sluttede nr. 18 og FCM nr. 19. Alle fire spiller playoffrunden i februar.\n\n## Danmark topper sæsonens pointliste\n\nMed 12,625 koefficientpoint i 2026/27 har Danmark hentet flere point end noget andet land i denne sæson, foran Belgien med 12,025 og Tyskland med 11,750. Det hænger sammen med, at alle fire danske klubber stadig er med, og at pointene deles med fire. De store ligaer har til gengæld flere kampe tilbage i Champions League og Europa League i januar, så førstepladsen er ikke sikker.\n\n{{asset:season}}\n\n## Polen kan kun hente lidt i januar\n\nPolen har 46,725 koefficientpoint og to klubber tilbage, Lech Poznań og Jagiellonia Białystok. De spiller i alt 4 Europa League-kampe i januar. Fordi Polen deler med fem klubber, er en polsk sejr 0,400 koefficientpoint værd og uafgjort 0,200. Ifølge vores prognose ender Danmark over Polen med 97 % sandsynlighed.\n\nOpad er afstanden større. Grækenland har 48,512 og Tjekkiet 48,450, altså 1,581 og 1,519 foran Danmark. Begge lande har fire klubber med og 6 kampe i Champions League og Europa League i januar, hvor Danmark ikke har nogen.\n\n{{asset:ladder}}\n\n## Hvad betyder 12.-pladsen for Superligaen?\n\nHvis sæsonen sluttede i dag, ville to ting blive bedre end med 13.-pladsen. Bronzevinderen ville begynde i Europa Leagues 2. kvalifikationsrunde i stedet for i Conference League. Pokalvinderen ville gå direkte i Europa Leagues playoffrunde i stedet for 3. kvalifikationsrunde. Det er dog placeringen efter hele sæsonen, der afgør startpladserne i 2028/29, og ikke placeringen nu.\n\n## Prognosen: Danmark ender oftest som nr. 11 eller 12\n\nVores prognose gennemspiller resten af sæsonen 10.000 gange. Danmark ender som nr. 12 i 39 % af simuleringerne, som nr. 11 i 32 % og som nr. 10 i 26 %. Chancen for at falde tilbage til nr. 13 er 4 %. I prognosens samlede rangliste, hvor hver plads kun bruges én gang, står Danmark som nr. 11.\n\n{{asset:knockout}}\n\nFC København har den bedste chance for at nå 1/8-finalen med 75 %, efterfulgt af Nordsjælland med 60 %. For FCM og AGF er chancen 42 % og 41 %. Hver sejr i playoffrunden giver Danmark 0,500 koefficientpoint, og hver klub, der når 1/8-finalen, giver en bonus oveni.\n\nFølg tallene på [Danmarks landeside](/da/land/den), og prøv selv resultaterne fra playoffrunden i [simulatoren](/da/simulator).",
+  "social": "Danmark er nu nr. 12 på UEFA-ranglisten. Torsdagens runde gav 2,875 koefficientpoint, og Danmark topper sæsonens pointliste. Alle fire danske hold spiller playoff i februar.",
+  "keywords": [
+    "UEFA-ranglisten",
+    "Danmark nr. 12",
+    "koefficientpoint",
+    "Conference League",
+    "Nordsjælland",
+    "FC København",
+    "AGF",
+    "FC Midtjylland",
+    "playoff"
+  ],
+  "seoTitle": "Danmark nr. 12 på UEFA-ranglisten efter sidste runde",
+  "metaDescription": "Danmark hentede 2,875 koefficientpoint i Conference Leagues sidste runde og gik forbi Polen. Se resultaterne, bonussen og prognosen for resten af sæsonen.",
+  "author": "Coefficient Index",
+  "assets": {
+    "haul": {
+      "kind": "factbox",
+      "layout": "cards",
+      "title": "Rundens koefficientpoint til Danmark",
+      "items": [
+        {
+          "hero": true,
+          "label": "I alt torsdag",
+          "value": "+2,875",
+          "sub": "nr. 13 → nr. 12"
+        },
+        {
+          "label": "Fra resultaterne",
+          "value": "1,500",
+          "sub": "2 sejre, 2 uafgjorte"
+        },
+        {
+          "label": "Placeringsbonus",
+          "value": "1,375",
+          "sub": "nr. 9, 10, 18 og 19"
+        }
+      ]
+    },
+    "results": {
+      "kind": "table",
+      "title": "De danske kampe torsdag",
+      "columns": [
+        "Klub",
+        "Resultat",
+        "Slutplacering",
+        "Næste runde"
+      ],
+      "icons": [
+        {
+          "homeLogo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/den-nordsjlland.png",
+          "awayLogo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/fin-kups.png"
+        },
+        {
+          "homeLogo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/rou-universitatea-craiova.png",
+          "awayLogo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/den-copenhagen.png"
+        },
+        {
+          "homeLogo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/and-inter-club-d-escaldes.png",
+          "awayLogo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/den-agf.png"
+        },
+        {
+          "homeLogo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/den-midtjylland.png",
+          "awayLogo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/cro-hajduk-split.png"
+        }
+      ],
+      "rows": [
+        [
+          "Nordsjælland",
+          "Nordsjælland 5-1 KuPS",
+          "nr. 9",
+          "Playoff i februar"
+        ],
+        [
+          "FC København",
+          "Universitatea Craiova 0-3 FC København",
+          "nr. 10",
+          "Playoff i februar"
+        ],
+        [
+          "AGF",
+          "Inter Club d'Escaldes 0-0 AGF",
+          "nr. 18",
+          "Playoff i februar"
+        ],
+        [
+          "FC Midtjylland",
+          "FC Midtjylland 0-0 Hajduk Split",
+          "nr. 19",
+          "Playoff i februar"
+        ]
+      ]
+    },
+    "season": {
+      "kind": "chart",
+      "chart": "bar",
+      "title": "Flest koefficientpoint i sæsonen 2026/27",
+      "subtitle": "Kun denne sæson, ikke 5-års-ranglisten",
+      "unit": "koefficientpoint",
+      "asOf": "17. december 2026",
+      "highlight": "Danmark",
+      "series": [
+        {
+          "name": "Koefficientpoint",
+          "data": [
+            {
+              "x": "Danmark",
+              "y": 12.625,
+              "flag": "dk",
+              "highlight": true
+            },
+            {
+              "x": "Belgien",
+              "y": 12.025,
+              "flag": "be",
+              "highlight": false
+            },
+            {
+              "x": "Tyskland",
+              "y": 11.75,
+              "flag": "de",
+              "highlight": false
+            },
+            {
+              "x": "Portugal",
+              "y": 11.575,
+              "flag": "pt",
+              "highlight": false
+            },
+            {
+              "x": "Italien",
+              "y": 11.5,
+              "flag": "it",
+              "highlight": false
+            },
+            {
+              "x": "England",
+              "y": 11.416,
+              "flag": "gb-eng",
+              "highlight": false
+            },
+            {
+              "x": "Spanien",
+              "y": 11.031,
+              "flag": "es",
+              "highlight": false
+            },
+            {
+              "x": "Tyrkiet",
+              "y": 10.9,
+              "flag": "tr",
+              "highlight": false
+            }
+          ]
+        }
+      ]
+    },
+    "ladder": {
+      "kind": "ladder",
+      "title": "Danmark lige nu",
+      "subtitle": "UEFA's landerangliste · koefficientpoint (5 år)",
+      "asOf": "17. december 2026",
+      "rows": [
+        {
+          "rank": 11,
+          "name": "Tjekkiet",
+          "total": "48,450"
+        },
+        {
+          "rank": 12,
+          "name": "Danmark",
+          "total": "46,931",
+          "focus": true
+        },
+        {
+          "rank": 13,
+          "name": "Polen",
+          "total": "46,725"
+        }
+      ],
+      "gaps": [
+        {
+          "after": 0,
+          "dir": "up",
+          "value": "1,519",
+          "text": "koefficientpoint op til Tjekkiet"
+        },
+        {
+          "after": 1,
+          "dir": "down",
+          "value": "0,206",
+          "text": "koefficientpoint ned til Polen"
+        }
+      ],
+      "footer": "Denne sæson: 12,625 · Pladser 2028/29: CL 2 · EL 2 · ECL 1"
+    },
+    "knockout": {
+      "kind": "table",
+      "title": "Chancen for at gå videre (prognose)",
+      "columns": [
+        "Klub",
+        "1/8-finale",
+        "Kvartfinale",
+        "Semifinale"
+      ],
+      "icons": [
+        {
+          "logo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/den-nordsjlland.png"
+        },
+        {
+          "logo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/den-copenhagen.png"
+        },
+        {
+          "logo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/den-agf.png"
+        },
+        {
+          "logo": "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@main/data/logos/den-midtjylland.png"
+        }
+      ],
+      "rows": [
+        [
+          "Nordsjælland",
+          "60 %",
+          "23 %",
+          "7 %"
+        ],
+        [
+          "FC København",
+          "75 %",
+          "45 %",
+          "21 %"
+        ],
+        [
+          "AGF",
+          "41 %",
+          "3 %",
+          "1 %"
+        ],
+        [
+          "FC Midtjylland",
+          "42 %",
+          "14 %",
+          "6 %"
+        ]
+      ]
+    }
+  },
+  "facts": {
+    "type": "round-report",
+    "focus": "DEN",
+    "focusName": "Danmark",
+    "focusNameEn": "Denmark",
+    "season": "2026/27",
+    "dataAsOf": "17 December 2026",
+    "country": {
+      "rank": 12,
+      "rankBeforeRound": 13,
+      "previousSeasonRank": 13,
+      "total": 46.931,
+      "season": 12.625,
+      "places2028": [
+        2,
+        2,
+        1
+      ],
+      "teamsTotal": 4,
+      "activeTeams": 4
+    },
+    "access": {
+      "8": {
+        "da": [
+          {
+            "slot": "Mesteren",
+            "from": "Champions League, playoff-runden",
+            "to": "Champions League, ligafasen (direkte)",
+            "better": true
+          },
+          {
+            "slot": "Nr. 2",
+            "from": "Champions League, 2. kvalifikationsrunde",
+            "to": "Champions League, 3. kvalifikationsrunde",
+            "better": true
+          }
+        ],
+        "en": [
+          {
+            "slot": "League champions",
+            "from": "Champions League, the play-off round",
+            "to": "Champions League, the league phase (direct)",
+            "better": true
+          },
+          {
+            "slot": "Runners-up",
+            "from": "Champions League, the second qualifying round",
+            "to": "Champions League, the third qualifying round",
+            "better": true
+          }
+        ]
+      },
+      "9": {
+        "da": [
+          {
+            "slot": "Mesteren",
+            "from": "Champions League, playoff-runden",
+            "to": "Champions League, ligafasen (direkte)",
+            "better": true
+          },
+          {
+            "slot": "Nr. 2",
+            "from": "Champions League, 2. kvalifikationsrunde",
+            "to": "Champions League, 3. kvalifikationsrunde",
+            "better": true
+          }
+        ],
+        "en": [
+          {
+            "slot": "League champions",
+            "from": "Champions League, the play-off round",
+            "to": "Champions League, the league phase (direct)",
+            "better": true
+          },
+          {
+            "slot": "Runners-up",
+            "from": "Champions League, the second qualifying round",
+            "to": "Champions League, the third qualifying round",
+            "better": true
+          }
+        ]
+      },
+      "10": {
+        "da": [
+          {
+            "slot": "Mesteren",
+            "from": "Champions League, playoff-runden",
+            "to": "Champions League, ligafasen (direkte)",
+            "better": true
+          }
+        ],
+        "en": [
+          {
+            "slot": "League champions",
+            "from": "Champions League, the play-off round",
+            "to": "Champions League, the league phase (direct)",
+            "better": true
+          }
+        ]
+      },
+      "11": {
+        "da": [],
+        "en": []
+      },
+      "13": {
+        "da": [
+          {
+            "slot": "Nr. 3",
+            "from": "Europa League, 2. kvalifikationsrunde",
+            "to": "Conference League, 2. kvalifikationsrunde",
+            "better": false
+          },
+          {
+            "slot": "Pokalvinderen",
+            "from": "Europa League, playoff-runden",
+            "to": "Europa League, 3. kvalifikationsrunde",
+            "better": false
+          }
+        ],
+        "en": [
+          {
+            "slot": "Third place",
+            "from": "Europa League, the second qualifying round",
+            "to": "Conference League, the second qualifying round",
+            "better": false
+          },
+          {
+            "slot": "Cup winners",
+            "from": "Europa League, the play-off round",
+            "to": "Europa League, the third qualifying round",
+            "better": false
+          }
+        ]
+      },
+      "14": {
+        "da": [
+          {
+            "slot": "Nr. 3",
+            "from": "Europa League, 2. kvalifikationsrunde",
+            "to": "Conference League, 2. kvalifikationsrunde",
+            "better": false
+          },
+          {
+            "slot": "Pokalvinderen",
+            "from": "Europa League, playoff-runden",
+            "to": "Europa League, 3. kvalifikationsrunde",
+            "better": false
+          }
+        ],
+        "en": [
+          {
+            "slot": "Third place",
+            "from": "Europa League, the second qualifying round",
+            "to": "Conference League, the second qualifying round",
+            "better": false
+          },
+          {
+            "slot": "Cup winners",
+            "from": "Europa League, the play-off round",
+            "to": "Europa League, the third qualifying round",
+            "better": false
+          }
+        ]
+      },
+      "15": {
+        "da": [
+          {
+            "slot": "Mesteren",
+            "from": "Champions League, playoff-runden",
+            "to": "Champions League, 2. kvalifikationsrunde",
+            "better": false
+          },
+          {
+            "slot": "Nr. 3",
+            "from": "Europa League, 2. kvalifikationsrunde",
+            "to": "Conference League, 2. kvalifikationsrunde",
+            "better": false
+          },
+          {
+            "slot": "Pokalvinderen",
+            "from": "Europa League, playoff-runden",
+            "to": "Europa League, 3. kvalifikationsrunde",
+            "better": false
+          }
+        ],
+        "en": [
+          {
+            "slot": "League champions",
+            "from": "Champions League, the play-off round",
+            "to": "Champions League, the second qualifying round",
+            "better": false
+          },
+          {
+            "slot": "Third place",
+            "from": "Europa League, the second qualifying round",
+            "to": "Conference League, the second qualifying round",
+            "better": false
+          },
+          {
+            "slot": "Cup winners",
+            "from": "Europa League, the play-off round",
+            "to": "Europa League, the third qualifying round",
+            "better": false
+          }
+        ]
+      }
+    },
+    "neighbours": [
+      {
+        "code": "TUR",
+        "name": "Tyrkiet",
+        "rank": 9,
+        "total": 56.075,
+        "gap": 9.144
+      },
+      {
+        "code": "GRE",
+        "name": "Grækenland",
+        "rank": 10,
+        "total": 48.512,
+        "gap": 1.581
+      },
+      {
+        "code": "CZE",
+        "name": "Tjekkiet",
+        "rank": 11,
+        "total": 48.45,
+        "gap": 1.519
+      },
+      {
+        "code": "POL",
+        "name": "Polen",
+        "rank": 13,
+        "total": 46.725,
+        "gap": -0.206
+      },
+      {
+        "code": "NOR",
+        "name": "Norge",
+        "rank": 14,
+        "total": 42.837,
+        "gap": -4.094
+      },
+      {
+        "code": "CYP",
+        "name": "Cypern",
+        "rank": 15,
+        "total": 35.943,
+        "gap": -10.988
+      }
+    ],
+    "potential": {
+      "maxTotal": 63.181,
+      "minTotal": 46.931,
+      "bestRank": 8,
+      "worstRank": 15,
+      "remainingMatches": 0
+    },
+    "history": [
+      {
+        "season": "2022/23",
+        "rank": 17,
+        "total": 27.825
+      },
+      {
+        "season": "2023/24",
+        "rank": 16,
+        "total": 31.45
+      },
+      {
+        "season": "2024/25",
+        "rank": 16,
+        "total": 33.981
+      },
+      {
+        "season": "2025/26",
+        "rank": 13,
+        "total": 42.106
+      }
+    ],
+    "bestRankInHistory": 13,
+    "historySeasons": 4,
+    "zoneAbove": {
+      "rank": 6,
+      "places": [
+        3,
+        2,
+        1
+      ]
+    },
+    "zoneBelow": {
+      "rank": 13,
+      "places": [
+        2,
+        1,
+        2
+      ]
+    },
+    "clubs": [
+      {
+        "name": "Nordsjælland",
+        "competition": "UECL",
+        "points": 13,
+        "active": true,
+        "seasonRank": 16,
+        "link": "/da/klub/den-nordsjaelland"
+      },
+      {
+        "name": "FC København",
+        "competition": "UECL",
+        "points": 13,
+        "active": true,
+        "seasonRank": 16,
+        "link": "/da/klub/den-copenhagen"
+      },
+      {
+        "name": "Midtjylland",
+        "competition": "UECL",
+        "points": 10,
+        "active": true,
+        "seasonRank": 58,
+        "link": "/da/klub/den-midtjylland"
+      },
+      {
+        "name": "AGF",
+        "competition": "UECL",
+        "points": 9,
+        "active": true,
+        "seasonRank": 67,
+        "link": "/da/klub/den-agf"
+      }
+    ],
+    "lastRound": {
+      "from": "2026-12-17",
+      "to": "2026-12-17"
+    },
+    "nextRound": {
+      "from": "2027-01-19",
+      "to": "2027-01-21"
+    },
+    "round": {
+      "date": "2026-12-17",
+      "haul": 2.875,
+      "fromResults": 1.5,
+      "fromBonus": 1.375,
+      "clubBonusTotal": 5.5,
+      "seasonBefore": 9.75,
+      "seasonAfter": 12.625,
+      "totalBefore": 44.056,
+      "totalAfter": 46.931,
+      "rankBefore": 13,
+      "rankAfter": 12,
+      "passed": [
+        "Polen"
+      ],
+      "aheadOfPoland": 0.206,
+      "results": [
+        {
+          "id": "DEN:Nordsjælland",
+          "da": "Nordsjælland",
+          "en": "Nordsjælland",
+          "oppDa": "KuPS",
+          "oppEn": "KuPS",
+          "oppId": "FIN:KuPS",
+          "home": true,
+          "gf": 5,
+          "ga": 1,
+          "res": "W",
+          "position": 9,
+          "bonus": 2
+        },
+        {
+          "id": "DEN:Copenhagen",
+          "da": "FC København",
+          "en": "FC Copenhagen",
+          "oppDa": "Universitatea Craiova",
+          "oppEn": "Universitatea Craiova",
+          "oppId": "ROU:Universitatea Craiova",
+          "home": false,
+          "gf": 3,
+          "ga": 0,
+          "res": "W",
+          "position": 10,
+          "bonus": 1.875
+        },
+        {
+          "id": "DEN:AGF",
+          "da": "AGF",
+          "en": "AGF",
+          "oppDa": "Inter Club d'Escaldes",
+          "oppEn": "Inter Club d'Escaldes",
+          "oppId": "AND:Inter Club d'Escaldes",
+          "home": false,
+          "gf": 0,
+          "ga": 0,
+          "res": "D",
+          "position": 18,
+          "bonus": 0.875
+        },
+        {
+          "id": "DEN:Midtjylland",
+          "da": "FC Midtjylland",
+          "en": "Midtjylland",
+          "oppDa": "Hajduk Split",
+          "oppEn": "Hajduk Split",
+          "oppId": "CRO:Hajduk Split",
+          "home": true,
+          "gf": 0,
+          "ga": 0,
+          "res": "D",
+          "position": 19,
+          "bonus": 0.75
+        }
+      ],
+      "top8Line": 8,
+      "playoffLine": 24
+    },
+    "seasonTop": [
+      {
+        "rank": 1,
+        "code": "DEN",
+        "name": "Danmark",
+        "nameEn": "Denmark",
+        "flag": "dk",
+        "points": 12.625
+      },
+      {
+        "rank": 2,
+        "code": "BEL",
+        "name": "Belgien",
+        "nameEn": "Belgium",
+        "flag": "be",
+        "points": 12.025
+      },
+      {
+        "rank": 3,
+        "code": "GER",
+        "name": "Tyskland",
+        "nameEn": "Germany",
+        "flag": "de",
+        "points": 11.75
+      },
+      {
+        "rank": 4,
+        "code": "POR",
+        "name": "Portugal",
+        "nameEn": "Portugal",
+        "flag": "pt",
+        "points": 11.575
+      },
+      {
+        "rank": 5,
+        "code": "ITA",
+        "name": "Italien",
+        "nameEn": "Italy",
+        "flag": "it",
+        "points": 11.5
+      },
+      {
+        "rank": 6,
+        "code": "ENG",
+        "name": "England",
+        "nameEn": "England",
+        "flag": "gb-eng",
+        "points": 11.416
+      },
+      {
+        "rank": 7,
+        "code": "ESP",
+        "name": "Spanien",
+        "nameEn": "Spain",
+        "flag": "es",
+        "points": 11.031
+      },
+      {
+        "rank": 8,
+        "code": "TUR",
+        "name": "Tyrkiet",
+        "nameEn": "Turkey",
+        "flag": "tr",
+        "points": 10.9
+      }
+    ],
+    "poland": {
+      "total": 46.725,
+      "clubsLeft": 2,
+      "matchesLeft": 4,
+      "teamsTotal": 5,
+      "winValue": 0.4,
+      "drawValue": 0.2,
+      "pDenmarkAbove": 0.965,
+      "pDenmarkAbovePct": 97
+    },
+    "forecast": {
+      "generatedAt": "2026-12-17T23:59:40Z",
+      "runs": 10000,
+      "forecastRank": 11,
+      "pForecastRankPct": 32,
+      "mostLikelyRank": 12,
+      "rankProbsPct": {
+        "10": 26,
+        "11": 32,
+        "12": 39,
+        "13": 4,
+        "14": 0
+      },
+      "pTop11Pct": 57,
+      "pTop12Pct": 97,
+      "pDownPct": 4,
+      "expectedTotal": 50.944,
+      "totalP10": 48.931,
+      "totalP90": 53.181,
+      "clubs": [
+        {
+          "id": "DEN:Nordsjælland",
+          "pR16Pct": 60,
+          "pQFPct": 23,
+          "pSFPct": 7,
+          "pFinalPct": 2
+        },
+        {
+          "id": "DEN:Copenhagen",
+          "pR16Pct": 75,
+          "pQFPct": 45,
+          "pSFPct": 21,
+          "pFinalPct": 8
+        },
+        {
+          "id": "DEN:AGF",
+          "pR16Pct": 41,
+          "pQFPct": 3,
+          "pSFPct": 1,
+          "pFinalPct": 0
+        },
+        {
+          "id": "DEN:Midtjylland",
+          "pR16Pct": 42,
+          "pQFPct": 14,
+          "pSFPct": 6,
+          "pFinalPct": 2
+        }
+      ]
+    },
+    "rivals": {
+      "GRE": {
+        "total": 48.512,
+        "gap": 1.581,
+        "active": 4,
+        "leagueMatchesLeft": 6
+      },
+      "CZE": {
+        "total": 48.45,
+        "gap": 1.519,
+        "active": 4,
+        "leagueMatchesLeft": 6
+      },
+      "NOR": {
+        "total": 42.837,
+        "gap": 4.094
+      }
+    },
+    "knockout": {
+      "winValue": 0.5,
+      "drawValue": 0.25,
+      "note": "Kamppoint i knockout: sejr 2, uafgjort 1, delt med 4 danske klubber"
+    }
+  },
+  "translations": {
+    "da": "2026-12-18-danmark-nr-12-uefa-rangliste-efter-sidste-runde",
+    "en": "2026-12-18-denmark-12th-uefa-country-ranking-after-final-matchday"
+  },
+  "publishedAt": "2026-12-18T06:34:07Z"
+}

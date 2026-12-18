@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-17T19:24:08.115Z",
+  "updatedAt": "2026-12-18T09:34:14.973Z",
   "articles": [
+    {
+      "slug": "2026-12-18-danmark-nr-12-uefa-rangliste-efter-sidste-runde",
+      "lang": "da",
+      "type": "round-report",
+      "focus": "DEN",
+      "status": "published",
+      "translationKey": "2026-12-17-den-runde",
+      "createdAt": "2026-12-18T06:33:46.484Z",
+      "roundFrom": "2026-12-17",
+      "roundTo": "2026-12-17",
+      "title": "Danmark rykker op som nr. 12 efter 2,875 koefficientpoint",
+      "dek": "Sejre til Nordsjælland og FC København og to uafgjorte sendte Danmark forbi Polen på UEFA-ranglisten. Alle fire danske klubber spiller playoff i Conference League i februar.",
+      "keywords": [
+        "UEFA-ranglisten",
+        "Danmark nr. 12",
+        "koefficientpoint",
+        "Conference League",
+        "Nordsjælland",
+        "FC København",
+        "AGF",
+        "FC Midtjylland",
+        "playoff"
+      ],
+      "seoTitle": "Danmark nr. 12 på UEFA-ranglisten efter sidste runde",
+      "metaDescription": "Danmark hentede 2,875 koefficientpoint i Conference Leagues sidste runde og gik forbi Polen. Se resultaterne, bonussen og prognosen for resten af sæsonen.",
+      "author": "Coefficient Index",
+      "translations": {
+        "da": "2026-12-18-danmark-nr-12-uefa-rangliste-efter-sidste-runde",
+        "en": "2026-12-18-denmark-12th-uefa-country-ranking-after-final-matchday"
+      },
+      "publishedAt": "2026-12-18T06:34:07Z"
+    },
+    {
+      "slug": "2026-12-18-denmark-12th-uefa-country-ranking-after-final-matchday",
+      "lang": "en",
+      "type": "round-report",
+      "focus": "DEN",
+      "status": "published",
+      "translationKey": "2026-12-17-den-runde",
+      "createdAt": "2026-12-18T06:33:46.484Z",
+      "roundFrom": "2026-12-17",
+      "roundTo": "2026-12-17",
+      "title": "Denmark climb to 12th after a 2.875-point night",
+      "dek": "Wins for Nordsjælland and FC Copenhagen and two draws took Denmark past Poland in UEFA's country ranking. All four Danish clubs are in the Conference League play-offs in February.",
+      "keywords": [
+        "UEFA country ranking",
+        "Denmark",
+        "UEFA coefficient",
+        "Conference League",
+        "Nordsjælland",
+        "FC Copenhagen",
+        "AGF",
+        "Midtjylland",
+        "play-offs"
+      ],
+      "seoTitle": "Denmark 12th in UEFA country ranking after final matchday",
+      "metaDescription": "Denmark earned 2.875 coefficient points on the final Conference League matchday and passed Poland. Results, bonus points and the forecast for the season.",
+      "author": "Coefficient Index",
+      "translations": {
+        "da": "2026-12-18-danmark-nr-12-uefa-rangliste-efter-sidste-runde",
+        "en": "2026-12-18-denmark-12th-uefa-country-ranking-after-final-matchday"
+      },
+      "publishedAt": "2026-12-18T06:34:07Z"
+    },
     {
       "slug": "2026-12-17-schweiz-uefa-ranglisten-top-15",
       "lang": "da",
