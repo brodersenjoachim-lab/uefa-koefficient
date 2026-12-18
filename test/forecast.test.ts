@@ -77,3 +77,18 @@ test("prognose-placering: hver plads bruges præcis én gang", async () => {
   assert.deepEqual(ranks, ranks.map((_, i) => i + 1));
   for (const a of fc.associations) assert.equal(a.pForecastRank, a.rankProbs[a.forecastRank] ?? 0);
 });
+
+test("runde i gang: prognosen fryses kun mens en runde spilles", async () => {
+  const { roundInProgress, lastCompletedRound } = await import("../src/round.ts");
+  const ms = [
+    { date: "2026-12-17", time: "18:45", homeGoals: 1, awayGoals: 0 },
+    { date: "2026-12-17", time: "21:00", homeGoals: null },
+    { date: "2026-12-10", time: "21:00", homeGoals: 2, awayGoals: 2 },
+  ];
+  assert.equal(roundInProgress(ms, new Date("2026-12-17T12:00:00Z")), "2026-12-17"); // tidlig kamp spillet = runden er i gang
+  assert.equal(roundInProgress([ms[1]], new Date("2026-12-17T12:00:00Z")), null);    // før kampstart
+  assert.equal(roundInProgress([ms[1]], new Date("2026-12-17T20:30:00Z")), "2026-12-17"); // 21:30 dansk tid
+  assert.equal(roundInProgress([{ ...ms[1], homeGoals: 1 }], new Date("2026-12-17T23:00:00Z")), null);
+  assert.equal(roundInProgress([ms[1]], new Date("2026-12-20T12:00:00Z")), null);    // udsat kamp fryser ikke
+  assert.equal(lastCompletedRound(ms), "2026-12-10");
+});
