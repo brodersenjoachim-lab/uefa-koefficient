@@ -77,7 +77,11 @@ LOGO_BASE = "https://cdn.jsdelivr.net/gh/brodersenjoachim-lab/uefa-koefficient@m
 LOGOS = {k: LOGO_BASE + v["file"] for k, v in json.load(open(_LM, encoding="utf-8"))["clubs"].items()} if os.path.exists(_LM) else {}
 clubs = [{"id": c["association"] + ":" + c["name"], "name": c["name"], "short": SHORT_EN.get(c["name"], c["name"]),
           "shortDa": SHORT.get(c["name"], c["name"]), "logo": LOGOS.get(c["association"] + ":" + c["name"]), "association": c["association"],
-          "competition": c["competition"], "active": c["active"], "points": c["points"]} for c in C]
+          "competition": c["competition"], "active": c["active"], "points": c["points"],
+          # points = kamppoint + CL-deltagelsesbonus (simulatoren lægger selv placeringsbonus til);
+          # seasonPoints = samlede landepoint inkl. optjent placerings-/1/8-finalebonus; events = pointgivende hændelser
+          "bonusPoints": c.get("bonusPoints", 0), "seasonPoints": c.get("seasonPoints", c["points"]),
+          "events": c.get("events", [])} for c in C]
 upcoming = [m for m in M if m["homeGoals"] is None]
 # Klubbokse for afsluttede sæsoner (landepoint pr. klub, se scripts/season_tiles.py)
 _SC = P("data", "season-clubs.json")
@@ -98,18 +102,17 @@ if _played:
     _last = max(_dt.date.fromisoformat(m["date"]) for m in _played)
     _rnd = [m for m in _played if (_last - _dt.date.fromisoformat(m["date"])).days <= 3]
     last_round = {"from": min(m["date"] for m in _rnd), "to": max(m["date"] for m in _rnd), "matches": len(_rnd)}
+    # Point i runden pr. klub: alle hændelser (kampe og bonusser) med dato i rundens interval
     _delta = {}
-    for m in _rnd:
-        w, d = (2, 1) if m["phase"] == "main" else (1, 0.5)
-        hg, ag = m["homeGoals"], m["awayGoals"]
-        hp = w if hg > ag else d if hg == ag else 0
-        ap = w if ag > hg else d if hg == ag else 0
-        for name, a, pts in ((m["home"], m["homeAssoc"], hp), (m["away"], m["awayAssoc"], ap)):
-            _delta[a + ":" + name] = _delta.get(a + ":" + name, 0) + pts
+    for c in clubs:
+        d = sum(e["points"] for e in c["events"] if last_round["from"] <= (e.get("date") or "") <= last_round["to"])
+        if d: _delta[c["id"]] = d
+    for c in clubs:
+        c["roundPoints"] = _delta.get(c["id"], 0)
     _tr = lambda x: math.floor(x * 1000 + 1e-9) / 1000
     _sum = {}
     for c in clubs:
-        _sum[c["association"]] = _sum.get(c["association"], 0) + c["points"]
+        _sum[c["association"]] = _sum.get(c["association"], 0) + c["seasonPoints"]
     _sumd = {}
     for k, v in _delta.items():
         _sumd[k.split(":")[0]] = _sumd.get(k.split(":")[0], 0) + v
@@ -119,15 +122,17 @@ if _played:
         change = _tr(_sum.get(a["code"], 0) / t) - _tr((_sum.get(a["code"], 0) - _sumd.get(a["code"], 0)) / t)
         cur = a["seasons"].get("2026/27", 0)
         _before[a["code"]] = (round(a["total"] - change, 3), round(cur - change, 3))
+        # Tilvækst i landets koefficient siden før seneste runde (til tooltip på pointtallet)
+        a["roundChange"] = round(change, 3)
     for a in assoc:
         tot, ses = _before[a["code"]]
         a["rankBeforeRound"] = 1 + sum(1 for o in assoc if o["code"] != a["code"] and (_before[o["code"]][0], _before[o["code"]][1]) > (tot, ses))
     for c in clubs:
-        pb = c["points"] - _delta.get(c["id"], 0)
-        c["seasonRankBeforeRound"] = 1 + sum(1 for o in clubs if (o["points"] - _delta.get(o["id"], 0)) > pb)
-# Sæsonrang blandt alle klubber (point i denne sæson)
-for i, c in enumerate(sorted(clubs, key=lambda c: -c["points"])):
-    c["seasonRank"] = 1 + sum(1 for o in clubs if o["points"] > c["points"])
+        pb = c["seasonPoints"] - _delta.get(c["id"], 0)
+        c["seasonRankBeforeRound"] = 1 + sum(1 for o in clubs if (o["seasonPoints"] - _delta.get(o["id"], 0)) > pb)
+# Sæsonrang blandt alle klubber (samlede landepoint i denne sæson)
+for i, c in enumerate(clubs):
+    c["seasonRank"] = 1 + sum(1 for o in clubs if o["seasonPoints"] > c["seasonPoints"])
 
 # PLACEHOLDER-odds (ikke rigtige bookmakerodds): simpel styrkemodel ud fra landets
 # 5-års-koefficient og klubbens point pr. ligafasekamp. Erstattes af rigtige odds senere.
