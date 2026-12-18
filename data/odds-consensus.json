@@ -1,7 +1,7 @@
 {
  "source": "The Odds API (region eu, h2h): median af margin-rensede bookmakersandsynligheder",
- "fetchedAt": "2026-12-17T20:51:38Z",
- "creditsRemaining": "491",
+ "fetchedAt": "2026-12-18T11:18:06Z",
+ "creditsRemaining": "489",
  "events": [
   {
    "competition": "UECL",
@@ -232,8 +232,8 @@
    "away": "Atlético Madrid",
    "probs": [
     0.275,
-    0.244,
-    0.481
+    0.245,
+    0.48
    ],
    "books": 16
   },
@@ -244,9 +244,9 @@
    "home": "Galatasaray",
    "away": "Feyenoord",
    "probs": [
-    0.583,
-    0.21,
-    0.207
+    0.58,
+    0.212,
+    0.208
    ],
    "books": 16
   },
@@ -257,9 +257,9 @@
    "home": "AEK Athens",
    "away": "AS Roma",
    "probs": [
-    0.237,
-    0.227,
-    0.535
+    0.235,
+    0.228,
+    0.537
    ],
    "books": 16
   },
@@ -272,9 +272,9 @@
    "probs": [
     0.475,
     0.253,
-    0.272
+    0.271
    ],
-   "books": 16
+   "books": 17
   },
   {
    "competition": "UCL",
@@ -283,9 +283,9 @@
    "home": "VfB Stuttgart",
    "away": "Club Brugge",
    "probs": [
-    0.497,
-    0.23,
-    0.273
+    0.496,
+    0.232,
+    0.272
    ],
    "books": 16
   },
@@ -296,11 +296,11 @@
    "home": "Inter Milan",
    "away": "Liverpool",
    "probs": [
-    0.412,
-    0.242,
+    0.411,
+    0.244,
     0.346
    ],
-   "books": 15
+   "books": 16
   },
   {
    "competition": "UCL",
@@ -310,8 +310,8 @@
    "away": "LASK",
    "probs": [
     0.861,
-    0.088,
-    0.051
+    0.084,
+    0.054
    ],
    "books": 16
   },
@@ -322,9 +322,9 @@
    "home": "Lille",
    "away": "ŠK Slovan Bratislava",
    "probs": [
-    0.842,
+    0.839,
     0.107,
-    0.051
+    0.054
    ],
    "books": 16
   },
@@ -335,9 +335,9 @@
    "home": "Porto",
    "away": "Slavia Praha",
    "probs": [
-    0.605,
+    0.602,
     0.214,
-    0.18
+    0.183
    ],
    "books": 16
   },
@@ -349,8 +349,8 @@
    "away": "Villarreal",
    "probs": [
     0.414,
-    0.259,
-    0.327
+    0.26,
+    0.326
    ],
    "books": 16
   },
@@ -361,9 +361,9 @@
    "home": "Sabah FK",
    "away": "Napoli",
    "probs": [
-    0.136,
-    0.178,
-    0.685
+    0.138,
+    0.18,
+    0.682
    ],
    "books": 16
   },
@@ -374,11 +374,11 @@
    "home": "Real Betis",
    "away": "Arsenal",
    "probs": [
-    0.225,
+    0.224,
     0.247,
-    0.529
+    0.528
    ],
-   "books": 16
+   "books": 17
   },
   {
    "competition": "UCL",
@@ -387,9 +387,9 @@
    "home": "Sporting Lisbon",
    "away": "Barcelona",
    "probs": [
-    0.195,
+    0.196,
     0.197,
-    0.608
+    0.607
    ],
    "books": 16
   },
@@ -400,11 +400,11 @@
    "home": "Manchester United",
    "away": "Bayern Munich",
    "probs": [
-    0.296,
-    0.234,
+    0.295,
+    0.235,
     0.47
    ],
-   "books": 16
+   "books": 17
   },
   {
    "competition": "UCL",
@@ -413,9 +413,9 @@
    "home": "Como",
    "away": "Paris Saint Germain",
    "probs": [
-    0.292,
-    0.256,
-    0.451
+    0.293,
+    0.257,
+    0.45
    ],
    "books": 16
   },
@@ -426,11 +426,11 @@
    "home": "RC Lens",
    "away": "Manchester City",
    "probs": [
-    0.144,
+    0.145,
     0.176,
-    0.68
+    0.679
    ],
-   "books": 16
+   "books": 17
   },
   {
    "competition": "UCL",
@@ -452,8 +452,8 @@
    "home": "RB Leipzig",
    "away": "Shakhtar Donetsk",
    "probs": [
-    0.623,
-    0.199,
+    0.621,
+    0.2,
     0.179
    ],
    "books": 16
@@ -530,9 +530,9 @@
    "home": "Jagiellonia Białystok",
    "away": "Lyon",
    "probs": [
-    0.233,
-    0.255,
-    0.513
+    0.238,
+    0.254,
+    0.507
    ],
    "books": 12
   },
@@ -582,8 +582,8 @@
    "home": "PFC Levski Sofia",
    "away": "AC Milan",
    "probs": [
-    0.166,
-    0.227,
+    0.167,
+    0.226,
     0.607
    ],
    "books": 12
