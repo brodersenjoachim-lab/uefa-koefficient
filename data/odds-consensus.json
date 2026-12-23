@@ -1,7 +1,7 @@
 {
  "source": "The Odds API (region eu, h2h): median af margin-rensede bookmakersandsynligheder",
- "fetchedAt": "2026-12-22T12:41:48Z",
- "creditsRemaining": "481",
+ "fetchedAt": "2026-12-23T01:46:57Z",
+ "creditsRemaining": "479",
  "events": [
   {
    "competition": "UCL",
@@ -10,8 +10,8 @@
    "home": "Bodø/Glimt",
    "away": "Atlético Madrid",
    "probs": [
-    0.274,
-    0.246,
+    0.273,
+    0.245,
     0.481
    ],
    "books": 18
@@ -49,8 +49,8 @@
    "home": "Aston Villa",
    "away": "Borussia Dortmund",
    "probs": [
-    0.47,
-    0.255,
+    0.471,
+    0.254,
     0.275
    ],
    "books": 18
@@ -62,9 +62,9 @@
    "home": "VfB Stuttgart",
    "away": "Club Brugge",
    "probs": [
-    0.489,
-    0.231,
-    0.28
+    0.488,
+    0.23,
+    0.282
    ],
    "books": 18
   },
@@ -90,7 +90,7 @@
    "probs": [
     0.862,
     0.084,
-    0.054
+    0.053
    ],
    "books": 18
   },
@@ -101,9 +101,9 @@
    "home": "Lille",
    "away": "ŠK Slovan Bratislava",
    "probs": [
-    0.836,
-    0.11,
-    0.054
+    0.838,
+    0.109,
+    0.053
    ],
    "books": 18
   },
@@ -153,9 +153,9 @@
    "home": "Real Betis",
    "away": "Arsenal",
    "probs": [
-    0.223,
+    0.224,
     0.247,
-    0.53
+    0.529
    ],
    "books": 18
   },
@@ -180,7 +180,7 @@
    "away": "Bayern Munich",
    "probs": [
     0.297,
-    0.235,
+    0.234,
     0.469
    ],
    "books": 18
@@ -194,7 +194,7 @@
    "probs": [
     0.292,
     0.256,
-    0.452
+    0.451
    ],
    "books": 18
   },
@@ -271,8 +271,8 @@
    "away": "Bournemouth",
    "probs": [
     0.078,
-    0.146,
-    0.775
+    0.144,
+    0.778
    ],
    "books": 16
   },
@@ -283,9 +283,9 @@
    "home": "FC Ararat-Armenia",
    "away": "NK Celje",
    "probs": [
-    0.226,
+    0.225,
     0.252,
-    0.522
+    0.523
    ],
    "books": 16
   },
@@ -296,9 +296,9 @@
    "home": "Ferencváros TC",
    "away": "Juventus",
    "probs": [
-    0.252,
+    0.247,
     0.273,
-    0.475
+    0.48
    ],
    "books": 16
   },
@@ -309,9 +309,9 @@
    "home": "Jagiellonia Białystok",
    "away": "Lyon",
    "probs": [
-    0.262,
-    0.259,
-    0.479
+    0.26,
+    0.26,
+    0.481
    ],
    "books": 16
   },
@@ -322,7 +322,7 @@
    "home": "SK Sturm Graz",
    "away": "OFI Crete",
    "probs": [
-    0.615,
+    0.616,
     0.221,
     0.164
    ],
@@ -335,8 +335,8 @@
    "home": "Olympiakos Piraeus",
    "away": "TSG Hoffenheim",
    "probs": [
-    0.429,
-    0.262,
+    0.43,
+    0.261,
     0.309
    ],
    "books": 16
@@ -375,7 +375,7 @@
    "away": "Dinamo Zagreb",
    "probs": [
     0.499,
-    0.246,
+    0.245,
     0.256
    ],
    "books": 16
@@ -387,8 +387,8 @@
    "home": "Anderlecht",
    "away": "Sunderland",
    "probs": [
-    0.328,
-    0.274,
+    0.327,
+    0.275,
     0.398
    ],
    "books": 16
@@ -413,8 +413,8 @@
    "home": "Hapoel Be'er Sheva",
    "away": "Celta Vigo",
    "probs": [
-    0.129,
-    0.194,
+    0.128,
+    0.195,
     0.677
    ],
    "books": 16
@@ -439,9 +439,9 @@
    "home": "Crystal Palace",
    "away": "Sparta Prague",
    "probs": [
-    0.586,
-    0.221,
-    0.193
+    0.583,
+    0.219,
+    0.198
    ],
    "books": 16
   },
