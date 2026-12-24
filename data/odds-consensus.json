@@ -1,7 +1,7 @@
 {
  "source": "The Odds API (region eu, h2h): median af margin-rensede bookmakersandsynligheder",
- "fetchedAt": "2026-12-23T21:41:44Z",
- "creditsRemaining": "477",
+ "fetchedAt": "2026-12-24T12:27:36Z",
+ "creditsRemaining": "475",
  "events": [
   {
    "competition": "UCL",
@@ -76,8 +76,8 @@
    "away": "Liverpool",
    "probs": [
     0.411,
-    0.243,
-    0.346
+    0.244,
+    0.345
    ],
    "books": 17
   },
@@ -101,9 +101,9 @@
    "home": "Lille",
    "away": "ŠK Slovan Bratislava",
    "probs": [
-    0.833,
-    0.111,
-    0.056
+    0.832,
+    0.113,
+    0.055
    ],
    "books": 18
   },
@@ -114,9 +114,9 @@
    "home": "Porto",
    "away": "Slavia Praha",
    "probs": [
-    0.608,
-    0.211,
-    0.181
+    0.612,
+    0.209,
+    0.179
    ],
    "books": 18
   },
@@ -127,7 +127,7 @@
    "home": "Fenerbahce",
    "away": "Villarreal",
    "probs": [
-    0.409,
+    0.408,
     0.263,
     0.328
    ],
@@ -153,9 +153,9 @@
    "home": "Real Betis",
    "away": "Arsenal",
    "probs": [
-    0.227,
-    0.247,
-    0.525
+    0.226,
+    0.248,
+    0.527
    ],
    "books": 18
   },
@@ -283,9 +283,9 @@
    "home": "FC Ararat-Armenia",
    "away": "NK Celje",
    "probs": [
-    0.225,
-    0.252,
-    0.523
+    0.226,
+    0.253,
+    0.522
    ],
    "books": 17
   },
@@ -361,8 +361,8 @@
    "home": "PFC Levski Sofia",
    "away": "AC Milan",
    "probs": [
-    0.179,
-    0.243,
+    0.178,
+    0.244,
     0.578
    ],
    "books": 17
@@ -439,8 +439,8 @@
    "home": "Crystal Palace",
    "away": "Sparta Prague",
    "probs": [
-    0.581,
-    0.221,
+    0.582,
+    0.22,
     0.198
    ],
    "books": 17
