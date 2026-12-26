@@ -1,7 +1,7 @@
 {
  "source": "The Odds API (region eu, h2h): median af margin-rensede bookmakersandsynligheder",
- "fetchedAt": "2026-12-25T01:52:58Z",
- "creditsRemaining": "473",
+ "fetchedAt": "2026-12-26T11:40:51Z",
+ "creditsRemaining": "471",
  "events": [
   {
    "competition": "UCL",
@@ -10,11 +10,11 @@
    "home": "Bodø/Glimt",
    "away": "Atlético Madrid",
    "probs": [
-    0.273,
-    0.245,
-    0.481
+    0.274,
+    0.247,
+    0.48
    ],
-   "books": 18
+   "books": 19
   },
   {
    "competition": "UCL",
@@ -23,11 +23,11 @@
    "home": "Galatasaray",
    "away": "Feyenoord",
    "probs": [
-    0.586,
-    0.211,
-    0.203
+    0.587,
+    0.212,
+    0.202
    ],
-   "books": 18
+   "books": 19
   },
   {
    "competition": "UCL",
@@ -37,10 +37,10 @@
    "away": "AS Roma",
    "probs": [
     0.234,
-    0.228,
+    0.229,
     0.537
    ],
-   "books": 18
+   "books": 19
   },
   {
    "competition": "UCL",
@@ -53,7 +53,7 @@
     0.255,
     0.275
    ],
-   "books": 18
+   "books": 19
   },
   {
    "competition": "UCL",
@@ -66,7 +66,7 @@
     0.23,
     0.282
    ],
-   "books": 18
+   "books": 19
   },
   {
    "competition": "UCL",
@@ -79,7 +79,7 @@
     0.244,
     0.345
    ],
-   "books": 17
+   "books": 18
   },
   {
    "competition": "UCL",
@@ -88,11 +88,11 @@
    "home": "Real Madrid",
    "away": "LASK",
    "probs": [
-    0.86,
-    0.086,
+    0.858,
+    0.087,
     0.055
    ],
-   "books": 18
+   "books": 19
   },
   {
    "competition": "UCL",
@@ -101,11 +101,11 @@
    "home": "Lille",
    "away": "ŠK Slovan Bratislava",
    "probs": [
-    0.828,
+    0.83,
     0.116,
-    0.055
+    0.054
    ],
-   "books": 18
+   "books": 19
   },
   {
    "competition": "UCL",
@@ -118,7 +118,7 @@
     0.209,
     0.179
    ],
-   "books": 18
+   "books": 19
   },
   {
    "competition": "UCL",
@@ -207,7 +207,7 @@
    "probs": [
     0.144,
     0.175,
-    0.681
+    0.682
    ],
    "books": 18
   },
@@ -244,9 +244,9 @@
    "home": "NEC Nijmegen",
    "away": "Benfica",
    "probs": [
-    0.209,
-    0.215,
-    0.576
+    0.208,
+    0.214,
+    0.578
    ],
    "books": 17
   },
@@ -270,9 +270,9 @@
    "home": "Lillestrom",
    "away": "Bournemouth",
    "probs": [
-    0.079,
+    0.078,
     0.145,
-    0.776
+    0.777
    ],
    "books": 17
   },
